@@ -6,7 +6,7 @@ namespace LightingMvp
 {
     public static partial class ImageJacobianLm
     {
-        public enum TrustCoordinate { X, Y, Z, LogIntensity, Mired, LogRedGreen, LogBlueGreen }
+        public enum TrustCoordinate { X, Y, Z, LogIntensity, Mired, LogRedGreen, LogBlueGreen, SpotTangentU, SpotTangentV, OuterAngle, InnerAngle }
 
         /// <summary>Physical bounds [Minimum, Minimum + Unit] are encoded as [0,1].</summary>
         public readonly struct TrustAxis

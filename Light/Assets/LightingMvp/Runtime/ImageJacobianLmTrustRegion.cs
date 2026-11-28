@@ -29,6 +29,9 @@ namespace LightingMvp
             public Func<double[], double> NativeAcceptance;
             public Action<double[], int, float[]> LogIntensityJacobian;
             public TrustPositionModel PositionModel;
+            public Func<int, bool> AnchoredAxis; // Defaults to XYZ; optional extra native anchored columns.
+            public Action<double[]> RecenterAccepted; // Reparameterize an accepted state without a new evaluation.
+            public Func<bool> CancelRequested;
             public Action<int, string, double[], double, int, double> Query;
             public Action<TrustJacobian> Jacobian;
             // Diagnostic observer receives borrowed columns, valid only during the callback.
@@ -110,6 +113,8 @@ namespace LightingMvp
                 throw new ArgumentException("Parameter layout, residual size and budget must agree.");
             var units = layout.Axes.Select(a => a.Unit).ToArray();
             int lamps = layout.Lamps;
+            if (settings.RecenterAccepted != null && settings.Fallback != TrustFallback.None)
+                throw new ArgumentException("Recentered charts require the ordinary trust path.");
             bool viewPool = settings.Fallback is TrustFallback.ViewPool or TrustFallback.ViewPairPool;
             if (settings.Fallback != TrustFallback.None && (settings.IndependentLampDamping || settings.NativeAcceptance != null))
                 throw new ArgumentException("Recovery proposals require the single native objective.");
@@ -152,8 +157,9 @@ namespace LightingMvp
             bool modelIntensity = positionModel?.IntensityColumn != null;
             if (modelIntensity && settings.LogIntensityJacobian != null)
                 throw new ArgumentException("Only one intensity Jacobian provider may be used.");
+            bool Anchored(int j) => settings.AnchoredAxis?.Invoke(j) ?? layout.Axes[j].IsPosition;
             if (positionModel != null)
-                maxProbes += positionModel.AnchorCost + 2 * layout.Axes.Count(a => a.IsPosition) * (positionModel.ProbeCost - 1) +
+                maxProbes += positionModel.AnchorCost + 2 * Enumerable.Range(0, n).Count(Anchored) * (positionModel.ProbeCost - 1) +
                     2 * layout.Axes.Count(a => a.IsIntensity) * (positionModel.IntensityProbeCost - 1);
             // Paired intensity captures are shared with the position model before building XYZ columns.
             var columnOrder = Enumerable.Range(0, n).ToArray();
@@ -161,6 +167,7 @@ namespace LightingMvp
 
             while (result.Evaluations + maxProbes + 1 + checkCost <= settings.Budget && result.Jacobians < settings.Iterations)
             {
+                if (settings.CancelRequested?.Invoke() == true) { result.Stop = "cancelled"; break; }
                 if (f < 1e-12 && !settings.BuildModelAtZero) { result.Stop = "near_zero_residual"; break; }
                 ++result.Jacobians;
                 int blockedBefore = result.Blocked;
@@ -196,7 +203,7 @@ namespace LightingMvp
                             second = CanProbe();
                         }
                         bool intensity = layout.Axes[j].IsIntensity;
-                        if (positionModel != null && (layout.Axes[j].IsPosition || (intensity && modelIntensity)))
+                        if (positionModel != null && (Anchored(j) || (intensity && modelIntensity)))
                         {
                             int stencil = central ? 3 : second ? 2 : 1;
                             var build = intensity ? positionModel.IntensityColumn : positionModel.Column;
@@ -381,6 +388,7 @@ namespace LightingMvp
                     (center, trialResidual) = (trialResidual, center);
                     f = next;
                     if (settings.NativeAcceptance != null) native -= nativeActual;
+                    settings.RecenterAccepted?.Invoke(x);
                     if (legal && f < result.BestLoss)
                     {
                         firstUphillModel = 0;
@@ -670,6 +678,22 @@ namespace LightingMvp
                     delta[i] = BlackBoxOptimizer.Clamp(delta[i], -limit, limit);
                 }
             }
+            double angle2 = 0, angleLimit = double.PositiveInfinity;
+            for (int j = from; j < end; ++j)
+            {
+                var axis = layout.Axes[j];
+                if (axis.Coordinate is not (TrustCoordinate.SpotTangentU or TrustCoordinate.SpotTangentV)) continue;
+                double physical = delta[j] * axis.Unit;
+                angle2 += physical * physical;
+                angleLimit = Math.Min(angleLimit, Math.Min(axis.MaximumRadius, axis.Radius * intensityRadius / .28));
+            }
+            if (angle2 > angleLimit * angleLimit)
+            {
+                double scale = angleLimit / Math.Sqrt(angle2);
+                for (int j = from; j < end; ++j)
+                    if (layout.Axes[j].Coordinate is TrustCoordinate.SpotTangentU or TrustCoordinate.SpotTangentV) delta[j] *= scale;
+            }
+
         }
 
         private static int BuildCandidate(double[] theta, double[] delta, double[] candidate, TrustLayout layout,

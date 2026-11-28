@@ -191,7 +191,7 @@ namespace LightingMvp.Editor
                 private double Gaussian() => Math.Sqrt(-2 * Math.Log(Math.Max(1e-15, random.NextDouble()))) * Math.Cos(2 * Math.PI * random.NextDouble());
                 private double[] ExploreUnits(bool wide) => Enumerable.Range(0, layout.Count).Select(i => {
                     var a = layout.Axis(i); return (a.IsPosition ? (wide ? .30 : .10) : a.Coordinate == Lm.TrustCoordinate.Mired ?
-                        (wide ? 40 : 20) : (wide ? .35 : .15)) / a.Unit;
+                        (wide ? 40 : 20) : E28IsDirection(a.Coordinate) ? (wide ? 25 : 10) : a.Coordinate is Lm.TrustCoordinate.InnerAngle or Lm.TrustCoordinate.OuterAngle ? (wide ? 10 : 5) : (wide ? .35 : .15)) / a.Unit;
                 }).ToArray();
                 private double[] Move(double[] origin, double[] direction, bool wide)
                 {

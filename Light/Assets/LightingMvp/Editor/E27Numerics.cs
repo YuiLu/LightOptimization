@@ -181,6 +181,7 @@ namespace LightingMvp.Editor
                 private int generation;
                 internal int Lambda { get; }
                 internal int Mu => weights.Length;
+                internal double Sigma => sigma;
                 internal E27Cma(int d, Func<double> gaussian)
                 {
                     n = d; normal = gaussian; Lambda = 4 + (int)Math.Floor(3 * Math.Log(n));

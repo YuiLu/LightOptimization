@@ -25,6 +25,7 @@ namespace LightingMvp.Editor
 
                 private bool RunPolicy()
                 {
+                    if (arm.e28) return E28RunPolicy();
                     if (arm.policy == "audit") { FixedAudit(); return true; }
                     if (arm.policy == "gpu-parity") { GpuParity(); return true; }
                     if (arm.policy is "A2" or "A3" or "A4" or "A5" or "A6" or "A7" or "G4" or "M2" or "M3" or "X1" or "X2" or "X3" or "X5")
@@ -56,8 +57,9 @@ namespace LightingMvp.Editor
                     var steps = Enumerable.Range(0, layout.Count).Select(i => layout.Axis(i).Step).ToArray();
                     int entry = result.cameras;
                     int entryAudit = result.auditCameras;
+                    double[] chartOrigin = seed, lastBranchState = seed;
                     var x0 = Local(seed);
-                    double[] ExpandSeed(double[] x) => Expand(x, seed);
+                    double[] ExpandSeed(double[] x) => Expand(x, chartOrigin);
                     bool LocalLegal(double[] x) => Legal(ExpandSeed(x));
                     var fallback = localFallback != Lm.TrustFallback.None ? localFallback : arm.policy switch {
                         "A1" => Lm.TrustFallback.ViewPool, "X4" => Lm.TrustFallback.Nonmonotone, _ => Lm.TrustFallback.None };
@@ -70,8 +72,25 @@ namespace LightingMvp.Editor
                         StallModelLimit = stopping ? 2 : completeBranchModels ? limit : 0,
                         ReserveRemainingModels = completeBranchModels,
                         Query = (q, phase, x, f, axis, step) => Query(phase, sh, ExpandSeed(x), views,
-                            shared ? f : double.NaN, shared ? double.NaN : f, axis < 0 ? -1 : indices[axis], step)
+                            shared ? f : double.NaN, shared ? double.NaN : f, axis < 0 ? -1 : arm.e28 ? axis : indices[axis], step)
                     };
+                    if (arm.e28) settings.CancelRequested = E28Cancel;
+                    if (sample.e28Spots != null && sample.e28Spots.Length > 0 && E28DirectionActive)
+                        settings.RecenterAccepted = local =>
+                        {
+                            var next = ExpandSeed(local);
+                            e28Charts ??= Open("chart-updates.csv", "arm,cameras,segment,lamp,old_axis,tangent_u,tangent_v,delta_uv_deg,new_axis,theta");
+                            for (int j=0;j<layout.Count;++j) if(layout.Axis(j).Coordinate==Lm.TrustCoordinate.SpotTangentU)
+                            {
+                                int lamp=sample.active[layout.Owner(j)], index=E28SpotIndex(sample,lamp); var d=E28Direction(chartOrigin,index); var b=E28Basis(d);
+                                string V(Vector3 v)=>T(new double[]{v.x,v.y,v.z});
+                                e28Charts.WriteLine(string.Join(",",arm.id,result.cameras,label,lamp+1,V(d),V(b.u),V(b.v),
+                                    T(new[]{(local[j]-.5)*layout.Axis(j).Unit,(local[j+1]-.5)*layout.Axis(j+1).Unit}),V(E28Direction(next,index)),T(next)));
+                            }
+                            chartOrigin = next;
+                            var recentered = Local(chartOrigin);
+                            Array.Copy(recentered, local, local.Length);
+                        };
                     if (fallback == Lm.TrustFallback.ViewPool) settings.ViewBlocks = Enumerable.Repeat(E23ChannelsPerView, count).ToArray();
                     if (arm.policy == "B1")
                         settings.LampPositionAllowed = (x, j) => h.room.Contains(ExpandSeed(x).Skip(4 * sample.active[j]).Take(4).ToArray());
@@ -95,8 +114,9 @@ namespace LightingMvp.Editor
                     settings.Trial = t =>
                     {
                         var rig = ExpandSeed(t.Theta);
+                        if (t.Accepted) ++result.accepted;
                         if (t.Accepted) small = t.Actual / Math.Max(t.CurrentLoss, 1e-30) < .0001 ? small + 1 : 0;
-                        if (!shared && t.Accepted) Full(rig, "branch_accept_full");
+                        if (!shared && t.Accepted) { lastBranchState = rig; Full(rig, "branch_accept_full"); }
                         decisions.WriteLine(string.Join(",", arm.id, result.cameras, label, t.Iteration, t.Source, t.Status, Flag(t.Legal), Flag(t.Accepted),
                             F(t.Predicted), F(t.Actual), F(t.Ratio), t.Shrinks, F(t.CurrentLoss), F(bestLoss), T(t.Step), T(rig), T(t.UnclippedStep),
                             T(t.RadiusLimitedStep), t.LampShrinks == null ? "" : string.Join(";", t.LampShrinks), F(t.UnclippedPrediction), t.Constraint,
@@ -106,7 +126,11 @@ namespace LightingMvp.Editor
                     h.E24Configure(settings, ExpandSeed, sample.active, method, obj, (_, rig, mode, phase, axis, d, y) =>
                     {
                         Capture(rig, mode, views, y); Query(phase, mode, rig, views, axis: axis, step: d);
-                    }, arm.id, cachedMapping: method == "C3", metrics: counters, gpu: gpu);
+                    }, arm.id, cachedMapping: method == "C3", metrics: counters, gpu: gpu,
+                        anchoredAxis: arm.e28AnchorDirection || arm.e28AnchorCones ? j => layout.Axis(j).IsPosition ||
+                            arm.e28AnchorDirection && E28IsDirection(layout.Axis(j).Coordinate) ||
+                            arm.e28AnchorCones && (layout.Axis(j).Coordinate is Lm.TrustCoordinate.InnerAngle or Lm.TrustCoordinate.OuterAngle) : null,
+                        layoutAxisInLedger: arm.e28);
                     if (!shared) Full(seed, "branch_start_full");
                     var run = Lm.RunTrust(x0, obj.Size, (x, phase, y) =>
                     {
@@ -124,10 +148,11 @@ namespace LightingMvp.Editor
                     frameAtCenter = null;
                     if (shared && run.Evaluations * count != (audit ? result.auditCameras - entryAudit : result.cameras - entry))
                         throw new InvalidDataException("Native ledger disagrees with solver.");
-                    if (!shared) Full(ExpandSeed(run.Best), "branch_end_full");
+                    if (!shared) Full(arm.e28 ? lastBranchState : ExpandSeed(run.Best), "branch_end_full");
                     return run;
                 }
                 private float[] frameAtCenter;
+                private StreamWriter e28Charts;
                 private static bool IsCandidate(string phase) => !(phase.StartsWith("fd", StringComparison.Ordinal) || phase.StartsWith("probe", StringComparison.Ordinal));
                 private static double[] ViewLoss(float[] residual) => Enumerable.Range(0, residual.Length / E23ChannelsPerView)
                     .Select(v => E21Dot(residual, residual, v * E23ChannelsPerView, (v + 1) * E23ChannelsPerView)).ToArray();

@@ -17,10 +17,11 @@ namespace LightingMvp.Editor
             private static bool E24Proxy(string model) => model is "H2" or "H4" or "H5" or "H3" or "C1" or "C3" or "C4" or "C4-soft";
 
             private void E24Configure(ImageJacobianLm.TrustSettings settings, Func<double[], double[]> expand, int[] active,
-                string model, E23FrameObjective objective, E24Capture capture, string state, StreamWriter audit = null, bool cachedMapping = false, E25Counter metrics = null, E25GpuColumns gpu = null)
+                string model, E23FrameObjective objective, E24Capture capture, string state, StreamWriter audit = null, bool cachedMapping = false, E25Counter metrics = null, E25GpuColumns gpu = null, Func<int, bool> anchoredAxis = null, bool layoutAxisInLedger = false)
             {
                 settings.NormalMode = ImageJacobianLm.TrustNormalMode.LampScaledDense;
                 if (!E24Proxy(model)) return;
+                settings.AnchoredAxis = anchoredAxis;
                 bool masked = model is "H4" or "H5" or "C4" or "C4-soft", anchored = model is "C3" or "C4" or "C4-soft";
                 bool hardPosition = model is "H3" or "H5", offPosition = model != "H3";
                 bool hardAnchor = model != "C1";
@@ -56,7 +57,7 @@ namespace LightingMvp.Editor
                 void Position(int q, double[] x, int j, double d, int stencil, float[] column)
                 {
                     var (a, b) = E24Weights(d, stencil);
-                    if (offPosition) Probe(ref q, x, j, d, stencil, LightShadows.None, "xyz", plus, minus);
+                    if (offPosition) Probe(ref q, x, j, d, stencil, LightShadows.None, settings.Layout != null && !settings.Layout.Axis(j).IsPosition ? "spot_direction" : "xyz", plus, minus);
                     if (hardPosition) Probe(ref q, x, j, d, stencil, LightShadows.Hard, "xyz", hardA, hardB);
                     int owner = settings.Layout?.Owner(j) ?? j / 4;
                     var v = masked ? mask[owner] : null;
@@ -122,7 +123,7 @@ namespace LightingMvp.Editor
                 {
                     var shifted = probeRig ?? (double[])x.Clone();
                     if (probeRig != null) Array.Copy(x, shifted, x.Length);
-                    int coordinate = active[settings.Layout?.Owner(j) ?? j / 4] * 4 + (settings.Layout == null ? j % 4 : (int)settings.Layout.Axis(j).Coordinate);
+                    int coordinate = layoutAxisInLedger ? j : active[settings.Layout?.Owner(j) ?? j / 4] * 4 + (settings.Layout == null ? j % 4 : (int)settings.Layout.Axis(j).Coordinate);
                     shifted[j] += d;
                     capture(q++, expand(shifted), shadows, phase, coordinate, d * (settings.Layout?.Axis(j).Unit ?? settings.Units[j]), p);
                     if (stencil == 1) return;

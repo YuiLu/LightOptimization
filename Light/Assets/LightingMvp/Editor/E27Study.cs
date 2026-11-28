@@ -20,12 +20,22 @@ namespace LightingMvp.Editor
             public string id, scene, mode, target, axes, initial_sha256, truth_sha256;
             public int[] active;
             public double[] initial, truth;
+            public string e28Target, e28Transform;
+            public string[] e28Axes, e28Colors;
+            public int[] e28Spots;
+            public int e28GtSeed, e28InputSeed, e28Overlap;
+            public double e28Distance, e28PerturbDegrees, e28IntensityStep, e28ColorStep;
+            public string e28Fixture, e28Failure;
+            public int[] e28Rejected;
+            public double[] e28Distances;
         }
         [Serializable] private sealed class E27Arm
         {
             public string id, stage, @case, method, policy, selected;
             public int seed, cap, step_mm, branch_models, repeat;
             public bool direct, gpu;
+            public bool e28, e28Save, e28AnchorDirection, e28AnchorCones;
+            public int e28AngleStep, e28Window, e28Bins, e28Fraction;
         }
         [Serializable] private sealed class E27Result
         {
@@ -33,6 +43,9 @@ namespace LightingMvp.Editor
             public int seed, cap, cameras, models, auditCameras, acceptanceCameras, firstPassCamera = -1, firstPassModel = -1;
             public double firstPassSeconds = -1, seconds, loss, initialLoss, maxCm, maxRelative, maxColor, heldRaw, heldLog, heldDisplay;
             public bool pass, legal, explored, triggered;
+            public int firstIncumbentCamera = -1, firstIncumbentModel = -1, incumbentUpdates, accepted;
+            public double firstIncumbentSeconds = -1, optimizationSeconds;
+            public double[] directionDegrees, outerDegrees, innerDegrees;
             public double[] initial, final, truth, positionCm, intensityRelative, colorError, chromaL2, chromaAngleDegrees;
         }
 
@@ -74,6 +87,7 @@ namespace LightingMvp.Editor
                 e25Inputs = Arg("-bbE25Inputs", "");
                 if (room is ClassroomSensitivityScene) E25Read("a_classroom");
                 else if (room is ComplexRoomSensitivityScene) E25Read("a_complex");
+                var originalTypes = lights.Select(l => (l.type, l.transform.rotation, l.spotAngle, l.innerSpotAngle)).ToArray();
                 var original = lights.Select(l => (l.color, l.useColorTemperature, l.colorTemperature)).ToArray();
                 bool oldGlobal = GraphicsSettings.lightsUseColorTemperature;
                 try
@@ -122,6 +136,8 @@ namespace LightingMvp.Editor
                 {
                     for (int i = 0; i < lights.Length; ++i)
                     {
+                        lights[i].type = originalTypes[i].type; lights[i].transform.rotation = originalTypes[i].rotation;
+                        lights[i].spotAngle = originalTypes[i].spotAngle; lights[i].innerSpotAngle = originalTypes[i].innerSpotAngle;
                         lights[i].color = original[i].color; lights[i].useColorTemperature = original[i].useColorTemperature;
                         lights[i].colorTemperature = original[i].colorTemperature;
                     }
@@ -136,6 +152,8 @@ namespace LightingMvp.Editor
             }
             private void E27Apply(double[] rig, E27Case sample, LightShadows mode)
             {
+                if (sample.e28Spots != null && sample.e28Spots.Length > 0)
+                { E28ApplyRig(rig, sample, mode); return; }
                 Apply(rig, mode != LightShadows.None, mode);
                 int width = room.Count * 4;
                 for (int i = 0; i < lights.Length && sample.mode != "original"; ++i)
@@ -161,6 +179,7 @@ namespace LightingMvp.Editor
 
             private E27Target E27FreezeTarget(E27Case sample, out int captures)
             {
+                if (!string.IsNullOrEmpty(sample.e28Target)) return E28FreezeTarget(sample, out captures);
                 string key = sample.mode + ":" + sample.target + ":" + Series(sample.truth);
                 captures = 0;
                 if (e27Targets.TryGetValue(key, out var saved)) return saved;
@@ -230,6 +249,7 @@ namespace LightingMvp.Editor
                 private static string T(double[] x) => x == null ? "" : Series(x);
                 private void MakeLayout(double step, double colorStep = .03)
                 {
+                    if (sample.e28Spots != null && sample.e28Spots.Length > 0) { E28MakeLayout(step, colorStep); return; }
                     var baseAxes = h.E26Axes(step);
                     var blocks = sample.active.Select(_ => sample.axes.Select(c => c switch {
                         'x' => baseAxes[0], 'y' => baseAxes[1], 'z' => baseAxes[2], 'i' => baseAxes[3],
@@ -248,14 +268,16 @@ namespace LightingMvp.Editor
                             Lm.TrustCoordinate.LogBlueGreen => width + 2 * owner + 1, _ => 4 * owner + (int)axis };
                     }).ToArray();
                 }
-                private double[] Local(double[] rig) => indices.Select(i => rig[i]).ToArray();
+                private double[] Local(double[] rig) => indices.Select(i => i < 0 ? .5 : rig[i]).ToArray();
                 private double[] Expand(double[] x, double[] anchor = null)
                 {
                     var rig = (double[])(anchor ?? sample.initial).Clone();
-                    for (int i = 0; i < indices.Length; ++i) rig[indices[i]] = x[i];
+                    for (int i = 0; i < indices.Length; ++i) if (indices[i] >= 0) rig[indices[i]] = x[i];
+                    if (E28DirectionActive) E28Retract(rig, x);
                     return rig;
                 }
-                private bool Legal(double[] rig) => rig.All(v => v >= 0 && v <= 1) && h.room.Contains(rig.Take(4 * h.room.Count).ToArray());
+                private bool Legal(double[] rig) => sample.e28Spots != null && sample.e28Spots.Length > 0 ? E28Legal(rig) :
+                    rig.All(v => v >= 0 && v <= 1) && h.room.Contains(rig.Take(4 * h.room.Count).ToArray());
                 private (double[] cm, double[] intensity, double[] chroma, bool legal, bool pass) Errors(double[] rig)
                 {
                     int width = 4 * h.room.Count; var gt = sample.truth;
@@ -264,6 +286,7 @@ namespace LightingMvp.Editor
                     var color = sample.active.Select(i => sample.mode == "white" ? MiredSpan * Math.Abs(rig[width + i] - gt[width + i]) :
                         sample.mode == "colored" ? 6 * Math.Max(Math.Abs(rig[width + 2 * i] - gt[width + 2 * i]), Math.Abs(rig[width + 2 * i + 1] - gt[width + 2 * i + 1])) : 0).ToArray();
                     bool legal = Legal(rig);
+                    if (sample.e28Spots != null && sample.e28Spots.Length > 0) return E28Errors(rig, pos, power, legal);
                     return (pos, power, color, legal, legal && pos.Max() <= 5 && power.Max() <= .05 && color.Max() <= (sample.mode == "white" ? 10 : .05));
                 }
 
@@ -278,24 +301,27 @@ namespace LightingMvp.Editor
                     File.WriteAllText(Path.Combine(dir, "target.csv"), "sha256,scale,repeat_raw_loss,target_cameras,gpu,driver\n" +
                         string.Join(",", target.hash, F(target.scale), F(target.repeat), targetCameras, SystemInfo.graphicsDeviceName.Replace(',', ' '), SystemInfo.graphicsDeviceVersion.Replace(',', ' ')) + "\n");
                     MakeLayout(arm.step_mm > 0 ? arm.step_mm * .001 : .02);
+                    if (arm.e28) E28LayoutReceipt();
                     FreezeReceipt();
                     if (!Legal(sample.initial)) { Fail(new InvalidDataException("Frozen initial is not collider-legal.")); return; }
                     main = arm.method == "H0" ? new E23FrameObjective(target.packed, Mapping.Raw, target.scale) : target.log;
                     gc0 = GC.CollectionCount(0); gc1 = GC.CollectionCount(1); gc2 = GC.CollectionCount(2);
-                    audit = arm.policy is "audit" or "color-audit" or "temperature-audit" or "gpu-parity" or "mixed-layout";
-                    if (arm.policy == "gpu-timed") Warmup();
+                    audit = arm.policy is "audit" or "color-audit" or "temperature-audit" or "gpu-parity" or "mixed-layout" or "e28-spot-audit" or "e28-parity";
+                    if (arm.e28) E28WarmStart();
+                    if (arm.policy is "gpu-timed" or "e28-timed") Warmup();
                     render0 = h.low.RenderSeconds; read0 = h.low.ReadbackSeconds;
                     double clock0 = optimizeStart = watch.Elapsed.TotalSeconds;
                     if (!RunPolicy())
                     { result.status = "not_run"; result.reason = "policy not implemented"; }
-                    optSeconds = watch.Elapsed.TotalSeconds - clock0;
+                    result.optimizationSeconds = optSeconds = watch.Elapsed.TotalSeconds - clock0;
                     double render = h.low.RenderSeconds - render0, readback = h.low.ReadbackSeconds - read0;
                     if (result.status == "not_run") { CommitResult(); return; }
-                    if (incomplete) result.status = "incomplete";
+                    if (incomplete || result.stop == "cancelled" || arm.e28 && E28Cancel()) result.status = "incomplete";
                     if (best != null)
                     {
                         result.final = best; result.loss = bestLoss;
                         var e = Errors(best);
+                        if (arm.e28) E28SaveRigErrors(best);
                         result.positionCm = e.cm; result.intensityRelative = e.intensity; result.colorError = e.chroma;
                         if (sample.mode == "colored")
                         {
@@ -315,7 +341,7 @@ namespace LightingMvp.Editor
                         {
                             foreach (int cap in capLines.Where(c => c <= arm.cap && (c <= 4725 || c == arm.cap)))
                                 if (writtenCaps.Add(cap)) Checkpoint("camera", cap);
-                            bool save = arm.stage == "0" || arm.direct && arm.seed is 0 or 1701 || arm.@case.Contains("color-full-911");
+                            bool save = arm.e28 ? arm.e28Save : arm.stage == "0" || arm.direct && arm.seed is 0 or 1701 || arm.@case.Contains("color-full-911");
                             Score(sample.initial, "initial", save); Score(best, "final", save);
                             if (save) for (int v = 0; v <= 3; v += 3)
                                 NativeRenderBackend.Save(target.high[v], E19HighW, E19HighH, Path.Combine(dir, "gt-v" + v));
@@ -329,6 +355,22 @@ namespace LightingMvp.Editor
                         F(orchestrationSeconds), F(optSeconds), F(result.seconds), gpuColumns, F(gpuUpload), F(gpuSubmit), F(gpuSync), "",
                         GC.CollectionCount(0) - gc0, GC.CollectionCount(1) - gc1, GC.CollectionCount(2) - gc2));
                     CommitResult();
+                }
+                private void E28WarmStart()
+                {
+                    // Target generation can occur in another process. Prime the native renderer before online
+                    // scoring without using GT or selecting any candidate. Fixed setup draws are outside the ledger.
+                    E27Case c = sample; h.E27Apply(c.initial, c, E27Mode(c));
+                    using var csv = Open("render-warmup.csv", "arm,view,warmup_cameras,repeat_raw_loss");
+                    foreach (int v in E27Views) { h.low.Capture(v); ++result.auditCameras; }
+                    var first = E27Views.Select(v => { ++result.auditCameras; return h.low.Capture(v); }).ToArray();
+                    foreach (int v in E27Views)
+                    {
+                        var frame = h.low.Capture(v); ++result.auditCameras;
+                        double repeat = NativeRenderBackend.Compare(frame, first[v]);
+                        csv.WriteLine(string.Join(",", arm.id, v, result.auditCameras, F(repeat)));
+                        if (repeat > 1e-10) throw new InvalidDataException("Frozen input produced unstable warmed native renders.");
+                    }
                 }
                 private void Warmup()
                 {
@@ -373,11 +415,12 @@ namespace LightingMvp.Editor
                 }
                 internal void Fail(Exception e)
                 {
-                    result.status = "failed"; result.reason = e.GetType().Name; result.stop = e.Message;
+                    result.status = "failed"; result.reason = e.GetType().Name;
+                    if (arm.e28 && best != null) { result.final = best; result.loss = bestLoss; result.legal = Legal(best); } result.stop = e.Message;
                     result.seconds = watch.Elapsed.TotalSeconds;
                     CommitResult();
                 }
-                public void Dispose() { query.Dispose(); decisions.Dispose(); checkpoints.Dispose(); profiling.Dispose(); scores.Dispose(); }
+                public void Dispose() { query.Dispose(); decisions.Dispose(); checkpoints.Dispose(); profiling.Dispose(); scores.Dispose(); e28Branches?.Dispose(); e28Charts?.Dispose(); }
 
                 private void Score(double[] rig, string label, bool save)
                 {
@@ -387,12 +430,12 @@ namespace LightingMvp.Editor
                     {
                         var f = h.low.Capture(v); ++scoreCamera;
                         scores.WriteLine(string.Join(",", arm.id, label, E19FitW, "fit_retake", v,
-                            T(E25FrameScores(f, target.low[v], target.scale)).Replace(';', ',')));
+                            T(E28Scores(f, target.low[v], target.scale, sample.e28Transform)).Replace(';', ',')));
                     }
                     for (int v = 0; v < target.high.Length; ++v)
                     {
                         var frame = h.high.Capture(v); ++scoreCamera;
-                        var m = E25FrameScores(frame, target.high[v], target.scale);
+                        var m = E28Scores(frame, target.high[v], target.scale, sample.e28Transform);
                         scores.WriteLine(string.Join(",", arm.id, label, E19HighW, v < 3 ? "train_retake" : "held", v, T(m).Replace(';', ',')));
                         if (v >= 3) { rh += m[0] * m[0]; lh += m[1] * m[1]; dh += m[2] * m[2]; ++held; }
                         if (save && v is 0 or 3) NativeRenderBackend.Save(frame, E19HighW, E19HighH, Path.Combine(dir, label + "-v" + v));
@@ -421,7 +464,17 @@ namespace LightingMvp.Editor
                 private void Observe(double[] rig, double f)
                 {
                     if (best == null) result.initialLoss = f;
-                    if (f < bestLoss && Legal(rig)) { bestLoss = f; best = (double[])rig.Clone(); }
+                    if (f < bestLoss && Legal(rig))
+                    {
+                        bestLoss = f; best = (double[])rig.Clone();
+                        if (arm.e28 && !audit)
+                        {
+                            ++result.incumbentUpdates;
+                            Checkpoint("incumbent", result.incumbentUpdates);
+                            if (result.firstIncumbentCamera < 0 && Errors(best).pass)
+                            { result.firstIncumbentCamera = result.cameras; result.firstIncumbentModel = result.models; result.firstIncumbentSeconds = watch.Elapsed.TotalSeconds - optimizeStart; }
+                        }
+                    }
                     if (!audit && result.firstPassCamera < 0 && Errors(rig).pass)
                     { result.firstPassCamera = result.cameras; result.firstPassModel = result.models; result.firstPassSeconds = watch.Elapsed.TotalSeconds - optimizeStart; }
                 }
@@ -435,7 +488,7 @@ namespace LightingMvp.Editor
                 private E23FrameObjective Objective(int[] views, double[] weight = null)
                 {
                     if (views.SequenceEqual(E27Views) && weight == null) return main;
-                    var obj = new E23FrameObjective(views.Select(v => target.low[v]).ToArray(), main.mapping, main.scale);
+                    var obj = new E23FrameObjective(views.Select(v => target.low[v]).ToArray(), main.mapping, main.scale, main.customMap);
                     // Preserve the original full F per-view normalizers; subset weights are not recomputed.
                     for (int i = 0; i < views.Length; ++i) obj.weights[i] = main.weights[views[i]] * Math.Sqrt(weight?[i] ?? 1);
                     return obj;

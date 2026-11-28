@@ -1,0 +1,145 @@
+[
+  {
+    "arm": "R-OK20-B0",
+    "state": "completed_pass",
+    "path": "figures/R-OK20-B0.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "R-C13-B0",
+    "state": "completed_fail",
+    "path": "figures/R-C13-B0.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "A1-WF35-S-A2",
+    "state": "completed_pass",
+    "path": "figures/A1-WF35-S-A2.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "A1-WF35-S-A3-s1701",
+    "state": "completed_fail",
+    "path": "figures/A1-WF35-S-A3-s1701.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "D2-complex-S1-L2-p2-C3-H",
+    "state": "completed_pass",
+    "path": "figures/D2-complex-S1-L2-p2-C3-H.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "D2-complex-S2-L2-p2-C3-H",
+    "state": "completed_fail",
+    "path": "figures/D2-complex-S2-L2-p2-C3-H.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "D3-complex-double-p1-C3",
+    "state": "completed_pass",
+    "path": "figures/D3-complex-double-p1-C3.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "D3-complex-double-p2-C3",
+    "state": "completed_fail",
+    "path": "figures/D3-complex-double-p2-C3.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "E1-complex-GT-P28-C3",
+    "state": "completed_pass",
+    "path": "figures/E1-complex-GT-P28-C3.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "E1-classroom-GT-P28-C3",
+    "state": "completed_fail",
+    "path": "figures/E1-classroom-GT-P28-C3.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  },
+  {
+    "arm": "E2-complex-GT-P28-ev+0.5-C3",
+    "state": "completed_fail",
+    "path": "figures/E2-complex-GT-P28-ev+0.5-C3.jpg",
+    "compiled_from": [
+      "initial-v0.png",
+      "gt-v0.png",
+      "final-v0.png",
+      "initial-v3.png",
+      "gt-v3.png",
+      "final-v3.png"
+    ]
+  }
+]

@@ -179,7 +179,7 @@ namespace LightingMvp.Editor
                 }
 
                 private bool CompareGpuNormal(StreamWriter csv, string kind, int views, int stencil, float[][] cpu, float[][] dev,
-                    float[] residual, double[] theta = null)
+                    float[] residual, double[] theta = null, Lm.TrustLayout matchingLayout = null, Func<double[], bool> legal = null)
                 {
                     int width = cpu.Length;
                     bool all = true;
@@ -192,9 +192,9 @@ namespace LightingMvp.Editor
                     if (width == 6) axes.AddRange(new[] {
                         new Lm.TrustAxis(Lm.TrustCoordinate.LogRedGreen, 6, .03, .25, .75, -3),
                         new Lm.TrustAxis(Lm.TrustCoordinate.LogBlueGreen, 6, .03, .25, .75, -3) });
-                    var l = new Lm.TrustLayout(axes.ToArray()); var x = theta ?? Enumerable.Repeat(.5, width).ToArray();
-                    Compare("step", -1, Lm.LampScaledTrustProposal(a.gram, a.gradient, x, l, null, out _),
-                        Lm.LampScaledTrustProposal(b.gram, b.gradient, x, l, null, out _));
+                    var l = matchingLayout ?? new Lm.TrustLayout(axes.ToArray()); var x = theta ?? Enumerable.Repeat(.5, width).ToArray();
+                    Compare("step", -1, Lm.LampScaledTrustProposal(a.gram, a.gradient, x, l, legal, out _),
+                        Lm.LampScaledTrustProposal(b.gram, b.gradient, x, l, legal, out _));
                     return all;
 
                     void Compare(string what, int axis, double[] aa, double[] bb)

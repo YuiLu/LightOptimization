@@ -21,9 +21,13 @@ namespace LightingMvp
             public Color Pixel(int index) => Pixels[index];
             public readonly float Peak;
 
-            internal Frame(NativeArray<Color> source)
+            internal Frame(NativeArray<Color> source) : this(source.ToArray()) { }
+
+            public static Frame FromPixels(Color[] pixels) => new Frame((Color[])pixels.Clone());
+
+            private Frame(Color[] source)
             {
-                Pixels = source.ToArray();
+                Pixels = source;
                 foreach (Color c in Pixels)
                 {
                     Energy += (double)c.r * c.r + (double)c.g * c.g + (double)c.b * c.b;

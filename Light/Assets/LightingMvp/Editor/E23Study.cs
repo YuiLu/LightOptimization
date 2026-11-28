@@ -188,10 +188,11 @@ namespace LightingMvp.Editor
                 internal readonly Mapping mapping;
                 internal readonly double scale;
                 private readonly float[] target;
+                internal readonly Func<float, float> customMap;
                 internal readonly double[] weights;
                 internal int Size => target.Length;
-                internal E23FrameObjective(Frame[] frames, Mapping mapping, double scale)
-                    : this(Pack(frames), mapping, scale) { }
+                internal E23FrameObjective(Frame[] frames, Mapping mapping, double scale, Func<float, float> custom = null)
+                    : this(Pack(frames), mapping, scale, custom) { }
 
                 private static float[] Pack(Frame[] frames)
                 {
@@ -209,11 +210,11 @@ namespace LightingMvp.Editor
                     return values;
                 }
 
-                internal E23FrameObjective(float[] rgb, Mapping mapping, double scale)
+                internal E23FrameObjective(float[] rgb, Mapping mapping, double scale, Func<float, float> custom = null)
                 {
                     if (rgb.Length == 0 || rgb.Length % E23ChannelsPerView != 0)
                         throw new ArgumentException("Expected complete low-resolution RGB views.");
-                    this.mapping = mapping; this.scale = scale;
+                    this.mapping = mapping; this.scale = scale; customMap = custom;
                     target = new float[rgb.Length];
                     weights = new double[rgb.Length / E23ChannelsPerView];
                     for (int v = 0, k = 0; v < weights.Length; ++v)
@@ -221,14 +222,14 @@ namespace LightingMvp.Editor
                         double power = 0;
                         for (int i = 0; i < E23ChannelsPerView; ++i, ++k)
                         {
-                            float t = Transform(rgb[k]); target[k] = t;
+                            float t = custom == null ? Transform(rgb[k]) : rgb[k]; target[k] = t;
                             power += (double)t * t;
                         }
                         weights[v] = 1 / Math.Sqrt(weights.Length * (power + 1e-12));
                     }
                 }
 
-                internal float Transform(float x) => NativeRenderBackend.Map(x, mapping, scale);
+                internal float Transform(float x) => customMap != null ? customMap(x) : NativeRenderBackend.Map(x, mapping, scale);
 
                 internal double Evaluate(float[] rgb, float[] residual = null, int offset = 0, double factor = 1)
                 {
