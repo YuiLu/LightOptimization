@@ -197,6 +197,17 @@ namespace LightingMvp.Editor
                     cov = new double[n, n]; eigenvectors = new double[n, n];
                     for (int i = 0; i < n; ++i) cov[i, i] = eigenvectors[i, i] = roots[i] = 1;
                 }
+                [Serializable] private sealed class E29CmaReceipt
+                {
+                    public int generation, population;
+                    public double sigma;
+                    public double[] center, scales, mean, ps, pc, covariance, eigenvectors, roots;
+                }
+                internal string BoundaryReceipt(double[] center,double[] scales) => UnityEngine.JsonUtility.ToJson(new E29CmaReceipt
+                {
+                    generation=generation,population=Lambda,sigma=sigma,center=center,scales=scales,mean=mean,ps=ps,pc=pc,
+                    covariance=cov.Cast<double>().ToArray(),eigenvectors=eigenvectors.Cast<double>().ToArray(),roots=roots
+                });
                 internal double[] Sample()
                 {
                     var z = roots.Select(s => s * normal()).ToArray();

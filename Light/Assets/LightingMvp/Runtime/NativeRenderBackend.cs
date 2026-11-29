@@ -126,6 +126,13 @@ namespace LightingMvp
         public int Size => Width;
         public Frame Capture(int view) => new Frame(Read(view));
 
+        public (Matrix4x4 view, Matrix4x4 projection, float near, float far, float verticalFov) CaptureCameraGeometry(int view)
+        {
+            if (view<0 || view>=cameras.Length) throw new ArgumentOutOfRangeException(nameof(view));
+            var camera=cameras[view];
+            return (camera.worldToCameraMatrix,camera.projectionMatrix,camera.nearClipPlane,camera.farClipPlane,camera.fieldOfView);
+        }
+
         public void CaptureRgb(int view, float[] rgb, int offset = 0)
         {
             int count = checked(Width * Height * 3);

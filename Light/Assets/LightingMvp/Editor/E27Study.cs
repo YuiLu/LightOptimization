@@ -20,7 +20,7 @@ namespace LightingMvp.Editor
             public string id, scene, mode, target, axes, initial_sha256, truth_sha256;
             public int[] active;
             public double[] initial, truth;
-            public string e28Target, e28Transform;
+            public string e28Target, e28Transform, e29RenderMap;
             public string[] e28Axes, e28Colors;
             public int[] e28Spots;
             public int e28GtSeed, e28InputSeed, e28Overlap;
@@ -36,6 +36,10 @@ namespace LightingMvp.Editor
             public bool direct, gpu;
             public bool e28, e28Save, e28AnchorDirection, e28AnchorCones;
             public int e28AngleStep, e28Window, e28Bins, e28Fraction;
+            public int e29Prefix, e29CmaCap, e29Secant;
+            public string e29Visual, e29State, e29Checkpoint;
+            public bool e29Resume;
+            public bool e29Scan, e29MeasureVisual, e29GpuPixels, e29Plane, e29ConeRatio, e29Transport;
         }
         [Serializable] private sealed class E27Result
         {
@@ -120,12 +124,15 @@ namespace LightingMvp.Editor
                         if (arm.method == "Off" && sample.target != "Off")
                             sample = new E27Case { id = sample.id, scene = sample.scene, mode = sample.mode, target = "Off", active = sample.active,
                                 axes = sample.axes, initial = sample.initial, truth = sample.truth };
-                        var trial = new E27Trial(this, arm, sample, dir, job.source_sha256);
-                        try { using (trial) trial.Run(); }
+                        E27Trial trial = null;
+                        try { using (trial = new E27Trial(this, arm, sample, dir, job.source_sha256)) trial.Run(); }
                         catch (Exception exception)
                         {
                             UnityEngine.Debug.LogWarning($"E27 FAIL {arm.id}: {exception}");
-                            trial.Fail(exception);
+                            if (trial!=null) trial.Fail(exception);
+                            else WriteJson(dir,"result.json",new E27Result { id=arm.id, stage=arm.stage, @case=arm.@case, method=arm.method,
+                                policy=arm.policy, seed=arm.seed, cap=arm.cap, status="failed", stop=exception.Message,
+                                reason="checkpoint journal or trial setup rejected", sourceSha256=job.source_sha256 });
                         }
                         UnityEngine.Debug.Log("E27 END " + arm.id);
                     }
@@ -221,6 +228,7 @@ namespace LightingMvp.Editor
                 private Lm.TrustLayout layout;
                 private int[] indices;
                 private double[] best;
+                private float[] fullQueryRgb, fullQueryResidual;
                 private double bestLoss = double.PositiveInfinity;
                 private E27Target target;
                 private E23FrameObjective main;
@@ -237,6 +245,21 @@ namespace LightingMvp.Editor
                     h = host; arm = a; sample = c; dir = directory; random = new System.Random(a.seed);
                     result = new E27Result { id = a.id, stage = a.stage, @case = a.@case, method = a.method, policy = a.policy, cap = a.cap,
                         seed = a.seed, status = "completed", initial = c.initial, truth = c.truth, sourceSha256 = sources };
+                    if (a.e29Resume)
+                    {
+                        e29ResumeState = E29Load();
+                        if (e29ResumeState.source!=sources) throw new InvalidDataException("Checkpoint build changed.");
+                        result=e29ResumeState.result; result.stop="";
+                        // These immutable inputs are reloaded from the frozen job and checked against
+                        // the original input receipt. Do not use the rounded Unity JSON envelope copy.
+                        result.initial = c.initial;
+                        result.truth = c.truth;
+                        best=e29ResumeState.incumbent; bestLoss=e29ResumeState.bestF;
+                        hardCamera=e29ResumeState.hard; offCamera=e29ResumeState.off;
+                        foreach (int mark in e29ResumeState.capMarks) writtenCaps.Add(mark);
+                        e29IncumbentResidual=e29ResumeState.incumbentResidual;
+                        e29PastSeconds=e29ResumeState.elapsed;
+                    }
                     query = Open("query-log.csv", "arm,cameras,diagnostic_cameras,segment,phase,shadows,axis,physical_step,views,full_f,branch_f,best_f,theta");
                     decisions = Open("branch-trace.csv", "arm,cameras,segment,model,source,status,legal,accepted,predicted,actual,rho,shrinks,branch_before,best_f,step_normalized,theta,unclipped_step,radius_step,lamp_shrinks,unclipped_prediction,constraint,actual_physical_step,current_reference_f");
                     checkpoints = Open("checkpoints.csv", "arm,kind,checkpoint,cameras,models,best_f,cm,relative,color,legal,pass,theta");
@@ -245,7 +268,10 @@ namespace LightingMvp.Editor
                 }
 
                 private StreamWriter Open(string name, string columns)
-                { var s = new StreamWriter(Path.Combine(dir, name)); s.WriteLine(columns); return s; }
+                {
+                    var path=Path.Combine(dir,name); bool append=arm.e29Resume && File.Exists(path);
+                    var s=new StreamWriter(path,append); if(!append) s.WriteLine(columns); return s;
+                }
                 private static string T(double[] x) => x == null ? "" : Series(x);
                 private void MakeLayout(double step, double colorStep = .03)
                 {
@@ -268,12 +294,17 @@ namespace LightingMvp.Editor
                             Lm.TrustCoordinate.LogBlueGreen => width + 2 * owner + 1, _ => 4 * owner + (int)axis };
                     }).ToArray();
                 }
-                private double[] Local(double[] rig) => indices.Select(i => i < 0 ? .5 : rig[i]).ToArray();
+                private double[] Local(double[] rig) => indices.Select((i,j) => i < 0 ? .5 :
+                    arm.e29ConeRatio && layout.Axis(j).Coordinate==Lm.TrustCoordinate.InnerAngle ? E28Inner(rig[i])/(E28Outer(rig[i-1])-2) : rig[i]).ToArray();
                 private double[] Expand(double[] x, double[] anchor = null)
                 {
-                    var rig = (double[])(anchor ?? sample.initial).Clone();
+                    var origin=anchor??sample.initial;
+                    var rig = (double[])origin.Clone();
                     for (int i = 0; i < indices.Length; ++i) if (indices[i] >= 0) rig[indices[i]] = x[i];
-                    if (E28DirectionActive) E28Retract(rig, x);
+                    if (arm.e29ConeRatio)
+                        for (int j=0;j<indices.Length;++j) if (layout.Axis(j).Coordinate==Lm.TrustCoordinate.InnerAngle)
+                        { int k=indices[j]; rig[k]=x[j]*(E28Outer(rig[k-1])-2)/98; }
+                    if (E28DirectionActive) E28Retract(rig, x, origin);
                     return rig;
                 }
                 private bool Legal(double[] rig) => sample.e28Spots != null && sample.e28Spots.Length > 0 ? E28Legal(rig) :
@@ -297,23 +328,33 @@ namespace LightingMvp.Editor
                     result.auditCameras += targetCameras;
                     result.targetSha256 = target.hash;
                     result.config = $"{sample.scene}:{sample.target}:{sample.mode}:{sample.axes}";
-                    WriteJson(dir, "scene.json", h.room.Describe());
+                    // The room descriptor includes live authored Light values. Canonicalize its
+                    // starting rig before hashing: a preceding batch arm can leave different poses.
+                    if (!string.IsNullOrEmpty(arm.e29Checkpoint)) h.E27Apply(sample.initial,sample,E27Mode(sample));
+                    var description = JsonUtility.ToJson(h.room.Describe(),true);
+                    var sceneReceipt=Path.Combine(dir,"scene.json");
+                    if (arm.e29Resume && File.ReadAllText(sceneReceipt)!=description)
+                        throw new InvalidDataException("Checkpoint scene or camera description changed.");
+                    if (!arm.e29Resume) File.WriteAllText(sceneReceipt,description);
                     File.WriteAllText(Path.Combine(dir, "target.csv"), "sha256,scale,repeat_raw_loss,target_cameras,gpu,driver\n" +
                         string.Join(",", target.hash, F(target.scale), F(target.repeat), targetCameras, SystemInfo.graphicsDeviceName.Replace(',', ' '), SystemInfo.graphicsDeviceVersion.Replace(',', ' ')) + "\n");
                     MakeLayout(arm.step_mm > 0 ? arm.step_mm * .001 : .02);
-                    if (arm.e28) E28LayoutReceipt();
+                    if (arm.e28 && !arm.e29Resume) E28LayoutReceipt();
                     FreezeReceipt();
                     if (!Legal(sample.initial)) { Fail(new InvalidDataException("Frozen initial is not collider-legal.")); return; }
                     main = arm.method == "H0" ? new E23FrameObjective(target.packed, Mapping.Raw, target.scale) : target.log;
                     gc0 = GC.CollectionCount(0); gc1 = GC.CollectionCount(1); gc2 = GC.CollectionCount(2);
-                    audit = arm.policy is "audit" or "color-audit" or "temperature-audit" or "gpu-parity" or "mixed-layout" or "e28-spot-audit" or "e28-parity";
-                    if (arm.e28) E28WarmStart();
+                    audit = arm.policy is "audit" or "color-audit" or "temperature-audit" or "gpu-parity" or "mixed-layout" or "e28-spot-audit" or "e28-parity" or "e29-spot-audit" or "e29-replay-target" or "e29-gauge";
+                    E29ValidateResume();
+                    if (arm.e28 && !arm.e29Resume) E28WarmStart();
                     if (arm.policy is "gpu-timed" or "e28-timed") Warmup();
                     render0 = h.low.RenderSeconds; read0 = h.low.ReadbackSeconds;
-                    double clock0 = optimizeStart = watch.Elapsed.TotalSeconds;
+                    double clock0 = watch.Elapsed.TotalSeconds;
+                    optimizeStart = clock0-e29PastSeconds;
                     if (!RunPolicy())
                     { result.status = "not_run"; result.reason = "policy not implemented"; }
-                    result.optimizationSeconds = optSeconds = watch.Elapsed.TotalSeconds - clock0;
+                    if (result.stop=="checkpoint_paused") return;
+                    result.optimizationSeconds = optSeconds = watch.Elapsed.TotalSeconds - clock0 + e29PastSeconds - e29AuditSeconds;
                     double render = h.low.RenderSeconds - render0, readback = h.low.ReadbackSeconds - read0;
                     if (result.status == "not_run") { CommitResult(); return; }
                     if (incomplete || result.stop == "cancelled" || arm.e28 && E28Cancel()) result.status = "incomplete";
@@ -351,7 +392,7 @@ namespace LightingMvp.Editor
                     result.seconds = watch.Elapsed.TotalSeconds;
                     if (result.cameras > arm.cap) throw new InvalidDataException("Budget overshoot.");
                     profiling.WriteLine(string.Join(",", arm.id, result.cameras, hardCamera, offCamera, result.auditCameras, scoreCamera,
-                        F(render), F(readback), F(mapSeconds + counters.Map), F(timing.GramGradientSeconds), F(timing.DampedSolveSeconds),
+                        F(render-e29AuditRender), F(readback-e29AuditReadback), F(mapSeconds+counters.Map-e29AuditMapping), F(timing.GramGradientSeconds-e29AuditGram), F(timing.DampedSolveSeconds-e29AuditSolve),
                         F(orchestrationSeconds), F(optSeconds), F(result.seconds), gpuColumns, F(gpuUpload), F(gpuSubmit), F(gpuSync), "",
                         GC.CollectionCount(0) - gc0, GC.CollectionCount(1) - gc1, GC.CollectionCount(2) - gc2));
                     CommitResult();
@@ -368,6 +409,15 @@ namespace LightingMvp.Editor
                     {
                         var frame = h.low.Capture(v); ++result.auditCameras;
                         double repeat = NativeRenderBackend.Compare(frame, first[v]);
+                        if (arm.e29MeasureVisual)
+                        {
+                            double err=0;
+                            for (int i=0;i<frame.PixelCount;++i) for (int ch=0;ch<3;++ch)
+                            {
+                                double d=(double)main.Transform(frame.Pixel(i)[ch])-main.Transform(first[v].Pixel(i)[ch]); err+=d*d;
+                            }
+                            e29RepeatF += err*main.weights[v]*main.weights[v];
+                        }
                         csv.WriteLine(string.Join(",", arm.id, v, result.auditCameras, F(repeat)));
                         if (repeat > 1e-10) throw new InvalidDataException("Frozen input produced unstable warmed native renders.");
                     }
@@ -420,7 +470,7 @@ namespace LightingMvp.Editor
                     result.seconds = watch.Elapsed.TotalSeconds;
                     CommitResult();
                 }
-                public void Dispose() { query.Dispose(); decisions.Dispose(); checkpoints.Dispose(); profiling.Dispose(); scores.Dispose(); e28Branches?.Dispose(); e28Charts?.Dispose(); }
+                public void Dispose() { query.Dispose(); decisions.Dispose(); checkpoints.Dispose(); profiling.Dispose(); scores.Dispose(); e28Branches?.Dispose(); e28Charts?.Dispose(); e29VisualLog?.Dispose(); e29SecantLog?.Dispose(); e29SecantAuditLog?.Dispose(); e29Refresh?.Dispose(); e29LadderGram?.Dispose(); }
 
                 private void Score(double[] rig, string label, bool save)
                 {
@@ -430,12 +480,12 @@ namespace LightingMvp.Editor
                     {
                         var f = h.low.Capture(v); ++scoreCamera;
                         scores.WriteLine(string.Join(",", arm.id, label, E19FitW, "fit_retake", v,
-                            T(E28Scores(f, target.low[v], target.scale, sample.e28Transform)).Replace(';', ',')));
+                            T(E29FrameMetrics(f, target.low[v], target.scale, sample)).Replace(';', ',')));
                     }
                     for (int v = 0; v < target.high.Length; ++v)
                     {
                         var frame = h.high.Capture(v); ++scoreCamera;
-                        var m = E28Scores(frame, target.high[v], target.scale, sample.e28Transform);
+                        var m = E29FrameMetrics(frame, target.high[v], target.scale, sample);
                         scores.WriteLine(string.Join(",", arm.id, label, E19HighW, v < 3 ? "train_retake" : "held", v, T(m).Replace(';', ',')));
                         if (v >= 3) { rh += m[0] * m[0]; lh += m[1] * m[1]; dh += m[2] * m[2]; ++held; }
                         if (save && v is 0 or 3) NativeRenderBackend.Save(frame, E19HighW, E19HighH, Path.Combine(dir, label + "-v" + v));
@@ -472,11 +522,11 @@ namespace LightingMvp.Editor
                             ++result.incumbentUpdates;
                             Checkpoint("incumbent", result.incumbentUpdates);
                             if (result.firstIncumbentCamera < 0 && Errors(best).pass)
-                            { result.firstIncumbentCamera = result.cameras; result.firstIncumbentModel = result.models; result.firstIncumbentSeconds = watch.Elapsed.TotalSeconds - optimizeStart; }
+                            { result.firstIncumbentCamera = result.cameras; result.firstIncumbentModel = result.models; result.firstIncumbentSeconds = watch.Elapsed.TotalSeconds - optimizeStart - e29AuditSeconds; }
                         }
                     }
                     if (!audit && result.firstPassCamera < 0 && Errors(rig).pass)
-                    { result.firstPassCamera = result.cameras; result.firstPassModel = result.models; result.firstPassSeconds = watch.Elapsed.TotalSeconds - optimizeStart; }
+                    { result.firstPassCamera = result.cameras; result.firstPassModel = result.models; result.firstPassSeconds = watch.Elapsed.TotalSeconds - optimizeStart - e29AuditSeconds; }
                 }
                 private void Checkpoint(string kind, int value)
                 {
@@ -488,18 +538,19 @@ namespace LightingMvp.Editor
                 private E23FrameObjective Objective(int[] views, double[] weight = null)
                 {
                     if (views.SequenceEqual(E27Views) && weight == null) return main;
-                    var obj = new E23FrameObjective(views.Select(v => target.low[v]).ToArray(), main.mapping, main.scale, main.customMap);
+                    var obj = new E23FrameObjective(views.Select(v => target.low[v]).ToArray(), main.mapping, main.scale, main.customMap, main.customRgb);
                     // Preserve the original full F per-view normalizers; subset weights are not recomputed.
                     for (int i = 0; i < views.Length; ++i) obj.weights[i] = main.weights[views[i]] * Math.Sqrt(weight?[i] ?? 1);
                     return obj;
                 }
                 private double Full(double[] rig, string phase, bool observe = true)
                 {
-                    var buf = new float[E23Channels];
+                    var buf = fullQueryRgb ??= new float[E23Channels];
                     var mode = E27Mode(sample);
                     Capture(rig, mode, E27Views, buf);
-                    double f = main.Evaluate(buf);
-                    if (observe) Observe(rig, f);
+                    var residual = observe && (arm.e29MeasureVisual || !string.IsNullOrEmpty(arm.e29Checkpoint)) ? fullQueryResidual ??= new float[buf.Length] : null;
+                    double f = main.Evaluate(buf,residual);
+                    if (observe) { E29Quality(buf,residual,f,rig,phase); E29RememberResidual(rig,f,residual); Observe(rig, f); }
                     Query(phase, mode, rig, E27Views, f);
                     return f;
                 }

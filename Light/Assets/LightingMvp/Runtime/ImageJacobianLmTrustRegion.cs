@@ -42,6 +42,18 @@ namespace LightingMvp
             public int StallModelLimit;
             public Func<bool> StopAfterIteration;
             public bool BuildModelAtZero;
+            // Fixed-state diagnostic only; a zero step omits the column entirely.
+            public double[] DiagnosticProbeSteps;
+            public TrustBoundary ResumeBoundary;
+            public Func<TrustBoundary, bool> PauseAtBoundary;
+            public int SecantLimit;
+            public bool AdaptiveSecant;
+            public Func<double[], double[], bool> SecantChartChanged;
+            public Func<double[], double[], float[][], bool> TransportSecantChart;
+            public Action<TrustSecantEvent> Secant;
+            public Action<TrustJacobian, float[][], float[]> SecantModelAudit;
+            public Func<bool> StopOnRealIncumbent;
+            public string IncumbentStopReason = "visual_incumbent";
             public TrustTiming Timing;
             public bool TraceProposalClipping;
         }
@@ -78,6 +90,7 @@ namespace LightingMvp
         public sealed class TrustJacobian
         {
             public int Iteration, Query, Blocked;
+            public bool IsSecant;
             public double[] PhysicalSteps, Gradient, Theta;
             public int[] Stencils;
             public double[,] Gram;
@@ -100,7 +113,7 @@ namespace LightingMvp
         {
             public double[] Best;
             public double InitialLoss, BestLoss, LastLoss;
-            public int Evaluations, ObjectiveQueries, NativeChecks, Jacobians, Accepted, Rejected, IllegalAccepted, Blocked, ZeroColumns;
+            public int Evaluations, ObjectiveQueries, NativeChecks, Jacobians, Accepted, Rejected, IllegalAccepted, Blocked, ZeroColumns, SecantModels;
             public string Stop = "budget";
         }
 
@@ -111,6 +124,9 @@ namespace LightingMvp
             var layout = settings.Layout ?? TrustLayout.Legacy(settings.Units, settings.PhysicalSteps);
             if (n != layout.Count || residualSize < 1 || settings.Budget < 2)
                 throw new ArgumentException("Parameter layout, residual size and budget must agree.");
+            if (settings.DiagnosticProbeSteps != null && (settings.DiagnosticProbeSteps.Length != n || settings.FinishAfterModel == null ||
+                settings.DiagnosticProbeSteps.Any(step => double.IsNaN(step) || double.IsInfinity(step) || step < 0)))
+                throw new ArgumentException("Custom diagnostic stencils require a fixed-state model.");
             var units = layout.Axes.Select(a => a.Unit).ToArray();
             int lamps = layout.Lamps;
             if (settings.RecenterAccepted != null && settings.Fallback != TrustFallback.None)
@@ -130,6 +146,14 @@ namespace LightingMvp
             if (settings.IndependentLampDamping && settings.NormalMode != TrustNormalMode.Shared)
                 throw new ArgumentException("Mixed RGB damping uses a global reduction test.");
 
+            bool secants = settings.SecantLimit > 0;
+            if (secants && (settings.SecantLimit > 2 || settings.Fallback != TrustFallback.None || settings.NativeAcceptance != null ||
+                settings.FinishAfterModel != null || settings.ReserveRemainingModels || settings.NormalMode != TrustNormalMode.LampScaledDense))
+                throw new ArgumentException("Secant reuse requires the monotonic full joint dense trust path.");
+            var secantScale = secants ? layout.Axes.Select(a=>a.Radius/a.Unit).ToArray() : null;
+            var correction = secants ? new float[residualSize] : null;
+            bool reuse = false;
+            int streak = 0;
             var result = new TrustResult { Best = (double[])initial.Clone() };
             var x = (double[])initial.Clone();
             var probe = new double[n];
@@ -144,10 +168,34 @@ namespace LightingMvp
             var offsets = new int[lamps + 1];
             if (settings.ResidualBlocks != null)
                 for (int i = 0; i < lamps; ++i) offsets[i + 1] = offsets[i] + settings.ResidualBlocks[i];
-            double f = result.InitialLoss = result.BestLoss = Evaluate(x, "initial", center);
-            double native = settings.NativeAcceptance == null ? f : CheckNative(x, "initial_native");
-            double probeScale = 1;
+            if ((settings.ResumeBoundary != null || settings.PauseAtBoundary != null) &&
+                (secants || settings.Fallback != TrustFallback.None || settings.NativeAcceptance != null ||
+                 settings.FinishAfterModel != null || settings.ProposalGradient != null || settings.IndependentLampDamping))
+                throw new ArgumentException("Checkpoint requires a complete monotonic FD model boundary.");
+            double f, probeScale = 1;
             int consecutiveCandidateRejects = 0, stalledModels = 0;
+            if (settings.ResumeBoundary is TrustBoundary state)
+            {
+                bool Finite(double v) => !double.IsNaN(v) && !double.IsInfinity(v);
+                if (state.version != 1 || state.budget != settings.Budget || state.iterations != settings.Iterations ||
+                    state.objectiveQueries<1 || state.objectiveQueries>state.evaluations || state.evaluations<1 || state.evaluations>settings.Budget ||
+                    state.jacobians<1 || state.jacobians>settings.Iterations || state.current?.Length!=n || state.best?.Length!=n ||
+                    state.residual?.Length!=residualSize || state.damping?.Length!=groups || state.positionRadius?.Length!=groups ||
+                    state.intensityRadius?.Length!=groups || !Finite(state.currentLoss) || !Finite(state.bestLoss) ||
+                    !Finite(state.initialLoss) || !Finite(state.probeScale) || state.probeScale<=0 ||
+                    !state.current.Concat(state.best).Concat(state.damping).Concat(state.positionRadius).Concat(state.intensityRadius).All(Finite) ||
+                    !state.residual.All(v=>!float.IsNaN(v)&&!float.IsInfinity(v)) || !Allowed(state.current,settings.FinalAllowed))
+                    throw new ArgumentException("Invalid trust boundary resume.");
+                x=(double[])state.current.Clone(); result.Best=(double[])state.best.Clone();
+                Array.Copy(state.residual,center,residualSize);
+                Array.Copy(state.damping,damping,groups); Array.Copy(state.positionRadius,positionRadius,groups); Array.Copy(state.intensityRadius,intensityRadius,groups);
+                f=state.currentLoss; result.InitialLoss=state.initialLoss; result.BestLoss=state.bestLoss; probeScale=state.probeScale;
+                result.Evaluations=state.evaluations; result.ObjectiveQueries=state.objectiveQueries; result.Jacobians=state.jacobians;
+                result.Accepted=state.accepted; result.Rejected=state.rejected; result.Blocked=state.blocked; result.ZeroColumns=state.zeroColumns;
+                consecutiveCandidateRejects=state.consecutiveRejects; stalledModels=state.stalledModels;
+            }
+            else f = result.InitialLoss = result.BestLoss = Evaluate(x, "initial", center);
+            double native = settings.NativeAcceptance == null ? f : CheckNative(x, "initial_native");
             int checkCost = settings.NativeAcceptance == null ? 0 : 1;
             var history = new Queue<double>();
             history.Enqueue(f);
@@ -165,14 +213,27 @@ namespace LightingMvp
             var columnOrder = Enumerable.Range(0, n).ToArray();
             if (modelIntensity) columnOrder = columnOrder.OrderBy(j => !layout.Axes[j].IsIntensity).ToArray();
 
-            while (result.Evaluations + maxProbes + 1 + checkCost <= settings.Budget && result.Jacobians < settings.Iterations)
+            while (result.Evaluations + (reuse ? 0 : maxProbes) + 1 + checkCost <= settings.Budget && result.Jacobians < settings.Iterations)
             {
+                if (settings.StopOnRealIncumbent?.Invoke() == true) { result.Stop = settings.IncumbentStopReason; break; }
                 if (settings.CancelRequested?.Invoke() == true) { result.Stop = "cancelled"; break; }
                 if (f < 1e-12 && !settings.BuildModelAtZero) { result.Stop = "near_zero_residual"; break; }
+                if (settings.PauseAtBoundary != null && result.Jacobians>0 && settings.PauseAtBoundary(new TrustBoundary
+                {
+                    budget=settings.Budget, iterations=settings.Iterations, evaluations=result.Evaluations, objectiveQueries=result.ObjectiveQueries,
+                    jacobians=result.Jacobians, accepted=result.Accepted, rejected=result.Rejected, blocked=result.Blocked, zeroColumns=result.ZeroColumns,
+                    consecutiveRejects=consecutiveCandidateRejects, stalledModels=stalledModels, initialLoss=result.InitialLoss, bestLoss=result.BestLoss,
+                    currentLoss=f, probeScale=probeScale, current=x, best=result.Best, damping=damping, positionRadius=positionRadius,
+                    intensityRadius=intensityRadius, residual=center
+                })) { result.Stop = "checkpoint_paused"; break; }
                 ++result.Jacobians;
+                bool usedSecant = reuse; reuse = false;
+                if (usedSecant) ++result.SecantModels; else streak = 0;
                 int blockedBefore = result.Blocked;
                 var steps = new double[n];
                 var stencils = new int[n];
+                if (!usedSecant)
+                {
                 Array.Copy(x, probe, n);
                 if (positionModel != null)
                 {
@@ -181,6 +242,7 @@ namespace LightingMvp
                 }
                 foreach (int j in columnOrder)
                 {
+                    if (settings.DiagnosticProbeSteps?[j] == 0) continue;
                     var col = columns[j];
                     if (settings.LogIntensityJacobian != null && layout.Axes[j].IsIntensity)
                     {
@@ -188,7 +250,7 @@ namespace LightingMvp
                         stencils[j] = 4;
                         continue;
                     }
-                    double h = layout.Axes[j].Step * probeScale / units[j];
+                    double h = (settings.DiagnosticProbeSteps?[j] ?? layout.Axes[j].Step) * probeScale / units[j];
                     for (int shrink = 0; shrink < 8; ++shrink, h *= .5)
                     {
                         probe[j] = x[j] + h; bool plus = CanProbe();
@@ -240,6 +302,7 @@ namespace LightingMvp
                     if (stencils[j] == 0) Array.Clear(col, 0, col.Length);
                     probe[j] = x[j];
                 }
+                }
                 settings.AuditColumns?.Invoke(result.Jacobians, columns);
                 long normalStart = settings.Timing == null ? 0 : System.Diagnostics.Stopwatch.GetTimestamp();
                 var gradient = new double[n];
@@ -252,12 +315,17 @@ namespace LightingMvp
                 for (int j = 0; j < n; ++j) if (!(gram[j, j] > 1e-18)) ++zeros;
                 result.ZeroColumns += zeros;
                 TrustJacobian snapshot = null;
-                if (settings.Jacobian != null || settings.FinishAfterModel != null || settings.ProposalGradient != null)
+                if (settings.Jacobian != null || settings.FinishAfterModel != null || settings.ProposalGradient != null || settings.SecantModelAudit != null)
                     snapshot = new TrustJacobian { Iteration = result.Jacobians, Query = result.Evaluations, Theta = x,
-                        PhysicalSteps = steps, Stencils = stencils, Gram = gram, Gradient = gradient, Blocked = result.Blocked - blockedBefore };
+                        PhysicalSteps = steps, Stencils = stencils, Gram = gram, Gradient = gradient, Blocked = result.Blocked - blockedBefore, IsSecant = usedSecant };
                 settings.Jacobian?.Invoke(snapshot);
                 if (settings.FinishAfterModel?.Invoke(snapshot) == true) { result.Stop = "audit_model"; break; }
-                if (zeros == n) { result.Stop = "zero_jacobian"; break; }
+                if (usedSecant) settings.SecantModelAudit?.Invoke(snapshot, columns, center);
+                if (zeros == n)
+                {
+                    if (usedSecant) { NoteRefresh("zero_secant_jacobian"); continue; }
+                    result.Stop = "zero_jacobian"; break;
+                }
                 var directionGradient = settings.ProposalGradient?.Invoke(snapshot, columns, center) ?? gradient;
                 var model = gram;
                 double[] dampingScale = null;
@@ -284,7 +352,7 @@ namespace LightingMvp
                     if (damping[group] == 0) damping[group] = dampingScale == null ? Math.Max(1e-10, .002 * maxDiagonal) : .002;
                 }
                 double modelRadius = positionRadius[0], modelIntensityRadius = intensityRadius[0], modelLambda = damping[0];
-                bool poolUsed = false;
+                bool poolUsed = false, refreshSecant = false;
                 var uphill = new List<(double[] theta, double[] delta, double predicted, double next, int shrinks)>();
                 bool acceptedIteration = false;
                 long reserved = settings.ReserveRemainingModels ?
@@ -372,6 +440,9 @@ namespace LightingMvp
                     if (!accepted)
                     {
                         ++result.Rejected;
+                        if (usedSecant && (settings.AdaptiveSecant || status == "nonpositive_prediction" || status == "infeasible"))
+                        { NoteRefresh(status); refreshSecant = true; break; }
+                        if (settings.StopOnRealIncumbent?.Invoke() == true) { result.Stop = settings.IncumbentStopReason; break; }
                         if (settings.MaxConsecutiveCandidateRejects > 0 &&
                             consecutiveCandidateRejects >= settings.MaxConsecutiveCandidateRejects)
                         {
@@ -384,6 +455,26 @@ namespace LightingMvp
                     }
                     ++result.Accepted;
                     if (!legal) ++result.IllegalAccepted;
+                    if (secants)
+                    {
+                        var actualStep = probe.Zip(x,(p,c)=>p-c).ToArray();
+                        string reason;
+                        double norm = double.NaN, mismatch = double.NaN;
+                        bool recenter=settings.SecantChartChanged?.Invoke(x,probe)==true;
+                        if (streak >= settings.SecantLimit) reason = "reuse_limit";
+                        else if (recenter && settings.TransportSecantChart==null) reason = "chart_recenter";
+                        else if (settings.AdaptiveSecant && !(ratio >= .25 && ratio <= 2)) reason = "rho_outside_gate";
+                        else reuse = TryTrustSecant(columns, center, trialResidual, actualStep, secantScale, correction,
+                            settings.AdaptiveSecant, out norm, out mismatch, out reason);
+                        if (reuse && recenter)
+                        {
+                            reuse=settings.TransportSecantChart(x,probe,columns);
+                            reason=reuse?"reuse_transported":"chart_transport_invalid";
+                        }
+                        if (reuse) ++streak;
+                        settings.Secant?.Invoke(new TrustSecantEvent { Model=result.Jacobians, Query=result.Evaluations, Accepted=result.Accepted,
+                            ReuseCount=streak, RefreshReason=reason, Rho=ratio, Mismatch=mismatch, ScaledStepNorm=norm, ActualStep=actualStep });
+                    }
                     Array.Copy(probe, x, n);
                     (center, trialResidual) = (trialResidual, center);
                     f = next;
@@ -399,6 +490,8 @@ namespace LightingMvp
                     acceptedIteration = true;
                     break;
                 }
+                if (settings.StopOnRealIncumbent?.Invoke() == true) { result.Stop = settings.IncumbentStopReason; break; }
+                if (refreshSecant) continue;
                 if (result.Stop == "consecutive_candidate_rejects_shrunk") break;
                 if (!acceptedIteration && !poolUsed && settings.Fallback != TrustFallback.None &&
                     (!viewPool || settings.FixedProbeScale || probeScale <= .125)) acceptedIteration = TryFallback();
@@ -408,6 +501,7 @@ namespace LightingMvp
                 if (acceptedIteration) stalledModels = 0;
                 if (!acceptedIteration)
                 {
+                    if (usedSecant) { NoteRefresh("secant_no_accepted_step"); continue; }
                     if (settings.StallModelLimit > 0 && ++stalledModels >= settings.StallModelLimit) { result.Stop = "stalled_models"; break; }
                     if (settings.StallModelLimit > 0 && settings.FixedProbeScale) continue;
                     if (result.Evaluations + maxProbes + 1 + checkCost > settings.Budget) break;
@@ -551,6 +645,10 @@ namespace LightingMvp
             if (result.Jacobians >= settings.Iterations && result.Stop == "budget") result.Stop = "iteration_cap";
             result.LastLoss = f;
             return result;
+
+            void NoteRefresh(string reason) => settings.Secant?.Invoke(new TrustSecantEvent { Model=result.Jacobians,
+                Query=result.Evaluations, Accepted=result.Accepted, ReuseCount=streak, RefreshReason=reason, Rho=double.NaN,
+                Mismatch=double.NaN, ScaledStepNorm=double.NaN });
 
             void Remember(double loss, bool uphillStep)
             {

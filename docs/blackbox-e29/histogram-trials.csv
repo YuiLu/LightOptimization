@@ -1,0 +1,2 @@
+arm,window,bins,stride,rgb_weight,models,cameras,start_f,end_f,best_proxy_f,stop,frozen_range,run_id
+C-L6-S-H5,16,16,8,0.5,3,96,0.019296523660149192,0.00042832744186777029,153828791537.77353,iteration_cap,0;0;0;1.8033690452575684;1.7644456624984741;1.6961570978164673,E-L6-S-cdf-control

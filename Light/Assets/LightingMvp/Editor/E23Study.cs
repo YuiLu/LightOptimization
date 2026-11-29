@@ -189,10 +189,11 @@ namespace LightingMvp.Editor
                 internal readonly double scale;
                 private readonly float[] target;
                 internal readonly Func<float, float> customMap;
+                internal readonly Func<float, int, float> customRgb;
                 internal readonly double[] weights;
                 internal int Size => target.Length;
-                internal E23FrameObjective(Frame[] frames, Mapping mapping, double scale, Func<float, float> custom = null)
-                    : this(Pack(frames), mapping, scale, custom) { }
+                internal E23FrameObjective(Frame[] frames, Mapping mapping, double scale, Func<float, float> custom = null, Func<float,int,float> customRgb = null)
+                    : this(Pack(frames), mapping, scale, custom, customRgb) { }
 
                 private static float[] Pack(Frame[] frames)
                 {
@@ -210,11 +211,11 @@ namespace LightingMvp.Editor
                     return values;
                 }
 
-                internal E23FrameObjective(float[] rgb, Mapping mapping, double scale, Func<float, float> custom = null)
+                internal E23FrameObjective(float[] rgb, Mapping mapping, double scale, Func<float, float> custom = null, Func<float,int,float> customRgb = null)
                 {
                     if (rgb.Length == 0 || rgb.Length % E23ChannelsPerView != 0)
                         throw new ArgumentException("Expected complete low-resolution RGB views.");
-                    this.mapping = mapping; this.scale = scale; customMap = custom;
+                    this.mapping = mapping; this.scale = scale; customMap = custom; this.customRgb = customRgb;
                     target = new float[rgb.Length];
                     weights = new double[rgb.Length / E23ChannelsPerView];
                     for (int v = 0, k = 0; v < weights.Length; ++v)
@@ -229,6 +230,7 @@ namespace LightingMvp.Editor
                     }
                 }
 
+                internal float TransformAt(float x, int channelIndex) => customRgb != null ? customRgb(x, channelIndex) : Transform(x);
                 internal float Transform(float x) => customMap != null ? customMap(x) : NativeRenderBackend.Map(x, mapping, scale);
 
                 internal double Evaluate(float[] rgb, float[] residual = null, int offset = 0, double factor = 1)
@@ -241,7 +243,7 @@ namespace LightingMvp.Editor
                         int end = k + E23ChannelsPerView;
                         for (; k < end; ++k)
                         {
-                            double d = Transform(rgb[k]) - target[k];
+                            double d = TransformAt(rgb[k],k) - target[k];
                             if (residual != null) residual[offset + k] = (float)(d * weight * factor);
                             e += d * d;
                         }

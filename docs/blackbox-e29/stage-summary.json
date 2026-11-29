@@ -1,0 +1,97 @@
+{
+  "required": 477,
+  "completed": 477,
+  "unique_completed": 462,
+  "stage": {
+    "A": {
+      "completed_fail": 46,
+      "completed_pass": 18
+    },
+    "A-extension": {
+      "not_triggered": 36,
+      "completed_pass": 1,
+      "completed_fail": 5
+    },
+    "A-snapshot": {
+      "completed_fail": 9
+    },
+    "B": {
+      "completed_audit": 56
+    },
+    "B-baseline": {
+      "completed_pass": 1
+    },
+    "B-plane": {
+      "completed_pass": 2,
+      "not_triggered": 3,
+      "completed_fail": 1
+    },
+    "C-Gram": {
+      "completed_audit": 48
+    },
+    "C-cone": {
+      "completed_fail": 10,
+      "completed_pass": 10
+    },
+    "C-extension": {
+      "not_triggered": 8
+    },
+    "C-ladder": {
+      "completed_fail": 21,
+      "completed_pass": 11
+    },
+    "C-off": {
+      "completed_fail": 3,
+      "completed_pass": 1,
+      "completed_diagnostic": 1
+    },
+    "C-oracle": {
+      "completed_fail": 7,
+      "completed_pass": 9
+    },
+    "C-ratio": {
+      "not_triggered": 4
+    },
+    "D": {
+      "completed_pass": 11,
+      "completed_fail": 19
+    },
+    "D-transport": {
+      "not_triggered": 6
+    },
+    "E": {
+      "completed_pass": 26,
+      "completed_fail": 19
+    },
+    "E-cdf": {
+      "not_triggered": 2
+    },
+    "F": {
+      "completed_pass": 3,
+      "completed_diagnostic": 18
+    },
+    "F-gauge": {
+      "completed_audit": 3
+    },
+    "G-checkpoint": {
+      "completed_audit": 10
+    },
+    "G-parity": {
+      "completed_audit": 17
+    },
+    "G-runtime": {
+      "completed_pass": 20,
+      "completed_fail": 10
+    },
+    "R": {
+      "completed_pass": 9,
+      "completed_fail": 6
+    },
+    "R-target": {
+      "completed_audit": 46
+    }
+  },
+  "parity_matched": 942,
+  "parity_failed": 8,
+  "issues": []
+}

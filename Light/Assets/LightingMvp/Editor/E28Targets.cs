@@ -79,7 +79,8 @@ namespace LightingMvp.Editor
             private E27Target E28FreezeTarget(E27Case c, out int captures)
             {
                 captures = 0;
-                if (e27Targets.TryGetValue(c.e28Target, out var target)) return target;
+                var cacheKey = c.e28Target + ":" + c.e29RenderMap;
+                if (e27Targets.TryGetValue(cacheKey, out var target)) return target;
                 string root = Arg("-bbE28Targets", "");
                 if (string.IsNullOrEmpty(root) || c.e28Target.Length != 64 || c.e28Target.Any(x => !Uri.IsHexDigit(x)))
                     throw new InvalidDataException("Missing E28 target store or invalid target key.");
@@ -142,9 +143,9 @@ namespace LightingMvp.Editor
                     meta.hash = hash; meta.scale = scale;
                     File.WriteAllText(receipt + ".pending", JsonUtility.ToJson(meta, true)); File.Move(receipt + ".pending", receipt);
                 }
-                var objective = new E23FrameObjective(packed, Mapping.SignedLog, scale, c.e28Transform == "display" ? (Func<float, float>)E28Display : null);
+                var objective = E29Objective(packed,scale,c);
                 target = new E27Target { low = lf, high = hf, packed = packed, scale = scale, hash = hash, repeat = meta.repeat, log = objective };
-                e27Targets.Add(c.e28Target, target);
+                e27Targets.Add(cacheKey, target);
                 return target;
             }
             private static string E28Hash(byte[] bytes)

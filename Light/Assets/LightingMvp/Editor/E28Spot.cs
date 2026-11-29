@@ -82,27 +82,41 @@ namespace LightingMvp.Editor
                                 'a' => new Lm.TrustAxis(Lm.TrustCoordinate.SpotTangentU, 180, Math.Max(1, arm.e28AngleStep), 10, 30, -90),
                                 'b' => new Lm.TrustAxis(Lm.TrustCoordinate.SpotTangentV, 180, Math.Max(1, arm.e28AngleStep), 10, 30, -90),
                                 'o' => new Lm.TrustAxis(Lm.TrustCoordinate.OuterAngle, 80, 1, 5, 15, 20),
-                                'n' => new Lm.TrustAxis(Lm.TrustCoordinate.InnerAngle, 98, 1, 5, 15, 0),
+                                'n' => new Lm.TrustAxis(Lm.TrustCoordinate.InnerAngle, arm.e29ConeRatio ? E28Outer(sample.initial[spot+3])-2 : 98, 1, 5, 15, 0),
                                 _ => throw new InvalidDataException("Unknown E28 axis: " + x) };
                         }).ToArray();
                     }
                     layout = new Lm.TrustLayout(sample.active.Select(Lamp).ToArray()); indices = map.ToArray();
                 }
-                private void E28Retract(double[] rig, double[] coords)
+                private void E28Retract(double[] rig, double[] coords, double[] origin)
                 {
                     for (int owner = 0; owner < layout.Lamps; ++owner)
                     {
-                        int first = layout.Start(owner), end = first + layout.Width(owner); double u = 0, v = 0;
+                        int first = layout.Start(owner), end = first + layout.Width(owner); double u = 0, v = 0; bool hasDirection=false;
                         for (int j = first; j < end; ++j)
                         {
                             var axis = layout.Axis(j); var d = (coords[j] - .5) * axis.Unit;
-                            if (axis.Coordinate == Lm.TrustCoordinate.SpotTangentU) u = d;
-                            if (axis.Coordinate == Lm.TrustCoordinate.SpotTangentV) v = d;
+                            if (axis.Coordinate == Lm.TrustCoordinate.SpotTangentU) { u=d; hasDirection=true; }
+                            if (axis.Coordinate == Lm.TrustCoordinate.SpotTangentV) { v=d; hasDirection=true; }
                         }
-                        if (u == 0 && v == 0) continue;
-                        int k = E28SpotIndex(sample, sample.active[owner]); var d1 = E28Rotate(E28Direction(rig, k), u, v);
+                        if (!hasDirection || u == 0 && v == 0 && !arm.e29Plane) continue;
+                        int lamp=sample.active[owner], k=E28SpotIndex(sample,lamp);
+                        var d0=E28Direction(origin,k);
+                        var d1 = arm.e29Plane ? E29PlaneRetract(h.room.PositionOf(origin,lamp),h.room.PositionOf(rig,lamp),d0,u,v) : E28Rotate(d0,u,v);
                         rig[k] = d1.x; rig[k+1] = d1.y; rig[k+2] = d1.z;
                     }
+                }
+                private static Vector3 E29PlaneRetract(Vector3 oldPosition, Vector3 newPosition, Vector3 d, double u, double v)
+                {
+                    const float referenceDistance = 2;
+                    double radius=Math.Sqrt(u*u+v*v);
+                    if(radius>=80) return Vector3.zero;
+                    if(radius==0 && (oldPosition-newPosition).sqrMagnitude==0) return d;
+                    var b=E28Basis(d);
+                    var offset=radius==0 ? Vector3.zero : (b.u*(float)(u/radius)+b.v*(float)(v/radius))*(referenceDistance*(float)Math.Tan(radius*Math.PI/180));
+                    var ray=oldPosition+referenceDistance*d+offset-newPosition;
+                    if(Vector3.Dot(ray,d)<.1f || ray.sqrMagnitude<.01f) return Vector3.zero;
+                    return ray.normalized;
                 }
                 private bool E28Legal(double[] rig)
                 {

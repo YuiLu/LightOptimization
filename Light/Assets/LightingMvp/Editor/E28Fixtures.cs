@@ -169,6 +169,15 @@ namespace LightingMvp.Editor
                     var offFit=new E23FrameObjective(gtOff,Mapping.SignedLog,E25Scale(gtOff));
                     var offResidual=new float[main.Size]; double offBaseline=offFit.Evaluate(off,offResidual);
                     var hardMapped=hard.Select(main.Transform).ToArray();
+                    using var pixels=arm.e29GpuPixels ? new BinaryWriter(new System.IO.Compression.GZipStream(
+                        new FileStream(Path.Combine(dir,"parity-pixels-v1.gz"),FileMode.Create),System.IO.Compression.CompressionLevel.Fastest)) : null;
+                    using var errors=arm.e29GpuPixels ? Open("gpu-column-errors.csv","arm,axis,stencil,encoded_step,physical_step,cpu_l2,gpu_l2,absolute_l2,relative_l2,cosine,rmse_by_view,max_by_view,p95_abs_by_view") : null;
+                    if(pixels!=null)
+                    {
+                        pixels.Write("e29-parity-v1"); pixels.Write(target.hash); pixels.Write(main.Size);
+                        pixels.Write(target.scale); foreach(var w in main.weights) pixels.Write(w);
+                        foreach(var v in hard) pixels.Write(v); foreach(var v in off) pixels.Write(v);
+                    }
                     var resid=new float[main.Size];double f0=main.Evaluate(hard,resid);
                     var reference = new float[layout.Count][];
                     foreach(var (mode,hdeg) in new[]{("hard",1),("hard",3),("anchored",1),("anchored",3),("off",1),("off",3)})
@@ -196,7 +205,30 @@ namespace LightingMvp.Editor
                             if(anchor)
                             {
                                 E25CachedColumn(main,hard,hardMapped,off,a,b,null,hstep,3,values[j]);
-                                if(gpu!=null) { dev[j]=new float[main.Size];gpu.Position(a,b,null,owner,hstep,3,dev[j]); }
+                                if(gpu!=null)
+                                {
+                                    dev[j]=new float[main.Size]; gpu.Position(a,b,null,owner,hstep,3,dev[j]);
+                                    if(pixels!=null)
+                                    {
+                                        pixels.Write(j); pixels.Write(3); pixels.Write(hstep); pixels.Write(steps[j]);
+                                        foreach(var q in a) pixels.Write(q); foreach(var q in b) pixels.Write(q);
+                                        double cc=0,gg=0,dd=0,cg=0;
+                                        var rmse=new double[3]; var max=new double[3]; var p95=new double[3];
+                                        for(int v=0;v<3;++v)
+                                        {
+                                            var err=new float[E23ChannelsPerView]; double sum=0;
+                                            for(int m=0;m<err.Length;++m)
+                                            {
+                                                int k=v*err.Length+m; double x=values[j][k],y=dev[j][k],e=x-y;
+                                                cc+=x*x; gg+=y*y; cg+=x*y; dd+=e*e;
+                                                sum+=e*e; err[m]=(float)Math.Abs(e);
+                                            }
+                                            Array.Sort(err); rmse[v]=Math.Sqrt(sum/err.Length); max[v]=err[err.Length-1]; p95[v]=err[(int)(.95*(err.Length-1))];
+                                        }
+                                        errors.WriteLine(string.Join(",",arm.id,j,3,F(hstep),F(steps[j]),F(Math.Sqrt(cc)),F(Math.Sqrt(gg)),F(Math.Sqrt(dd)),
+                                            F(Math.Sqrt(dd/Math.Max(1e-60,cc))),F(cg/Math.Max(1e-30,Math.Sqrt(cc*gg))),T(rmse),T(max),T(p95)));
+                                    }
+                                }
                             }
                             else
                             {

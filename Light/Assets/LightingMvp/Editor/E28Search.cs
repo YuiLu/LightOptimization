@@ -57,12 +57,16 @@ namespace LightingMvp.Editor
                     {
                         case "e28-parity": GpuParity(); break;
                         case "e28-spot-audit": E28SpotAudit(); break;
+                        case "e29-spot-audit": E29SpotAudit(); break;
+                        case "e29-replay-target": E29ReplayTarget(); break;
+                        case "e29-gauge": E29Gauge(); break;
+                        case "e29-checkpoint": E29CheckpointPolicy(); break;
                         case "e28-x1": return RunSearch("X1");
                         case "e28-legacy-branch": return RunSearch("A3");
                         case "e28-coord": case "e28-orth": case "e28-full": case "e28-gram":
                         case "e28-k1": case "e28-k3": case "e28-kr": E28SearchSnapshot(); break;
                         case "e28-poll": case "e28-branch": case "e28-double-view": case "e28-hybrid": case "e28-h1-first": E28Adaptive(); break;
-                        case "e28-cma": E28CmaPolicy(); break;
+                        case "e28-cma": case "e29-cma": E28CmaPolicy(); break;
                         case "e28-cdf": E28HistogramPolicy(); break;
                         default: E28Refine(sample.initial, "main"); break;
                     }
@@ -118,7 +122,7 @@ namespace LightingMvp.Editor
                         var bounded = desired.Select(x => Math.Min(1,Math.Max(0,x))).ToArray();
                         var rig = Expand(bounded, origin); bool duplicate = !seen.Add(T(rig)); bool legal = Legal(rig);
                         double f = double.NaN;
-                        if (!E28Cancel() && result.cameras+3 <= cap && legal && (!duplicate || mode == "full"))
+                        if (!E29VisualStop() && !E28Cancel() && result.cameras+3 <= cap && legal && (!duplicate || mode == "full"))
                         {
                             f = Full(rig, source); ++scored;
                             entries.Add(new PollCandidate { rig = rig, f = f, source = source, ordinal = ordinal });
@@ -182,6 +186,11 @@ namespace LightingMvp.Editor
                         result.stop = fit?.Stop ?? "insufficient_remaining_model_budget";
                         bool stalled = result.stop is "stalled_models" or "small_improvements" or "no_decreasing_step" or "zero_jacobian";
                         if (!stalled || round == 2 || best == null) return;
+                        if (arm.e29Visual == "strict" && e29Strict)
+                        {
+                            log.WriteLine($"{arm.id},{round},{result.stop},{result.cameras},{result.cameras},0,{F(bestLoss)},{F(bestLoss)},visual_stall");
+                            result.stop = "visual_stall"; return;
+                        }
                         int budget = schedule.Offer(result.stop, E28Left, E28Min, 3);
                         int entry = result.cameras; double before = bestLoss; var origin = best;
                         if (budget < 3) { log.WriteLine($"{arm.id},{round},{result.stop},{entry},{entry},0,{F(before)},{F(before)},insufficient_budget"); return; }
@@ -198,13 +207,16 @@ namespace LightingMvp.Editor
                             scored = candidates.Count;
                             E28Source(source,arm.id,round,candidates.Where(c=>c.f<before).OrderBy(c=>c.f).FirstOrDefault(),result.cameras);
                         }
-                        if (arm.policy is "e28-branch" or "e28-double-view" || arm.policy == "e28-hybrid" && bestLoss >= before)
+                        bool Significant() => string.IsNullOrEmpty(arm.e29Visual) ? bestLoss < before :
+                            before-bestLoss > Math.Max(e29RepeatF,1e-4*before);
+                        if (!E29VisualStop() && (arm.policy is "e28-branch" or "e28-double-view" || arm.policy == "e28-hybrid" && !Significant()))
                             E28ViewBranch(origin,budget - (result.cameras-entry),round,arm.policy=="e28-double-view");
                         int cost = result.cameras-entry; schedule.Charge(budget, cost); orchestrationSeconds += Seconds(start);
                         bool improvement = LightingSearchSchedule.Improved(before, bestLoss);
                         log.WriteLine(string.Join(",",arm.id,round,result.stop,entry,result.cameras,cost,F(before),F(bestLoss),
                             improvement ? "improved" : cost == 0 ? "no_affordable_or_legal_candidate" : scored == 0 ? "no_branch_improvement" : "no_poll_improvement"));
-                        if (!improvement) return;
+                        if (E29VisualStop()) { result.stop = "visual_incumbent"; return; }
+                        if (!improvement || !string.IsNullOrEmpty(arm.e29Visual) && !Significant()) return;
                         result.explored = true;
                     }
                 }
@@ -216,18 +228,34 @@ namespace LightingMvp.Editor
                     int per = budget/3, count = views[0].Length;
                     int common = Math.Min(requested,Math.Max(0,(per-6)/(ModelCost(arm.method,count)+3)));
                     e28Branches ??= Open("view-branches.csv","arm,round,branch,views,requested,common,models,cameras,branch_f,global_f,stop");
-                    for (int i=0;i<3;++i)
+                    for (int i=0;i<3 && !E29VisualStop();++i)
                     {
                         int start=result.cameras; var r=common>0 ? RunLm(origin,arm.method,per,$"view_{round}_{i}",limit:common,views:views[i],completeBranchModels:true) : null;
                         e28Branches.WriteLine(string.Join(",",arm.id,round,i,string.Join(";",views[i]),requested,common,r?.Jacobians??0,result.cameras-start,
                             F(r?.BestLoss??double.NaN),F(bestLoss),r?.Stop??"not_affordable"));
                     }
                 }
+                private static bool E29IsStall(string stop) => stop is "stalled_models" or "small_improvements" or "no_decreasing_step" or "zero_jacobian";
                 private void E28CmaPolicy()
                 {
-                    segment="cma"; var origin=sample.initial; Full(origin,"cma_initial");
-                    int cap=Math.Min(arm.cap*arm.e28Fraction/100,arm.cap-(arm.e28Fraction==100?0:E28Min));
-                    var engine=new E27Cma(layout.Count,Gaussian); var center=Local(origin); var scales=ExploreUnits(false);
+                    bool e29 = arm.policy == "e29-cma";
+                    if(e29ResumeState?.boundary=="cma_handoff") { E28Refine(best,"cma_refine"); return; }
+                    var origin = sample.initial;
+                    int prefixCount = 0; string prefixStop = "none";
+                    if (e29 && arm.e29Prefix > 0)
+                    {
+                        var prefix = RunLm(origin, arm.method, arm.e29Prefix, "cma_prefix", stopping: true);
+                        prefixCount = result.cameras;
+                        prefixStop = prefix?.Stop ?? "insufficient_remaining_model_budget";
+                        origin = best ?? origin;
+                    }
+                    segment="cma";
+                    int startCma=result.cameras;
+                    int cap = e29 ? Math.Min(startCma + arm.e29CmaCap, arm.cap-E28Min-6) :
+                        Math.Min(arm.cap*arm.e28Fraction/100,arm.cap-(arm.e28Fraction==100?0:E28Min));
+                    if (result.cameras+3<=cap) Full(origin,"cma_initial");
+                    var engine=new E27Cma(layout.Count,()=> { ++e29GaussianCalls; return Gaussian(); }); var center=Local(origin); var scales=ExploreUnits(false);
+                    var seen = new HashSet<string> { T(origin) }; int generations=0, incompleteGenerations=0, repeats=0, clipped=0;
                     using var table=Open("cma-trials.csv","arm,generation,scored,population,legal_draws,illegal_draws,cameras,sigma,incumbent_f,complete,seconds");
                     using var draws=Open("cma-draws.csv","arm,generation,index,draw,cameras,legal,f,theta");
                     for(int gen=0;result.cameras+3<=cap && !E28Cancel();++gen)
@@ -238,15 +266,33 @@ namespace LightingMvp.Editor
                             {
                                 var draw=engine.Sample(); var x=draw.Select((z,j)=>Math.Min(1,Math.Max(0,center[j]+z*scales[j]))).ToArray();
                                 var rig=Expand(x,origin); bool valid=Legal(rig); double f=double.NaN;
+                                if (e29) { if (!seen.Add(T(rig))) ++repeats;
+                                    if (draw.Where((z,j)=>x[j] != center[j]+z*scales[j]).Any()) ++clipped; }
                                 if(valid) { ++legal; f=Full(rig,"cma_"+gen); accepted.Add((x.Select((z,j)=>(z-center[j])/scales[j]).ToArray(),f)); } else ++rejected;
                                 draws.WriteLine(string.Join(",",arm.id,gen,k,attempt,result.cameras,Flag(valid),F(f),T(rig)));
                                 if(valid) break;
                             }
                         if(legal>=engine.Mu) engine.Update(accepted.OrderBy(x=>x.f).Take(engine.Mu).Select(x=>x.x).ToArray());
                         table.WriteLine(string.Join(",",arm.id,gen,legal,engine.Lambda,legal,rejected,result.cameras,F(engine.Sigma),F(bestLoss),Flag(legal==engine.Lambda),F(Seconds(start))));
+                        ++generations; if (legal != engine.Lambda) ++incompleteGenerations;
                         if(legal==0) break;
                     }
-                    if(arm.e28Fraction<100) E28Refine(best); else result.stop="cma_budget_or_no_legal_draw";
+                    if (e29)
+                    {
+                        using var handoff = Open("cma-handoff.csv", "arm,prefix_cameras,prefix_stop,prefix_kind,cma_cameras,cma_allocated,generations,incomplete_generations,duplicates,clipped,handoff_f,handoff_theta,handoff_cm,handoff_intensity,handoff_color,lm_cameras,lm_f,stop");
+                        int mark = result.cameras; var theta = best ?? origin; double f = bestLoss; var err = Errors(theta);
+                        if (arm.e29Checkpoint=="cma_handoff")
+                        {
+                            table.Flush(); draws.Flush();
+                            E29Save("cma_handoff",theta,mark,null,engine.BoundaryReceipt(center,scales));
+                            result.stop="checkpoint_paused";
+                        }
+                        else if (best != null) E28Refine(best,"cma_refine"); else result.stop = "no_legal_cma_state";
+                        handoff.WriteLine(string.Join(",",arm.id,prefixCount,prefixStop,arm.e29Prefix==0?"none":
+                            E29IsStall(prefixStop)?"stall":"fixed_prefix",mark-startCma,cap-startCma,generations,incompleteGenerations,repeats,clipped,
+                            F(f),T(theta),T(err.cm),T(err.intensity),T(err.chroma),result.cameras-mark,F(bestLoss),result.stop));
+                    }
+                    else if(arm.e28Fraction<100) E28Refine(best); else result.stop="cma_budget_or_no_legal_draw";
                 }
                 private void E28HistogramPolicy()
                 {

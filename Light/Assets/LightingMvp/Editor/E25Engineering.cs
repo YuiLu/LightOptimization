@@ -33,8 +33,8 @@ namespace LightingMvp.Editor
                         for (; i < last; ++i)
                         {
                             float v = mask == null ? 1 : mask[i / 3];
-                            float plus = fit.Transform(hard[i] + v * (p[i] - off[i]));
-                            float minus = fit.Transform(hard[i] + v * (m[i] - off[i]));
+                            float plus = fit.TransformAt(hard[i] + v * (p[i] - off[i]),i);
+                            float minus = fit.TransformAt(hard[i] + v * (m[i] - off[i]),i);
                             output[i] = (float)(w * a * ((double)plus - minus));
                         }
                     }
@@ -42,8 +42,8 @@ namespace LightingMvp.Editor
                     {
                         float v = mask == null ? 1 : mask[i / 3];
                         float center = mappedHard[i];
-                        double plus = fit.Transform(hard[i] + v * (p[i] - off[i])) - center;
-                        double minus = stencil == 1 ? 0 : fit.Transform(hard[i] + v * (m[i] - off[i])) - center;
+                        double plus = fit.TransformAt(hard[i] + v * (p[i] - off[i]),i) - center;
+                        double minus = stencil == 1 ? 0 : fit.TransformAt(hard[i] + v * (m[i] - off[i]),i) - center;
                         output[i] = (float)(w * (a * plus + b * minus));
                     }
                 }
@@ -55,9 +55,9 @@ namespace LightingMvp.Editor
                 var (a, b) = E24Weights(d, stencil);
                 for (int i = 0; i < output.Length; ++i)
                 {
-                    float v = mask == null ? 1 : mask[i / 3], center = fit.Transform(hard[i]);
-                    double plus = fit.Transform(hard[i] + v * (p[i] - off[i])) - center;
-                    double minus = stencil == 1 ? 0 : fit.Transform(hard[i] + v * (m[i] - off[i])) - center;
+                    float v = mask == null ? 1 : mask[i / 3], center = fit.TransformAt(hard[i],i);
+                    double plus = fit.TransformAt(hard[i] + v * (p[i] - off[i]),i) - center;
+                    double minus = stencil == 1 ? 0 : fit.TransformAt(hard[i] + v * (m[i] - off[i]),i) - center;
                     output[i] = (float)(fit.weights[i / E23ChannelsPerView] * (a * plus + b * minus));
                 }
             }

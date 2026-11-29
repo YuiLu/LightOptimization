@@ -46,7 +46,7 @@ namespace LightingMvp.Editor
                     long begin = E25Counter.Now(metrics);
                     gpu?.Anchor(hard, off);
                     if (hardMapped != null)
-                        for (int i = 0; i < hardMapped.Length; ++i) hardMapped[i] = objective.Transform(hard[i]);
+                        for (int i = 0; i < hardMapped.Length; ++i) hardMapped[i] = objective.TransformAt(hard[i],i);
                     if (weights != null)
                     for (int i = 0; i < weights.Length; ++i)
                         weights[i] = objective.weights[i / E23ChannelsPerView] * (objective.mapping == Mapping.Raw || anchored ? 1 : E23Derivative(hard[i], objective.mapping, objective.scale));
@@ -80,9 +80,9 @@ namespace LightingMvp.Editor
                         double result;
                         if (anchored)
                         {
-                            float center = objective.Transform(hard[i]);
-                            double p = objective.Transform(hard[i] + k * (plus[i] - off[i])) - center;
-                            double m = stencil == 1 ? 0 : objective.Transform(hard[i] + k * (minus[i] - off[i])) - center;
+                            float center = objective.TransformAt(hard[i],i);
+                            double p = objective.TransformAt(hard[i] + k * (plus[i] - off[i]),i) - center;
+                            double m = stencil == 1 ? 0 : objective.TransformAt(hard[i] + k * (minus[i] - off[i]),i) - center;
                             result = a * p + b * m;
                         }
                         else
@@ -105,8 +105,8 @@ namespace LightingMvp.Editor
                     long begin = E25Counter.Now(metrics);
                     for (int i = 0; i < column.Length; ++i)
                     {
-                        float h = hardMapped == null ? objective.Transform(hard[i]) : hardMapped[i];
-                        float p0 = objective.Transform(hardA[i]), m0 = stencil == 1 ? 0 : objective.Transform(hardB[i]);
+                        float h = hardMapped == null ? objective.TransformAt(hard[i],i) : hardMapped[i];
+                        float p0 = objective.TransformAt(hardA[i],i), m0 = stencil == 1 ? 0 : objective.TransformAt(hardB[i],i);
                         double value = cachedMapping && stencil == 3 ? a * ((double)p0 - m0) : a * (p0 - h) + b * (stencil == 1 ? 0 : m0 - h);
                         column[i] = (float)(objective.weights[i / E23ChannelsPerView] * value);
                         hardA[i] = (float)(a * (hardA[i] - hard[i]) + b * (hardB[i] - hard[i]));
