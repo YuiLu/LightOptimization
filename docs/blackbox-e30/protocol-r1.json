@@ -1,0 +1,235 @@
+{
+  "revision": 1,
+  "e29_commit": "9ab82db6a90ebd2af7b8b178c00b1a54782c578f",
+  "views_fit": [
+    0,
+    1,
+    2
+  ],
+  "resolution_fit": [
+    448,
+    256
+  ],
+  "resolution_high": [
+    896,
+    512
+  ],
+  "budget_single": 1500,
+  "budget_joint": 4725,
+  "budget_extended": 9450,
+  "cost_unit": "one native camera image; fit, audit, acceptance, and target capture are separate ledgers",
+  "fit": "frozen Signed Log, LampScaledDense, measured matched Hard acceptance, fixed chart within an FD model",
+  "world_trust": {
+    "position_initial_m": 0.24,
+    "spot_initial_deg": 10,
+    "spot_max_deg": 30,
+    "angular_tolerance_deg": 1e-05
+  },
+  "plane": {
+    "distances_m": [
+      0,
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "common_step_multiples": [
+      -1,
+      -0.5,
+      -0.25,
+      0.25,
+      0.5,
+      1
+    ],
+    "non_2m_selection": "lowest median relative true/predicted error on shared legal non-GT state steps, closest to 2m on ties",
+    "promotion": "retain single/double successes of fixed 2m; at least one additional mixed recovery or two mixed problems with >=25% gains in position and true F, held loss <=10% worse"
+  },
+  "B": {
+    "covariant_relative_tolerance": 1e-08,
+    "new_damping": "conditional on incremental true descent and independently recovered difficult states; validate one changed mechanism at a time"
+  },
+  "C": {
+    "cases": [
+      "complex-mix-p1",
+      "complex-mix-p2",
+      "complex-mix-C-p1",
+      "complex-mix-C-p2"
+    ],
+    "off_cases": [
+      "complex-double-p4",
+      "complex-mix-p1",
+      "complex-mix-p2",
+      "complex-mix-C-p2"
+    ],
+    "cma_seeds": [
+      1701,
+      1709,
+      1723
+    ],
+    "cma_images": 1890,
+    "isolation": {
+      "cases": [
+        "complex-mix-p1",
+        "complex-mix-p2",
+        "complex-mix-C-p1",
+        "complex-mix-C-p2"
+      ],
+      "lamps": [
+        1,
+        2
+      ],
+      "control": [
+        "complex-mix-p1",
+        3
+      ],
+      "branch_reserved": 0.25
+    },
+    "independent": [
+      [
+        "fixed",
+        "complex-mix-p1",
+        1901,
+        [
+          1913,
+          1919
+        ]
+      ],
+      [
+        "color",
+        "complex-mix-C-p2",
+        1907,
+        [
+          1931,
+          1933
+        ]
+      ]
+    ],
+    "tiers": [
+      [
+        0.2,
+        10
+      ],
+      [
+        0.3,
+        25
+      ]
+    ],
+    "cma_trigger": "a majority of three fixed seeds recovers a baseline failure"
+  },
+  "D": {
+    "cases": [
+      "complex-double-C-p2",
+      "complex-mix-C-p2"
+    ],
+    "held_ids": [
+      5,
+      6
+    ],
+    "gate_energy_ratio": 2,
+    "min_relative_scan_separation": 0.05,
+    "scan_steps": [
+      -2,
+      -1,
+      -0.5,
+      -0.25,
+      0.25,
+      0.5,
+      1,
+      2
+    ],
+    "held_camera_interp": [
+      [
+        0,
+        3,
+        0.58
+      ],
+      [
+        1,
+        4,
+        0.57
+      ]
+    ],
+    "look_at": [
+      0,
+      0.3,
+      0
+    ]
+  },
+  "E": {
+    "core": "three accepted-state pairs per case plus a controlled single-light change",
+    "gate": [
+      ".95 proposal cosine",
+      ".10 Gram and gradient",
+      ".80 measured decrease"
+    ]
+  },
+  "F": {
+    "core": "Research, Visual, Visual + Refine; separate photometric and scale controls",
+    "practical": [
+      0.02,
+      0.01
+    ],
+    "strict": [
+      0.005,
+      0.005
+    ],
+    "refine_fraction": 0.1
+  },
+  "G": {
+    "old_relative_l2": 0.0001,
+    "old_absolute_l2_floor": 1e-12,
+    "historical_checks": 942,
+    "timing_repeats": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      2
+    ],
+    "checkpoint_tolerances": {
+      "encoded": 0.0001,
+      "loss": 1e-07,
+      "relative_loss": 0.001
+    },
+    "replay_per_process": 3
+  },
+  "mandatory": [
+    "R-target",
+    "R",
+    "R-local-gt",
+    "A-fixed",
+    "A-online",
+    "B-equivalence",
+    "C-core",
+    "C-cma",
+    "C-long",
+    "C-off",
+    "C-oracle-base",
+    "C-oracle",
+    "C-independent",
+    "D-fixed",
+    "G1-pixels",
+    "G1-native",
+    "G1-timing",
+    "G2-state",
+    "G2-render-a",
+    "G2-render-b"
+  ],
+  "separate_required_core": [
+    "E-fixed",
+    "F-visual",
+    "F-reference"
+  ],
+  "conditional": [
+    "A-dynamic",
+    "B-damping",
+    "B-combined",
+    "C-view-branches",
+    "C-ladder",
+    "C-independent-cma",
+    "D-online",
+    "E-online",
+    "G1-gram-gpu"
+  ]
+}

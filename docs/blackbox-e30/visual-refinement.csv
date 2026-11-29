@@ -1,0 +1,3 @@
+arm,trigger,budget,actual_images,before_f,after_f,strict,stop
+F-visual-W35-2003-refine,1536,472,222,2.9310042554531454E-05,1.6530928597302954E-06,1,refine_visual_incumbent
+F-visual-color-full-911-xyziuv-refine,1830,472,264,2.3877516966673471E-05,1.4326835712464439E-06,1,refine_visual_incumbent

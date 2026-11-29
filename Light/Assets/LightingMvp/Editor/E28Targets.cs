@@ -24,6 +24,7 @@ namespace LightingMvp.Editor
                 var path = group.Key == "classroom" ? ClassroomAssets + "/room.bytes" : group.Key == "room" ?
                     "Assets/Scenes/UrpNativeRoom.unity" : NativeComplexRoomBuilder.ScenePath;
                 using var study = new E21RoomStudy(scene, "e28-capture", Path.Combine(output, "scene", group.Key), path);
+                if (job.e30LocalAssets) study.E30VerifyScene(group);
                 study.E28Capture(group);
             }
         }

@@ -61,6 +61,13 @@ namespace LightingMvp.Editor
                         case "e29-replay-target": E29ReplayTarget(); break;
                         case "e29-gauge": E29Gauge(); break;
                         case "e29-checkpoint": E29CheckpointPolicy(); break;
+                        case "e30-plane-audit": E30PlaneAudit(); break;
+                        case "e30-view-audit": E30ViewAudit(); break;
+                        case "e30-render-replay": E30RenderReplay(); break;
+                        case "e30-response": E30Response(); break;
+                        case "e30-visual-refine": E30VisualRefine(); break;
+                        case "e30-visual-fit": result.stop = RunLm(sample.initial, arm.method, arm.cap, "visual_fit", stopping: true)?.Stop ?? "insufficient_budget"; break;
+                        case "e30-view-branch": E30ViewBranch(); break;
                         case "e28-x1": return RunSearch("X1");
                         case "e28-legacy-branch": return RunSearch("A3");
                         case "e28-coord": case "e28-orth": case "e28-full": case "e28-gram":
@@ -250,6 +257,7 @@ namespace LightingMvp.Editor
                         origin = best ?? origin;
                     }
                     segment="cma";
+                    e30InCma = arm.e30WorldTrust;
                     int startCma=result.cameras;
                     int cap = e29 ? Math.Min(startCma + arm.e29CmaCap, arm.cap-E28Min-6) :
                         Math.Min(arm.cap*arm.e28Fraction/100,arm.cap-(arm.e28Fraction==100?0:E28Min));
@@ -277,6 +285,7 @@ namespace LightingMvp.Editor
                         ++generations; if (legal != engine.Lambda) ++incompleteGenerations;
                         if(legal==0) break;
                     }
+                    e30InCma = false;
                     if (e29)
                     {
                         using var handoff = Open("cma-handoff.csv", "arm,prefix_cameras,prefix_stop,prefix_kind,cma_cameras,cma_allocated,generations,incomplete_generations,duplicates,clipped,handoff_f,handoff_theta,handoff_cm,handoff_intensity,handoff_color,lm_cameras,lm_f,stop");

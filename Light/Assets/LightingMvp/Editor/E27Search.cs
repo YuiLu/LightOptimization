@@ -21,6 +21,7 @@ namespace LightingMvp.Editor
                     internal double fullLoss;
                     internal (double[,] gram, double[] gradient)[] views;
                     internal float[][] auditColumns;
+                    internal float[] auditResidual;
                 }
                 private FixedModel fixedModel;
 
@@ -43,9 +44,11 @@ namespace LightingMvp.Editor
                     int[] views = null, double[] viewWeight = null, bool modelOnly = false, bool stopping = false,
                     Lm.TrustFallback localFallback = Lm.TrustFallback.None, bool completeBranchModels = false)
                 {
-                    views ??= E27Views; int count = views.Length;
-                    bool shared = count == 3 && viewWeight == null;
-                    int scoringReserve = shared || modelOnly ? 0 : (2 + limit) * 3;
+                    views ??= arm.e30FitViews == 5 ? E30Views : E27Views;
+                    int count = views.Length;
+                    int fullCount = arm.e30FitViews == 5 ? 5 : 3;
+                    bool shared = views.SequenceEqual(arm.e30FitViews == 5 ? E30Views : E27Views) && viewWeight == null;
+                    int scoringReserve = shared || modelOnly ? 0 : (2 + limit) * fullCount;
                     int available = audit ? budget : Math.Min(budget, arm.cap - result.cameras);
                     int queryBudget = (available - scoringReserve) / count;
                     var resume = label=="checkpoint_lm" ? e29ResumeState?.trust : null;
@@ -75,9 +78,17 @@ namespace LightingMvp.Editor
                         Fallback = fallback, TraceProposalClipping = true,
                         StallModelLimit = stopping ? 2 : completeBranchModels ? limit : 0,
                         ReserveRemainingModels = completeBranchModels,
-                        Query = (q, phase, x, f, axis, step) => Query(phase, sh, ExpandSeed(x), views,
-                            shared ? f : double.NaN, shared ? double.NaN : f, axis < 0 ? -1 : arm.e28 ? axis : indices[axis], step)
+                        Query = (q, phase, x, f, axis, step) =>
+                        {
+                            Query(phase, sh, ExpandSeed(x), views, shared ? f : double.NaN, shared ? double.NaN : f,
+                                axis < 0 ? -1 : arm.e28 ? axis : indices[axis], step);
+                            if (axis >= 0 && phase.StartsWith("fd", StringComparison.Ordinal))
+                                e30ResponseCapture?.Invoke(axis, sh, step, frame);
+                        }
                     };
+                    if (arm.e30WorldTrust && sample.e28Spots?.Length > 0)
+                        settings.PhysicalStepAllowed = (from, to, intensityRadius) =>
+                            E30WorldAngleAllowed(ExpandSeed(from), ExpandSeed(to), intensityRadius);
                     if (arm.e28) settings.CancelRequested = E28Cancel;
                     if (label=="checkpoint_lm")
                     {
@@ -90,6 +101,7 @@ namespace LightingMvp.Editor
                         };
                     }
                     if (!modelOnly && arm.e29Visual == "practical") settings.StopOnRealIncumbent = E29VisualStop;
+                    if (!modelOnly && arm.e29Visual == "refine") settings.StopOnRealIncumbent = () => e29Strict;
                     if (!modelOnly && shared && arm.e29Secant>0) E29SecantSettings(settings, ExpandSeed);
                     if (sample.e28Spots != null && sample.e28Spots.Length > 0 && E28DirectionActive)
                         settings.RecenterAccepted = local =>
@@ -126,13 +138,14 @@ namespace LightingMvp.Editor
                             e29Refresh ??= Open("jacobian-refresh.csv","arm,cameras,local_model,kind,blocked,steps,stencils");
                             e29Refresh.WriteLine(string.Join(",",arm.id,result.cameras,j.Iteration,j.IsSecant?"secant":"fd",j.Blocked,T(j.PhysicalSteps),string.Join(";",j.Stencils)));
                         }
-                        if (!modelOnly && arm.stage is "C-ladder" or "B-plane" or "C-ratio")
+                        if (!modelOnly && arm.stage is "C-ladder" or "B-plane" or "C-ratio" or "A-online" or "C-core")
                             E29LadderGram(label, j, chartOrigin, ExpandSeed(j.Theta), views);
                         if (modelOnly)
                         {
                             var r = new float[obj.Size]; double centerLoss = obj.Evaluate(frameAtCenter, r);
                             fixedModel = new FixedModel { jac = j, views = ViewModels(borrowed, r, true), losses = ViewLoss(r), fullLoss = centerLoss,
-                                auditColumns = arm.policy == "e29-spot-audit" ? borrowed : null };
+                                auditColumns = arm.policy is "e29-spot-audit" or "e30-response" ? borrowed : null,
+                                auditResidual = arm.policy == "e30-response" ? r : null };
                         }
                     };
                     if (modelOnly) { settings.DiagnosticProbeSteps = e29AuditSteps; settings.BuildModelAtZero = true; settings.FinishAfterModel = _ => true; }
@@ -143,6 +156,7 @@ namespace LightingMvp.Editor
                         if (t.Accepted) ++result.accepted;
                         if (t.Accepted) small = t.Actual / Math.Max(t.CurrentLoss, 1e-30) < .0001 ? small + 1 : 0;
                         if (!shared && t.Accepted) { lastBranchState = rig; Full(rig, "branch_accept_full"); }
+                        if (arm.e30WorldTrust) E30RecordMotion(label, t.Source, chartOrigin, rig, t.RadiusLimitedStep, t.Step, t.Shrinks, t.Legal, t.Accepted);
                         decisions.WriteLine(string.Join(",", arm.id, result.cameras, label, t.Iteration, t.Source, t.Status, Flag(t.Legal), Flag(t.Accepted),
                             F(t.Predicted), F(t.Actual), F(t.Ratio), t.Shrinks, F(t.CurrentLoss), F(bestLoss), T(t.Step), T(rig), T(t.UnclippedStep),
                             T(t.RadiusLimitedStep), t.LampShrinks == null ? "" : string.Join(";", t.LampShrinks), F(t.UnclippedPrediction), t.Constraint,
@@ -150,16 +164,19 @@ namespace LightingMvp.Editor
                     };
                     if (arm.gpu && method=="C3" && (obj.customRgb!=null || obj.customMap!=null))
                         throw new InvalidDataException("The signed-log GPU kernel cannot score a custom transform.");
-                    using var gpu = arm.gpu && method == "C3" ? new E25GpuColumns(obj) : null;
+                    using var gpu = arm.gpu && method == "C3" ? new E25GpuColumns(obj, arm.e30StableNumeric) : null;
                     h.E24Configure(settings, ExpandSeed, sample.active, method, obj, (_, rig, mode, phase, axis, d, y) =>
                     {
                         Capture(rig, mode, views, y); Query(phase, mode, rig, views, axis: axis, step: d);
+                        e30ResponseCapture?.Invoke(axis, mode, d, y);
+                        if (arm.e30WorldTrust && axis >= 0)
+                            E30RecordProbe(label, phase, chartOrigin, rig, axis, d);
                     }, arm.id, cachedMapping: method == "C3", metrics: counters, gpu: gpu,
                         anchoredAxis: arm.e28AnchorDirection || arm.e28AnchorCones ? j => layout.Axis(j).IsPosition ||
                             arm.e28AnchorDirection && E28IsDirection(layout.Axis(j).Coordinate) ||
                             arm.e28AnchorCones && (layout.Axis(j).Coordinate is Lm.TrustCoordinate.InnerAngle or Lm.TrustCoordinate.OuterAngle) : null,
-                        layoutAxisInLedger: arm.e28);
-                    if (!shared)
+                        layoutAxisInLedger: arm.e28, stableMapping: arm.e30StableNumeric);
+                    if (!shared && !modelOnly)
                     {
                         Full(seed,"branch_start_full");
                         if (E29VisualStop()) return null;
@@ -179,9 +196,9 @@ namespace LightingMvp.Editor
                     if (gpu != null)
                     { gpuColumns += gpu.Columns; gpuUpload += gpu.UploadSeconds; gpuSubmit += gpu.SubmitSeconds; gpuSync += gpu.ReadbackSeconds; }
                     frameAtCenter = null;
-                    if (shared && (run.Evaluations-(resume?.evaluations??0)) * count != (audit ? result.auditCameras - entryAudit : result.cameras - entry))
+                    if ((shared || modelOnly) && (run.Evaluations-(resume?.evaluations??0)) * count != (audit ? result.auditCameras - entryAudit : result.cameras - entry))
                         throw new InvalidDataException("Native ledger disagrees with solver.");
-                    if (!shared && !E29VisualStop()) Full(arm.e28 ? lastBranchState : ExpandSeed(run.Best), "branch_end_full");
+                    if (!shared && !modelOnly && !E29VisualStop()) Full(arm.e28 ? lastBranchState : ExpandSeed(run.Best), "branch_end_full");
                     return run;
                 }
                 private float[] frameAtCenter;
@@ -189,7 +206,7 @@ namespace LightingMvp.Editor
                 private static bool IsCandidate(string phase) => !(phase.StartsWith("fd", StringComparison.Ordinal) || phase.StartsWith("probe", StringComparison.Ordinal));
                 private static double[] ViewLoss(float[] residual) => Enumerable.Range(0, residual.Length / E23ChannelsPerView)
                     .Select(v => E21Dot(residual, residual, v * E23ChannelsPerView, (v + 1) * E23ChannelsPerView)).ToArray();
-                private static (double[,] gram, double[] gradient)[] ViewModels(float[][] j, float[] r, bool gram) => Enumerable.Range(0, 3).Select(v =>
+                private static (double[,] gram, double[] gradient)[] ViewModels(float[][] j, float[] r, bool gram) => Enumerable.Range(0, r.Length / E23ChannelsPerView).Select(v =>
                     gram ? E25Normal(j, r, v * E23ChannelsPerView, E23ChannelsPerView) :
                     (null, j.Select(col => E21Dot(col, r, v * E23ChannelsPerView, (v + 1) * E23ChannelsPerView)).ToArray())).ToArray();
                 private (double[,] gram, double[] gradient) Subset(FixedModel model, int mask)

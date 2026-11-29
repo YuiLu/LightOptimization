@@ -26,6 +26,7 @@ namespace LightingMvp
             public TrustNormalMode NormalMode;
             public double PositionRadius = .24, IntensityRadius = .28;
             public Func<double[], bool> ProbeAllowed, CandidateAllowed, FinalAllowed;
+            public Func<double[], double[], double, bool> PhysicalStepAllowed;
             public Func<double[], double> NativeAcceptance;
             public Action<double[], int, float[]> LogIntensityJacobian;
             public TrustPositionModel PositionModel;
@@ -374,14 +375,17 @@ namespace LightingMvp
                                 damping[group], null), 0, delta, k, width);
                         }
                         if (unclipped != null) Array.Copy(delta, k, unclipped, k, width);
-                        LimitLampStep(delta, layout, lamp, positionRadius[group], intensityRadius[group]);
+                        LimitLampStep(delta, layout, lamp, positionRadius[group], intensityRadius[group], settings.PhysicalStepAllowed == null);
                     }
                     var radiusLimited = settings.TraceProposalClipping ? (double[])delta.Clone() : null;
                     int[] lampShrinks = settings.LampPositionAllowed == null ? null : new int[lamps];
                     string constraint = "none";
-                    int shrinks = BuildCandidate(x, delta, probe, layout, settings.CandidateAllowed, settings.LampPositionAllowed, lampShrinks, out constraint);
+                    bool TrialAllowed(double[] candidate) => Allowed(candidate, settings.CandidateAllowed) &&
+                        (settings.PhysicalStepAllowed == null || settings.PhysicalStepAllowed(x, candidate, modelIntensityRadius));
+                    Func<double[], bool> trialPredicate = settings.PhysicalStepAllowed == null ? settings.CandidateAllowed : TrialAllowed;
+                    int shrinks = BuildCandidate(x, delta, probe, layout, trialPredicate, settings.LampPositionAllowed, lampShrinks, out constraint);
                     bool legal = Allowed(probe, settings.FinalAllowed);
-                    bool trialAllowed = Allowed(probe, settings.CandidateAllowed);
+                    bool trialAllowed = Allowed(probe, trialPredicate);
                     var predictedByLamp = new double[lamps];
                     var actualByLamp = Enumerable.Repeat(double.NaN, lamps).ToArray();
                     for (int i = 0; i < n; ++i)
@@ -599,12 +603,16 @@ namespace LightingMvp
 
                     void Add(string source, double[] d, double fraction)
                     {
-                        for (int lamp = 0; lamp < lamps; ++lamp) LimitLampStep(d, layout, lamp, modelRadius, modelIntensityRadius);
+                        for (int lamp = 0; lamp < lamps; ++lamp)
+                            LimitLampStep(d, layout, lamp, modelRadius, modelIntensityRadius, settings.PhysicalStepAllowed == null);
                         for (int j = 0; j < n; ++j) d[j] *= fraction;
                         var candidate = new double[n];
-                        int shrinks = BuildCandidate(x, d, candidate, layout, settings.CandidateAllowed, settings.LampPositionAllowed, null, out _);
+                        bool PhysicalAllowed(double[] v) => Allowed(v, settings.CandidateAllowed) &&
+                            settings.PhysicalStepAllowed(x, v, modelIntensityRadius);
+                        Func<double[], bool> predicate = settings.PhysicalStepAllowed == null ? settings.CandidateAllowed : PhysicalAllowed;
+                        int shrinks = BuildCandidate(x, d, candidate, layout, predicate, settings.LampPositionAllowed, null, out _);
                         double predicted = TrustPredicted(gram, gradient, d);
-                        if (!Allowed(candidate, settings.CandidateAllowed) || !Allowed(candidate, settings.FinalAllowed))
+                        if (!Allowed(candidate, predicate) || !Allowed(candidate, settings.FinalAllowed))
                         {
                             settings.Trial?.Invoke(new TrustTrial { Iteration = result.Jacobians, Query = result.Evaluations,
                                 Status = "infeasible", Source = source, Theta = candidate, Step = d, Shrinks = shrinks,
@@ -759,7 +767,8 @@ namespace LightingMvp
             return Enumerable.Range(0, layout.Count).Select(i => Math.Max(floor, scale[layout.Owners[i]])).ToArray();
         }
 
-        private static void LimitLampStep(double[] delta, TrustLayout layout, int lamp, double positionRadius, double intensityRadius)
+        private static void LimitLampStep(double[] delta, TrustLayout layout, int lamp, double positionRadius, double intensityRadius,
+            bool limitTangent = true)
         {
             int from = layout.Starts[lamp], end = from + layout.Widths[lamp];
             double norm = 0;
@@ -771,11 +780,13 @@ namespace LightingMvp
                 if (axis.IsPosition) delta[i] *= Math.Min(1, (axis.Radius == .24 ? positionRadius : positionRadius * (axis.Radius / .24)) / Math.Max(1e-30, Math.Sqrt(norm)));
                 else
                 {
+                    if (!limitTangent && axis.Coordinate is (TrustCoordinate.SpotTangentU or TrustCoordinate.SpotTangentV)) continue;
                     double radius = axis.IsIntensity ? (axis.Radius == .28 ? intensityRadius : intensityRadius * (axis.Radius / .28)) : Math.Min(axis.MaximumRadius, axis.Radius * intensityRadius / .28);
                     double limit = radius / axis.Unit;
                     delta[i] = BlackBoxOptimizer.Clamp(delta[i], -limit, limit);
                 }
             }
+            if (!limitTangent) return;
             double angle2 = 0, angleLimit = double.PositiveInfinity;
             for (int j = from; j < end; ++j)
             {

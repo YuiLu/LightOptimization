@@ -52,7 +52,7 @@ namespace LightingMvp.Editor
                             { hard[i] = (float)((i % 29 - 14) * (i % 17 == 0 ? 17 : .025)); off[i] = (i % 19 - 9) * .073f; r[i] = (i % 33 - 16) * 1e-5f; }
                         var fit = new E23FrameObjective(hard, Mapping.SignedLog, target.scale);
                         var mapped = hard.Select(fit.Transform).ToArray();
-                        using var gpu = new E25GpuColumns(fit); gpu.Anchor(hard, off);
+                        using var gpu = new E25GpuColumns(fit, arm.e30StableNumeric); gpu.Anchor(hard, off);
                         foreach (int stencil in new[] { 1, 2, 3 })
                         {
                             var cpuBase = new float[6][]; var gpuBase = new float[6][];
@@ -75,7 +75,7 @@ namespace LightingMvp.Editor
                                     }
                                     else for (int i = 0; i < n; ++i)
                                     { plus[i] = off[i] + (i % (31 + axis) - 15) * .021f; minus[i] = off[i] - (i % (43 + axis) - 21) * .019f; }
-                                    E25CachedColumn(fit, hard, mapped, off, plus, minus, null, d, stencil, cpuBase[axis]);
+                                    E30ParityHost(fit, hard, mapped, off, plus, minus, d, stencil, cpuBase[axis]);
                                     gpu.Position(plus, minus, null, 0, d, stencil, gpuBase[axis]);
                                 }
                                 else
@@ -127,7 +127,7 @@ namespace LightingMvp.Editor
                         var fit = new E23FrameObjective(gt, Mapping.SignedLog, E25Scale(gt));
                         fit.Evaluate(hard, residual);
                         var mapped = hard.Select(fit.Transform).ToArray();
-                        using var gpu = new E25GpuColumns(fit);
+                        using var gpu = new E25GpuColumns(fit, arm.e30StableNumeric);
                         gpu.Anchor(hard, off);
                         var host = new float[width][]; var device = new float[width][];
                         var theta = test.initial.Take(4).Concat(test.initial.Skip(rigWidth).Take(width - 4)).ToArray();
@@ -161,7 +161,7 @@ namespace LightingMvp.Editor
                             host[axis] = new float[n]; device[axis] = new float[n];
                             if (axis < 3)
                             {
-                                E25CachedColumn(fit, hard, mapped, off, plus, minus, null, step, stencil, host[axis]);
+                                E30ParityHost(fit, hard, mapped, off, plus, minus, step, stencil, host[axis]);
                                 gpu.Position(plus, minus, null, 0, step, stencil, device[axis]);
                             }
                             else
@@ -176,6 +176,13 @@ namespace LightingMvp.Editor
                             views, stencil, host, device, residual, theta);
                     }
                     return all;
+                }
+
+                private void E30ParityHost(E23FrameObjective fit, float[] hard, float[] mapped, float[] off, float[] plus,
+                    float[] minus, double step, int stencil, float[] column)
+                {
+                    if (arm.e30StableNumeric) E30StableColumn(fit, hard, off, plus, minus, null, step, stencil, column);
+                    else E25CachedColumn(fit, hard, mapped, off, plus, minus, null, step, stencil, column);
                 }
 
                 private bool CompareGpuNormal(StreamWriter csv, string kind, int views, int stencil, float[][] cpu, float[][] dev,

@@ -17,7 +17,9 @@ namespace LightingMvp.Editor
             private static bool E24Proxy(string model) => model is "H2" or "H4" or "H5" or "H3" or "C1" or "C3" or "C4" or "C4-soft";
 
             private void E24Configure(ImageJacobianLm.TrustSettings settings, Func<double[], double[]> expand, int[] active,
-                string model, E23FrameObjective objective, E24Capture capture, string state, StreamWriter audit = null, bool cachedMapping = false, E25Counter metrics = null, E25GpuColumns gpu = null, Func<int, bool> anchoredAxis = null, bool layoutAxisInLedger = false)
+                string model, E23FrameObjective objective, E24Capture capture, string state, StreamWriter audit = null, bool cachedMapping = false,
+                E25Counter metrics = null, E25GpuColumns gpu = null, Func<int, bool> anchoredAxis = null, bool layoutAxisInLedger = false,
+                bool stableMapping = false)
             {
                 settings.NormalMode = ImageJacobianLm.TrustNormalMode.LampScaledDense;
                 if (!E24Proxy(model)) return;
@@ -70,7 +72,8 @@ namespace LightingMvp.Editor
                     }
                     if (cachedMapping)
                     {
-                        E25CachedColumn(objective, hard, hardMapped, off, plus, minus, v, d, stencil, column);
+                        if (stableMapping) E30StableColumn(objective, hard, off, plus, minus, v, d, stencil, column);
+                        else E25CachedColumn(objective, hard, hardMapped, off, plus, minus, v, d, stencil, column);
                         if (metrics != null) metrics.mapTicks += E25Counter.Now(metrics) - begin;
                         return;
                     }

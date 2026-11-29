@@ -1,0 +1,32 @@
+{
+  "complex": {
+    "unity": "2022.3.62f3c1",
+    "urp": "14.0.12",
+    "renderer": "URP stock Forward+ (Classroom-equivalent)",
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "graphics": "Direct3D11",
+    "colorSpace": "Linear",
+    "driver": "Direct3D 11.0 [level 11.1]",
+    "scene_sha256": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501"
+  },
+  "room": {
+    "unity": "2022.3.62f3c1",
+    "urp": "14.0.12",
+    "renderer": "URP stock Forward",
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "graphics": "Direct3D11",
+    "colorSpace": "Linear",
+    "driver": "Direct3D 11.0 [level 11.1]",
+    "scene_sha256": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084"
+  },
+  "classroom": {
+    "unity": "2022.3.62f3c1",
+    "urp": "14.0.12",
+    "renderer": "URP stock Forward+",
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "graphics": "Direct3D11",
+    "colorSpace": "Linear",
+    "driver": "Direct3D 11.0 [level 11.1]",
+    "scene_sha256": "7bf132a88258927de8a29290f12d6c22201dac96cf60d5ba47c77562d8d3e4eb"
+  }
+}

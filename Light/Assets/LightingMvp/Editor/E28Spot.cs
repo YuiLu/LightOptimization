@@ -99,16 +99,25 @@ namespace LightingMvp.Editor
                             if (axis.Coordinate == Lm.TrustCoordinate.SpotTangentU) { u=d; hasDirection=true; }
                             if (axis.Coordinate == Lm.TrustCoordinate.SpotTangentV) { v=d; hasDirection=true; }
                         }
-                        if (!hasDirection || u == 0 && v == 0 && !arm.e29Plane) continue;
-                        int lamp=sample.active[owner], k=E28SpotIndex(sample,lamp);
+                        int lamp=sample.active[owner];
+                        float distance = E30PlaneDistance(owner);
+                        if (!hasDirection || u == 0 && v == 0 && distance == 0) continue;
+                        int k=E28SpotIndex(sample,lamp);
                         var d0=E28Direction(origin,k);
-                        var d1 = arm.e29Plane ? E29PlaneRetract(h.room.PositionOf(origin,lamp),h.room.PositionOf(rig,lamp),d0,u,v) : E28Rotate(d0,u,v);
+                        var d1 = distance > 0 ? E29PlaneRetract(h.room.PositionOf(origin,lamp),h.room.PositionOf(rig,lamp),d0,u,v,distance) : E28Rotate(d0,u,v);
                         rig[k] = d1.x; rig[k+1] = d1.y; rig[k+2] = d1.z;
                     }
                 }
-                private static Vector3 E29PlaneRetract(Vector3 oldPosition, Vector3 newPosition, Vector3 d, double u, double v)
+                private float E30PlaneDistance(int owner)
                 {
-                    const float referenceDistance = 2;
+                    if (e30InCma) return 0;
+                    if (arm.e30Distances != null && arm.e30Distances.Length > 0) return (float)arm.e30Distances[owner];
+                    return arm.e30Distance > 0 ? (float)arm.e30Distance : arm.e29Plane ? 2 : 0;
+                }
+                private bool e30InCma;
+
+                private static Vector3 E29PlaneRetract(Vector3 oldPosition, Vector3 newPosition, Vector3 d, double u, double v, float referenceDistance = 2)
+                {
                     double radius=Math.Sqrt(u*u+v*v);
                     if(radius>=80) return Vector3.zero;
                     if(radius==0 && (oldPosition-newPosition).sqrMagnitude==0) return d;

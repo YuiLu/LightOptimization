@@ -1,0 +1,5 @@
+first,retake,independent_gt,same_pass,delta_f,delta_fit_images,delta_max_position_cm
+A-online-complex-mix-p1-L0,C-core-complex-mix-p1-L0,False,True,1.9521884109252596e-13,0,0.0
+A-online-complex-mix-p1-L2,C-core-complex-mix-p1-L2,False,True,-1.893527584728716e-09,213,0.0
+A-online-complex-mix-C-p2-L0,C-core-complex-mix-C-p2-L0,False,True,0.007438957365813823,3,-5.473572015762329
+A-online-complex-mix-C-p2-L2,C-core-complex-mix-C-p2-L2,False,True,2.8562615691438142e-06,-12,-0.07319450378417969

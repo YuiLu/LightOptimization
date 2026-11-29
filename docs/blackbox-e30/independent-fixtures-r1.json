@@ -1,0 +1,214 @@
+{
+  "independent-fixed-p1": {
+    "id": "independent-fixed-p1",
+    "scene": "complex",
+    "mode": "original",
+    "target": "Hard",
+    "active": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "axes": "layout",
+    "e28Axes": [
+      "xyzi",
+      "xyziab",
+      "xyzi",
+      "xyziab",
+      "xyziab",
+      "xyzi",
+      "xyzi"
+    ],
+    "e28Colors": [
+      "original",
+      "original",
+      "original",
+      "original",
+      "original",
+      "original",
+      "original"
+    ],
+    "e28Spots": [
+      1,
+      3,
+      4
+    ],
+    "e28Fixture": "independent",
+    "e28GtSeed": 1901,
+    "e28InputSeed": 1913,
+    "e28Distance": 0.2,
+    "e28PerturbDegrees": 10,
+    "e28IntensityStep": 0.2,
+    "e28ColorStep": 0.3,
+    "e28Overlap": 0,
+    "e28Transform": "",
+    "level": "mix",
+    "e28Target": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+    "scene_sha256": "ef40a2ca9c8d20d890cd93fb6c6959c73cf2f57be24b20edace25ad00f865c52",
+    "origin": "E28",
+    "frozen_from": "new independent GT"
+  },
+  "independent-fixed-p2": {
+    "id": "independent-fixed-p2",
+    "scene": "complex",
+    "mode": "original",
+    "target": "Hard",
+    "active": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "axes": "layout",
+    "e28Axes": [
+      "xyzi",
+      "xyziab",
+      "xyzi",
+      "xyziab",
+      "xyziab",
+      "xyzi",
+      "xyzi"
+    ],
+    "e28Colors": [
+      "original",
+      "original",
+      "original",
+      "original",
+      "original",
+      "original",
+      "original"
+    ],
+    "e28Spots": [
+      1,
+      3,
+      4
+    ],
+    "e28Fixture": "independent",
+    "e28GtSeed": 1901,
+    "e28InputSeed": 1919,
+    "e28Distance": 0.3,
+    "e28PerturbDegrees": 25,
+    "e28IntensityStep": 0.2,
+    "e28ColorStep": 0.3,
+    "e28Overlap": 0,
+    "e28Transform": "",
+    "level": "mix",
+    "e28Target": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+    "scene_sha256": "ef40a2ca9c8d20d890cd93fb6c6959c73cf2f57be24b20edace25ad00f865c52",
+    "origin": "E28",
+    "frozen_from": "new independent GT"
+  },
+  "independent-color-p1": {
+    "id": "independent-color-p1",
+    "scene": "complex",
+    "mode": "colored",
+    "target": "Hard",
+    "active": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "axes": "layout",
+    "e28Axes": [
+      "xyziuv",
+      "xyziabuv",
+      "xyziuv",
+      "xyziabuv",
+      "xyziabuv",
+      "xyziuv",
+      "xyziuv"
+    ],
+    "e28Colors": [
+      "colored",
+      "colored",
+      "colored",
+      "colored",
+      "colored",
+      "colored",
+      "colored"
+    ],
+    "e28Spots": [
+      1,
+      3,
+      4
+    ],
+    "e28Fixture": "independent",
+    "e28GtSeed": 1907,
+    "e28InputSeed": 1931,
+    "e28Distance": 0.2,
+    "e28PerturbDegrees": 10,
+    "e28IntensityStep": 0.35,
+    "e28ColorStep": 0.3,
+    "e28Overlap": 2,
+    "e28Transform": "",
+    "level": "mix-C",
+    "e28Target": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+    "scene_sha256": "ef40a2ca9c8d20d890cd93fb6c6959c73cf2f57be24b20edace25ad00f865c52",
+    "origin": "E28",
+    "frozen_from": "new independent GT"
+  },
+  "independent-color-p2": {
+    "id": "independent-color-p2",
+    "scene": "complex",
+    "mode": "colored",
+    "target": "Hard",
+    "active": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "axes": "layout",
+    "e28Axes": [
+      "xyziuv",
+      "xyziabuv",
+      "xyziuv",
+      "xyziabuv",
+      "xyziabuv",
+      "xyziuv",
+      "xyziuv"
+    ],
+    "e28Colors": [
+      "colored",
+      "colored",
+      "colored",
+      "colored",
+      "colored",
+      "colored",
+      "colored"
+    ],
+    "e28Spots": [
+      1,
+      3,
+      4
+    ],
+    "e28Fixture": "independent",
+    "e28GtSeed": 1907,
+    "e28InputSeed": 1933,
+    "e28Distance": 0.3,
+    "e28PerturbDegrees": 25,
+    "e28IntensityStep": 0.35,
+    "e28ColorStep": 0.3,
+    "e28Overlap": 2,
+    "e28Transform": "",
+    "level": "mix-C",
+    "e28Target": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+    "scene_sha256": "ef40a2ca9c8d20d890cd93fb6c6959c73cf2f57be24b20edace25ad00f865c52",
+    "origin": "E28",
+    "frozen_from": "new independent GT"
+  }
+}

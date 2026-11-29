@@ -48,6 +48,8 @@ namespace LightingMvp.Editor
                 {
                     if (!Legal(sample.truth)) throw new InvalidDataException("GT is not a legal native endpoint.");
                     using var csv = Open("gt-replay.csv","arm,resolution,view,role,raw_nrmse,log_nrmse,display_nrmse,repeated_raw_nrmse");
+                    using var hashes = arm.e30GtHashes ? Open("gt-replay-hashes.csv",
+                        "arm,resolution,view,role,target_sha256,replay_sha256,repeat_sha256,target_bitwise,repeat_bitwise") : null;
                     h.E27Apply(sample.truth,sample,E27Mode(sample));
                     using(var lamps=Open("native-lights.csv","arm,lamp,name,type,shadow,world_xyz,world_forward,color_rgba,temperature,use_temperature,inspector_intensity,effective_intensity,range,inner,outer,bias,normal_bias"))
                     {
@@ -74,6 +76,13 @@ namespace LightingMvp.Editor
                             cameras.WriteLine(string.Join(",",arm.id,type==0?448:896,type==0?256:512,v,type==0?"train":v<3?"same_view":"held",
                                 F(geometry.near),F(geometry.far),F(geometry.verticalFov),Matrix(geometry.view),Matrix(projection),Matrix(GL.GetGPUProjectionMatrix(projection,true))));
                             var x=E28TransformTarget(first,sample.e28Transform);
+                            if (hashes != null)
+                            {
+                                string frozen = E30FrameHash(frames[v]), actual = E30FrameHash(x);
+                                string repeated = E30FrameHash(E28TransformTarget(second,sample.e28Transform));
+                                hashes.WriteLine(string.Join(",",arm.id,type==0?448:896,v,type==0?"train":v<3?"same_view":"held",
+                                    frozen,actual,repeated,Flag(frozen==actual),Flag(actual==repeated)));
+                            }
                             double[] m = sample.e28Transform=="display"
                                 ? new[]{double.NaN,double.NaN,Math.Sqrt(NativeRenderBackend.Compare(x,frames[v]))}
                                 : E25FrameScores(x,frames[v],target.scale);

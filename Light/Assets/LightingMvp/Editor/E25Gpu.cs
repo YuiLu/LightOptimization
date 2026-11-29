@@ -26,26 +26,29 @@ namespace LightingMvp.Editor
                 internal double SubmitSeconds { get; private set; }
                 internal double ReadbackSeconds { get; private set; }
 
-                internal E25GpuColumns(E23FrameObjective fit)
+                internal E25GpuColumns(E23FrameObjective fit, bool stable = false)
+                    : this(fit.Size, fit.scale, fit.weights, stable) { }
+
+                internal E25GpuColumns(int channels, double scale, double[] viewWeights, bool stable)
                 {
                     if (!SystemInfo.supportsComputeShaders) throw new NotSupportedException("D2 requires compute shaders.");
                     var asset = AssetDatabase.LoadAssetAtPath<ComputeShader>("Assets/LightingMvp/Shaders/E25AnchoredFd.compute");
                     if (!asset) throw new InvalidOperationException("Missing E25 Anchored FD kernel.");
                     shader = Object.Instantiate(asset);
-                    size = fit.Size;
+                    size = channels;
                     try
                     {
-                        kernel = shader.FindKernel("AnchoredFd");
+                        kernel = shader.FindKernel(stable ? "StableAnchoredFd" : "AnchoredFd");
                         hard = new ComputeBuffer(size, sizeof(float)); off = new ComputeBuffer(size, sizeof(float));
                         plus = new ComputeBuffer(size, sizeof(float)); minus = new ComputeBuffer(size, sizeof(float));
                         mask = new ComputeBuffer(size / 3, sizeof(float)); output = new ComputeBuffer(size, sizeof(float));
                         shader.SetBuffer(kernel, "_Hard", hard); shader.SetBuffer(kernel, "_Off", off);
                         shader.SetBuffer(kernel, "_Plus", plus); shader.SetBuffer(kernel, "_Minus", minus);
                         shader.SetBuffer(kernel, "_Mask", mask); shader.SetBuffer(kernel, "_Column", output);
-                        shader.SetFloat("_Scale", (float)fit.scale); shader.SetInt("_Length", size);
+                        shader.SetFloat("_Scale", (float)scale); shader.SetInt("_Length", size);
                         shader.SetInt("_ViewChannels", E23ChannelsPerView);
-                        weights = new ComputeBuffer(fit.weights.Length, sizeof(float));
-                        weights.SetData(fit.weights.Select(w => (float)w).ToArray()); shader.SetBuffer(kernel, "_Weights", weights);
+                        weights = new ComputeBuffer(viewWeights.Length, sizeof(float));
+                        weights.SetData(viewWeights.Select(w => (float)w).ToArray()); shader.SetBuffer(kernel, "_Weights", weights);
                     }
                     catch { Dispose(); throw; }
                 }

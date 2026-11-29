@@ -183,7 +183,7 @@ namespace LightingMvp.Editor
                     foreach(var (mode,hdeg) in new[]{("hard",1),("hard",3),("anchored",1),("anchored",3),("off",1),("off",3)})
                     {
                         var values=new float[layout.Count][];var dev=new float[layout.Count][];var steps=new double[layout.Count];
-                        using var gpu = mode=="anchored" && hdeg==1 ? new E25GpuColumns(main) : null;
+                        using var gpu = mode=="anchored" && hdeg==1 ? new E25GpuColumns(main, arm.e30StableNumeric) : null;
                         var a=new float[main.Size];var b=new float[main.Size];gpu?.Anchor(hard,off);
                         for(int j=0;j<layout.Count;++j)
                         {
@@ -204,7 +204,7 @@ namespace LightingMvp.Editor
                             Capture(pb,useShadow,E27Views,b);Query("spot_audit_minus",useShadow,pb,E27Views,axis:j,step:-steps[j]);
                             if(anchor)
                             {
-                                E25CachedColumn(main,hard,hardMapped,off,a,b,null,hstep,3,values[j]);
+                                E30ParityHost(main,hard,hardMapped,off,a,b,hstep,3,values[j]);
                                 if(gpu!=null)
                                 {
                                     dev[j]=new float[main.Size]; gpu.Position(a,b,null,owner,hstep,3,dev[j]);
