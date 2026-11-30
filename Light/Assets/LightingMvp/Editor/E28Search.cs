@@ -68,6 +68,14 @@ namespace LightingMvp.Editor
                         case "e30-visual-refine": E30VisualRefine(); break;
                         case "e30-visual-fit": result.stop = RunLm(sample.initial, arm.method, arm.cap, "visual_fit", stopping: true)?.Stop ?? "insufficient_budget"; break;
                         case "e30-view-branch": E30ViewBranch(); break;
+                        case "e31-lm": E31Refine(); break;
+                        case "e31-damping-audit": E31DampingAudit(); break;
+                        case "e31-switch": E31Switch(); break;
+                        case "e31-shared-restart": E31SharedRestart(); break;
+                        case "e31-view-branches": E31ViewBranches(); break;
+                        case "e31-single-view": E31SingleView(); break;
+                        case "e31-three-view-audit": E31ThreeViewAudit(); break;
+                        case "e31-gram-parity": E31GramParity(); break;
                         case "e28-x1": return RunSearch("X1");
                         case "e28-legacy-branch": return RunSearch("A3");
                         case "e28-coord": case "e28-orth": case "e28-full": case "e28-gram":
@@ -80,7 +88,7 @@ namespace LightingMvp.Editor
                     return true;
                 }
                 private void E28Refine(double[] rig, string label = "refine") => result.stop =
-                    RunLm(rig, arm.method, E28Left, label)?.Stop ?? "insufficient_remaining_model_budget";
+                    RunLm(rig, arm.method, E28Left, label, limit: arm.e31Models > 0 ? arm.e31Models : int.MaxValue)?.Stop ?? "insufficient_remaining_model_budget";
 
                 private List<PollCandidate> E28Poll(double[] origin, string mode, int budget, StreamWriter csv, int episode)
                 {
@@ -290,16 +298,23 @@ namespace LightingMvp.Editor
                     {
                         using var handoff = Open("cma-handoff.csv", "arm,prefix_cameras,prefix_stop,prefix_kind,cma_cameras,cma_allocated,generations,incomplete_generations,duplicates,clipped,handoff_f,handoff_theta,handoff_cm,handoff_intensity,handoff_color,lm_cameras,lm_f,stop");
                         int mark = result.cameras; var theta = best ?? origin; double f = bestLoss; var err = Errors(theta);
-                        if (arm.e29Checkpoint=="cma_handoff")
+                        try
                         {
-                            table.Flush(); draws.Flush();
-                            E29Save("cma_handoff",theta,mark,null,engine.BoundaryReceipt(center,scales));
-                            result.stop="checkpoint_paused";
+                            if (arm.e29Checkpoint=="cma_handoff")
+                            {
+                                table.Flush(); draws.Flush();
+                                E29Save("cma_handoff",theta,mark,null,engine.BoundaryReceipt(center,scales));
+                                result.stop="checkpoint_paused";
+                            }
+                            else if (best != null) E28Refine(best,"cma_refine"); else result.stop = "no_legal_cma_state";
                         }
-                        else if (best != null) E28Refine(best,"cma_refine"); else result.stop = "no_legal_cma_state";
-                        handoff.WriteLine(string.Join(",",arm.id,prefixCount,prefixStop,arm.e29Prefix==0?"none":
-                            E29IsStall(prefixStop)?"stall":"fixed_prefix",mark-startCma,cap-startCma,generations,incompleteGenerations,repeats,clipped,
-                            F(f),T(theta),T(err.cm),T(err.intensity),T(err.chroma),result.cameras-mark,F(bestLoss),result.stop));
+                        catch (E31Deadline) { result.stop = "wall_clock"; throw; }
+                        finally
+                        {
+                            handoff.WriteLine(string.Join(",",arm.id,prefixCount,prefixStop,arm.e29Prefix==0?"none":
+                                E29IsStall(prefixStop)?"stall":"fixed_prefix",mark-startCma,cap-startCma,generations,incompleteGenerations,repeats,clipped,
+                                F(f),T(theta),T(err.cm),T(err.intensity),T(err.chroma),result.cameras-mark,F(bestLoss),result.stop));
+                        }
                     }
                     else if(arm.e28Fraction<100) E28Refine(best); else result.stop="cma_budget_or_no_legal_draw";
                 }

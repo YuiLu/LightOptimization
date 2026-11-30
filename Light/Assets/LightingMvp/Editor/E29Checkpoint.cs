@@ -21,6 +21,9 @@ namespace LightingMvp.Editor
                         queryPrefix, decisionsPrefix, cmaState;
                     public double scale, bestF, elapsed;
                     public double[] weights, incumbent, chart;
+                    public string e31Phase, e31Damping, e31Chart;
+                    public double e31Budget, e31NextDistance;
+                    public double[] e31Distances;
                     public E27Result result;
                     public Lm.TrustBoundary trust;
                     [NonSerialized] public float[] incumbentResidual;
@@ -57,6 +60,9 @@ namespace LightingMvp.Editor
                         state.boundary is not ("lm" or "cma_handoff") || state.boundary=="lm" && state.trust==null ||
                         state.boundary=="cma_handoff" && string.IsNullOrEmpty(state.cmaState))
                         throw new InvalidDataException("Unsupported checkpoint header or arm identity.");
+                    if (arm.e31Ledger && (state.e31Budget != arm.e31Seconds || state.e31NextDistance != arm.e31NextDistance ||
+                        (state.e31Damping ?? "") != (arm.e31Damping ?? "") || (state.e31Chart ?? "") != (arm.e31Chart ?? "")))
+                        throw new InvalidDataException("E31 checkpoint controller, damping, or budget changed.");
                     // JsonUtility is used for inspection/identity only: return IEEE-754 values
                     // from the binary payload instead of round-tripping their decimal text.
                     state.scale=data.ReadDouble(); state.bestF=data.ReadDouble(); state.elapsed=data.ReadDouble();
@@ -111,7 +117,8 @@ namespace LightingMvp.Editor
                         state.inputReceipt!=E29FileHash(Path.Combine(dir,"frozen-render-inputs.json"))) throw new InvalidDataException("Checkpoint assets, layout or camera receipt changed.");
                 }
 
-                private void E29Save(string boundary, double[] chart, int lmEntry, Lm.TrustBoundary trust, string cmaState=null, int smallImprovements=0)
+                private void E29Save(string boundary, double[] chart, int lmEntry, Lm.TrustBoundary trust, string cmaState=null,
+                    int smallImprovements=0, string e31Phase=null, string stateFile=null)
                 {
                     query.Flush(); decisions.Flush(); checkpoints.Flush(); e28Charts?.Flush();
                     var state=new E29Envelope { boundary=boundary, source=result.sourceSha256, target=target.hash, cap=arm.cap, seed=arm.seed,
@@ -121,7 +128,9 @@ namespace LightingMvp.Editor
                         inputReceipt=E29FileHash(Path.Combine(dir,"frozen-render-inputs.json")),
                         scale=target.scale, weights=main.weights, result=result, incumbent=best, bestF=bestLoss, smallImprovements=smallImprovements,
                         chart=chart, lmEntry=lmEntry, hard=hardCamera, off=offCamera, capMarks=writtenCaps.ToArray(),
-                        elapsed=watch.Elapsed.TotalSeconds-optimizeStart, trust=trust, cmaState=cmaState, gaussianCalls=e29GaussianCalls };
+                        elapsed=watch.Elapsed.TotalSeconds-optimizeStart, trust=trust, cmaState=cmaState, gaussianCalls=e29GaussianCalls,
+                        e31Phase=e31Phase, e31Damping=arm.e31Damping, e31Chart=arm.e31Chart, e31Budget=arm.e31Seconds,
+                        e31NextDistance=arm.e31NextDistance, e31Distances=e31PlaneOverride };
                     if(e29IncumbentResidual?.Length!=E23Channels) throw new InvalidDataException("Checkpoint is missing true incumbent residual.");
                     using var mem=new MemoryStream();
                     using(var writer=new BinaryWriter(mem,System.Text.Encoding.UTF8,true))
@@ -141,21 +150,28 @@ namespace LightingMvp.Editor
                     }
                     var bytes=mem.ToArray();
                     using var sha=System.Security.Cryptography.SHA256.Create();
-                    var path=E29CheckpointPath;
+                    var path=stateFile == null ? E29CheckpointPath : Path.Combine(dir, stateFile);
                     using(var file=new FileStream(path+".pending",FileMode.CreateNew,FileAccess.Write,FileShare.None))
                     { file.Write(bytes,0,bytes.Length); var hash=sha.ComputeHash(bytes); file.Write(hash,0,hash.Length); file.Flush(true); }
                     File.Move(path+".pending",path);
+                    if (e31Phase == "shared_prefix")
+                        WriteJson(dir, "shared-prefix.json", new E31Prefix
+                        {
+                            cameras = result.cameras, models = result.models, seconds = state.elapsed,
+                            loss = bestLoss, theta = best, chart = chart, checkpointSha256 = E29FileHash(path)
+                        });
                 }
 
                 private void E29RememberResidual(double[] rig, double f, float[] residual)
                 {
-                    if(!string.IsNullOrEmpty(arm.e29Checkpoint) && f<bestLoss && Legal(rig)) e29IncumbentResidual=(float[])residual.Clone();
+                    if(!string.IsNullOrEmpty(arm.e29Checkpoint) && f<bestLoss && Legal(rig) && !E31TimedOut())
+                        e29IncumbentResidual=(float[])residual.Clone();
                 }
 
                 private void E29CheckpointPolicy()
                 {
                     var seed=e29ResumeState?.chart ?? sample.initial;
-                    result.stop = RunLm(seed,arm.method,E28Left,"checkpoint_lm",stopping:true)?.Stop ?? "insufficient_remaining_model_budget";
+                    result.stop = RunLm(seed,arm.method,E28Left,"checkpoint_lm",stopping:!arm.e31Ledger)?.Stop ?? "insufficient_remaining_model_budget";
                 }
             }
         }

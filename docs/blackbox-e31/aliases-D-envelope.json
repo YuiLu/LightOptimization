@@ -1,0 +1,50 @@
+{
+  "D-envelope-envelope-fixed-2411-10-selected": {
+    "native_arm": "D-envelope-envelope-fixed-2411-10-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-fixed-2411-20-selected": {
+    "native_arm": "D-envelope-envelope-fixed-2411-20-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-fixed-2411-30-selected": {
+    "native_arm": "D-envelope-envelope-fixed-2411-30-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-fixed-2417-10-selected": {
+    "native_arm": "D-envelope-envelope-fixed-2417-10-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-fixed-2417-20-selected": {
+    "native_arm": "D-envelope-envelope-fixed-2417-20-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-fixed-2417-30-selected": {
+    "native_arm": "D-envelope-envelope-fixed-2417-30-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-color-2421-10-selected": {
+    "native_arm": "D-envelope-envelope-color-2421-10-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-color-2421-20-selected": {
+    "native_arm": "D-envelope-envelope-color-2421-20-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-color-2421-30-selected": {
+    "native_arm": "D-envelope-envelope-color-2421-30-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-color-2427-10-selected": {
+    "native_arm": "D-envelope-envelope-color-2427-10-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-color-2427-20-selected": {
+    "native_arm": "D-envelope-envelope-color-2427-20-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-envelope-envelope-color-2427-30-selected": {
+    "native_arm": "D-envelope-envelope-color-2427-30-L0",
+    "reason": "selected method equals the frozen sphere control"
+  }
+}

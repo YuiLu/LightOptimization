@@ -117,6 +117,13 @@ namespace LightingMvp.Editor
                     var run = RunLm(pose, arm.method, arm.cap, "plane_fd", limit: 1, modelOnly: true);
                     if (run == null || fixedModel == null) throw new InvalidDataException("Missing plane FD model.");
                     var model = fixedModel;
+                    if (arm.e31Ledger && arm.e30Distance == 0)
+                    {
+                        var prior = e31PlaneOverride;
+                        e31PlaneOverride = new double[layout.Lamps];
+                        try { E31SelectChart(pose, model.jac, new double[layout.Lamps]); }
+                        finally { e31PlaneOverride = prior; }
+                    }
                     var s = TrustScale();
                     var gram = model.jac.Gram;
                     var eigen = E28Eigen(E30ScaleGram(gram, s));

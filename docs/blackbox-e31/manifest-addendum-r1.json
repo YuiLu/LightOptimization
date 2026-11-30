@@ -1,0 +1,523 @@
+{
+  "notes": {
+    "A2": "E30 has terminal parameters but no exact state at these two budgets. Capture the first complete new boundary at or after the historical camera count, pair exact hot resume and cold restarts.",
+    "G2": "Switch at five complete prefix models for deterministic checkpoint replay. A3 retains its registered approximate half-budget boundaries.",
+    "U1": "L6 uses its original matched Off objective and solver from L6-I. Four candidates reuse local matching E30 targets; C13 and C16 receive matching targets on local Classroom assets.",
+    "U6": "Extra single fixture near a Point incumbent is an offline positive control to exercise one real raw-response reuse. White color change limit is 2 Mired.",
+    "D1": "Each direction is accepted jointly at all three distances so the same lamp moves along the same world ray at every tier. Positions and aim use separate deterministic per-lamp streams.",
+    "C1": "The local oracle audit uses the three registered training views. Extra observed cameras are reserved for U5."
+  },
+  "cases": {
+    "complex-mix-p1": {
+      "kind": "e30",
+      "receipt": "C-core-complex-mix-p1-L0"
+    },
+    "complex-mix-p2": {
+      "kind": "e30",
+      "receipt": "C-core-complex-mix-p2-L0"
+    },
+    "complex-mix-C-p1": {
+      "kind": "e30",
+      "receipt": "C-core-complex-mix-C-p1-L0"
+    },
+    "complex-mix-C-p2": {
+      "kind": "e30",
+      "receipt": "C-core-complex-mix-C-p2-L0"
+    },
+    "OK20": {
+      "kind": "e30",
+      "receipt": "R-OK20-baseline"
+    },
+    "historical-plane": {
+      "kind": "snapshot",
+      "parent": "complex-mix-C-p2",
+      "receipt": "A-online-complex-mix-C-p2-L0.5",
+      "charge": true
+    },
+    "historical-sphere": {
+      "kind": "snapshot",
+      "parent": "complex-mix-C-p2",
+      "receipt": "A-online-complex-mix-C-p2-L0",
+      "charge": true
+    },
+    "new-prefix-historical-plane": {
+      "kind": "shared-prefix",
+      "parent": "complex-mix-C-p2",
+      "receipt": "A-fresh-hot-complex-mix-C-p2-L0.5-hot"
+    },
+    "new-prefix-historical-sphere": {
+      "kind": "shared-prefix",
+      "parent": "complex-mix-C-p2",
+      "receipt": "A-fresh-hot-complex-mix-C-p2-L0-hot"
+    },
+    "cache-local-control": {
+      "kind": "near-start",
+      "parent": "OK20",
+      "fraction": 0.015
+    },
+    "fixed-complex-double-C-p2-initial": {
+      "kind": "e30",
+      "receipt": "A-fixed-complex-double-C-p2-initial-C3-L0"
+    },
+    "fixed-complex-mix-C-p2-initial": {
+      "kind": "e30",
+      "receipt": "A-fixed-complex-mix-C-p2-initial-C3-L0"
+    },
+    "fixed-complex-S3-C-L2-p1-initial": {
+      "kind": "e30",
+      "receipt": "A-fixed-complex-S3-C-L2-p1-initial-C3-L0"
+    },
+    "fixed-complex-mix-p1-initial": {
+      "kind": "e30",
+      "receipt": "A-fixed-complex-mix-p1-initial-C3-L0"
+    }
+  },
+  "arms": [
+    {
+      "id": "A-fresh-hot-complex-mix-C-p2-L0.5-hot",
+      "stage": "A-fresh-hot",
+      "case": "complex-mix-C-p2",
+      "label": "L0.5-hot",
+      "method": "C3",
+      "e28": true,
+      "policy": "e29-checkpoint",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0.5,
+      "e31Ledger": true,
+      "e31Seconds": 300,
+      "e29Checkpoint": "e31_snapshot",
+      "e30SameProcessResume": true,
+      "e31BoundaryImages": 4458
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-plane-L0-long",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-plane",
+      "label": "L0-long",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 300,
+      "uses_history": true,
+      "paired_to": "A-fresh-hot-complex-mix-C-p2-L0.5-hot"
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-plane-L0-short",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-plane",
+      "label": "L0-short",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "uses_history": true
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-plane-L0.5-long",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-plane",
+      "label": "L0.5-long",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0.5,
+      "e31Ledger": true,
+      "e31Seconds": 300,
+      "uses_history": true,
+      "paired_to": "A-fresh-hot-complex-mix-C-p2-L0.5-hot"
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-plane-L0.5-short",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-plane",
+      "label": "L0.5-short",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0.5,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "uses_history": true
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-plane-L2-long",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-plane",
+      "label": "L2-long",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 2,
+      "e31Ledger": true,
+      "e31Seconds": 300,
+      "uses_history": true,
+      "paired_to": "A-fresh-hot-complex-mix-C-p2-L0.5-hot"
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-plane-L2-short",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-plane",
+      "label": "L2-short",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 2,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "uses_history": true
+    },
+    {
+      "id": "A-fresh-hot-complex-mix-C-p2-L0-hot",
+      "stage": "A-fresh-hot",
+      "case": "complex-mix-C-p2",
+      "label": "L0-hot",
+      "method": "C3",
+      "e28": true,
+      "policy": "e29-checkpoint",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 300,
+      "e29Checkpoint": "e31_snapshot",
+      "e30SameProcessResume": true,
+      "e31BoundaryImages": 4470
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-sphere-L0-long",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-sphere",
+      "label": "L0-long",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 300,
+      "uses_history": true,
+      "paired_to": "A-fresh-hot-complex-mix-C-p2-L0-hot"
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-sphere-L0-short",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-sphere",
+      "label": "L0-short",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "uses_history": true
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-sphere-L0.5-long",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-sphere",
+      "label": "L0.5-long",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0.5,
+      "e31Ledger": true,
+      "e31Seconds": 300,
+      "uses_history": true,
+      "paired_to": "A-fresh-hot-complex-mix-C-p2-L0-hot"
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-sphere-L0.5-short",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-sphere",
+      "label": "L0.5-short",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0.5,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "uses_history": true
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-sphere-L2-long",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-sphere",
+      "label": "L2-long",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 2,
+      "e31Ledger": true,
+      "e31Seconds": 300,
+      "uses_history": true,
+      "paired_to": "A-fresh-hot-complex-mix-C-p2-L0-hot"
+    },
+    {
+      "id": "A-fresh-cold-new-prefix-historical-sphere-L2-short",
+      "stage": "A-fresh-cold",
+      "case": "new-prefix-historical-sphere",
+      "label": "L2-short",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 2,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "uses_history": true
+    },
+    {
+      "id": "U6-positive-cache-local-control-full",
+      "stage": "U6-positive",
+      "case": "cache-local-control",
+      "label": "full",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 300
+    },
+    {
+      "id": "U6-positive-cache-local-control-once",
+      "stage": "U6-positive",
+      "case": "cache-local-control",
+      "label": "once",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 1000000,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 300,
+      "e31Cache": "once",
+      "requires": "response-cache",
+      "paired_to": "U6-positive-cache-local-control-full"
+    },
+    {
+      "id": "G1-B2-numeric-fixed-complex-double-C-p2-initial-stable-C3",
+      "stage": "G1-B2-numeric",
+      "case": "fixed-complex-double-C-p2-initial",
+      "label": "stable-C3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e28-spot-audit",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "gpu": true,
+      "e30StableNumeric": true,
+      "e31Damping": "B2"
+    },
+    {
+      "id": "G1-B2-numeric-fixed-complex-mix-C-p2-initial-stable-C3",
+      "stage": "G1-B2-numeric",
+      "case": "fixed-complex-mix-C-p2-initial",
+      "label": "stable-C3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e28-spot-audit",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "gpu": true,
+      "e30StableNumeric": true,
+      "e31Damping": "B2"
+    },
+    {
+      "id": "G1-B2-numeric-fixed-complex-S3-C-L2-p1-initial-stable-C3",
+      "stage": "G1-B2-numeric",
+      "case": "fixed-complex-S3-C-L2-p1-initial",
+      "label": "stable-C3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e28-spot-audit",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "gpu": true,
+      "e30StableNumeric": true,
+      "e31Damping": "B2"
+    },
+    {
+      "id": "G1-B2-numeric-fixed-complex-mix-p1-initial-stable-C3",
+      "stage": "G1-B2-numeric",
+      "case": "fixed-complex-mix-p1-initial",
+      "label": "stable-C3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e28-spot-audit",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "gpu": true,
+      "e30StableNumeric": true,
+      "e31Damping": "B2"
+    }
+  ],
+  "amendments": {
+    "U1-replay-u1-L6-S-continuous": {
+      "method": "Off",
+      "e28AnchorDirection": false
+    },
+    "U1-replay-u1-L6-S-same-process": {
+      "method": "Off",
+      "e28AnchorDirection": false
+    },
+    "C-local-audit-complex-mix-p1-oracle-L1-H1": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-p1-oracle-L1-C3": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-p1-oracle-L2-H1": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-p1-oracle-L2-C3": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-p2-oracle-L1-H1": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-p2-oracle-L1-C3": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-p2-oracle-L2-H1": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-p2-oracle-L2-C3": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-C-p2-oracle-L1-H1": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-C-p2-oracle-L1-C3": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-C-p2-oracle-L2-H1": {
+      "policy": "e31-three-view-audit"
+    },
+    "C-local-audit-complex-mix-C-p2-oracle-L2-C3": {
+      "policy": "e31-three-view-audit"
+    },
+    "U8-timing-color-full-911-xyziuv-CPU-1": {
+      "e31Warm": true
+    },
+    "U8-timing-color-full-911-xyziuv-GPU-1": {
+      "e31Warm": true
+    },
+    "U8-timing-color-full-911-xyziuv-CPU-2": {
+      "e31Warm": true
+    },
+    "U8-timing-color-full-911-xyziuv-GPU-2": {
+      "e31Warm": true
+    },
+    "U8-timing-color-full-911-xyziuv-CPU-3": {
+      "e31Warm": true
+    },
+    "U8-timing-color-full-911-xyziuv-GPU-3": {
+      "e31Warm": true
+    },
+    "U8-timing-complex-mix-C-p2-CPU-1": {
+      "e31Warm": true
+    },
+    "U8-timing-complex-mix-C-p2-GPU-1": {
+      "e31Warm": true
+    },
+    "U8-timing-complex-mix-C-p2-CPU-2": {
+      "e31Warm": true
+    },
+    "U8-timing-complex-mix-C-p2-GPU-2": {
+      "e31Warm": true
+    },
+    "U8-timing-complex-mix-C-p2-CPU-3": {
+      "e31Warm": true
+    },
+    "U8-timing-complex-mix-C-p2-GPU-3": {
+      "e31Warm": true
+    },
+    "G2-switch-complex-mix-C-p2-0.5-to-0-continuous": {
+      "e29Checkpoint": "e31_switch",
+      "e30SameProcessResume": false
+    },
+    "G2-switch-complex-mix-C-p2-0.5-to-0-same": {
+      "e29Checkpoint": "e31_switch",
+      "e30SameProcessResume": true
+    },
+    "G2-switch-complex-mix-C-p2-0.5-to-0-cross": {
+      "e29Checkpoint": "e31_switch",
+      "e30SameProcessResume": false
+    },
+    "G2-switch-complex-mix-C-p2-0-to-0.5-continuous": {
+      "e29Checkpoint": "e31_switch",
+      "e30SameProcessResume": false
+    },
+    "G2-switch-complex-mix-C-p2-0-to-0.5-same": {
+      "e29Checkpoint": "e31_switch",
+      "e30SameProcessResume": true
+    },
+    "G2-switch-complex-mix-C-p2-0-to-0.5-cross": {
+      "e29Checkpoint": "e31_switch",
+      "e30SameProcessResume": false
+    }
+  },
+  "parent_sha256": "23634bdf4e21cf8515debd356b4d5595419b3877b87ade6ea2cf5ace108a26e1"
+}

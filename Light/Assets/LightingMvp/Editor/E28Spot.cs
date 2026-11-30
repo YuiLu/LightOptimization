@@ -111,6 +111,7 @@ namespace LightingMvp.Editor
                 private float E30PlaneDistance(int owner)
                 {
                     if (e30InCma) return 0;
+                    if (e31PlaneOverride != null) return (float)e31PlaneOverride[owner];
                     if (arm.e30Distances != null && arm.e30Distances.Length > 0) return (float)arm.e30Distances[owner];
                     return arm.e30Distance > 0 ? (float)arm.e30Distance : arm.e29Plane ? 2 : 0;
                 }

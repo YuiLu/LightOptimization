@@ -16,6 +16,11 @@ namespace LightingMvp.Editor
             // predicate, not a box proxy, decides whether the frozen manifest receives a valid pose.
             private void E28BuildFixture(E27Case c, string dir)
             {
+                if (c.e28Fixture is "e31-existing" or "e31-neutral")
+                {
+                    E31BuildFrozenStart(c, dir);
+                    return;
+                }
                 var original = (double[])room.Truth.Clone(); var gt = (double[])original.Clone();
                 var g = new System.Random(c.e28GtSeed); var r = new System.Random(c.e28InputSeed);
                 bool independent = c.e28Fixture == "independent";
@@ -268,6 +273,8 @@ namespace LightingMvp.Editor
                             double gp=Lm.TrustPredicted(g,grad,gd), cr=pred>0?actual/pred:double.NaN, gr=gp>0?(f0-fg)/gp:double.NaN;
                             double minimum=Math.Max(1e-14,1e-9*f0);bool ct=actual>minimum && cr>=.02, gt=f0-fg>minimum && gr>=.02;
                             acceptance.WriteLine(string.Join(",",arm.id,F(f0),F(f0-actual),F(fg),F(pred),F(gp),F(cr),F(gr),Flag(ct),Flag(gt)));
+                            if (arm.e31Damping == "B2")
+                                passed &= E31DampingNumeric(pose, f0, gram, gradient, g, grad);
                         }
                         for(int j=0;j<layout.Count;++j)
                         {

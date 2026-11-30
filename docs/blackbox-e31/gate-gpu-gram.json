@@ -1,0 +1,42 @@
+{
+  "gate": "gpu_gram_numeric",
+  "passed": true,
+  "fixed": [
+    {
+      "id": "U8-parity-OK20-full",
+      "pass_numeric": true,
+      "dimensions": 28,
+      "present": true
+    },
+    {
+      "id": "U8-parity-OK20-gram-final-full",
+      "pass_numeric": true,
+      "dimensions": 28,
+      "present": true
+    },
+    {
+      "id": "U8-parity-color-full-911-xyziuv-full",
+      "pass_numeric": true,
+      "dimensions": 42,
+      "present": true
+    },
+    {
+      "id": "U8-parity-color-full-911-xyziuv-gram-final-full",
+      "pass_numeric": true,
+      "dimensions": 42,
+      "present": true
+    },
+    {
+      "id": "U8-parity-complex-mix-C-p2-full",
+      "pass_numeric": true,
+      "dimensions": 48,
+      "present": true
+    },
+    {
+      "id": "U8-parity-complex-mix-C-p2-gram-final-full",
+      "pass_numeric": true,
+      "dimensions": 48,
+      "present": true
+    }
+  ]
+}

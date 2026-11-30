@@ -1,0 +1,84 @@
+{
+  "cases": {
+    "view-snapshot-complex-double-C-p2": {
+      "kind": "snapshot",
+      "parent": "complex-double-C-p2",
+      "receipt": "D-online-complex-double-C-p2-L0-three",
+      "charge": false
+    },
+    "view-snapshot-complex-mix-C-p2": {
+      "kind": "snapshot",
+      "parent": "complex-mix-C-p2",
+      "receipt": "D-online-complex-mix-C-p2-L0-three",
+      "charge": false
+    }
+  },
+  "arms": [
+    {
+      "id": "U5-branch-audit-view-snapshot-complex-double-C-p2-H1",
+      "stage": "U5-branch-audit",
+      "case": "view-snapshot-complex-double-C-p2",
+      "label": "H1",
+      "method": "H1",
+      "e28": true,
+      "policy": "e30-view-audit",
+      "cap": 4725,
+      "e28AnchorDirection": false,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e29State": "three_view_final"
+    },
+    {
+      "id": "U5-branch-audit-view-snapshot-complex-double-C-p2-C3",
+      "stage": "U5-branch-audit",
+      "case": "view-snapshot-complex-double-C-p2",
+      "label": "C3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e30-view-audit",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e29State": "three_view_final"
+    },
+    {
+      "id": "U5-branch-audit-view-snapshot-complex-mix-C-p2-H1",
+      "stage": "U5-branch-audit",
+      "case": "view-snapshot-complex-mix-C-p2",
+      "label": "H1",
+      "method": "H1",
+      "e28": true,
+      "policy": "e30-view-audit",
+      "cap": 4725,
+      "e28AnchorDirection": false,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e29State": "three_view_final"
+    },
+    {
+      "id": "U5-branch-audit-view-snapshot-complex-mix-C-p2-C3",
+      "stage": "U5-branch-audit",
+      "case": "view-snapshot-complex-mix-C-p2",
+      "label": "C3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e30-view-audit",
+      "cap": 4725,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e29State": "three_view_final"
+    }
+  ],
+  "reason": "Measure per-view spectra, response and native weak probes at the exact U5 branch starts. The E30 fixed-view audits used different physical states.",
+  "parent_sha256": "23634bdf4e21cf8515debd356b4d5595419b3877b87ade6ea2cf5ace108a26e1"
+}

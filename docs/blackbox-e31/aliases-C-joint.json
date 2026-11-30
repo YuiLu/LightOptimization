@@ -1,0 +1,66 @@
+{
+  "C-joint-complex-mix-p1-selected": {
+    "native_arm": "S-long-complex-mix-p1-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-p1-selected-CMA-s1701": {
+    "native_arm": "S-cma-complex-mix-p1-s1701",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-p1-selected-CMA-s1709": {
+    "native_arm": "S-cma-complex-mix-p1-s1709",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-p1-selected-CMA-s1723": {
+    "native_arm": "S-cma-complex-mix-p1-s1723",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-p2-selected": {
+    "native_arm": "S-long-complex-mix-p2-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-p2-selected-CMA-s1701": {
+    "native_arm": "S-cma-complex-mix-p2-s1701",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-p2-selected-CMA-s1709": {
+    "native_arm": "S-cma-complex-mix-p2-s1709",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-p2-selected-CMA-s1723": {
+    "native_arm": "S-cma-complex-mix-p2-s1723",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-C-p1-selected": {
+    "native_arm": "S-long-complex-mix-C-p1-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-C-p1-selected-CMA-s1701": {
+    "native_arm": "S-cma-complex-mix-C-p1-s1701",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-C-p1-selected-CMA-s1709": {
+    "native_arm": "S-cma-complex-mix-C-p1-s1709",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-C-p1-selected-CMA-s1723": {
+    "native_arm": "S-cma-complex-mix-C-p1-s1723",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-C-p2-selected": {
+    "native_arm": "S-long-complex-mix-C-p2-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-C-p2-selected-CMA-s1701": {
+    "native_arm": "S-cma-complex-mix-C-p2-s1701",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-C-p2-selected-CMA-s1709": {
+    "native_arm": "S-cma-complex-mix-C-p2-s1709",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "C-joint-complex-mix-C-p2-selected-CMA-s1723": {
+    "native_arm": "S-cma-complex-mix-C-p2-s1723",
+    "reason": "selected method equals the frozen sphere control"
+  }
+}

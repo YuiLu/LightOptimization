@@ -1,0 +1,272 @@
+{
+  "selected": "L0",
+  "frozen_before": [
+    "D-envelope",
+    "D-confirm"
+  ],
+  "candidates": {
+    "B2": {
+      "spot_controls_preserved": true,
+      "independent_new": [],
+      "independent_regressions": [],
+      "missing_independent": [],
+      "original_new": [],
+      "evidence": {
+        "complex-double-C-p2": {
+          "id": "B-online-complex-double-C-p2-B2",
+          "passed": true,
+          "loss": 1.7272287195021428e-08
+        },
+        "complex-mix-C-p2": {
+          "id": "B-online-complex-mix-C-p2-B2",
+          "passed": false,
+          "loss": 4.119043229085351e-06
+        },
+        "complex-S3-C-L2-p1": {
+          "id": "B-online-complex-S3-C-L2-p1-B2",
+          "passed": true,
+          "loss": 3.3571291306598124e-06
+        },
+        "complex-mix-p1": {
+          "id": "B-online-complex-mix-p1-B2",
+          "passed": false,
+          "loss": 0.10937781912518854
+        },
+        "independent-fixed-p1": {
+          "id": "B-independent-independent-fixed-p1-B2",
+          "passed": false,
+          "loss": 0.0016829769863690176
+        },
+        "independent-fixed-p2": {
+          "id": "B-independent-independent-fixed-p2-B2",
+          "passed": false,
+          "loss": 0.0014402006610924605
+        },
+        "independent-color-p1": {
+          "id": "B-independent-independent-color-p1-B2",
+          "passed": false,
+          "loss": 0.013751906647988022
+        },
+        "independent-color-p2": {
+          "id": "B-independent-independent-color-p2-B2",
+          "passed": false,
+          "loss": 0.006074411145036416
+        }
+      }
+    },
+    "L0.5": {
+      "spot_controls_preserved": false,
+      "independent_new": [],
+      "independent_regressions": [],
+      "missing_independent": [
+        "independent-fixed-p1",
+        "independent-fixed-p2",
+        "independent-color-p1",
+        "independent-color-p2"
+      ],
+      "original_new": [
+        "complex-mix-C-p2"
+      ],
+      "evidence": {
+        "complex-mix-p1": {
+          "id": "S-long-complex-mix-p1-L0.5",
+          "passed": false,
+          "loss": 0.09308675543083725
+        },
+        "complex-mix-p2": {
+          "id": "S-long-complex-mix-p2-L0.5",
+          "passed": false,
+          "loss": 1.4820062341245473e-05
+        },
+        "complex-mix-C-p1": {
+          "id": "S-long-complex-mix-C-p1-L0.5",
+          "passed": false,
+          "loss": 0.10870495827920526
+        },
+        "complex-mix-C-p2": {
+          "id": "S-long-complex-mix-C-p2-L0.5",
+          "passed": true,
+          "loss": 3.867722402389024e-08
+        },
+        "complex-double-C-p2": {
+          "id": "S-long-complex-double-C-p2-L0.5",
+          "passed": false,
+          "loss": 2.1750155157155772e-06
+        },
+        "complex-S3-C-L2-p1": {
+          "id": "S-long-complex-S3-C-L2-p1-L0.5",
+          "passed": false,
+          "loss": 4.740347539224904e-06
+        }
+      }
+    },
+    "L2": {
+      "spot_controls_preserved": true,
+      "independent_new": [],
+      "independent_regressions": [],
+      "missing_independent": [
+        "independent-fixed-p1",
+        "independent-fixed-p2",
+        "independent-color-p1",
+        "independent-color-p2"
+      ],
+      "original_new": [
+        "complex-mix-p2"
+      ],
+      "evidence": {
+        "complex-mix-p1": {
+          "id": "S-long-complex-mix-p1-L2",
+          "passed": false,
+          "loss": 0.09028532037017611
+        },
+        "complex-mix-p2": {
+          "id": "S-long-complex-mix-p2-L2",
+          "passed": true,
+          "loss": 1.9696869811088196e-08
+        },
+        "complex-mix-C-p1": {
+          "id": "S-long-complex-mix-C-p1-L2",
+          "passed": false,
+          "loss": 0.11012784699357063
+        },
+        "complex-mix-C-p2": {
+          "id": "S-long-complex-mix-C-p2-L2",
+          "passed": false,
+          "loss": 0.0030888178385157375
+        },
+        "complex-double-C-p2": {
+          "id": "S-long-complex-double-C-p2-L2",
+          "passed": true,
+          "loss": 1.0022969211821817e-08
+        },
+        "complex-S3-C-L2-p1": {
+          "id": "S-long-complex-S3-C-L2-p1-L2",
+          "passed": true,
+          "loss": 4.116005233766071e-06
+        }
+      }
+    },
+    "dynamic": {
+      "spot_controls_preserved": true,
+      "independent_new": [],
+      "independent_regressions": [],
+      "missing_independent": [
+        "independent-fixed-p1",
+        "independent-fixed-p2",
+        "independent-color-p1",
+        "independent-color-p2"
+      ],
+      "original_new": [],
+      "evidence": {
+        "complex-double-C-p2": {
+          "id": "A-dynamic-complex-double-C-p2-long",
+          "passed": true,
+          "loss": 1.4427594688326298e-08
+        },
+        "complex-mix-C-p2": {
+          "id": "A-dynamic-complex-mix-C-p2-long",
+          "passed": false,
+          "loss": 1.8935908288660915e-06
+        },
+        "complex-S3-C-L2-p1": {
+          "id": "A-dynamic-complex-S3-C-L2-p1-long",
+          "passed": true,
+          "loss": 4.002200173841901e-06
+        },
+        "complex-mix-p1": {
+          "id": "A-dynamic-complex-mix-p1-long",
+          "passed": false,
+          "loss": 0.09028526192702012
+        }
+      }
+    },
+    "diag": {
+      "spot_controls_preserved": false,
+      "independent_new": [],
+      "independent_regressions": [],
+      "missing_independent": [
+        "independent-fixed-p1",
+        "independent-fixed-p2",
+        "independent-color-p1",
+        "independent-color-p2"
+      ],
+      "original_new": [
+        "complex-mix-C-p2"
+      ],
+      "evidence": {
+        "complex-double-C-p2": {
+          "id": "B-online-complex-double-C-p2-B-diag",
+          "passed": false,
+          "loss": 1.6767663583575076e-05
+        },
+        "complex-mix-C-p2": {
+          "id": "B-online-complex-mix-C-p2-B-diag",
+          "passed": true,
+          "loss": 2.13585001513223e-08
+        },
+        "complex-S3-C-L2-p1": {
+          "id": "B-online-complex-S3-C-L2-p1-B-diag",
+          "passed": true,
+          "loss": 4.041347906602142e-06
+        },
+        "complex-mix-p1": {
+          "id": "B-online-complex-mix-p1-B-diag",
+          "passed": false,
+          "loss": 0.10937781912518854
+        }
+      }
+    }
+  },
+  "base": {
+    "complex-mix-p1": {
+      "id": "S-long-complex-mix-p1-L0",
+      "passed": false,
+      "loss": 0.08927100811533274
+    },
+    "complex-mix-p2": {
+      "id": "S-long-complex-mix-p2-L0",
+      "passed": false,
+      "loss": 1.1325687046886638e-06
+    },
+    "complex-mix-C-p1": {
+      "id": "S-long-complex-mix-C-p1-L0",
+      "passed": false,
+      "loss": 0.1130836095263992
+    },
+    "complex-mix-C-p2": {
+      "id": "S-long-complex-mix-C-p2-L0",
+      "passed": false,
+      "loss": 2.4590405067543505e-06
+    },
+    "complex-double-C-p2": {
+      "id": "S-long-complex-double-C-p2-L0",
+      "passed": true,
+      "loss": 1.41926034582291e-08
+    },
+    "complex-S3-C-L2-p1": {
+      "id": "S-long-complex-S3-C-L2-p1-L0",
+      "passed": true,
+      "loss": 5.314715289198165e-06
+    },
+    "independent-fixed-p1": {
+      "id": "S-long-independent-fixed-p1-L0",
+      "passed": false,
+      "loss": 0.0022260392041197037
+    },
+    "independent-fixed-p2": {
+      "id": "S-long-independent-fixed-p2-L0",
+      "passed": false,
+      "loss": 0.0024610999274930693
+    },
+    "independent-color-p1": {
+      "id": "S-long-independent-color-p1-L0",
+      "passed": false,
+      "loss": 0.011810042108381855
+    },
+    "independent-color-p2": {
+      "id": "S-long-independent-color-p2-L0",
+      "passed": false,
+      "loss": 0.0066302347796935585
+    }
+  }
+}

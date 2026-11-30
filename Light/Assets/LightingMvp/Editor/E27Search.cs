@@ -42,14 +42,19 @@ namespace LightingMvp.Editor
 
                 private Lm.TrustResult RunLm(double[] seed, string method, int budget, string label, int limit = int.MaxValue,
                     int[] views = null, double[] viewWeight = null, bool modelOnly = false, bool stopping = false,
-                    Lm.TrustFallback localFallback = Lm.TrustFallback.None, bool completeBranchModels = false)
+                    Lm.TrustFallback localFallback = Lm.TrustFallback.None, bool completeBranchModels = false,
+                    Func<Lm.TrustBoundary, double[], bool> boundary = null)
                 {
                     views ??= arm.e30FitViews == 5 ? E30Views : E27Views;
                     int count = views.Length;
                     int fullCount = arm.e30FitViews == 5 ? 5 : 3;
                     bool shared = views.SequenceEqual(arm.e30FitViews == 5 ? E30Views : E27Views) && viewWeight == null;
-                    int scoringReserve = shared || modelOnly ? 0 : (2 + limit) * fullCount;
                     int available = audit ? budget : Math.Min(budget, arm.cap - result.cameras);
+                    // A subset's full scores are separately billed. Bound an unbounded model limit
+                    // by the native cap before reserving full-target evaluations.
+                    if (!shared && !modelOnly && limit == int.MaxValue)
+                        limit = Math.Max(0, (available - 2 * fullCount) / (fullCount + count));
+                    int scoringReserve = shared || modelOnly ? 0 : (2 + limit) * fullCount;
                     int queryBudget = (available - scoringReserve) / count;
                     var resume = label=="checkpoint_lm" ? e29ResumeState?.trust : null;
                     if (resume!=null) queryBudget=resume.budget;
@@ -67,6 +72,8 @@ namespace LightingMvp.Editor
                     var x0 = Local(seed);
                     double[] ExpandSeed(double[] x) => Expand(x, chartOrigin);
                     bool LocalLegal(double[] x) => Legal(ExpandSeed(x));
+                    using var response = !modelOnly && !string.IsNullOrEmpty(arm.e31Cache)
+                        ? new E31ResponseCache(this, method, obj, count, arm.e31Cache) : null;
                     var fallback = localFallback != Lm.TrustFallback.None ? localFallback : arm.policy switch {
                         "A1" => Lm.TrustFallback.ViewPool, "X4" => Lm.TrustFallback.Nonmonotone, _ => Lm.TrustFallback.None };
                     int small=resume==null?0:e29ResumeState.smallImprovements;
@@ -83,20 +90,46 @@ namespace LightingMvp.Editor
                             Query(phase, sh, ExpandSeed(x), views, shared ? f : double.NaN, shared ? double.NaN : f,
                                 axis < 0 ? -1 : arm.e28 ? axis : indices[axis], step);
                             if (axis >= 0 && phase.StartsWith("fd", StringComparison.Ordinal))
+                            {
                                 e30ResponseCapture?.Invoke(axis, sh, step, frame);
+                                response?.Capture(axis, sh, frame);
+                            }
                         }
                     };
                     if (arm.e30WorldTrust && sample.e28Spots?.Length > 0)
                         settings.PhysicalStepAllowed = (from, to, intensityRadius) =>
                             E30WorldAngleAllowed(ExpandSeed(from), ExpandSeed(to), intensityRadius);
                     if (arm.e28) settings.CancelRequested = E28Cancel;
+                    if (!modelOnly && arm.e31Seconds > 0) settings.DeadlineReached = E31TimedOut;
+                    if (boundary != null) settings.PauseAtBoundary = state => boundary(state, chartOrigin);
+                    if (!modelOnly && arm.e31Chart == "dynamic")
+                        settings.PrepareModel = (local, availableQueries) =>
+                            E31ChartSurvey(ExpandSeed(local), method, views, label, availableQueries);
+                    if (!modelOnly && !string.IsNullOrEmpty(arm.e31Damping))
+                    {
+                        settings.DampingMode = E31DampingMode(arm.e31Damping);
+                        settings.DampingAudit = model => E31DampingReceipt(label, model);
+                    }
+                    if (response != null)
+                    {
+                        settings.BeginColumnModel = x => response.Begin(ExpandSeed(x));
+                        settings.ReuseColumn = response.Reuse;
+                        settings.RefreshAfterFailedReuse = response.ForceFullAfterFailure;
+                    }
                     if (label=="checkpoint_lm")
                     {
                         settings.ResumeBoundary=resume;
                         if (!arm.e29Resume && arm.e29Checkpoint!="continuous") settings.PauseAtBoundary = state =>
                         {
-                            bool atBoundary = arm.e29Checkpoint=="accepted" ? state.accepted>=2 : state.stalledModels>=1 || state.jacobians>=5;
-                            if(atBoundary) E29Save("lm",chartOrigin,entry,state,smallImprovements:small);
+                            bool atBoundary = arm.e31BoundaryImages > 0 ? result.cameras >= arm.e31BoundaryImages :
+                                arm.stage == "U1-replay" ? state.jacobians >= 1 :
+                                arm.e29Checkpoint=="accepted" ? state.accepted>=2 : state.stalledModels>=1 || state.jacobians>=5;
+                            if (atBoundary)
+                            {
+                                if (arm.e31Ledger) E31BoundaryPixels(ExpandSeed(state.current), "checkpoint_before");
+                                E29Save("lm", chartOrigin, entry, state, smallImprovements: small,
+                                    e31Phase: arm.e31BoundaryImages > 0 ? "shared_prefix" : null);
+                            }
                             return atBoundary;
                         };
                     }
@@ -128,10 +161,15 @@ namespace LightingMvp.Editor
                     if (modelOnly) settings.AuditColumns = (_, cols) => { borrowed = cols; e29CompareColumns?.Invoke(cols); };
                     settings.Jacobian = j =>
                     {
+                        response?.Finished();
                         if (e29CompareColumns == null && !j.IsSecant)
                         {
-                            ++result.models;
-                            if (result.models is 4 or 8 or 16) Checkpoint("model", result.models);
+                            if (label == "chart_survey") ++result.e31SurveyModels;
+                            else
+                            {
+                                ++result.models;
+                                if (result.models is 4 or 8 or 16) Checkpoint("model", result.models);
+                            }
                         }
                         if (arm.e29Secant>0 && !modelOnly)
                         {
@@ -144,19 +182,21 @@ namespace LightingMvp.Editor
                         {
                             var r = new float[obj.Size]; double centerLoss = obj.Evaluate(frameAtCenter, r);
                             fixedModel = new FixedModel { jac = j, views = ViewModels(borrowed, r, true), losses = ViewLoss(r), fullLoss = centerLoss,
-                                auditColumns = arm.policy is "e29-spot-audit" or "e30-response" ? borrowed : null,
-                                auditResidual = arm.policy == "e30-response" ? r : null };
+                                auditColumns = arm.policy is "e29-spot-audit" or "e30-response" or "e31-gram-parity" ? borrowed : null,
+                                auditResidual = arm.policy is "e30-response" or "e31-gram-parity" ? r : null };
                         }
                     };
                     if (modelOnly) { settings.DiagnosticProbeSteps = e29AuditSteps; settings.BuildModelAtZero = true; settings.FinishAfterModel = _ => true; }
                     if (stopping) settings.StopAfterIteration = () => small >= 3;
                     settings.Trial = t =>
                     {
+                        response?.Trial(t);
                         var rig = ExpandSeed(t.Theta);
                         if (t.Accepted) ++result.accepted;
                         if (t.Accepted) small = t.Actual / Math.Max(t.CurrentLoss, 1e-30) < .0001 ? small + 1 : 0;
                         if (!shared && t.Accepted) { lastBranchState = rig; Full(rig, "branch_accept_full"); }
                         if (arm.e30WorldTrust) E30RecordMotion(label, t.Source, chartOrigin, rig, t.RadiusLimitedStep, t.Step, t.Shrinks, t.Legal, t.Accepted);
+                        E31Trial(label, t);
                         decisions.WriteLine(string.Join(",", arm.id, result.cameras, label, t.Iteration, t.Source, t.Status, Flag(t.Legal), Flag(t.Accepted),
                             F(t.Predicted), F(t.Actual), F(t.Ratio), t.Shrinks, F(t.CurrentLoss), F(bestLoss), T(t.Step), T(rig), T(t.UnclippedStep),
                             T(t.RadiusLimitedStep), t.LampShrinks == null ? "" : string.Join(";", t.LampShrinks), F(t.UnclippedPrediction), t.Constraint,
@@ -165,10 +205,21 @@ namespace LightingMvp.Editor
                     if (arm.gpu && method=="C3" && (obj.customRgb!=null || obj.customMap!=null))
                         throw new InvalidDataException("The signed-log GPU kernel cannot score a custom transform.");
                     using var gpu = arm.gpu && method == "C3" ? new E25GpuColumns(obj, arm.e30StableNumeric) : null;
+                    using var gramDevice = arm.e31NormalGpu ? new E31GpuNormal(layout.Count, obj.Size) : null;
+                    if (gramDevice != null)
+                        settings.NormalEquations = (columns, residual, gram, gradient) =>
+                        {
+                            gramDevice.Fill(columns, residual, gram, gradient);
+                            E31GramReceipt(gramDevice);
+                        };
                     h.E24Configure(settings, ExpandSeed, sample.active, method, obj, (_, rig, mode, phase, axis, d, y) =>
                     {
-                        Capture(rig, mode, views, y); Query(phase, mode, rig, views, axis: axis, step: d);
+                        if (response?.Collecting == true && phase == "anchor" && mode == LightShadows.Hard)
+                            Capture(rig, mode, views, y, atlasObserver: response.Atlas, atlasReceipt: response.RecordAtlas);
+                        else Capture(rig, mode, views, y);
+                        Query(phase, mode, rig, views, axis: axis, step: d);
                         e30ResponseCapture?.Invoke(axis, mode, d, y);
+                        response?.Capture(axis, mode, y);
                         if (arm.e30WorldTrust && axis >= 0)
                             E30RecordProbe(label, phase, chartOrigin, rig, axis, d);
                     }, arm.id, cachedMapping: method == "C3", metrics: counters, gpu: gpu,
@@ -181,21 +232,30 @@ namespace LightingMvp.Editor
                         Full(seed,"branch_start_full");
                         if (E29VisualStop()) return null;
                     }
-                    var run = Lm.RunTrust(x0, obj.Size, (x, phase, y) =>
+                    if (arm.e31Ledger && resume != null)
+                        E31BoundaryPixels(ExpandSeed(resume.current), "checkpoint_after");
+                    Lm.TrustResult run;
+                    try
                     {
-                        var rig = ExpandSeed(x);
-                        Capture(rig, sh, views, frame);
-                        if (modelOnly && phase == "initial") frameAtCenter = (float[])frame.Clone();
-                        long start = Stopwatch.GetTimestamp();
-                        double f = obj.Evaluate(frame, y);
-                        mapSeconds += Seconds(start);
-                        if (shared && !modelOnly && IsCandidate(phase)) { E29Quality(frame,y,f,rig,phase); E29RememberResidual(rig,f,y); Observe(rig, f); }
-                        else if (shared && modelOnly && e29CompareColumns == null && IsCandidate(phase)) Observe(rig,f);
-                        return f;
-                    }, settings);
-                    if (gpu != null)
-                    { gpuColumns += gpu.Columns; gpuUpload += gpu.UploadSeconds; gpuSubmit += gpu.SubmitSeconds; gpuSync += gpu.ReadbackSeconds; }
-                    frameAtCenter = null;
+                        run = Lm.RunTrust(x0, obj.Size, (x, phase, y) =>
+                        {
+                            var rig = ExpandSeed(x);
+                            Capture(rig, sh, views, frame);
+                            if (modelOnly && phase == "initial") frameAtCenter = (float[])frame.Clone();
+                            long start = Stopwatch.GetTimestamp();
+                            double f = obj.Evaluate(frame, y);
+                            mapSeconds += Seconds(start);
+                            if (shared && !modelOnly && IsCandidate(phase)) { E29Quality(frame,y,f,rig,phase); E29RememberResidual(rig,f,y); Observe(rig, f); }
+                            else if (shared && modelOnly && e29CompareColumns == null && IsCandidate(phase)) Observe(rig,f);
+                            return f;
+                        }, settings);
+                    }
+                    finally
+                    {
+                        if (gpu != null)
+                        { gpuColumns += gpu.Columns; gpuUpload += gpu.UploadSeconds; gpuSubmit += gpu.SubmitSeconds; gpuSync += gpu.ReadbackSeconds; }
+                        frameAtCenter = null;
+                    }
                     if ((shared || modelOnly) && (run.Evaluations-(resume?.evaluations??0)) * count != (audit ? result.auditCameras - entryAudit : result.cameras - entry))
                         throw new InvalidDataException("Native ledger disagrees with solver.");
                     if (!shared && !modelOnly && !E29VisualStop()) Full(arm.e28 ? lastBranchState : ExpandSeed(run.Best), "branch_end_full");

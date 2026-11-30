@@ -33,6 +33,14 @@ namespace LightingMvp
             public Func<int, bool> AnchoredAxis; // Defaults to XYZ; optional extra native anchored columns.
             public Action<double[]> RecenterAccepted; // Reparameterize an accepted state without a new evaluation.
             public Func<bool> CancelRequested;
+            public Func<bool> DeadlineReached;
+            public Func<double[], int, int> PrepareModel;
+            public TrustDampingMode DampingMode;
+            public Action<TrustDampingModel> DampingAudit;
+            public Action<float[][], float[], double[,], double[]> NormalEquations;
+            public Action<double[]> BeginColumnModel;
+            public Func<int, double, int, float[], bool> ReuseColumn;
+            public Func<bool> RefreshAfterFailedReuse;
             public Action<int, string, double[], double, int, double> Query;
             public Action<TrustJacobian> Jacobian;
             // Diagnostic observer receives borrowed columns, valid only during the callback.
@@ -146,6 +154,8 @@ namespace LightingMvp
                 throw new ArgumentException("Independent damping requires one independent residual block per lamp.");
             if (settings.IndependentLampDamping && settings.NormalMode != TrustNormalMode.Shared)
                 throw new ArgumentException("Mixed RGB damping uses a global reduction test.");
+            if (settings.DampingMode != TrustDampingMode.LampScaled && settings.NormalMode != TrustNormalMode.LampScaledDense)
+                throw new ArgumentException("Transformed damping requires the dense joint model.");
 
             bool secants = settings.SecantLimit > 0;
             if (secants && (settings.SecantLimit > 2 || settings.Fallback != TrustFallback.None || settings.NativeAcceptance != null ||
@@ -216,6 +226,7 @@ namespace LightingMvp
 
             while (result.Evaluations + (reuse ? 0 : maxProbes) + 1 + checkCost <= settings.Budget && result.Jacobians < settings.Iterations)
             {
+                if (settings.DeadlineReached?.Invoke() == true) { result.Stop = "wall_clock"; break; }
                 if (settings.StopOnRealIncumbent?.Invoke() == true) { result.Stop = settings.IncumbentStopReason; break; }
                 if (settings.CancelRequested?.Invoke() == true) { result.Stop = "cancelled"; break; }
                 if (f < 1e-12 && !settings.BuildModelAtZero) { result.Stop = "near_zero_residual"; break; }
@@ -227,6 +238,15 @@ namespace LightingMvp
                     currentLoss=f, probeScale=probeScale, current=x, best=result.Best, damping=damping, positionRadius=positionRadius,
                     intensityRadius=intensityRadius, residual=center
                 })) { result.Stop = "checkpoint_paused"; break; }
+                if (settings.PrepareModel != null)
+                {
+                    int surveyBudget = settings.Budget - result.Evaluations - maxProbes - 1 - checkCost;
+                    int cost = settings.PrepareModel(x, surveyBudget);
+                    if (cost < 0) { result.Stop = "insufficient_remaining_model_budget"; break; }
+                    if (cost > surveyBudget) throw new InvalidOperationException("Model preparation exceeded the remaining query budget.");
+                    result.Evaluations += cost;
+                    if (settings.DeadlineReached?.Invoke() == true) { result.Stop = "wall_clock"; break; }
+                }
                 ++result.Jacobians;
                 bool usedSecant = reuse; reuse = false;
                 if (usedSecant) ++result.SecantModels; else streak = 0;
@@ -235,6 +255,7 @@ namespace LightingMvp
                 var stencils = new int[n];
                 if (!usedSecant)
                 {
+                settings.BeginColumnModel?.Invoke(x);
                 Array.Copy(x, probe, n);
                 if (positionModel != null)
                 {
@@ -264,6 +285,12 @@ namespace LightingMvp
                         {
                             probe[j] = x[j] + 2 * d;
                             second = CanProbe();
+                        }
+                        int actualStencil = central ? 3 : second ? 2 : 1;
+                        if (settings.ReuseColumn?.Invoke(j, d, actualStencil, col) == true)
+                        {
+                            steps[j] = d * units[j]; stencils[j] = actualStencil;
+                            break;
                         }
                         bool intensity = layout.Axes[j].IsIntensity;
                         if (positionModel != null && (Anchored(j) || (intensity && modelIntensity)))
@@ -308,7 +335,8 @@ namespace LightingMvp
                 long normalStart = settings.Timing == null ? 0 : System.Diagnostics.Stopwatch.GetTimestamp();
                 var gradient = new double[n];
                 var gram = new double[n, n];
-                if (residualSize >= 300000 && n >= 8)
+                if (settings.NormalEquations != null) settings.NormalEquations(columns, center, gram, gradient);
+                else if (residualSize >= 300000 && n >= 8)
                     Parallel.For(0, n, new ParallelOptions { MaxDegreeOfParallelism = Math.Min(Environment.ProcessorCount, 8) }, NormalRow);
                 else for (int j = 0; j < n; ++j) NormalRow(j);
                 if (settings.Timing != null) settings.Timing.normalTicks += System.Diagnostics.Stopwatch.GetTimestamp() - normalStart;
@@ -345,6 +373,9 @@ namespace LightingMvp
                     double floor = Math.Max(1e-10, 1e-6 * diag.Max());
                     dampingScale = diag.Select(x => Math.Max(floor, x)).ToArray();
                 }
+                var transformed = settings.DampingMode == TrustDampingMode.LampScaled ? null :
+                    new TrustDampingModel(gram, layout, settings.DampingMode);
+                if (transformed != null) settings.DampingAudit?.Invoke(transformed);
                 for (int group = 0; group < groups; ++group)
                 {
                     double maxDiagonal = 0;
@@ -360,7 +391,15 @@ namespace LightingMvp
                     (long)(settings.Iterations - result.Jacobians) * (maxProbes + 1 + checkCost) : 0;
                 for (int attempt = 0; attempt < 7 && result.Evaluations + 1 + checkCost + reserved <= settings.Budget; ++attempt)
                 {
-                    var delta = groups == 1 ? TimedSolve(model, directionGradient, x, damping[0], dampingScale) : new double[n];
+                    if (settings.DeadlineReached?.Invoke() == true) { result.Stop = "wall_clock"; break; }
+                    double[] delta;
+                    if (transformed != null)
+                    {
+                        long solveStart = System.Diagnostics.Stopwatch.GetTimestamp();
+                        delta = transformed.Solve(directionGradient, x, damping[0]);
+                        if (settings.Timing != null) settings.Timing.solveTicks += System.Diagnostics.Stopwatch.GetTimestamp() - solveStart;
+                    }
+                    else delta = groups == 1 ? TimedSolve(model, directionGradient, x, damping[0], dampingScale) : new double[n];
                     var unclipped = settings.TraceProposalClipping ? new double[n] : null;
                     for (int lamp = 0; lamp < lamps; ++lamp)
                     {
@@ -496,7 +535,7 @@ namespace LightingMvp
                 }
                 if (settings.StopOnRealIncumbent?.Invoke() == true) { result.Stop = settings.IncumbentStopReason; break; }
                 if (refreshSecant) continue;
-                if (result.Stop == "consecutive_candidate_rejects_shrunk") break;
+                if (result.Stop is "consecutive_candidate_rejects_shrunk" or "wall_clock") break;
                 if (!acceptedIteration && !poolUsed && settings.Fallback != TrustFallback.None &&
                     (!viewPool || settings.FixedProbeScale || probeScale <= .125)) acceptedIteration = TryFallback();
                 if (firstUphillModel > 0 && result.Jacobians - firstUphillModel >= 3)
@@ -506,6 +545,13 @@ namespace LightingMvp
                 if (!acceptedIteration)
                 {
                     if (usedSecant) { NoteRefresh("secant_no_accepted_step"); continue; }
+                    if (settings.RefreshAfterFailedReuse?.Invoke() == true)
+                    {
+                        positionRadius[0] = modelRadius;
+                        intensityRadius[0] = modelIntensityRadius;
+                        damping[0] = modelLambda;
+                        continue;
+                    }
                     if (settings.StallModelLimit > 0 && ++stalledModels >= settings.StallModelLimit) { result.Stop = "stalled_models"; break; }
                     if (settings.StallModelLimit > 0 && settings.FixedProbeScale) continue;
                     if (result.Evaluations + maxProbes + 1 + checkCost > settings.Budget) break;

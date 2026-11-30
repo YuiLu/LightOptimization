@@ -49,6 +49,10 @@ namespace LightingMvp.Editor
             public double e30Distance;
             public double[] e30Distances;
             public double[] e30ResponseNext;
+            public double e31Seconds, e31PrefixSeconds, e31NextDistance, e31PrefixF;
+            public int e31PrefixImages, e31PrefixModels, e31Models, e31View, e31ViewMask, e31BoundaryImages;
+            public string e31Stop, e31Damping, e31Chart, e31BranchKind, e31ControllerCheckpoint, e31Cache;
+            public bool e31Ledger, e31Warm, e31NormalGpu, e31SharesIncumbent;
         }
         [Serializable] private sealed class E27Result
         {
@@ -60,6 +64,9 @@ namespace LightingMvp.Editor
             public double firstIncumbentSeconds = -1, optimizationSeconds;
             public double[] directionDegrees, outerDegrees, innerDegrees;
             public double[] initial, final, truth, positionCm, intensityRelative, colorError, chromaL2, chromaAngleDegrees;
+            public double e31BudgetSeconds, e31PrefixSeconds, e31OverrunSeconds, e31SetupSeconds, e31RetakesSeconds;
+            public int e31PrefixImages, e31PrefixModels, e31SurveyImages, e31SurveyModels, e31ReusedColumns, e31ReusedModels, e31SavedImages;
+            public string e31LastCompletedPhase;
         }
 
         private static void RunE27Stages(string output)
@@ -370,22 +377,39 @@ namespace LightingMvp.Editor
                     File.WriteAllText(Path.Combine(dir, "target.csv"), "sha256,scale,repeat_raw_loss,target_cameras,gpu,driver\n" +
                         string.Join(",", target.hash, F(target.scale), F(target.repeat), targetCameras, SystemInfo.graphicsDeviceName.Replace(',', ' '), SystemInfo.graphicsDeviceVersion.Replace(',', ' ')) + "\n");
                     MakeLayout(arm.step_mm > 0 ? arm.step_mm * .001 : .02);
+                    if (e29ResumeState?.e31Distances?.Length > 0)
+                    {
+                        if (e29ResumeState.e31Distances.Length != layout.Lamps)
+                            throw new InvalidDataException("Checkpoint chart does not match the layout.");
+                        e31PlaneOverride = e29ResumeState.e31Distances;
+                    }
                     if (arm.e28 && !arm.e29Resume) E28LayoutReceipt();
                     FreezeReceipt();
                     if (!Legal(sample.initial)) { Fail(new InvalidDataException("Frozen initial is not collider-legal.")); return; }
                     main = arm.method == "H0" ? new E23FrameObjective(target.packed, Mapping.Raw, target.scale) : target.log;
                     gc0 = GC.CollectionCount(0); gc1 = GC.CollectionCount(1); gc2 = GC.CollectionCount(2);
                     audit = arm.policy is "audit" or "color-audit" or "temperature-audit" or "gpu-parity" or "mixed-layout" or "e28-spot-audit" or "e28-parity" or "e29-spot-audit" or "e29-replay-target" or "e29-gauge"
-                        or "e30-plane-audit" or "e30-view-audit" or "e30-render-replay" or "e30-response";
+                        or "e30-plane-audit" or "e30-view-audit" or "e30-render-replay" or "e30-response" or "e31-damping-audit" or "e31-gram-parity"
+                        or "e31-three-view-audit";
                     if (arm.e30FitViews >= 3 || arm.policy == "e30-view-audit") E30Observations();
                     E29ValidateResume();
                     if (arm.e28 && !arm.e29Resume) E28WarmStart();
-                    if (arm.policy is "gpu-timed" or "e28-timed") Warmup();
+                    if (arm.e31Warm || arm.policy is "gpu-timed" or "e28-timed") Warmup();
                     render0 = h.low.RenderSeconds; read0 = h.low.ReadbackSeconds;
                     double clock0 = watch.Elapsed.TotalSeconds;
                     optimizeStart = clock0-e29PastSeconds;
-                    if (!RunPolicy())
-                    { result.status = "not_run"; result.reason = "policy not implemented"; }
+                    E31Begin(clock0);
+                    try
+                    {
+                        if (!RunPolicy())
+                        { result.status = "not_run"; result.reason = "policy not implemented"; }
+                    }
+                    catch (E31Deadline)
+                    {
+                        if (best == null) throw new InvalidOperationException("Wall limit reached before the first eligible incumbent.");
+                        result.stop = "wall_clock";
+                    }
+                    finally { E31End(); }
                     if (result.stop=="checkpoint_paused") return;
                     result.optimizationSeconds = optSeconds = watch.Elapsed.TotalSeconds - clock0 + e29PastSeconds - e29AuditSeconds;
                     double render = h.low.RenderSeconds - render0, readback = h.low.ReadbackSeconds - read0;
@@ -423,6 +447,7 @@ namespace LightingMvp.Editor
                     }
                     result.acceptanceCameras = scoreCamera;
                     result.seconds = watch.Elapsed.TotalSeconds;
+                    if (arm.e31Ledger) result.e31RetakesSeconds = Math.Max(0, result.seconds - clock0 - (optSeconds - e29PastSeconds + e29AuditSeconds));
                     if (result.cameras > arm.cap) throw new InvalidDataException("Budget overshoot.");
                     profiling.WriteLine(string.Join(",", arm.id, result.cameras, hardCamera, offCamera, result.auditCameras, scoreCamera,
                         F(render-e29AuditRender), F(readback-e29AuditReadback), F(mapSeconds+counters.Map-e29AuditMapping), F(timing.GramGradientSeconds-e29AuditGram), F(timing.DampedSolveSeconds-e29AuditSolve),
@@ -457,7 +482,7 @@ namespace LightingMvp.Editor
                 }
                 private void Warmup()
                 {
-                    using var gpu = arm.gpu ? new E25GpuColumns(main) : null;
+                    using var gpu = arm.gpu ? new E25GpuColumns(main, arm.e30StableNumeric) : null;
                     var work = new float[E23Channels]; var off = new float[E23Channels]; var y = new float[E23Channels];
                     for (int k = 0; k < 3; ++k)
                     {
@@ -467,7 +492,13 @@ namespace LightingMvp.Editor
                         audit = mode;
                         main.Evaluate(work, y);
                         if (gpu != null) { gpu.Anchor(work, off); gpu.Position(off, work, null, 0, .02, 3, y); }
+                        else if (arm.e30StableNumeric) E30StableColumn(main, work, off, off, work, null, .02, 3, y);
                         else E25CachedColumn(main, work, work.Select(main.Transform).ToArray(), off, off, work, null, .02, 3, y);
+                    }
+                    if (arm.e31NormalGpu)
+                    {
+                        using var normal = new E31GpuNormal(layout.Count, y.Length);
+                        normal.Fill(Enumerable.Repeat(y, layout.Count).ToArray(), y, new double[layout.Count, layout.Count], new double[layout.Count]);
                     }
                 }
                 [Serializable] private sealed class InputReceipt
@@ -503,7 +534,7 @@ namespace LightingMvp.Editor
                     result.seconds = watch.Elapsed.TotalSeconds;
                     CommitResult();
                 }
-                public void Dispose() { query.Dispose(); decisions.Dispose(); checkpoints.Dispose(); profiling.Dispose(); scores.Dispose(); e28Branches?.Dispose(); e28Charts?.Dispose(); e29VisualLog?.Dispose(); e29SecantLog?.Dispose(); e29SecantAuditLog?.Dispose(); e29Refresh?.Dispose(); e29LadderGram?.Dispose(); e30Motion?.Dispose(); e30Probes?.Dispose(); e30Held?.Dispose(); }
+                public void Dispose() { query.Dispose(); decisions.Dispose(); checkpoints.Dispose(); profiling.Dispose(); scores.Dispose(); e28Branches?.Dispose(); e28Charts?.Dispose(); e29VisualLog?.Dispose(); e29SecantLog?.Dispose(); e29SecantAuditLog?.Dispose(); e29Refresh?.Dispose(); e29LadderGram?.Dispose(); e30Motion?.Dispose(); e30Probes?.Dispose(); e30Held?.Dispose(); E31Dispose(); }
 
                 private void Score(double[] rig, string label, bool save)
                 {
@@ -539,10 +570,12 @@ namespace LightingMvp.Editor
                     { result.heldRaw = Math.Sqrt(rh / held); result.heldLog = Math.Sqrt(lh / held); result.heldDisplay = Math.Sqrt(dh / held); }
                 }
 
-                private void Capture(double[] rig, LightShadows shadows, int[] views, float[] rgb, E27Case input = null)
+                private void Capture(double[] rig, LightShadows shadows, int[] views, float[] rgb, E27Case input = null,
+                    E23AtlasObserver atlasObserver = null, Action<int, string> atlasReceipt = null)
                 {
                     if (!audit)
                     {
+                        E31BeforeCapture();
                         int after = result.cameras + views.Length;
                         if (after > arm.cap) throw new InvalidOperationException("E27 actual camera cap exhausted.");
                         foreach (int cap in capLines.Where(c => c <= arm.cap && (c <= 4725 || c == arm.cap) && after > c))
@@ -554,7 +587,12 @@ namespace LightingMvp.Editor
                     h.E27Apply(rig, input ?? sample, shadows);
                     for (int k = 0; k < views.Length; ++k)
                     {
-                        if (e30ResponseAtlas == null) h.low.CaptureRgb(views[k], rgb, k * E23ChannelsPerView);
+                        if (atlasObserver != null)
+                        {
+                            var atlas = atlasObserver.Observe(() => h.low.CaptureRgb(views[k], rgb, k * E23ChannelsPerView));
+                            atlasReceipt(k, atlas.Signature.Replace(',', '|'));
+                        }
+                        else if (e30ResponseAtlas == null) h.low.CaptureRgb(views[k], rgb, k * E23ChannelsPerView);
                         else
                         {
                             var atlas = e30ResponseAtlas.Observe(() => h.low.CaptureRgb(views[k], rgb, k * E23ChannelsPerView));
@@ -562,10 +600,14 @@ namespace LightingMvp.Editor
                         }
                     }
                 }
-                private void Query(string phase, LightShadows mode, double[] rig, int[] views, double f = double.NaN, double branch = double.NaN, int axis = -1, double step = 0) =>
+                private void Query(string phase, LightShadows mode, double[] rig, int[] views, double f = double.NaN, double branch = double.NaN, int axis = -1, double step = 0)
+                {
                     query.WriteLine(string.Join(",", arm.id, result.cameras, result.auditCameras, segment, phase, mode, axis, F(step), string.Join(";", views), F(f), F(branch), F(bestLoss), T(rig)));
+                    E31Query(phase, views.Length);
+                }
                 private void Observe(double[] rig, double f)
                 {
+                    if (!E31Observe(rig, f)) return;
                     if (best == null) result.initialLoss = f;
                     if (f < bestLoss && Legal(rig))
                     {

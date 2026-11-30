@@ -1,0 +1,11 @@
+stage,case,paired,same_work,cpu_median_seconds,gpu_median_seconds,wall_reduction_fraction
+G1-timing,OK20,3,3,21.601125099999997,16.3702284,0.24215852997397805
+G1-timing,color-full-911-xyziuv,3,0,,,
+G1-timing,complex-double-C-p2,3,3,27.9528522,24.7383322,0.11499792497024688
+G1-timing,complex-mix-C-p2,3,0,,,
+U8-timing,color-full-911-xyziuv,3,0,,,
+U8-timing,complex-mix-C-p2,3,3,133.63022429999998,130.0201765,0.02701520422427361
+G1-fixed-work,OK20,3,3,3.6738093999999997,2.9396742,0.19982941956651315
+G1-fixed-work,color-full-911-xyziuv,3,3,6.163407899999999,5.463466799999999,0.11356397489122864
+G1-fixed-work,complex-double-C-p2,3,3,2.2562103,1.9678397999999997,0.12781188881196054
+G1-fixed-work,complex-mix-C-p2,3,3,6.8505033,6.2069133,0.09394784175930543

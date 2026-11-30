@@ -1,0 +1,28 @@
+#pragma kernel ReduceDenseGram
+
+StructuredBuffer<float> _Inputs;
+StructuredBuffer<uint2> _Pairs;
+RWStructuredBuffer<float> _Partials;
+uint _Length;
+uint _Tiles;
+groupshared float _Sums[128];
+
+[numthreads(128, 1, 1)]
+void ReduceDenseGram(uint3 group : SV_GroupID, uint thread : SV_GroupIndex)
+{
+    uint2 pair = _Pairs[group.x] * _Length;
+    uint span = (_Length + _Tiles - 1) / _Tiles;
+    uint begin = group.y * span;
+    uint end = min(_Length, begin + span);
+    float sum = 0;
+    for (uint i = begin + thread; i < end; i += 128)
+        sum += _Inputs[pair.x + i] * _Inputs[pair.y + i];
+    _Sums[thread] = sum;
+    GroupMemoryBarrierWithGroupSync();
+    for (uint active = 64; active != 0; active >>= 1)
+    {
+        if (thread < active) _Sums[thread] += _Sums[thread + active];
+        GroupMemoryBarrierWithGroupSync();
+    }
+    if (thread == 0) _Partials[group.x * _Tiles + group.y] = _Sums[0];
+}
