@@ -1,0 +1,211 @@
+{
+  "cma-budget-tail": {
+    "ready": true,
+    "evidence": {
+      "seeds": {
+        "CF-O": {
+          "2": 3,
+          "3": 0
+        },
+        "WF35": {
+          "2": 3,
+          "3": 2
+        },
+        "color-full-4211-xyziuv": {
+          "2": 3,
+          "3": 3
+        },
+        "C13": {
+          "2": 0,
+          "3": 0
+        },
+        "C16": {
+          "2": 0,
+          "3": 0
+        },
+        "complex-double-C-p2": {
+          "2": 1,
+          "3": 0
+        },
+        "complex-mix-p1": {
+          "2": 1,
+          "3": 0
+        },
+        "complex-mix-C-p2": {
+          "2": 0,
+          "3": 0
+        }
+      },
+      "novel_majorities": [],
+      "candidate_mainline": false
+    },
+    "selected": [
+      "complex-mix-p1"
+    ],
+    "reason": "At least two improving budget-limited seeded refinements on a newly helped start."
+  },
+  "seven-light-mixed": {
+    "ready": true,
+    "evidence": {
+      "fixed_color": 0,
+      "arbitrary_color": 0
+    },
+    "selected": [],
+    "reason": "At least one full rig recovery per fixed-color and arbitrary-color mode."
+  },
+  "beam-plane-coupling": {
+    "ready": true,
+    "evidence": {
+      "complex-double-C-p2": {
+        "coupled": true,
+        "weak_scales": [
+          -2.0,
+          -1.0,
+          -0.5,
+          -0.25,
+          1.0,
+          2.0
+        ]
+      },
+      "complex-mix-p1": {
+        "coupled": true,
+        "weak_scales": []
+      },
+      "complex-mix-C-p2": {
+        "coupled": true,
+        "weak_scales": [
+          -1.0,
+          -0.5,
+          0.5,
+          1.0,
+          2.0
+        ]
+      },
+      "complex-cones-L2": {
+        "coupled": true,
+        "weak_scales": [
+          -2.0,
+          -1.0,
+          -0.5,
+          -0.25,
+          0.25,
+          0.5,
+          1.0,
+          2.0
+        ]
+      },
+      "complex-cones-L5": {
+        "coupled": true,
+        "weak_scales": [
+          -2.0,
+          -1.0,
+          -0.5,
+          0.5,
+          1.0,
+          2.0
+        ]
+      },
+      "complex-S3-C-L2-p1": {
+        "coupled": true,
+        "weak_scales": [
+          -2.0,
+          -1.0,
+          -0.5,
+          -0.25,
+          0.25,
+          0.5,
+          1.0,
+          2.0
+        ]
+      }
+    },
+    "selected": [
+      "complex-double-C-p2",
+      "complex-mix-C-p2",
+      "complex-S3-C-L2-p1"
+    ],
+    "reason": "Direction/position canonical >=0.95 or residual norm <0.2; legal >=5cm or >=3deg changes F by <=max(1e-4,5%)."
+  },
+  "cone-compensation": {
+    "ready": true,
+    "evidence": {
+      "complex-cones-L2": {
+        "canonical": 0.2379440376715358,
+        "both_failed": true
+      },
+      "complex-cones-L5": {
+        "canonical": 0.6393619511212383,
+        "both_failed": false
+      }
+    },
+    "selected": [],
+    "reason": "Both 8D arms fail and inner/outer canonical correlation >=0.95."
+  },
+  "point-secant-speedup": {
+    "ready": true,
+    "evidence": {
+      "1": {
+        "passes": 3,
+        "preserved": true,
+        "n": 3,
+        "camera_ratio": 0.8119266055045872,
+        "wall_ratio": 1.0929758301639678
+      },
+      "2": {
+        "passes": 2,
+        "preserved": false,
+        "n": 2,
+        "camera_ratio": 0.7251115794693777,
+        "wall_ratio": 1.2716123420556538
+      },
+      "3": {
+        "passes": 3,
+        "preserved": true,
+        "n": 3,
+        "camera_ratio": 1.0,
+        "wall_ratio": 1.0917372031111874
+      }
+    },
+    "selected": [],
+    "reason": "At least two successful controls retained; >=20% first-incumbent or wall-time gain and other metric <=1.10x."
+  },
+  "l6-like-visibility": {
+    "ready": true,
+    "evidence": {
+      "complex-mix-p1": {
+        "hard_passes": 0,
+        "off_pass": true,
+        "hard_weak_scan_points": 0
+      },
+      "complex-mix-C-p2": {
+        "hard_passes": 0,
+        "off_pass": false,
+        "hard_weak_scan_points": 5
+      }
+    },
+    "selected": [],
+    "reason": "Both matched Hard methods fail, matched Off succeeds and the legal Hard scan exhibits a weak large displacement. This is a discriminator, not a causal attribution."
+  },
+  "gpu-gram-profile": {
+    "ready": true,
+    "evidence": {
+      "G-runtime-complex-mix-p1-CPU-1": 0.07168476691166863,
+      "G-runtime-complex-mix-p1-CPU-2": 0.07013111949917425,
+      "G-runtime-complex-mix-p1-GPU-1": 0.13986742512154976,
+      "G-runtime-complex-mix-p1-GPU-2": 0.14150120154577908,
+      "G-runtime-complex-mix-C-p2-CPU-1": 0.09306274931068796,
+      "G-runtime-complex-mix-C-p2-CPU-2": 0.09007024661500178,
+      "G-runtime-complex-mix-C-p2-GPU-1": 0.14130275090450495,
+      "G-runtime-complex-mix-C-p2-GPU-2": 0.1412429824256951
+    },
+    "selected": [],
+    "reason": "Both GPU repeats of a high-dimensional case must show >20% online Gram/gradient. Resident columns are additionally required to avoid transfer in an equivalence audit."
+  },
+  "e2-visual-efficiency": {
+    "ready": true,
+    "passed": false,
+    "successful_controls_preserved": true,
+    "difficult_coverage_preserved": true,
+    "successful_control_image_ratio": 0.9115549215406562
+  }
+}

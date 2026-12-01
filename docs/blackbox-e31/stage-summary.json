@@ -1,0 +1,148 @@
+{
+  "S-long": {
+    "completed_fail": 16,
+    "completed_pass": 6
+  },
+  "S-cma": {
+    "completed_pass": 2,
+    "completed_fail": 10
+  },
+  "S-stop": {
+    "completed_fail": 8
+  },
+  "A-dynamic": {
+    "completed_pass": 4,
+    "completed_fail": 4
+  },
+  "A-fixed": {
+    "completed_diagnostic": 105
+  },
+  "A-snapshot": {
+    "completed_pass": 6,
+    "completed_fail": 6
+  },
+  "A-order": {
+    "completed_pass": 14,
+    "completed_fail": 34
+  },
+  "B-fixed": {
+    "completed_diagnostic": 12
+  },
+  "B-online": {
+    "completed_pass": 5,
+    "completed_fail": 4
+  },
+  "B-independent": {
+    "completed_fail": 4
+  },
+  "B-combined": {
+    "completed_fail": 4
+  },
+  "C-off": {
+    "completed_fail": 6,
+    "completed_pass": 2
+  },
+  "C-local-audit": {
+    "completed_diagnostic": 12
+  },
+  "C-branch": {
+    "completed_pass": 6,
+    "completed_fail": 18
+  },
+  "C-ladder": {
+    "completed_fail": 24
+  },
+  "C-joint": {
+    "completed_fail": 3,
+    "alias": 16,
+    "completed_pass": 1
+  },
+  "C-oracle-spot": {
+    "completed_fail": 5,
+    "completed_pass": 3
+  },
+  "C-off-view": {
+    "completed_fail": 5,
+    "completed_pass": 3
+  },
+  "C-independent-cma": {
+    "completed_fail": 12
+  },
+  "D-envelope": {
+    "completed_fail": 12,
+    "alias": 12
+  },
+  "D-confirm": {
+    "completed_pass": 3,
+    "alias": 8,
+    "completed_fail": 5
+  },
+  "D-point": {
+    "completed_pass": 4
+  },
+  "U5-online": {
+    "completed_pass": 2,
+    "completed_fail": 6
+  },
+  "U5-branches": {
+    "completed_pass": 17,
+    "completed_fail": 11
+  },
+  "U6-cache": {
+    "completed_pass": 11,
+    "completed_fail": 1
+  },
+  "U7-visual": {
+    "completed_pass": 1
+  },
+  "G1-timing": {
+    "completed_pass": 18,
+    "completed_fail": 6
+  },
+  "G1-coordinate": {
+    "completed_diagnostic": 4
+  },
+  "U8-parity": {
+    "completed_diagnostic": 6
+  },
+  "U8-timing": {
+    "completed_pass": 6,
+    "completed_fail": 6
+  },
+  "U1-replay": {
+    "completed_fail": 12
+  },
+  "G2-switch": {
+    "completed_fail": 6
+  },
+  "G2-method": {
+    "completed_pass": 4
+  },
+  "A-fresh-hot": {
+    "completed_pass": 1,
+    "completed_fail": 1
+  },
+  "A-fresh-cold": {
+    "completed_pass": 10,
+    "completed_fail": 2
+  },
+  "U6-positive": {
+    "completed_pass": 2
+  },
+  "G1-B2-numeric": {
+    "completed_diagnostic": 4
+  },
+  "G1-fixed-work": {
+    "completed_diagnostic": 24
+  },
+  "A-fixed-snapshots": {
+    "completed_diagnostic": 20
+  },
+  "U5-branch-audit": {
+    "completed_diagnostic": 4
+  },
+  "U5-cost-restart": {
+    "completed_pass": 6,
+    "completed_fail": 2
+  }
+}

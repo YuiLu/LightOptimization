@@ -1,0 +1,11 @@
+{
+  "targets": [
+    [
+      "2022.3.62f3c1",
+      "NVIDIA GeForce GTX 1060 6GB",
+      "Direct3D 11.0 [level 11.1]",
+      "Direct3D11"
+    ]
+  ],
+  "baseline": "c13bc337be5b04d59d4b1964250ed61fd27a2df7"
+}

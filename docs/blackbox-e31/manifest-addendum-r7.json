@@ -1,0 +1,188 @@
+{
+  "cases": {
+    "view-snapshot-complex-double-C-p2": {
+      "kind": "snapshot",
+      "parent": "complex-double-C-p2",
+      "receipt": "D-online-complex-double-C-p2-L0-three",
+      "charge": false
+    },
+    "view-snapshot-complex-mix-C-p2": {
+      "kind": "snapshot",
+      "parent": "complex-mix-C-p2",
+      "receipt": "D-online-complex-mix-C-p2-L0-three",
+      "charge": false
+    }
+  },
+  "arms": [
+    {
+      "id": "U5-cost-restart-view-snapshot-complex-double-C-p2-single-3",
+      "stage": "U5-cost-restart",
+      "case": "view-snapshot-complex-double-C-p2",
+      "label": "single-3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 14175,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e30FitViews": 3,
+      "e31MatchImageCosts": [
+        "U5-branches-view-snapshot-complex-double-C-p2-mask1-n3",
+        "U5-branches-view-snapshot-complex-double-C-p2-mask2-n3",
+        "U5-branches-view-snapshot-complex-double-C-p2-mask4-n3"
+      ]
+    },
+    {
+      "id": "U5-cost-restart-view-snapshot-complex-double-C-p2-pair-3",
+      "stage": "U5-cost-restart",
+      "case": "view-snapshot-complex-double-C-p2",
+      "label": "pair-3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 14175,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e30FitViews": 3,
+      "e31MatchImageCosts": [
+        "U5-branches-view-snapshot-complex-double-C-p2-mask3-n3",
+        "U5-branches-view-snapshot-complex-double-C-p2-mask5-n3",
+        "U5-branches-view-snapshot-complex-double-C-p2-mask6-n3"
+      ]
+    },
+    {
+      "id": "U5-cost-restart-view-snapshot-complex-double-C-p2-single-8",
+      "stage": "U5-cost-restart",
+      "case": "view-snapshot-complex-double-C-p2",
+      "label": "single-8",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 14175,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e30FitViews": 3,
+      "e31MatchImageCosts": [
+        "U5-branches-view-snapshot-complex-double-C-p2-mask1-n8",
+        "U5-branches-view-snapshot-complex-double-C-p2-mask2-n8",
+        "U5-branches-view-snapshot-complex-double-C-p2-mask4-n8"
+      ]
+    },
+    {
+      "id": "U5-cost-restart-view-snapshot-complex-double-C-p2-pair-8",
+      "stage": "U5-cost-restart",
+      "case": "view-snapshot-complex-double-C-p2",
+      "label": "pair-8",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 14175,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e30FitViews": 3,
+      "e31MatchImageCosts": [
+        "U5-branches-view-snapshot-complex-double-C-p2-mask3-n8",
+        "U5-branches-view-snapshot-complex-double-C-p2-mask5-n8",
+        "U5-branches-view-snapshot-complex-double-C-p2-mask6-n8"
+      ]
+    },
+    {
+      "id": "U5-cost-restart-view-snapshot-complex-mix-C-p2-single-3",
+      "stage": "U5-cost-restart",
+      "case": "view-snapshot-complex-mix-C-p2",
+      "label": "single-3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 14175,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e30FitViews": 3,
+      "e31MatchImageCosts": [
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask1-n3",
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask2-n3",
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask4-n3"
+      ]
+    },
+    {
+      "id": "U5-cost-restart-view-snapshot-complex-mix-C-p2-pair-3",
+      "stage": "U5-cost-restart",
+      "case": "view-snapshot-complex-mix-C-p2",
+      "label": "pair-3",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 14175,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e30FitViews": 3,
+      "e31MatchImageCosts": [
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask3-n3",
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask5-n3",
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask6-n3"
+      ]
+    },
+    {
+      "id": "U5-cost-restart-view-snapshot-complex-mix-C-p2-single-8",
+      "stage": "U5-cost-restart",
+      "case": "view-snapshot-complex-mix-C-p2",
+      "label": "single-8",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 14175,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e30FitViews": 3,
+      "e31MatchImageCosts": [
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask1-n8",
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask2-n8",
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask4-n8"
+      ]
+    },
+    {
+      "id": "U5-cost-restart-view-snapshot-complex-mix-C-p2-pair-8",
+      "stage": "U5-cost-restart",
+      "case": "view-snapshot-complex-mix-C-p2",
+      "label": "pair-8",
+      "method": "C3",
+      "e28": true,
+      "policy": "e31-lm",
+      "cap": 14175,
+      "e28AnchorDirection": true,
+      "e30WorldTrust": true,
+      "e30Distance": 0,
+      "e31Ledger": true,
+      "e31Seconds": 0,
+      "e30FitViews": 3,
+      "e31MatchImageCosts": [
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask3-n8",
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask5-n8",
+        "U5-branches-view-snapshot-complex-mix-C-p2-mask6-n8"
+      ]
+    }
+  ],
+  "reason": "Charge each full three-view restart the actual total native images consumed by its frozen single- or paired-view branch family, including full-F scores. Keep early natural completion and actual costs.",
+  "parent_sha256": "23634bdf4e21cf8515debd356b4d5595419b3877b87ade6ea2cf5ace108a26e1"
+}

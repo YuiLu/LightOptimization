@@ -1,0 +1,34 @@
+{
+  "D-confirm-confirm-complex-fixed-p1-selected": {
+    "native_arm": "D-confirm-confirm-complex-fixed-p1-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-confirm-confirm-complex-fixed-p2-selected": {
+    "native_arm": "D-confirm-confirm-complex-fixed-p2-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-confirm-confirm-complex-color-p1-selected": {
+    "native_arm": "D-confirm-confirm-complex-color-p1-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-confirm-confirm-complex-color-p2-selected": {
+    "native_arm": "D-confirm-confirm-complex-color-p2-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-confirm-confirm-room-fixed-p1-selected": {
+    "native_arm": "D-confirm-confirm-room-fixed-p1-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-confirm-confirm-room-fixed-p2-selected": {
+    "native_arm": "D-confirm-confirm-room-fixed-p2-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-confirm-confirm-room-color-p1-selected": {
+    "native_arm": "D-confirm-confirm-room-color-p1-L0",
+    "reason": "selected method equals the frozen sphere control"
+  },
+  "D-confirm-confirm-room-color-p2-selected": {
+    "native_arm": "D-confirm-confirm-room-color-p2-L0",
+    "reason": "selected method equals the frozen sphere control"
+  }
+}

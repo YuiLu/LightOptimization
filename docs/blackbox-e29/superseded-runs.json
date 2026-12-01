@@ -1,0 +1,24 @@
+[
+  {
+    "revision": "r2conereplay",
+    "reason": "Re-audit both terminal cone matched groups with per-view normals, native training and held image metrics. Retain the r1 original receipts.",
+    "arms": [
+      "B-complex-cones-L2-at-final-H1",
+      "B-complex-cones-L2-at-final-C3-A",
+      "B-complex-cones-L2-at-final-Cone-A",
+      "B-complex-cones-L5-at-final-H1",
+      "B-complex-cones-L5-at-final-C3-A",
+      "B-complex-cones-L5-at-final-Cone-A"
+    ]
+  },
+  {
+    "revision": "r2receipts",
+    "reason": "Revalidate both complete and restarted runs in the two affected checkpoint pairs after fixing the rounded immutable input arrays in the resumed result receipt. Original pairs are retained.",
+    "arms": [
+      "G-checkpoint-color-full-4211-xyziuv-continuous",
+      "G-checkpoint-color-full-4211-xyziuv-restart",
+      "G-checkpoint-complex-mix-p1-continuous",
+      "G-checkpoint-complex-mix-p1-restart"
+    ]
+  }
+]

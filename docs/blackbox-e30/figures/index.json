@@ -1,0 +1,33 @@
+{
+  "plane-recovery.png": {
+    "description": "Actual A-online terminal position errors. The physical recovery gate also includes other axes.",
+    "sources": [
+      "trials.csv"
+    ],
+    "sha256": "56751936a1dc773f19869b1f2433bf39ff79edeed5e20912243f34d6745ce4a4"
+  },
+  "weak-direction-replay.png": {
+    "description": "Native Hard scans along the same three-view weak direction. Each curve uses its own frozen objective.",
+    "sources": [
+      "observation-weak-scan.csv"
+    ],
+    "sha256": "d903bae8446793a07c7972910852291e12f61440a471bb052edfd15e356537db"
+  },
+  "gpu-serial-timing.png": {
+    "description": "Warm serial CPU and GPU runs on the same inputs and machine.",
+    "sources": [
+      "gpu-timing-summary.csv"
+    ],
+    "sha256": "3a5baaca0d1461bb44256c59e89877c51d0b9ed70bceb487ec76f370a6de1371"
+  },
+  "native-mixed-held.png": {
+    "description": "Rendered 896×512 holdout V3. Display error is the channel-wise maximum absolute PNG difference.",
+    "sources": [
+      "arms/C-core-complex-mix-p1-L0/gt-v3.png",
+      "arms/C-core-complex-mix-p1-L0/final-v3.png",
+      "arms/C-off-complex-mix-p1-Off-L0/gt-v3.png",
+      "arms/C-off-complex-mix-p1-Off-L0/final-v3.png"
+    ],
+    "sha256": "18dbaf5dfe34bea5a5cc9287aa46f56a9ede71f526318d8dde5195885197fd61"
+  }
+}

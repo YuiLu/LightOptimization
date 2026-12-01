@@ -1,0 +1,4 @@
+Assets\LightingMvp\Editor\E30Numerics.cs(128,36): error CS0119: 'NativeRecoveryExperiment.Backend(Camera, NativeRecoveryExperiment.ViewInfo[], int)' is a method, which is not valid in the given context
+Assets\LightingMvp\Editor\E30Numerics.cs(129,36): error CS0119: 'NativeRecoveryExperiment.Backend(Camera, NativeRecoveryExperiment.ViewInfo[], int)' is a method, which is not valid in the given context
+Assets\LightingMvp\Editor\E30Numerics.cs(130,41): error CS0119: 'NativeRecoveryExperiment.Backend(Camera, NativeRecoveryExperiment.ViewInfo[], int)' is a method, which is not valid in the given context
+Exiting without the bug reporter. Application will terminate with return code 1

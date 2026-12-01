@@ -1,0 +1,4 @@
+{
+  "parent_sha256": "23634bdf4e21cf8515debd356b4d5595419b3877b87ade6ea2cf5ace108a26e1",
+  "reason": "A3 treats each actual timed or short order prefix as a single shared observation. Its switch and same-chart cold restart both use that physical state, with one real prefix charge in each comparison."
+}

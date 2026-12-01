@@ -1,0 +1,639 @@
+id,stage,case,label,seed,mandatory,required_now,gate,launch,state,reason
+R-L6-I-B0,R,L6-I,B0,0,True,True,,True,completed_fail,mandatory
+R-WF35-B0,R,WF35,B0,0,True,True,,True,completed_fail,mandatory
+R-new-4211-B0,R,new-4211,B0,0,True,True,,True,completed_fail,mandatory
+R-color-full-4211-xyziuv-B0,R,color-full-4211-xyziuv,B0,0,True,True,,True,completed_fail,mandatory
+R-C13-B0,R,C13,B0,0,True,True,,True,completed_fail,mandatory
+R-C16-B0,R,C16,B0,0,True,True,,True,completed_fail,mandatory
+R-OK20-B0,R,OK20,B0,0,True,True,,True,completed_pass,mandatory
+R-W35-2003-B0,R,W35-2003,B0,0,True,True,,True,completed_pass,mandatory
+R-color-full-911-xyziuv-B0,R,color-full-911-xyziuv,B0,0,True,True,,True,completed_pass,mandatory
+R-CF-O-B0,R,CF-O,B0,0,True,True,,True,completed_fail,mandatory
+R-color-full-509-xyziuv-B0,R,color-full-509-xyziuv,B0,0,True,True,,True,completed_fail,mandatory
+R-L6-I-legacy-branch,R,L6-I,legacy-branch,0,True,True,,True,completed_pass,mandatory
+R-L6-S-legacy-branch,R,L6-S,legacy-branch,0,True,True,,True,completed_pass,mandatory
+R-WF35-B1-s1701,R,WF35,B1,1701,True,True,,True,completed_pass,mandatory
+R-WF35-B1-s1709,R,WF35,B1,1709,True,True,,True,completed_pass,mandatory
+R-WF35-B1-s1723,R,WF35,B1,1723,True,True,,True,completed_pass,mandatory
+R-new-4211-B1-s1701,R,new-4211,B1,1701,True,True,,True,completed_pass,mandatory
+R-new-4211-B1-s1709,R,new-4211,B1,1709,True,True,,True,completed_pass,mandatory
+R-new-4211-B1-s1723,R,new-4211,B1,1723,True,True,,True,completed_pass,mandatory
+C-CF-O-C0-s1701,C,CF-O,C0,1701,True,True,,True,completed_fail,mandatory
+C-CF-O-C0-s1709,C,CF-O,C0,1709,True,True,,True,completed_pass,mandatory
+C-CF-O-C0-s1723,C,CF-O,C0,1723,True,True,,True,completed_fail,mandatory
+A1-WF35-S-A0,A1,WF35-S,A0,0,True,True,,False,not_run,E27 archived theta but not the live LM damping/trust state; true continuation is not recoverable.
+A1-WF35-S-A1,A1,WF35-S,A1,0,True,True,,True,completed_fail,mandatory
+A1-WF35-S-A2,A1,WF35-S,A2,0,True,True,,True,completed_pass,mandatory
+A1-WF35-S-A3-s1701,A1,WF35-S,A3,1701,True,True,,True,completed_fail,mandatory
+A1-WF35-S-A3-s1709,A1,WF35-S,A3,1709,True,True,,True,completed_fail,mandatory
+A1-WF35-S-A3-s1723,A1,WF35-S,A3,1723,True,True,,True,completed_fail,mandatory
+A1-WF35-S-A4-s1701,A1,WF35-S,A4,1701,True,True,,True,completed_pass,mandatory
+A1-WF35-S-A4-s1709,A1,WF35-S,A4,1709,True,True,,True,completed_pass,mandatory
+A1-WF35-S-A4-s1723,A1,WF35-S,A4,1723,True,True,,True,completed_pass,mandatory
+A1-WF35-S-A5,A1,WF35-S,A5,0,True,True,,True,completed_fail,mandatory
+A1-new-4211-S-A0,A1,new-4211-S,A0,0,True,True,,False,not_run,E27 archived theta but not the live LM damping/trust state; true continuation is not recoverable.
+A1-new-4211-S-A1,A1,new-4211-S,A1,0,True,True,,True,completed_fail,mandatory
+A1-new-4211-S-A2,A1,new-4211-S,A2,0,True,True,,True,completed_pass,mandatory
+A1-new-4211-S-A3-s1701,A1,new-4211-S,A3,1701,True,True,,True,completed_pass,mandatory
+A1-new-4211-S-A3-s1709,A1,new-4211-S,A3,1709,True,True,,True,completed_pass,mandatory
+A1-new-4211-S-A3-s1723,A1,new-4211-S,A3,1723,True,True,,True,completed_pass,mandatory
+A1-new-4211-S-A4-s1701,A1,new-4211-S,A4,1701,True,True,,True,completed_pass,mandatory
+A1-new-4211-S-A4-s1709,A1,new-4211-S,A4,1709,True,True,,True,completed_pass,mandatory
+A1-new-4211-S-A4-s1723,A1,new-4211-S,A4,1723,True,True,,True,completed_pass,mandatory
+A1-new-4211-S-A5,A1,new-4211-S,A5,0,True,True,,True,completed_pass,mandatory
+A1-color-full-4211-xyziuv-S-A0,A1,color-full-4211-xyziuv-S,A0,0,True,True,,False,not_run,E27 archived theta but not the live LM damping/trust state; true continuation is not recoverable.
+A1-color-full-4211-xyziuv-S-A1,A1,color-full-4211-xyziuv-S,A1,0,True,True,,True,completed_fail,mandatory
+A1-color-full-4211-xyziuv-S-A2,A1,color-full-4211-xyziuv-S,A2,0,True,True,,True,completed_pass,mandatory
+A1-color-full-4211-xyziuv-S-A3-s1701,A1,color-full-4211-xyziuv-S,A3,1701,True,True,,True,completed_pass,mandatory
+A1-color-full-4211-xyziuv-S-A3-s1709,A1,color-full-4211-xyziuv-S,A3,1709,True,True,,True,completed_pass,mandatory
+A1-color-full-4211-xyziuv-S-A3-s1723,A1,color-full-4211-xyziuv-S,A3,1723,True,True,,True,completed_pass,mandatory
+A1-color-full-4211-xyziuv-S-A4-s1701,A1,color-full-4211-xyziuv-S,A4,1701,True,True,,True,completed_pass,mandatory
+A1-color-full-4211-xyziuv-S-A4-s1709,A1,color-full-4211-xyziuv-S,A4,1709,True,True,,True,completed_pass,mandatory
+A1-color-full-4211-xyziuv-S-A4-s1723,A1,color-full-4211-xyziuv-S,A4,1723,True,True,,True,completed_pass,mandatory
+A1-color-full-4211-xyziuv-S-A5,A1,color-full-4211-xyziuv-S,A5,0,True,True,,True,completed_pass,mandatory
+A1-C13-S-A0,A1,C13-S,A0,0,True,True,,False,not_run,E27 archived theta but not the live LM damping/trust state; true continuation is not recoverable.
+A1-C13-S-A1,A1,C13-S,A1,0,True,True,,True,completed_fail,mandatory
+A1-C13-S-A2,A1,C13-S,A2,0,True,True,,True,completed_fail,mandatory
+A1-C13-S-A3-s1701,A1,C13-S,A3,1701,True,True,,True,completed_fail,mandatory
+A1-C13-S-A3-s1709,A1,C13-S,A3,1709,True,True,,True,completed_fail,mandatory
+A1-C13-S-A3-s1723,A1,C13-S,A3,1723,True,True,,True,completed_fail,mandatory
+A1-C13-S-A4-s1701,A1,C13-S,A4,1701,True,True,,True,completed_fail,mandatory
+A1-C13-S-A4-s1709,A1,C13-S,A4,1709,True,True,,True,completed_fail,mandatory
+A1-C13-S-A4-s1723,A1,C13-S,A4,1723,True,True,,True,completed_fail,mandatory
+A1-C13-S-A5,A1,C13-S,A5,0,True,True,,True,completed_fail,mandatory
+A1-C16-S-A0,A1,C16-S,A0,0,True,True,,False,not_run,E27 archived theta but not the live LM damping/trust state; true continuation is not recoverable.
+A1-C16-S-A1,A1,C16-S,A1,0,True,True,,True,completed_fail,mandatory
+A1-C16-S-A2,A1,C16-S,A2,0,True,True,,True,completed_fail,mandatory
+A1-C16-S-A3-s1701,A1,C16-S,A3,1701,True,True,,True,completed_fail,mandatory
+A1-C16-S-A3-s1709,A1,C16-S,A3,1709,True,True,,True,completed_fail,mandatory
+A1-C16-S-A3-s1723,A1,C16-S,A3,1723,True,True,,True,completed_fail,mandatory
+A1-C16-S-A4-s1701,A1,C16-S,A4,1701,True,True,,True,completed_fail,mandatory
+A1-C16-S-A4-s1709,A1,C16-S,A4,1709,True,True,,True,completed_fail,mandatory
+A1-C16-S-A4-s1723,A1,C16-S,A4,1723,True,True,,True,completed_fail,mandatory
+A1-C16-S-A5,A1,C16-S,A5,0,True,True,,True,completed_fail,mandatory
+A1-L6-S-A0,A1,L6-S,A0,0,True,True,,False,not_run,E27 archived theta but not the live LM damping/trust state; true continuation is not recoverable.
+A1-L6-S-A1,A1,L6-S,A1,0,True,True,,True,completed_fail,mandatory
+A1-L6-S-A2,A1,L6-S,A2,0,True,True,,True,completed_fail,mandatory
+A1-L6-S-A3-s1701,A1,L6-S,A3,1701,True,True,,True,completed_fail,mandatory
+A1-L6-S-A3-s1709,A1,L6-S,A3,1709,True,True,,True,completed_fail,mandatory
+A1-L6-S-A3-s1723,A1,L6-S,A3,1723,True,True,,True,completed_fail,mandatory
+A1-L6-S-A4-s1701,A1,L6-S,A4,1701,True,True,,True,completed_fail,mandatory
+A1-L6-S-A4-s1709,A1,L6-S,A4,1709,True,True,,True,completed_fail,mandatory
+A1-L6-S-A4-s1723,A1,L6-S,A4,1723,True,True,,True,completed_fail,mandatory
+A1-L6-S-A5,A1,L6-S,A5,0,True,True,,True,completed_fail,mandatory
+A2-WF35-S-K1,A2,WF35-S,K1,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+A2-WF35-S-K1-s1701,A2,WF35-S,K1,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-WF35-S-K1-s1709,A2,WF35-S,K1,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-WF35-S-K1-s1723,A2,WF35-S,K1,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-WF35-S-K3,A2,WF35-S,K3,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+A2-WF35-S-K3-s1701,A2,WF35-S,K3,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-WF35-S-K3-s1709,A2,WF35-S,K3,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-WF35-S-K3-s1723,A2,WF35-S,K3,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-WF35-S-KR,A2,WF35-S,KR,0,True,True,,True,completed_fail,mandatory
+A2-new-4211-S-K1,A2,new-4211-S,K1,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+A2-new-4211-S-K1-s1701,A2,new-4211-S,K1,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-new-4211-S-K1-s1709,A2,new-4211-S,K1,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-new-4211-S-K1-s1723,A2,new-4211-S,K1,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-new-4211-S-K3,A2,new-4211-S,K3,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+A2-new-4211-S-K3-s1701,A2,new-4211-S,K3,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-new-4211-S-K3-s1709,A2,new-4211-S,K3,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-new-4211-S-K3-s1723,A2,new-4211-S,K3,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-new-4211-S-KR,A2,new-4211-S,KR,0,True,True,,True,completed_fail,mandatory
+A2-color-full-4211-xyziuv-S-K1,A2,color-full-4211-xyziuv-S,K1,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+A2-color-full-4211-xyziuv-S-K1-s1701,A2,color-full-4211-xyziuv-S,K1,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-color-full-4211-xyziuv-S-K1-s1709,A2,color-full-4211-xyziuv-S,K1,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-color-full-4211-xyziuv-S-K1-s1723,A2,color-full-4211-xyziuv-S,K1,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-color-full-4211-xyziuv-S-K3,A2,color-full-4211-xyziuv-S,K3,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+A2-color-full-4211-xyziuv-S-K3-s1701,A2,color-full-4211-xyziuv-S,K3,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-color-full-4211-xyziuv-S-K3-s1709,A2,color-full-4211-xyziuv-S,K3,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-color-full-4211-xyziuv-S-K3-s1723,A2,color-full-4211-xyziuv-S,K3,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-color-full-4211-xyziuv-S-KR,A2,color-full-4211-xyziuv-S,KR,0,True,True,,True,completed_fail,mandatory
+A2-C13-S-K1,A2,C13-S,K1,0,False,True,pool-seed,True,completed_fail,A1 paired pool and seed rule
+A2-C13-S-K1-s1701,A2,C13-S,K1,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-C13-S-K1-s1709,A2,C13-S,K1,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-C13-S-K1-s1723,A2,C13-S,K1,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-C13-S-K3,A2,C13-S,K3,0,False,True,pool-seed,True,completed_fail,A1 paired pool and seed rule
+A2-C13-S-K3-s1701,A2,C13-S,K3,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-C13-S-K3-s1709,A2,C13-S,K3,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-C13-S-K3-s1723,A2,C13-S,K3,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+A2-C13-S-KR,A2,C13-S,KR,0,True,True,,True,completed_fail,mandatory
+B-L6-I-B1-s1701,B,L6-I,B1,1701,True,True,,True,completed_fail,mandatory
+B-L6-I-B1-s1709,B,L6-I,B1,1709,True,True,,True,completed_fail,mandatory
+B-L6-I-B1-s1723,B,L6-I,B1,1723,True,True,,True,completed_fail,mandatory
+B-L6-I-B3,B,L6-I,B3,0,True,True,,True,completed_pass,mandatory
+B-L6-I-B2,B,L6-I,B2,0,False,True,pool-seed,True,completed_fail,A1 paired pool and seed rule
+B-L6-I-B2-s1701,B,L6-I,B2,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-L6-I-B2-s1709,B,L6-I,B2,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-L6-I-B2-s1723,B,L6-I,B2,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-L6-I-B4,B,L6-I,B4,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-L6-I-B4-s1701,B,L6-I,B4,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-L6-I-B4-s1709,B,L6-I,B4,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-L6-I-B4-s1723,B,L6-I,B4,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-WF35-B3,B,WF35,B3,0,True,True,,True,completed_pass,mandatory
+B-WF35-B2,B,WF35,B2,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-WF35-B2-s1701,B,WF35,B2,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-WF35-B2-s1709,B,WF35,B2,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-WF35-B2-s1723,B,WF35,B2,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-WF35-B4,B,WF35,B4,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-WF35-B4-s1701,B,WF35,B4,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-WF35-B4-s1709,B,WF35,B4,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-WF35-B4-s1723,B,WF35,B4,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-new-4211-B3,B,new-4211,B3,0,True,True,,True,completed_fail,mandatory
+B-new-4211-B2,B,new-4211,B2,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-new-4211-B2-s1701,B,new-4211,B2,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-new-4211-B2-s1709,B,new-4211,B2,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-new-4211-B2-s1723,B,new-4211,B2,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-new-4211-B4,B,new-4211,B4,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-new-4211-B4-s1701,B,new-4211,B4,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-new-4211-B4-s1709,B,new-4211,B4,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-new-4211-B4-s1723,B,new-4211,B4,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-4211-xyziuv-B1-s1701,B,color-full-4211-xyziuv,B1,1701,True,True,,True,completed_pass,mandatory
+B-color-full-4211-xyziuv-B1-s1709,B,color-full-4211-xyziuv,B1,1709,True,True,,True,completed_pass,mandatory
+B-color-full-4211-xyziuv-B1-s1723,B,color-full-4211-xyziuv,B1,1723,True,True,,True,completed_pass,mandatory
+B-color-full-4211-xyziuv-B3,B,color-full-4211-xyziuv,B3,0,True,True,,True,completed_fail,mandatory
+B-color-full-4211-xyziuv-B2,B,color-full-4211-xyziuv,B2,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-color-full-4211-xyziuv-B2-s1701,B,color-full-4211-xyziuv,B2,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-4211-xyziuv-B2-s1709,B,color-full-4211-xyziuv,B2,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-4211-xyziuv-B2-s1723,B,color-full-4211-xyziuv,B2,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-4211-xyziuv-B4,B,color-full-4211-xyziuv,B4,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-color-full-4211-xyziuv-B4-s1701,B,color-full-4211-xyziuv,B4,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-4211-xyziuv-B4-s1709,B,color-full-4211-xyziuv,B4,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-4211-xyziuv-B4-s1723,B,color-full-4211-xyziuv,B4,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C13-B1-s1701,B,C13,B1,1701,True,True,,True,completed_fail,mandatory
+B-C13-B1-s1709,B,C13,B1,1709,True,True,,True,completed_fail,mandatory
+B-C13-B1-s1723,B,C13,B1,1723,True,True,,True,completed_fail,mandatory
+B-C13-B3,B,C13,B3,0,True,True,,True,completed_fail,mandatory
+B-C13-B2,B,C13,B2,0,False,True,pool-seed,True,completed_fail,A1 paired pool and seed rule
+B-C13-B2-s1701,B,C13,B2,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C13-B2-s1709,B,C13,B2,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C13-B2-s1723,B,C13,B2,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C13-B4,B,C13,B4,0,False,True,pool-seed,True,completed_fail,A1 paired pool and seed rule
+B-C13-B4-s1701,B,C13,B4,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C13-B4-s1709,B,C13,B4,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C13-B4-s1723,B,C13,B4,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C13-B5,B,C13,B5,0,False,True,pool-seed,True,completed_fail,A1 paired pool and seed rule
+B-C13-B5-s1701,B,C13,B5,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C13-B5-s1709,B,C13,B5,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C13-B5-s1723,B,C13,B5,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C16-B1-s1701,B,C16,B1,1701,True,True,,True,completed_fail,mandatory
+B-C16-B1-s1709,B,C16,B1,1709,True,True,,True,completed_fail,mandatory
+B-C16-B1-s1723,B,C16,B1,1723,True,True,,True,completed_fail,mandatory
+B-C16-B3,B,C16,B3,0,True,True,,True,completed_fail,mandatory
+B-C16-B2,B,C16,B2,0,False,True,pool-seed,True,completed_fail,A1 paired pool and seed rule
+B-C16-B2-s1701,B,C16,B2,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C16-B2-s1709,B,C16,B2,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C16-B2-s1723,B,C16,B2,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C16-B4,B,C16,B4,0,False,True,pool-seed,True,completed_fail,A1 paired pool and seed rule
+B-C16-B4-s1701,B,C16,B4,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C16-B4-s1709,B,C16,B4,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C16-B4-s1723,B,C16,B4,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C16-B5,B,C16,B5,0,False,True,pool-seed,True,completed_fail,A1 paired pool and seed rule
+B-C16-B5-s1701,B,C16,B5,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C16-B5-s1709,B,C16,B5,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-C16-B5-s1723,B,C16,B5,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-OK20-B1-s1701,B,OK20,B1,1701,True,True,,True,completed_pass,mandatory
+B-OK20-B1-s1709,B,OK20,B1,1709,True,True,,True,completed_pass,mandatory
+B-OK20-B1-s1723,B,OK20,B1,1723,True,True,,True,completed_pass,mandatory
+B-OK20-B3,B,OK20,B3,0,True,True,,True,completed_pass,mandatory
+B-OK20-B2,B,OK20,B2,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-OK20-B2-s1701,B,OK20,B2,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-OK20-B2-s1709,B,OK20,B2,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-OK20-B2-s1723,B,OK20,B2,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-OK20-B4,B,OK20,B4,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-OK20-B4-s1701,B,OK20,B4,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-OK20-B4-s1709,B,OK20,B4,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-OK20-B4-s1723,B,OK20,B4,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-W35-2003-B1-s1701,B,W35-2003,B1,1701,True,True,,True,completed_pass,mandatory
+B-W35-2003-B1-s1709,B,W35-2003,B1,1709,True,True,,True,completed_pass,mandatory
+B-W35-2003-B1-s1723,B,W35-2003,B1,1723,True,True,,True,completed_pass,mandatory
+B-W35-2003-B3,B,W35-2003,B3,0,True,True,,True,completed_pass,mandatory
+B-W35-2003-B2,B,W35-2003,B2,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-W35-2003-B2-s1701,B,W35-2003,B2,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-W35-2003-B2-s1709,B,W35-2003,B2,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-W35-2003-B2-s1723,B,W35-2003,B2,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-W35-2003-B4,B,W35-2003,B4,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-W35-2003-B4-s1701,B,W35-2003,B4,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-W35-2003-B4-s1709,B,W35-2003,B4,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-W35-2003-B4-s1723,B,W35-2003,B4,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-911-xyziuv-B1-s1701,B,color-full-911-xyziuv,B1,1701,True,True,,True,completed_pass,mandatory
+B-color-full-911-xyziuv-B1-s1709,B,color-full-911-xyziuv,B1,1709,True,True,,True,completed_pass,mandatory
+B-color-full-911-xyziuv-B1-s1723,B,color-full-911-xyziuv,B1,1723,True,True,,True,completed_pass,mandatory
+B-color-full-911-xyziuv-B3,B,color-full-911-xyziuv,B3,0,True,True,,True,completed_pass,mandatory
+B-color-full-911-xyziuv-B2,B,color-full-911-xyziuv,B2,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-color-full-911-xyziuv-B2-s1701,B,color-full-911-xyziuv,B2,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-911-xyziuv-B2-s1709,B,color-full-911-xyziuv,B2,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-911-xyziuv-B2-s1723,B,color-full-911-xyziuv,B2,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-911-xyziuv-B4,B,color-full-911-xyziuv,B4,0,False,True,pool-seed,True,completed_pass,A1 paired pool and seed rule
+B-color-full-911-xyziuv-B4-s1701,B,color-full-911-xyziuv,B4,1701,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-911-xyziuv-B4-s1709,B,color-full-911-xyziuv,B4,1709,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-color-full-911-xyziuv-B4-s1723,B,color-full-911-xyziuv,B4,1723,False,False,pool-seed,False,not_triggered,A1 paired pool and seed rule
+B-L6-I-B3-8,B,L6-I,B3-8,0,True,True,,True,completed_pass,mandatory
+B-L6-S-B3-8,B,L6-S,B3-8,0,True,True,,True,completed_pass,mandatory
+B-WF35-B3-8,B,WF35,B3-8,0,True,True,,True,completed_pass,mandatory
+B2-C13-B3-pairs,B2,C13,B3-pairs,0,False,False,single-no-benefit,False,not_triggered,single-view branch did not improve
+B2-color-full-4211-xyziuv-B3-pairs,B2,color-full-4211-xyziuv,B3-pairs,0,False,True,single-no-benefit,True,completed_fail,single-view branch did not improve
+C-CF-O-C1-s1701,C,CF-O,C1,1701,True,True,,True,completed_pass,mandatory
+C-CF-O-C1-s1709,C,CF-O,C1,1709,True,True,,True,completed_pass,mandatory
+C-CF-O-C1-s1723,C,CF-O,C1,1723,True,True,,True,completed_pass,mandatory
+C-CF-O-C2-s1701,C,CF-O,C2,1701,True,True,,True,completed_pass,mandatory
+C-CF-O-C2-s1709,C,CF-O,C2,1709,True,True,,True,completed_pass,mandatory
+C-CF-O-C2-s1723,C,CF-O,C2,1723,True,True,,True,completed_pass,mandatory
+C-CF-O-C3-s1701,C,CF-O,C3,1701,True,True,,True,completed_pass,mandatory
+C-CF-O-C3-s1709,C,CF-O,C3,1709,True,True,,True,completed_pass,mandatory
+C-CF-O-C3-s1723,C,CF-O,C3,1723,True,True,,True,completed_pass,mandatory
+C-CF-O-C0-double-s1701,C,CF-O,C0-double,1701,False,True,cma-tail,True,completed_pass,>1% improvement over final 12 generations for declared seed
+C-L6-S-H0,C,L6-S,H0,0,True,True,,True,completed_fail,mandatory
+C-L6-S-view,C,L6-S,view,0,True,True,,True,completed_pass,mandatory
+C-L6-S-H1,C,L6-S,H1,0,True,True,,True,completed_pass,mandatory
+C-L6-S-H2,C,L6-S,H2,0,True,True,,True,completed_pass,mandatory
+C-L6-S-H3,C,L6-S,H3,0,True,True,,True,completed_pass,mandatory
+C-L6-S-H4,C,L6-S,H4,0,True,True,,True,completed_pass,mandatory
+C-L6-S-H5,C,L6-S,H5,0,True,True,,True,completed_pass,mandatory
+C-L6-S-H6,C,L6-S,H6,0,True,True,,True,completed_pass,mandatory
+C-L6-hist-S-RGB-from-E27,C,L6-hist-S,RGB-from-E27,0,True,True,,True,completed_pass,mandatory
+D2-room-S1-L2-p1-H1,D2,room-S1-L2-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-room-S1-L2-p1-C3-H,D2,room-S1-L2-p1,C3-H,0,True,True,,True,completed_pass,mandatory
+D2-room-S2-L2-p1-H1,D2,room-S2-L2-p1,H1,0,True,True,,True,completed_fail,mandatory
+D2-room-S2-L2-p1-C3-H,D2,room-S2-L2-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S2-L2-p1-C3-A,D2,room-S2-L2-p1,C3-A,0,True,True,,True,completed_pass,mandatory
+D2-room-S2-L2-p1-fixed-fixed-axis,D2,room-S2-L2-p1-fixed,fixed-axis,0,True,True,,True,completed_pass,mandatory
+D2-room-S2-L2-p1-point-point-context-not-paired,D2,room-S2-L2-p1-point,point-context-not-paired,0,True,True,,True,completed_pass,mandatory
+D1-room-S2-L2-p1-numerics,D1,room-S2-L2-p1,numerics,0,True,True,,True,completed_pass,mandatory
+D2-room-S3-W-L2-p1-H1,D2,room-S3-W-L2-p1,H1,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-W-L2-p1-C3-H,D2,room-S3-W-L2-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-W-L2-p1-C3-A,D2,room-S3-W-L2-p1,C3-A,0,True,True,,True,completed_pass,mandatory
+D1W-room-S3-W-L2-p1-white-spectrum,D1W,room-S3-W-L2-p1,white-spectrum,0,True,True,,True,completed_pass,mandatory
+D2-room-S3-C-L2-p1-H1,D2,room-S3-C-L2-p1,H1,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-C-L2-p1-C3-H,D2,room-S3-C-L2-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-C-L2-p1-C3-A,D2,room-S3-C-L2-p1,C3-A,0,True,True,,True,completed_pass,mandatory
+D1-room-S3-C-L2-p1-numerics,D1,room-S3-C-L2-p1,numerics,0,True,True,,True,completed_pass,mandatory
+D2-room-S1-L2-p2-H1,D2,room-S1-L2-p2,H1,0,True,True,,True,completed_pass,mandatory
+D2-room-S1-L2-p2-C3-H,D2,room-S1-L2-p2,C3-H,0,True,True,,True,completed_pass,mandatory
+D2-room-S2-L2-p2-H1,D2,room-S2-L2-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-room-S2-L2-p2-C3-H,D2,room-S2-L2-p2,C3-H,0,True,True,,True,completed_pass,mandatory
+D2-room-S2-L2-p2-fixed-fixed-axis,D2,room-S2-L2-p2-fixed,fixed-axis,0,True,True,,True,completed_pass,mandatory
+D2-room-S3-W-L2-p2-H1,D2,room-S3-W-L2-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-W-L2-p2-C3-H,D2,room-S3-W-L2-p2,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-C-L2-p2-H1,D2,room-S3-C-L2-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-C-L2-p2-C3-H,D2,room-S3-C-L2-p2,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S1-L5-p1-H1,D2,room-S1-L5-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-room-S1-L5-p1-C3-H,D2,room-S1-L5-p1,C3-H,0,True,True,,True,completed_pass,mandatory
+D2-room-S2-L5-p1-H1,D2,room-S2-L5-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-room-S2-L5-p1-C3-H,D2,room-S2-L5-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S2-L5-p1-C3-A,D2,room-S2-L5-p1,C3-A,0,True,True,,True,completed_fail,mandatory
+D2-room-S2-L5-p1-fixed-fixed-axis,D2,room-S2-L5-p1-fixed,fixed-axis,0,True,True,,True,completed_fail,mandatory
+D2-room-S2-L5-p1-point-point-context-not-paired,D2,room-S2-L5-p1-point,point-context-not-paired,0,True,True,,True,completed_pass,mandatory
+D1-room-S2-L5-p1-numerics,D1,room-S2-L5-p1,numerics,0,True,True,,True,completed_fail,native Spot API or GPU parity check failed
+D2-room-S3-W-L5-p1-H1,D2,room-S3-W-L5-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-room-S3-W-L5-p1-C3-H,D2,room-S3-W-L5-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-W-L5-p1-C3-A,D2,room-S3-W-L5-p1,C3-A,0,True,True,,True,completed_fail,mandatory
+D1W-room-S3-W-L5-p1-white-spectrum,D1W,room-S3-W-L5-p1,white-spectrum,0,True,True,,True,completed_fail,native Spot API or GPU parity check failed
+D2-room-S3-C-L5-p1-H1,D2,room-S3-C-L5-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-room-S3-C-L5-p1-C3-H,D2,room-S3-C-L5-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-C-L5-p1-C3-A,D2,room-S3-C-L5-p1,C3-A,0,True,True,,True,completed_fail,mandatory
+D1-room-S3-C-L5-p1-numerics,D1,room-S3-C-L5-p1,numerics,0,True,True,,True,completed_fail,native Spot API or GPU parity check failed
+D2-room-S1-L5-p2-H1,D2,room-S1-L5-p2,H1,0,True,True,,True,completed_pass,mandatory
+D2-room-S1-L5-p2-C3-H,D2,room-S1-L5-p2,C3-H,0,True,True,,True,completed_pass,mandatory
+D2-room-S2-L5-p2-H1,D2,room-S2-L5-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-room-S2-L5-p2-C3-H,D2,room-S2-L5-p2,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S2-L5-p2-fixed-fixed-axis,D2,room-S2-L5-p2-fixed,fixed-axis,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-W-L5-p2-H1,D2,room-S3-W-L5-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-W-L5-p2-C3-H,D2,room-S3-W-L5-p2,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-C-L5-p2-H1,D2,room-S3-C-L5-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-room-S3-C-L5-p2-C3-H,D2,room-S3-C-L5-p2,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-complex-S1-L2-p1-H1,D2,complex-S1-L2-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-complex-S1-L2-p1-C3-H,D2,complex-S1-L2-p1,C3-H,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L2-p1-H1,D2,complex-S2-L2-p1,H1,0,True,True,,True,completed_fail,mandatory
+D2-complex-S2-L2-p1-C3-H,D2,complex-S2-L2-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-complex-S2-L2-p1-C3-A,D2,complex-S2-L2-p1,C3-A,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L2-p1-fixed-fixed-axis,D2,complex-S2-L2-p1-fixed,fixed-axis,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L2-p1-point-point-context-not-paired,D2,complex-S2-L2-p1-point,point-context-not-paired,0,True,True,,True,completed_pass,mandatory
+D1-complex-S2-L2-p1-numerics,D1,complex-S2-L2-p1,numerics,0,True,True,,True,completed_pass,mandatory
+D2-complex-S3-W-L2-p1-H1,D2,complex-S3-W-L2-p1,H1,0,True,True,,True,completed_fail,mandatory
+D2-complex-S3-W-L2-p1-C3-H,D2,complex-S3-W-L2-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-complex-S3-W-L2-p1-C3-A,D2,complex-S3-W-L2-p1,C3-A,0,True,True,,True,completed_pass,mandatory
+D1W-complex-S3-W-L2-p1-white-spectrum,D1W,complex-S3-W-L2-p1,white-spectrum,0,True,True,,True,completed_pass,mandatory
+D2-complex-S3-C-L2-p1-H1,D2,complex-S3-C-L2-p1,H1,0,True,True,,True,completed_fail,mandatory
+D2-complex-S3-C-L2-p1-C3-H,D2,complex-S3-C-L2-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-complex-S3-C-L2-p1-C3-A,D2,complex-S3-C-L2-p1,C3-A,0,True,True,,True,completed_pass,mandatory
+D1-complex-S3-C-L2-p1-numerics,D1,complex-S3-C-L2-p1,numerics,0,True,True,,True,completed_pass,mandatory
+D2-complex-S1-L2-p2-H1,D2,complex-S1-L2-p2,H1,0,True,True,,True,completed_pass,mandatory
+D2-complex-S1-L2-p2-C3-H,D2,complex-S1-L2-p2,C3-H,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L2-p2-H1,D2,complex-S2-L2-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-complex-S2-L2-p2-C3-H,D2,complex-S2-L2-p2,C3-H,0,True,True,,True,completed_fail,mandatory
+D2X-complex-S2-L2-p2-C3-A,D2X,complex-S2-L2-p2,C3-A,0,False,True,anchored-selected,True,completed_pass,Selected direction model must be validated on all four matched Complex starts.
+D2-complex-S2-L2-p2-fixed-fixed-axis,D2,complex-S2-L2-p2-fixed,fixed-axis,0,True,True,,True,completed_pass,mandatory
+D2-complex-S3-W-L2-p2-H1,D2,complex-S3-W-L2-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-complex-S3-W-L2-p2-C3-H,D2,complex-S3-W-L2-p2,C3-H,0,True,True,,True,completed_fail,mandatory
+D2X-complex-S3-W-L2-p2-C3-A,D2X,complex-S3-W-L2-p2,C3-A,0,False,True,anchored-selected,True,completed_pass,Selected direction model must be validated on all four matched Complex starts.
+D2-complex-S3-C-L2-p2-H1,D2,complex-S3-C-L2-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-complex-S3-C-L2-p2-C3-H,D2,complex-S3-C-L2-p2,C3-H,0,True,True,,True,completed_fail,mandatory
+D2X-complex-S3-C-L2-p2-C3-A,D2X,complex-S3-C-L2-p2,C3-A,0,False,True,anchored-selected,True,completed_pass,Selected direction model must be validated on all four matched Complex starts.
+D2-complex-S1-L5-p1-H1,D2,complex-S1-L5-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-complex-S1-L5-p1-C3-H,D2,complex-S1-L5-p1,C3-H,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L5-p1-H1,D2,complex-S2-L5-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L5-p1-C3-H,D2,complex-S2-L5-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-complex-S2-L5-p1-C3-A,D2,complex-S2-L5-p1,C3-A,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L5-p1-fixed-fixed-axis,D2,complex-S2-L5-p1-fixed,fixed-axis,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L5-p1-point-point-context-not-paired,D2,complex-S2-L5-p1-point,point-context-not-paired,0,True,True,,True,completed_pass,mandatory
+D1-complex-S2-L5-p1-numerics,D1,complex-S2-L5-p1,numerics,0,True,True,,True,completed_pass,mandatory
+D2-complex-S3-W-L5-p1-H1,D2,complex-S3-W-L5-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-complex-S3-W-L5-p1-C3-H,D2,complex-S3-W-L5-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-complex-S3-W-L5-p1-C3-A,D2,complex-S3-W-L5-p1,C3-A,0,True,True,,True,completed_pass,mandatory
+D1W-complex-S3-W-L5-p1-white-spectrum,D1W,complex-S3-W-L5-p1,white-spectrum,0,True,True,,True,completed_pass,mandatory
+D2-complex-S3-C-L5-p1-H1,D2,complex-S3-C-L5-p1,H1,0,True,True,,True,completed_pass,mandatory
+D2-complex-S3-C-L5-p1-C3-H,D2,complex-S3-C-L5-p1,C3-H,0,True,True,,True,completed_fail,mandatory
+D2-complex-S3-C-L5-p1-C3-A,D2,complex-S3-C-L5-p1,C3-A,0,True,True,,True,completed_pass,mandatory
+D1-complex-S3-C-L5-p1-numerics,D1,complex-S3-C-L5-p1,numerics,0,True,True,,True,completed_pass,mandatory
+D2-complex-S1-L5-p2-H1,D2,complex-S1-L5-p2,H1,0,True,True,,True,completed_pass,mandatory
+D2-complex-S1-L5-p2-C3-H,D2,complex-S1-L5-p2,C3-H,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L5-p2-H1,D2,complex-S2-L5-p2,H1,0,True,True,,True,completed_pass,mandatory
+D2-complex-S2-L5-p2-C3-H,D2,complex-S2-L5-p2,C3-H,0,True,True,,True,completed_pass,mandatory
+D2X-complex-S2-L5-p2-C3-A,D2X,complex-S2-L5-p2,C3-A,0,False,True,anchored-selected,True,completed_fail,Selected direction model must be validated on all four matched Complex starts.
+D2-complex-S2-L5-p2-fixed-fixed-axis,D2,complex-S2-L5-p2-fixed,fixed-axis,0,True,True,,True,completed_pass,mandatory
+D2-complex-S3-W-L5-p2-H1,D2,complex-S3-W-L5-p2,H1,0,True,True,,True,completed_fail,mandatory
+D2-complex-S3-W-L5-p2-C3-H,D2,complex-S3-W-L5-p2,C3-H,0,True,True,,True,completed_pass,mandatory
+D2X-complex-S3-W-L5-p2-C3-A,D2X,complex-S3-W-L5-p2,C3-A,0,False,True,anchored-selected,True,completed_pass,Selected direction model must be validated on all four matched Complex starts.
+D2-complex-S3-C-L5-p2-H1,D2,complex-S3-C-L5-p2,H1,0,True,True,,True,completed_pass,mandatory
+D2-complex-S3-C-L5-p2-C3-H,D2,complex-S3-C-L5-p2,C3-H,0,True,True,,True,completed_fail,mandatory
+D2X-complex-S3-C-L5-p2-C3-A,D2X,complex-S3-C-L5-p2,C3-A,0,False,True,anchored-selected,True,completed_pass,Selected direction model must be validated on all four matched Complex starts.
+D3-complex-double-p1-C3,D3,complex-double-p1,C3,0,False,True,advance-double,True,completed_pass,paired Spot stage gates
+D3-complex-double-p1-adaptive,D3,complex-double-p1,adaptive,0,False,True,advance-double,True,completed_pass,paired Spot stage gates
+D3-complex-double-p1-adaptive-s1701,D3,complex-double-p1,adaptive,1701,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p1-adaptive-s1709,D3,complex-double-p1,adaptive,1709,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p1-adaptive-s1723,D3,complex-double-p1,adaptive,1723,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p2-C3,D3,complex-double-p2,C3,0,False,True,advance-double,True,completed_fail,paired Spot stage gates
+D3-complex-double-p2-adaptive,D3,complex-double-p2,adaptive,0,False,True,advance-double,True,completed_pass,paired Spot stage gates
+D3-complex-double-p2-adaptive-s1701,D3,complex-double-p2,adaptive,1701,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p2-adaptive-s1709,D3,complex-double-p2,adaptive,1709,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p2-adaptive-s1723,D3,complex-double-p2,adaptive,1723,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p3-C3,D3,complex-double-p3,C3,0,False,True,advance-double,True,completed_fail,paired Spot stage gates
+D3-complex-double-p3-adaptive,D3,complex-double-p3,adaptive,0,False,True,advance-double,True,completed_pass,paired Spot stage gates
+D3-complex-double-p3-adaptive-s1701,D3,complex-double-p3,adaptive,1701,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p3-adaptive-s1709,D3,complex-double-p3,adaptive,1709,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p3-adaptive-s1723,D3,complex-double-p3,adaptive,1723,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p4-C3,D3,complex-double-p4,C3,0,False,True,advance-double,True,completed_fail,paired Spot stage gates
+D3-complex-double-p4-adaptive,D3,complex-double-p4,adaptive,0,False,True,advance-double,True,completed_fail,paired Spot stage gates
+D3-complex-double-p4-adaptive-s1701,D3,complex-double-p4,adaptive,1701,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p4-adaptive-s1709,D3,complex-double-p4,adaptive,1709,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-p4-adaptive-s1723,D3,complex-double-p4,adaptive,1723,False,False,advance-double,False,not_triggered,paired Spot stage gates
+D3-complex-double-W-p1-C3,D3,complex-double-W-p1,C3,0,False,True,advance-double-W,True,completed_fail,paired Spot stage gates
+D3-complex-double-W-p1-adaptive,D3,complex-double-W-p1,adaptive,0,False,True,advance-double-W,True,completed_fail,paired Spot stage gates
+D3-complex-double-W-p1-adaptive-s1701,D3,complex-double-W-p1,adaptive,1701,False,False,advance-double-W,False,not_triggered,paired Spot stage gates
+D3-complex-double-W-p1-adaptive-s1709,D3,complex-double-W-p1,adaptive,1709,False,False,advance-double-W,False,not_triggered,paired Spot stage gates
+D3-complex-double-W-p1-adaptive-s1723,D3,complex-double-W-p1,adaptive,1723,False,False,advance-double-W,False,not_triggered,paired Spot stage gates
+D3-complex-double-W-p2-C3,D3,complex-double-W-p2,C3,0,False,True,advance-double-W,True,completed_fail,paired Spot stage gates
+D3-complex-double-W-p2-adaptive,D3,complex-double-W-p2,adaptive,0,False,True,advance-double-W,True,completed_fail,paired Spot stage gates
+D3-complex-double-W-p2-adaptive-s1701,D3,complex-double-W-p2,adaptive,1701,False,False,advance-double-W,False,not_triggered,paired Spot stage gates
+D3-complex-double-W-p2-adaptive-s1709,D3,complex-double-W-p2,adaptive,1709,False,False,advance-double-W,False,not_triggered,paired Spot stage gates
+D3-complex-double-W-p2-adaptive-s1723,D3,complex-double-W-p2,adaptive,1723,False,False,advance-double-W,False,not_triggered,paired Spot stage gates
+D3-complex-double-C-p1-C3,D3,complex-double-C-p1,C3,0,False,True,advance-double-C,True,completed_pass,paired Spot stage gates
+D3-complex-double-C-p1-adaptive,D3,complex-double-C-p1,adaptive,0,False,True,advance-double-C,True,completed_pass,paired Spot stage gates
+D3-complex-double-C-p1-adaptive-s1701,D3,complex-double-C-p1,adaptive,1701,False,False,advance-double-C,False,not_triggered,paired Spot stage gates
+D3-complex-double-C-p1-adaptive-s1709,D3,complex-double-C-p1,adaptive,1709,False,False,advance-double-C,False,not_triggered,paired Spot stage gates
+D3-complex-double-C-p1-adaptive-s1723,D3,complex-double-C-p1,adaptive,1723,False,False,advance-double-C,False,not_triggered,paired Spot stage gates
+D3-complex-double-C-p2-C3,D3,complex-double-C-p2,C3,0,False,True,advance-double-C,True,completed_fail,paired Spot stage gates
+D3-complex-double-C-p2-adaptive,D3,complex-double-C-p2,adaptive,0,False,True,advance-double-C,True,completed_fail,paired Spot stage gates
+D3-complex-double-C-p2-adaptive-s1701,D3,complex-double-C-p2,adaptive,1701,False,False,advance-double-C,False,not_triggered,paired Spot stage gates
+D3-complex-double-C-p2-adaptive-s1709,D3,complex-double-C-p2,adaptive,1709,False,False,advance-double-C,False,not_triggered,paired Spot stage gates
+D3-complex-double-C-p2-adaptive-s1723,D3,complex-double-C-p2,adaptive,1723,False,False,advance-double-C,False,not_triggered,paired Spot stage gates
+D3-complex-mix-p1-C3,D3,complex-mix-p1,C3,0,False,True,advance-mix,True,completed_fail,paired Spot stage gates
+D3-complex-mix-p1-adaptive,D3,complex-mix-p1,adaptive,0,False,True,advance-mix,True,completed_fail,paired Spot stage gates
+D3-complex-mix-p1-adaptive-s1701,D3,complex-mix-p1,adaptive,1701,False,False,advance-mix,False,not_triggered,paired Spot stage gates
+D3-complex-mix-p1-adaptive-s1709,D3,complex-mix-p1,adaptive,1709,False,False,advance-mix,False,not_triggered,paired Spot stage gates
+D3-complex-mix-p1-adaptive-s1723,D3,complex-mix-p1,adaptive,1723,False,False,advance-mix,False,not_triggered,paired Spot stage gates
+D3-complex-mix-p2-C3,D3,complex-mix-p2,C3,0,False,True,advance-mix,True,completed_fail,paired Spot stage gates
+D3-complex-mix-p2-adaptive,D3,complex-mix-p2,adaptive,0,False,True,advance-mix,True,completed_fail,paired Spot stage gates
+D3-complex-mix-p2-adaptive-s1701,D3,complex-mix-p2,adaptive,1701,False,False,advance-mix,False,not_triggered,paired Spot stage gates
+D3-complex-mix-p2-adaptive-s1709,D3,complex-mix-p2,adaptive,1709,False,False,advance-mix,False,not_triggered,paired Spot stage gates
+D3-complex-mix-p2-adaptive-s1723,D3,complex-mix-p2,adaptive,1723,False,False,advance-mix,False,not_triggered,paired Spot stage gates
+D3-complex-mix-p2-C3-double,D3,complex-mix-p2,C3-double,0,False,True,advance-mix,True,completed_fail,paired Spot stage gates
+D3-complex-mix-W-p1-C3,D3,complex-mix-W-p1,C3,0,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p1-adaptive,D3,complex-mix-W-p1,adaptive,0,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p1-adaptive-s1701,D3,complex-mix-W-p1,adaptive,1701,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p1-adaptive-s1709,D3,complex-mix-W-p1,adaptive,1709,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p1-adaptive-s1723,D3,complex-mix-W-p1,adaptive,1723,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p2-C3,D3,complex-mix-W-p2,C3,0,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p2-adaptive,D3,complex-mix-W-p2,adaptive,0,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p2-adaptive-s1701,D3,complex-mix-W-p2,adaptive,1701,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p2-adaptive-s1709,D3,complex-mix-W-p2,adaptive,1709,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p2-adaptive-s1723,D3,complex-mix-W-p2,adaptive,1723,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-W-p2-C3-double,D3,complex-mix-W-p2,C3-double,0,False,False,advance-mix-W,False,not_triggered,paired Spot stage gates
+D3-complex-mix-C-p1-C3,D3,complex-mix-C-p1,C3,0,False,True,advance-mix-C,True,completed_fail,paired Spot stage gates
+D3-complex-mix-C-p1-adaptive,D3,complex-mix-C-p1,adaptive,0,False,True,advance-mix-C,True,completed_fail,paired Spot stage gates
+D3-complex-mix-C-p1-adaptive-s1701,D3,complex-mix-C-p1,adaptive,1701,False,False,advance-mix-C,False,not_triggered,paired Spot stage gates
+D3-complex-mix-C-p1-adaptive-s1709,D3,complex-mix-C-p1,adaptive,1709,False,False,advance-mix-C,False,not_triggered,paired Spot stage gates
+D3-complex-mix-C-p1-adaptive-s1723,D3,complex-mix-C-p1,adaptive,1723,False,False,advance-mix-C,False,not_triggered,paired Spot stage gates
+D3-complex-mix-C-p2-C3,D3,complex-mix-C-p2,C3,0,False,True,advance-mix-C,True,completed_fail,paired Spot stage gates
+D3-complex-mix-C-p2-adaptive,D3,complex-mix-C-p2,adaptive,0,False,True,advance-mix-C,True,completed_fail,paired Spot stage gates
+D3-complex-mix-C-p2-adaptive-s1701,D3,complex-mix-C-p2,adaptive,1701,False,False,advance-mix-C,False,not_triggered,paired Spot stage gates
+D3-complex-mix-C-p2-adaptive-s1709,D3,complex-mix-C-p2,adaptive,1709,False,False,advance-mix-C,False,not_triggered,paired Spot stage gates
+D3-complex-mix-C-p2-adaptive-s1723,D3,complex-mix-C-p2,adaptive,1723,False,False,advance-mix-C,False,not_triggered,paired Spot stage gates
+D3-complex-mix-C-p2-C3-double,D3,complex-mix-C-p2,C3-double,0,False,True,advance-mix-C,True,completed_fail,paired Spot stage gates
+D3-complex-mix-split-p1-C3,D3,complex-mix-split-p1,C3,0,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p1-adaptive,D3,complex-mix-split-p1,adaptive,0,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p1-adaptive-s1701,D3,complex-mix-split-p1,adaptive,1701,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p1-adaptive-s1709,D3,complex-mix-split-p1,adaptive,1709,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p1-adaptive-s1723,D3,complex-mix-split-p1,adaptive,1723,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p2-C3,D3,complex-mix-split-p2,C3,0,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p2-adaptive,D3,complex-mix-split-p2,adaptive,0,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p2-adaptive-s1701,D3,complex-mix-split-p2,adaptive,1701,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p2-adaptive-s1709,D3,complex-mix-split-p2,adaptive,1709,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p2-adaptive-s1723,D3,complex-mix-split-p2,adaptive,1723,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D3-complex-mix-split-p2-C3-double,D3,complex-mix-split-p2,C3-double,0,False,False,advance-mix-split,False,not_triggered,paired Spot stage gates
+D4-complex-outer-L2-hard,D4,complex-outer-L2,hard,0,False,True,advance-outer,True,completed_fail,paired Spot stage gates
+D4-complex-outer-L2-anchor,D4,complex-outer-L2,anchor,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-outer-L2-audit,D4,complex-outer-L2,audit,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-outer-L2-control-fixed-cones,D4,complex-outer-L2-control,fixed-cones,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-outer-L2-isolated-outer-only-hard,D4,complex-outer-L2-isolated,outer-only-hard,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-outer-L2-isolated-outer-only-anchored,D4,complex-outer-L2-isolated,outer-only-anchored,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-outer-L5-hard,D4,complex-outer-L5,hard,0,False,True,advance-outer,True,completed_fail,paired Spot stage gates
+D4-complex-outer-L5-anchor,D4,complex-outer-L5,anchor,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-outer-L5-audit,D4,complex-outer-L5,audit,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-outer-L5-control-fixed-cones,D4,complex-outer-L5-control,fixed-cones,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-outer-L5-isolated-outer-only-hard,D4,complex-outer-L5-isolated,outer-only-hard,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-outer-L5-isolated-outer-only-anchored,D4,complex-outer-L5-isolated,outer-only-anchored,0,False,True,advance-outer,True,completed_pass,paired Spot stage gates
+D4-complex-cones-L2-hard,D4,complex-cones-L2,hard,0,False,True,advance-cones,True,completed_fail,paired Spot stage gates
+D4-complex-cones-L2-anchor,D4,complex-cones-L2,anchor,0,False,True,advance-cones,True,completed_fail,paired Spot stage gates
+D4-complex-cones-L2-audit,D4,complex-cones-L2,audit,0,False,True,advance-cones,True,completed_pass,paired Spot stage gates
+D4-complex-cones-L2-control-fixed-cones,D4,complex-cones-L2-control,fixed-cones,0,False,True,advance-cones,True,completed_pass,paired Spot stage gates
+D4-complex-cones-L5-hard,D4,complex-cones-L5,hard,0,False,True,advance-cones,True,completed_fail,paired Spot stage gates
+D4-complex-cones-L5-anchor,D4,complex-cones-L5,anchor,0,False,True,advance-cones,True,completed_pass,paired Spot stage gates
+D4-complex-cones-L5-audit,D4,complex-cones-L5,audit,0,False,True,advance-cones,True,completed_fail,native Spot API or GPU parity check failed
+D4-complex-cones-L5-control-fixed-cones,D4,complex-cones-L5-control,fixed-cones,0,False,True,advance-cones,True,completed_pass,paired Spot stage gates
+E1-complex-GT-P28-C3,E1,complex-GT-P28,C3,0,True,True,,True,completed_pass,mandatory
+E1-complex-GT-P28-adaptive,E1,complex-GT-P28,adaptive,0,False,True,policy-seed,True,completed_pass,frozen B policy and seed rule
+E1-complex-GT-P28-adaptive-s1701,E1,complex-GT-P28,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-complex-GT-P28-adaptive-s1709,E1,complex-GT-P28,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-complex-GT-P28-adaptive-s1723,E1,complex-GT-P28,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-complex-GT-P35-C3,E1,complex-GT-P35,C3,0,True,True,,True,completed_pass,mandatory
+E1-complex-GT-P35-adaptive,E1,complex-GT-P35,adaptive,0,False,True,policy-seed,True,completed_pass,frozen B policy and seed rule
+E1-complex-GT-P35-adaptive-s1701,E1,complex-GT-P35,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-complex-GT-P35-adaptive-s1709,E1,complex-GT-P35,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-complex-GT-P35-adaptive-s1723,E1,complex-GT-P35,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-complex-GT-P42-C3,E1,complex-GT-P42,C3,0,True,True,,True,completed_pass,mandatory
+E1-complex-GT-P42-adaptive,E1,complex-GT-P42,adaptive,0,False,True,policy-seed,True,completed_pass,frozen B policy and seed rule
+E1-complex-GT-P42-adaptive-s1701,E1,complex-GT-P42,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-complex-GT-P42-adaptive-s1709,E1,complex-GT-P42,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-complex-GT-P42-adaptive-s1723,E1,complex-GT-P42,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-complex-GT-mix-p1-C3,E1,complex-GT-mix-p1,C3,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-complex-GT-mix-p1-adaptive,E1,complex-GT-mix-p1,adaptive,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-complex-GT-mix-p1-adaptive-s1701,E1,complex-GT-mix-p1,adaptive,1701,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-complex-GT-mix-p1-adaptive-s1709,E1,complex-GT-mix-p1,adaptive,1709,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-complex-GT-mix-p1-adaptive-s1723,E1,complex-GT-mix-p1,adaptive,1723,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-complex-GT-mix-p2-C3,E1,complex-GT-mix-p2,C3,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-complex-GT-mix-p2-adaptive,E1,complex-GT-mix-p2,adaptive,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-complex-GT-mix-p2-adaptive-s1701,E1,complex-GT-mix-p2,adaptive,1701,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-complex-GT-mix-p2-adaptive-s1709,E1,complex-GT-mix-p2,adaptive,1709,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-complex-GT-mix-p2-adaptive-s1723,E1,complex-GT-mix-p2,adaptive,1723,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-P28-C3,E1,classroom-GT-P28,C3,0,True,True,,True,completed_fail,mandatory
+E1-classroom-GT-P28-adaptive,E1,classroom-GT-P28,adaptive,0,False,True,policy-seed,True,completed_fail,frozen B policy and seed rule
+E1-classroom-GT-P28-adaptive-s1701,E1,classroom-GT-P28,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-classroom-GT-P28-adaptive-s1709,E1,classroom-GT-P28,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-classroom-GT-P28-adaptive-s1723,E1,classroom-GT-P28,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-classroom-GT-P35-C3,E1,classroom-GT-P35,C3,0,True,True,,True,completed_fail,mandatory
+E1-classroom-GT-P35-adaptive,E1,classroom-GT-P35,adaptive,0,False,True,policy-seed,True,completed_fail,frozen B policy and seed rule
+E1-classroom-GT-P35-adaptive-s1701,E1,classroom-GT-P35,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-classroom-GT-P35-adaptive-s1709,E1,classroom-GT-P35,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-classroom-GT-P35-adaptive-s1723,E1,classroom-GT-P35,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-classroom-GT-P42-C3,E1,classroom-GT-P42,C3,0,True,True,,True,completed_fail,mandatory
+E1-classroom-GT-P42-adaptive,E1,classroom-GT-P42,adaptive,0,False,True,policy-seed,True,completed_fail,frozen B policy and seed rule
+E1-classroom-GT-P42-adaptive-s1701,E1,classroom-GT-P42,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-classroom-GT-P42-adaptive-s1709,E1,classroom-GT-P42,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-classroom-GT-P42-adaptive-s1723,E1,classroom-GT-P42,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-classroom-GT-mix-p1-C3,E1,classroom-GT-mix-p1,C3,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-mix-p1-adaptive,E1,classroom-GT-mix-p1,adaptive,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-mix-p1-adaptive-s1701,E1,classroom-GT-mix-p1,adaptive,1701,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-mix-p1-adaptive-s1709,E1,classroom-GT-mix-p1,adaptive,1709,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-mix-p1-adaptive-s1723,E1,classroom-GT-mix-p1,adaptive,1723,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-mix-p2-C3,E1,classroom-GT-mix-p2,C3,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-mix-p2-adaptive,E1,classroom-GT-mix-p2,adaptive,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-mix-p2-adaptive-s1701,E1,classroom-GT-mix-p2,adaptive,1701,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-mix-p2-adaptive-s1709,E1,classroom-GT-mix-p2,adaptive,1709,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-classroom-GT-mix-p2-adaptive-s1723,E1,classroom-GT-mix-p2,adaptive,1723,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-P28-C3,E1,room-GT-P28,C3,0,True,True,,True,completed_pass,mandatory
+E1-room-GT-P28-adaptive,E1,room-GT-P28,adaptive,0,False,True,policy-seed,True,completed_pass,frozen B policy and seed rule
+E1-room-GT-P28-adaptive-s1701,E1,room-GT-P28,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-room-GT-P28-adaptive-s1709,E1,room-GT-P28,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-room-GT-P28-adaptive-s1723,E1,room-GT-P28,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-room-GT-P35-C3,E1,room-GT-P35,C3,0,True,True,,True,completed_pass,mandatory
+E1-room-GT-P35-adaptive,E1,room-GT-P35,adaptive,0,False,True,policy-seed,True,completed_pass,frozen B policy and seed rule
+E1-room-GT-P35-adaptive-s1701,E1,room-GT-P35,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-room-GT-P35-adaptive-s1709,E1,room-GT-P35,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-room-GT-P35-adaptive-s1723,E1,room-GT-P35,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-room-GT-P42-C3,E1,room-GT-P42,C3,0,True,True,,True,completed_pass,mandatory
+E1-room-GT-P42-adaptive,E1,room-GT-P42,adaptive,0,False,True,policy-seed,True,completed_pass,frozen B policy and seed rule
+E1-room-GT-P42-adaptive-s1701,E1,room-GT-P42,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-room-GT-P42-adaptive-s1709,E1,room-GT-P42,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-room-GT-P42-adaptive-s1723,E1,room-GT-P42,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E1-room-GT-mix-p1-C3,E1,room-GT-mix-p1,C3,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-mix-p1-adaptive,E1,room-GT-mix-p1,adaptive,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-mix-p1-adaptive-s1701,E1,room-GT-mix-p1,adaptive,1701,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-mix-p1-adaptive-s1709,E1,room-GT-mix-p1,adaptive,1709,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-mix-p1-adaptive-s1723,E1,room-GT-mix-p1,adaptive,1723,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-mix-p2-C3,E1,room-GT-mix-p2,C3,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-mix-p2-adaptive,E1,room-GT-mix-p2,adaptive,0,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-mix-p2-adaptive-s1701,E1,room-GT-mix-p2,adaptive,1701,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-mix-p2-adaptive-s1709,E1,room-GT-mix-p2,adaptive,1709,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E1-room-GT-mix-p2-adaptive-s1723,E1,room-GT-mix-p2,adaptive,1723,False,False,advance-E-mixed,False,not_triggered,paired Spot stage gates
+E2-complex-GT-P28-ev+0.5-C3,E2,complex-GT-P28-ev+0.5,C3,0,True,True,,True,completed_fail,mandatory
+E2-complex-GT-P28-ev+0.5-adaptive,E2,complex-GT-P28-ev+0.5,adaptive,0,False,True,policy-seed,True,completed_fail,frozen B policy and seed rule
+E2-complex-GT-P28-ev+0.5-adaptive-s1701,E2,complex-GT-P28-ev+0.5,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-complex-GT-P28-ev+0.5-adaptive-s1709,E2,complex-GT-P28-ev+0.5,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-complex-GT-P28-ev+0.5-adaptive-s1723,E2,complex-GT-P28-ev+0.5,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-complex-GT-P28-wb-C3,E2,complex-GT-P28-wb,C3,0,True,True,,True,completed_pass,mandatory
+E2-complex-GT-P28-wb-adaptive,E2,complex-GT-P28-wb,adaptive,0,False,True,policy-seed,True,completed_pass,frozen B policy and seed rule
+E2-complex-GT-P28-wb-adaptive-s1701,E2,complex-GT-P28-wb,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-complex-GT-P28-wb-adaptive-s1709,E2,complex-GT-P28-wb,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-complex-GT-P28-wb-adaptive-s1723,E2,complex-GT-P28-wb,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-complex-GT-P28-display-C3,E2,complex-GT-P28-display,C3,0,True,True,,True,completed_fail,mandatory
+E2-complex-GT-P28-display-adaptive,E2,complex-GT-P28-display,adaptive,0,False,True,policy-seed,True,completed_fail,frozen B policy and seed rule
+E2-complex-GT-P28-display-adaptive-s1701,E2,complex-GT-P28-display,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-complex-GT-P28-display-adaptive-s1709,E2,complex-GT-P28-display,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-complex-GT-P28-display-adaptive-s1723,E2,complex-GT-P28-display,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-room-GT-P35-ev-0.5-C3,E2,room-GT-P35-ev-0.5,C3,0,True,True,,True,completed_fail,mandatory
+E2-room-GT-P35-ev-0.5-adaptive,E2,room-GT-P35-ev-0.5,adaptive,0,False,True,policy-seed,True,completed_fail,frozen B policy and seed rule
+E2-room-GT-P35-ev-0.5-adaptive-s1701,E2,room-GT-P35-ev-0.5,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-room-GT-P35-ev-0.5-adaptive-s1709,E2,room-GT-P35-ev-0.5,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-room-GT-P35-ev-0.5-adaptive-s1723,E2,room-GT-P35-ev-0.5,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-room-GT-P35-wb-C3,E2,room-GT-P35-wb,C3,0,True,True,,True,completed_fail,mandatory
+E2-room-GT-P35-wb-adaptive,E2,room-GT-P35-wb,adaptive,0,False,True,policy-seed,True,completed_fail,frozen B policy and seed rule
+E2-room-GT-P35-wb-adaptive-s1701,E2,room-GT-P35-wb,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-room-GT-P35-wb-adaptive-s1709,E2,room-GT-P35-wb,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-room-GT-P35-wb-adaptive-s1723,E2,room-GT-P35-wb,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-room-GT-P35-display-C3,E2,room-GT-P35-display,C3,0,True,True,,True,completed_fail,mandatory
+E2-room-GT-P35-display-adaptive,E2,room-GT-P35-display,adaptive,0,False,True,policy-seed,True,completed_fail,frozen B policy and seed rule
+E2-room-GT-P35-display-adaptive-s1701,E2,room-GT-P35-display,adaptive,1701,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-room-GT-P35-display-adaptive-s1709,E2,room-GT-P35-display,adaptive,1709,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+E2-room-GT-P35-display-adaptive-s1723,E2,room-GT-P35-display,adaptive,1723,False,False,policy-seed,False,not_triggered,frozen B policy and seed rule
+F-OK20-parity,F,OK20,parity,0,True,True,,True,completed_pass,mandatory
+F-OK20-CPU-1,F,OK20,CPU-1,0,True,True,,True,completed_pass,mandatory
+F-OK20-GPU-1,F,OK20,GPU-1,0,True,True,,True,completed_pass,mandatory
+F-OK20-CPU-2,F,OK20,CPU-2,0,True,True,,True,completed_pass,mandatory
+F-OK20-GPU-2,F,OK20,GPU-2,0,True,True,,True,completed_pass,mandatory
+F-OK20-CPU-3,F,OK20,CPU-3,0,True,True,,True,completed_pass,mandatory
+F-OK20-GPU-3,F,OK20,GPU-3,0,True,True,,True,completed_pass,mandatory
+F-W35-2003-CPU-1,F,W35-2003,CPU-1,0,True,True,,True,completed_pass,mandatory
+F-W35-2003-GPU-1,F,W35-2003,GPU-1,0,True,True,,True,completed_pass,mandatory
+F-color-full-911-xyziuv-CPU-1,F,color-full-911-xyziuv,CPU-1,0,True,True,,True,completed_pass,mandatory
+F-color-full-911-xyziuv-GPU-1,F,color-full-911-xyziuv,GPU-1,0,True,True,,True,completed_pass,mandatory
+F-color-full-911-xyziuv-CPU-2,F,color-full-911-xyziuv,CPU-2,0,True,True,,True,completed_pass,mandatory
+F-color-full-911-xyziuv-GPU-2,F,color-full-911-xyziuv,GPU-2,0,True,True,,True,completed_pass,mandatory
+F-color-full-911-xyziuv-CPU-3,F,color-full-911-xyziuv,CPU-3,0,True,True,,True,completed_pass,mandatory
+F-color-full-911-xyziuv-GPU-3,F,color-full-911-xyziuv,GPU-3,0,True,True,,True,completed_pass,mandatory
+F-complex-S2-L2-p1-CPU,F,complex-S2-L2-p1,CPU,0,False,True,profile-selected-spot,True,completed_pass,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-S2-L2-p1-GPU,F,complex-S2-L2-p1,GPU,0,False,True,profile-selected-spot,True,completed_pass,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-S2-L2-p2-CPU,F,complex-S2-L2-p2,CPU,0,False,False,profile-selected-spot,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-S2-L2-p2-GPU,F,complex-S2-L2-p2,GPU,0,False,False,profile-selected-spot,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-S2-L5-p1-CPU,F,complex-S2-L5-p1,CPU,0,False,False,profile-selected-spot,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-S2-L5-p1-GPU,F,complex-S2-L5-p1,GPU,0,False,False,profile-selected-spot,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-S2-L5-p2-CPU,F,complex-S2-L5-p2,CPU,0,False,False,profile-selected-spot,False,completed_fail,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-S2-L5-p2-GPU,F,complex-S2-L5-p2,GPU,0,False,False,profile-selected-spot,False,completed_fail,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p1-CPU-1,F,complex-mix-p1,CPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p1-GPU-1,F,complex-mix-p1,GPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p1-CPU-2,F,complex-mix-p1,CPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p1-GPU-2,F,complex-mix-p1,GPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p1-CPU-3,F,complex-mix-p1,CPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p1-GPU-3,F,complex-mix-p1,GPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p2-CPU-1,F,complex-mix-p2,CPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p2-GPU-1,F,complex-mix-p2,GPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p2-CPU-2,F,complex-mix-p2,CPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p2-GPU-2,F,complex-mix-p2,GPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p2-CPU-3,F,complex-mix-p2,CPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-p2-GPU-3,F,complex-mix-p2,GPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p1-CPU-1,F,complex-mix-W-p1,CPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p1-GPU-1,F,complex-mix-W-p1,GPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p1-CPU-2,F,complex-mix-W-p1,CPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p1-GPU-2,F,complex-mix-W-p1,GPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p1-CPU-3,F,complex-mix-W-p1,CPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p1-GPU-3,F,complex-mix-W-p1,GPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p2-CPU-1,F,complex-mix-W-p2,CPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p2-GPU-1,F,complex-mix-W-p2,GPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p2-CPU-2,F,complex-mix-W-p2,CPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p2-GPU-2,F,complex-mix-W-p2,GPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p2-CPU-3,F,complex-mix-W-p2,CPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-W-p2-GPU-3,F,complex-mix-W-p2,GPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p1-CPU-1,F,complex-mix-C-p1,CPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p1-GPU-1,F,complex-mix-C-p1,GPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p1-CPU-2,F,complex-mix-C-p1,CPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p1-GPU-2,F,complex-mix-C-p1,GPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p1-CPU-3,F,complex-mix-C-p1,CPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p1-GPU-3,F,complex-mix-C-p1,GPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p2-CPU-1,F,complex-mix-C-p2,CPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p2-GPU-1,F,complex-mix-C-p2,GPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p2-CPU-2,F,complex-mix-C-p2,CPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p2-GPU-2,F,complex-mix-C-p2,GPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p2-CPU-3,F,complex-mix-C-p2,CPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-C-p2-GPU-3,F,complex-mix-C-p2,GPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p1-CPU-1,F,complex-mix-split-p1,CPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p1-GPU-1,F,complex-mix-split-p1,GPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p1-CPU-2,F,complex-mix-split-p1,CPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p1-GPU-2,F,complex-mix-split-p1,GPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p1-CPU-3,F,complex-mix-split-p1,CPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p1-GPU-3,F,complex-mix-split-p1,GPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p2-CPU-1,F,complex-mix-split-p2,CPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p2-GPU-1,F,complex-mix-split-p2,GPU-1,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p2-CPU-2,F,complex-mix-split-p2,CPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p2-GPU-2,F,complex-mix-split-p2,GPU-2,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p2-CPU-3,F,complex-mix-split-p2,CPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break
+F-complex-mix-split-p2-GPU-3,F,complex-mix-split-p2,GPU-3,0,False,False,profile-selected-mix,False,not_triggered,highest-dimension available passing fixed input; lexicographic tie-break

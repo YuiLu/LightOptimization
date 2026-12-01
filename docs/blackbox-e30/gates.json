@@ -1,0 +1,697 @@
+{
+  "C-independent-cma-gate": {
+    "positive": [],
+    "passing_seed_counts": {
+      "complex-mix-p1": 0,
+      "complex-mix-p2": 0,
+      "complex-mix-C-p1": 1,
+      "complex-mix-C-p2": 0
+    }
+  },
+  "C-ladder-gate": {
+    "cases": {
+      "complex-mix-p1": {
+        "1": [],
+        "2": []
+      },
+      "complex-mix-p2": {
+        "1": [],
+        "2": []
+      },
+      "complex-mix-C-p1": {
+        "1": [
+          "C0"
+        ],
+        "2": [
+          "C0"
+        ]
+      },
+      "complex-mix-C-p2": {
+        "1": [],
+        "2": [
+          "H1"
+        ]
+      }
+    },
+    "selected": [
+      "complex-mix-C-p1"
+    ]
+  },
+  "D-online-gate": {
+    "triggered": true,
+    "supporting_scans": [
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "0",
+        "multiple": "-2",
+        "ratio": 3.4318871131187807,
+        "relative_separation": 16.338953146376824
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "0",
+        "multiple": "-1",
+        "ratio": 3.4318871131187807,
+        "relative_separation": 4.598648113845874
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "0",
+        "multiple": "-0.5",
+        "ratio": 3.4318871131187807,
+        "relative_separation": 1.9437929947033488
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "0",
+        "multiple": "-0.25",
+        "ratio": 3.4318871131187807,
+        "relative_separation": 0.8746392088551223
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "0",
+        "multiple": "0.25",
+        "ratio": 3.4318871131187807,
+        "relative_separation": 0.06663188459479796
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "0",
+        "multiple": "0.5",
+        "ratio": 3.4318871131187807,
+        "relative_separation": 0.28578626402548046
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "0",
+        "multiple": "1",
+        "ratio": 3.4318871131187807,
+        "relative_separation": 2.133823829645028
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "0",
+        "multiple": "2",
+        "ratio": 3.4318871131187807,
+        "relative_separation": 12.228853522239646
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "1",
+        "multiple": "-2",
+        "ratio": 3.8674471379382322,
+        "relative_separation": 23.257939112709778
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "1",
+        "multiple": "-1",
+        "ratio": 3.8674471379382322,
+        "relative_separation": 5.748903860274133
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "1",
+        "multiple": "-0.5",
+        "ratio": 3.8674471379382322,
+        "relative_separation": 1.9963217307770442
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "1",
+        "multiple": "-0.25",
+        "ratio": 3.8674471379382322,
+        "relative_separation": 0.7874370649162001
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "1",
+        "multiple": "0.25",
+        "ratio": 3.8674471379382322,
+        "relative_separation": 0.8309079199214162
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "1",
+        "multiple": "0.5",
+        "ratio": 3.8674471379382322,
+        "relative_separation": 1.892615723263754
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "1",
+        "multiple": "1",
+        "ratio": 3.8674471379382322,
+        "relative_separation": 5.022887857731
+      },
+      {
+        "arm": "D-fixed-complex-double-C-p2-plane-H1",
+        "state": "complex-double-C-p2-plane",
+        "mode": "1",
+        "multiple": "2",
+        "ratio": 3.8674471379382322,
+        "relative_separation": 17.61985147824018
+      },
+      {
+        "arm": "D-fixed-complex-mix-C-p2-plane-H1",
+        "state": "complex-mix-C-p2-plane",
+        "mode": "0",
+        "multiple": "-2",
+        "ratio": 3.9086971989216113,
+        "relative_separation": 0.12496813953406843
+      },
+      {
+        "arm": "D-fixed-complex-mix-C-p2-plane-H1",
+        "state": "complex-mix-C-p2-plane",
+        "mode": "0",
+        "multiple": "2",
+        "ratio": 3.9086971989216113,
+        "relative_separation": 0.11836301697135351
+      },
+      {
+        "arm": "D-fixed-complex-mix-C-p2-plane-H1",
+        "state": "complex-mix-C-p2-plane",
+        "mode": "1",
+        "multiple": "-2",
+        "ratio": 5.516309487651271,
+        "relative_separation": 0.07163146653415192
+      },
+      {
+        "arm": "D-fixed-complex-mix-C-p2-plane-H1",
+        "state": "complex-mix-C-p2-plane",
+        "mode": "1",
+        "multiple": "2",
+        "ratio": 5.516309487651271,
+        "relative_separation": 0.0747014264512729
+      }
+    ]
+  },
+  "E-online-gate": {
+    "ready": false,
+    "samples": [],
+    "state_checks": {
+      "OK20-early": {
+        "eligible": [],
+        "reference_decrease": 0.0405160551729447,
+        "reference_proposal_legal": true
+      },
+      "OK20-middle": {
+        "eligible": [
+          "3"
+        ],
+        "reference_decrease": 0.0019569219601595885,
+        "reference_proposal_legal": true
+      },
+      "OK20-tail": {
+        "eligible": [],
+        "reference_decrease": -9.151267022616828e-09,
+        "reference_proposal_legal": true
+      },
+      "OK20-single-light": {
+        "eligible": [
+          "2",
+          "3"
+        ],
+        "reference_decrease": 0.024713477988476257,
+        "reference_proposal_legal": true
+      },
+      "color-full-911-xyziuv-early": {
+        "eligible": [],
+        "reference_decrease": 0.018323628837504595,
+        "reference_proposal_legal": true
+      },
+      "color-full-911-xyziuv-middle": {
+        "eligible": [
+          "2",
+          "3"
+        ],
+        "reference_decrease": 6.69718669490909e-07,
+        "reference_proposal_legal": true
+      },
+      "color-full-911-xyziuv-tail": {
+        "eligible": [],
+        "reference_decrease": 6.199783266745578e-16,
+        "reference_proposal_legal": true
+      },
+      "color-full-911-xyziuv-single-light": {
+        "eligible": [
+          "2",
+          "3"
+        ],
+        "reference_decrease": 0.008756778395994202,
+        "reference_proposal_legal": true
+      },
+      "complex-mix-C-p2-early": {
+        "eligible": [],
+        "reference_decrease": 0.04976404242155455,
+        "reference_proposal_legal": true
+      },
+      "complex-mix-C-p2-middle": {
+        "eligible": [],
+        "reference_decrease": null,
+        "reference_proposal_legal": false
+      },
+      "complex-mix-C-p2-tail": {
+        "eligible": [],
+        "reference_decrease": -4.5273728407752706e-05,
+        "reference_proposal_legal": true
+      },
+      "complex-mix-C-p2-single-light": {
+        "eligible": [
+          "3"
+        ],
+        "reference_decrease": 0.018670124833057855,
+        "reference_proposal_legal": true
+      }
+    },
+    "prerequisites": "in addition to physical fidelity, a candidate needs <=80% column rebuild to have possible image savings"
+  },
+  "A-fixed-selection": {
+    "distance": 0.5,
+    "median_errors": {
+      "0": 0.8892363635960989,
+      "0.5": 0.8890408614906715,
+      "1": 0.8893143476433021,
+      "2": 0.8892623477491721,
+      "4": 0.8892400632850512
+    },
+    "comparable_scans": 60
+  },
+  "M-star": {
+    "distance": 0,
+    "rationale": "frozen before independent trials",
+    "distances": [
+      {
+        "distance": 2,
+        "retains_controls": true,
+        "mixed_additional_pass": 0,
+        "mixed_dual_gain": 0
+      },
+      {
+        "distance": 0.5,
+        "retains_controls": false,
+        "mixed_additional_pass": 0,
+        "mixed_dual_gain": 1
+      }
+    ]
+  },
+  "D-online": {
+    "state": "run",
+    "proof": {
+      "triggered": true,
+      "supporting_scans": [
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "0",
+          "multiple": "-2",
+          "ratio": 3.4318871131187807,
+          "relative_separation": 16.338953146376824
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "0",
+          "multiple": "-1",
+          "ratio": 3.4318871131187807,
+          "relative_separation": 4.598648113845874
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "0",
+          "multiple": "-0.5",
+          "ratio": 3.4318871131187807,
+          "relative_separation": 1.9437929947033488
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "0",
+          "multiple": "-0.25",
+          "ratio": 3.4318871131187807,
+          "relative_separation": 0.8746392088551223
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "0",
+          "multiple": "0.25",
+          "ratio": 3.4318871131187807,
+          "relative_separation": 0.06663188459479796
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "0",
+          "multiple": "0.5",
+          "ratio": 3.4318871131187807,
+          "relative_separation": 0.28578626402548046
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "0",
+          "multiple": "1",
+          "ratio": 3.4318871131187807,
+          "relative_separation": 2.133823829645028
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "0",
+          "multiple": "2",
+          "ratio": 3.4318871131187807,
+          "relative_separation": 12.228853522239646
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "1",
+          "multiple": "-2",
+          "ratio": 3.8674471379382322,
+          "relative_separation": 23.257939112709778
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "1",
+          "multiple": "-1",
+          "ratio": 3.8674471379382322,
+          "relative_separation": 5.748903860274133
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "1",
+          "multiple": "-0.5",
+          "ratio": 3.8674471379382322,
+          "relative_separation": 1.9963217307770442
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "1",
+          "multiple": "-0.25",
+          "ratio": 3.8674471379382322,
+          "relative_separation": 0.7874370649162001
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "1",
+          "multiple": "0.25",
+          "ratio": 3.8674471379382322,
+          "relative_separation": 0.8309079199214162
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "1",
+          "multiple": "0.5",
+          "ratio": 3.8674471379382322,
+          "relative_separation": 1.892615723263754
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "1",
+          "multiple": "1",
+          "ratio": 3.8674471379382322,
+          "relative_separation": 5.022887857731
+        },
+        {
+          "arm": "D-fixed-complex-double-C-p2-plane-H1",
+          "state": "complex-double-C-p2-plane",
+          "mode": "1",
+          "multiple": "2",
+          "ratio": 3.8674471379382322,
+          "relative_separation": 17.61985147824018
+        },
+        {
+          "arm": "D-fixed-complex-mix-C-p2-plane-H1",
+          "state": "complex-mix-C-p2-plane",
+          "mode": "0",
+          "multiple": "-2",
+          "ratio": 3.9086971989216113,
+          "relative_separation": 0.12496813953406843
+        },
+        {
+          "arm": "D-fixed-complex-mix-C-p2-plane-H1",
+          "state": "complex-mix-C-p2-plane",
+          "mode": "0",
+          "multiple": "2",
+          "ratio": 3.9086971989216113,
+          "relative_separation": 0.11836301697135351
+        },
+        {
+          "arm": "D-fixed-complex-mix-C-p2-plane-H1",
+          "state": "complex-mix-C-p2-plane",
+          "mode": "1",
+          "multiple": "-2",
+          "ratio": 5.516309487651271,
+          "relative_separation": 0.07163146653415192
+        },
+        {
+          "arm": "D-fixed-complex-mix-C-p2-plane-H1",
+          "state": "complex-mix-C-p2-plane",
+          "mode": "1",
+          "multiple": "2",
+          "ratio": 5.516309487651271,
+          "relative_separation": 0.0747014264512729
+        }
+      ]
+    }
+  },
+  "C-independent-cma": {
+    "state": "not_triggered",
+    "proof": {
+      "positive": [],
+      "passing_seed_counts": {
+        "complex-mix-p1": 0,
+        "complex-mix-p2": 0,
+        "complex-mix-C-p1": 1,
+        "complex-mix-C-p2": 0
+      }
+    }
+  },
+  "C-ladder": {
+    "state": "run",
+    "proof": {
+      "cases": {
+        "complex-mix-p1": {
+          "1": [],
+          "2": []
+        },
+        "complex-mix-p2": {
+          "1": [],
+          "2": []
+        },
+        "complex-mix-C-p1": {
+          "1": [
+            "C0"
+          ],
+          "2": [
+            "C0"
+          ]
+        },
+        "complex-mix-C-p2": {
+          "1": [],
+          "2": [
+            "H1"
+          ]
+        }
+      },
+      "selected": [
+        "complex-mix-C-p1"
+      ]
+    }
+  },
+  "E-online": {
+    "state": "not_triggered",
+    "proof": {
+      "ready": false,
+      "samples": [],
+      "state_checks": {
+        "OK20-early": {
+          "eligible": [],
+          "reference_decrease": 0.0405160551729447,
+          "reference_proposal_legal": true
+        },
+        "OK20-middle": {
+          "eligible": [
+            "3"
+          ],
+          "reference_decrease": 0.0019569219601595885,
+          "reference_proposal_legal": true
+        },
+        "OK20-tail": {
+          "eligible": [],
+          "reference_decrease": -9.151267022616828e-09,
+          "reference_proposal_legal": true
+        },
+        "OK20-single-light": {
+          "eligible": [
+            "2",
+            "3"
+          ],
+          "reference_decrease": 0.024713477988476257,
+          "reference_proposal_legal": true
+        },
+        "color-full-911-xyziuv-early": {
+          "eligible": [],
+          "reference_decrease": 0.018323628837504595,
+          "reference_proposal_legal": true
+        },
+        "color-full-911-xyziuv-middle": {
+          "eligible": [
+            "2",
+            "3"
+          ],
+          "reference_decrease": 6.69718669490909e-07,
+          "reference_proposal_legal": true
+        },
+        "color-full-911-xyziuv-tail": {
+          "eligible": [],
+          "reference_decrease": 6.199783266745578e-16,
+          "reference_proposal_legal": true
+        },
+        "color-full-911-xyziuv-single-light": {
+          "eligible": [
+            "2",
+            "3"
+          ],
+          "reference_decrease": 0.008756778395994202,
+          "reference_proposal_legal": true
+        },
+        "complex-mix-C-p2-early": {
+          "eligible": [],
+          "reference_decrease": 0.04976404242155455,
+          "reference_proposal_legal": true
+        },
+        "complex-mix-C-p2-middle": {
+          "eligible": [],
+          "reference_decrease": null,
+          "reference_proposal_legal": false
+        },
+        "complex-mix-C-p2-tail": {
+          "eligible": [],
+          "reference_decrease": -4.5273728407752706e-05,
+          "reference_proposal_legal": true
+        },
+        "complex-mix-C-p2-single-light": {
+          "eligible": [
+            "3"
+          ],
+          "reference_decrease": 0.018670124833057855,
+          "reference_proposal_legal": true
+        }
+      },
+      "prerequisites": "in addition to physical fidelity, a candidate needs <=80% column rebuild to have possible image savings"
+    }
+  },
+  "A-dynamic": {
+    "state": "not_triggered",
+    "proof": [
+      {
+        "distance": 2,
+        "retains_controls": true,
+        "mixed_additional_pass": 0,
+        "mixed_dual_gain": 0
+      },
+      {
+        "distance": 0.5,
+        "retains_controls": false,
+        "mixed_additional_pass": 0,
+        "mixed_dual_gain": 1
+      }
+    ],
+    "required": "additional true descent and independent recovery of a difficult state, one mechanism at a time"
+  },
+  "B-damping": {
+    "state": "not_triggered",
+    "proof": [
+      {
+        "distance": 2,
+        "retains_controls": true,
+        "mixed_additional_pass": 0,
+        "mixed_dual_gain": 0
+      },
+      {
+        "distance": 0.5,
+        "retains_controls": false,
+        "mixed_additional_pass": 0,
+        "mixed_dual_gain": 1
+      }
+    ],
+    "required": "additional true descent and independent recovery of a difficult state, one mechanism at a time"
+  },
+  "B-combined": {
+    "state": "not_triggered",
+    "proof": [
+      {
+        "distance": 2,
+        "retains_controls": true,
+        "mixed_additional_pass": 0,
+        "mixed_dual_gain": 0
+      },
+      {
+        "distance": 0.5,
+        "retains_controls": false,
+        "mixed_additional_pass": 0,
+        "mixed_dual_gain": 1
+      }
+    ],
+    "required": "additional true descent and independent recovery of a difficult state, one mechanism at a time"
+  },
+  "C-view-branches": {
+    "state": "run"
+  },
+  "G1-gram-gpu": {
+    "state": "not_triggered",
+    "proof": {
+      "G1-timing-OK20-GPU-1": 0.04440090868519352,
+      "G1-timing-OK20-GPU-2": 0.046392498755191684,
+      "G1-timing-OK20-GPU-3": 0.04143780119475416,
+      "G1-timing-W35-2003-GPU-1": 0.05554517314611776,
+      "G1-timing-W35-2003-GPU-2": 0.05529472001982433,
+      "G1-timing-W35-2003-GPU-3": 0.054207743245495536,
+      "G1-timing-color-full-911-xyziuv-GPU-1": 0.04633970649277,
+      "G1-timing-color-full-911-xyziuv-GPU-2": 0.0470393817177685,
+      "G1-timing-color-full-911-xyziuv-GPU-3": 0.047109659168828026,
+      "G1-timing-complex-S2-L2-p1-GPU-1": 0.047784929041089524,
+      "G1-timing-complex-S2-L2-p1-GPU-2": 0.04783507213690902,
+      "G1-timing-complex-S2-L2-p1-GPU-3": 0.04777307912453263,
+      "G1-timing-complex-double-C-p2-GPU-1": 0.022490261231246717,
+      "G1-timing-complex-double-C-p2-GPU-2": 0.021728728329079305,
+      "G1-timing-complex-double-C-p2-GPU-3": 0.022365811665223553,
+      "G1-timing-complex-mix-C-p2-GPU-1": 0.06284399282844522,
+      "G1-timing-complex-mix-C-p2-GPU-2": 0.06134688980823239
+    },
+    "required": "two high-dimensional repeats at >20% and GPU-resident columns",
+    "resident_columns": false
+  },
+  "mixed_mainline": {
+    "state": "failed_technical_gate",
+    "independent_fixed": [],
+    "independent_colored": [],
+    "original_successes_fixed": [],
+    "retained_spot_controls": true
+  }
+}

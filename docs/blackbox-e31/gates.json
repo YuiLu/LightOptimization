@@ -1,0 +1,434 @@
+{
+  "complete": true,
+  "protocol": "0480fbabea23be66a371e8ba5fed78cce594e39a",
+  "verified_native_trials": 561,
+  "history_receipts": 412,
+  "e30_references": 249,
+  "ledger_errors": {},
+  "missing": [],
+  "locked-selection": {
+    "selected": "L0",
+    "frozen_before": [
+      "D-envelope",
+      "D-confirm"
+    ],
+    "candidates": {
+      "B2": {
+        "spot_controls_preserved": true,
+        "independent_new": [],
+        "independent_regressions": [],
+        "missing_independent": [],
+        "original_new": [],
+        "evidence": {
+          "complex-double-C-p2": {
+            "id": "B-online-complex-double-C-p2-B2",
+            "passed": true,
+            "loss": 1.7272287195021428e-08
+          },
+          "complex-mix-C-p2": {
+            "id": "B-online-complex-mix-C-p2-B2",
+            "passed": false,
+            "loss": 4.119043229085351e-06
+          },
+          "complex-S3-C-L2-p1": {
+            "id": "B-online-complex-S3-C-L2-p1-B2",
+            "passed": true,
+            "loss": 3.3571291306598124e-06
+          },
+          "complex-mix-p1": {
+            "id": "B-online-complex-mix-p1-B2",
+            "passed": false,
+            "loss": 0.10937781912518854
+          },
+          "independent-fixed-p1": {
+            "id": "B-independent-independent-fixed-p1-B2",
+            "passed": false,
+            "loss": 0.0016829769863690176
+          },
+          "independent-fixed-p2": {
+            "id": "B-independent-independent-fixed-p2-B2",
+            "passed": false,
+            "loss": 0.0014402006610924605
+          },
+          "independent-color-p1": {
+            "id": "B-independent-independent-color-p1-B2",
+            "passed": false,
+            "loss": 0.013751906647988022
+          },
+          "independent-color-p2": {
+            "id": "B-independent-independent-color-p2-B2",
+            "passed": false,
+            "loss": 0.006074411145036416
+          }
+        }
+      },
+      "L0.5": {
+        "spot_controls_preserved": false,
+        "independent_new": [],
+        "independent_regressions": [],
+        "missing_independent": [
+          "independent-fixed-p1",
+          "independent-fixed-p2",
+          "independent-color-p1",
+          "independent-color-p2"
+        ],
+        "original_new": [
+          "complex-mix-C-p2"
+        ],
+        "evidence": {
+          "complex-mix-p1": {
+            "id": "S-long-complex-mix-p1-L0.5",
+            "passed": false,
+            "loss": 0.09308675543083725
+          },
+          "complex-mix-p2": {
+            "id": "S-long-complex-mix-p2-L0.5",
+            "passed": false,
+            "loss": 1.4820062341245473e-05
+          },
+          "complex-mix-C-p1": {
+            "id": "S-long-complex-mix-C-p1-L0.5",
+            "passed": false,
+            "loss": 0.10870495827920526
+          },
+          "complex-mix-C-p2": {
+            "id": "S-long-complex-mix-C-p2-L0.5",
+            "passed": true,
+            "loss": 3.867722402389024e-08
+          },
+          "complex-double-C-p2": {
+            "id": "S-long-complex-double-C-p2-L0.5",
+            "passed": false,
+            "loss": 2.1750155157155772e-06
+          },
+          "complex-S3-C-L2-p1": {
+            "id": "S-long-complex-S3-C-L2-p1-L0.5",
+            "passed": false,
+            "loss": 4.740347539224904e-06
+          }
+        }
+      },
+      "L2": {
+        "spot_controls_preserved": true,
+        "independent_new": [],
+        "independent_regressions": [],
+        "missing_independent": [
+          "independent-fixed-p1",
+          "independent-fixed-p2",
+          "independent-color-p1",
+          "independent-color-p2"
+        ],
+        "original_new": [
+          "complex-mix-p2"
+        ],
+        "evidence": {
+          "complex-mix-p1": {
+            "id": "S-long-complex-mix-p1-L2",
+            "passed": false,
+            "loss": 0.09028532037017611
+          },
+          "complex-mix-p2": {
+            "id": "S-long-complex-mix-p2-L2",
+            "passed": true,
+            "loss": 1.9696869811088196e-08
+          },
+          "complex-mix-C-p1": {
+            "id": "S-long-complex-mix-C-p1-L2",
+            "passed": false,
+            "loss": 0.11012784699357063
+          },
+          "complex-mix-C-p2": {
+            "id": "S-long-complex-mix-C-p2-L2",
+            "passed": false,
+            "loss": 0.0030888178385157375
+          },
+          "complex-double-C-p2": {
+            "id": "S-long-complex-double-C-p2-L2",
+            "passed": true,
+            "loss": 1.0022969211821817e-08
+          },
+          "complex-S3-C-L2-p1": {
+            "id": "S-long-complex-S3-C-L2-p1-L2",
+            "passed": true,
+            "loss": 4.116005233766071e-06
+          }
+        }
+      },
+      "dynamic": {
+        "spot_controls_preserved": true,
+        "independent_new": [],
+        "independent_regressions": [],
+        "missing_independent": [
+          "independent-fixed-p1",
+          "independent-fixed-p2",
+          "independent-color-p1",
+          "independent-color-p2"
+        ],
+        "original_new": [],
+        "evidence": {
+          "complex-double-C-p2": {
+            "id": "A-dynamic-complex-double-C-p2-long",
+            "passed": true,
+            "loss": 1.4427594688326298e-08
+          },
+          "complex-mix-C-p2": {
+            "id": "A-dynamic-complex-mix-C-p2-long",
+            "passed": false,
+            "loss": 1.8935908288660915e-06
+          },
+          "complex-S3-C-L2-p1": {
+            "id": "A-dynamic-complex-S3-C-L2-p1-long",
+            "passed": true,
+            "loss": 4.002200173841901e-06
+          },
+          "complex-mix-p1": {
+            "id": "A-dynamic-complex-mix-p1-long",
+            "passed": false,
+            "loss": 0.09028526192702012
+          }
+        }
+      },
+      "diag": {
+        "spot_controls_preserved": false,
+        "independent_new": [],
+        "independent_regressions": [],
+        "missing_independent": [
+          "independent-fixed-p1",
+          "independent-fixed-p2",
+          "independent-color-p1",
+          "independent-color-p2"
+        ],
+        "original_new": [
+          "complex-mix-C-p2"
+        ],
+        "evidence": {
+          "complex-double-C-p2": {
+            "id": "B-online-complex-double-C-p2-B-diag",
+            "passed": false,
+            "loss": 1.6767663583575076e-05
+          },
+          "complex-mix-C-p2": {
+            "id": "B-online-complex-mix-C-p2-B-diag",
+            "passed": true,
+            "loss": 2.13585001513223e-08
+          },
+          "complex-S3-C-L2-p1": {
+            "id": "B-online-complex-S3-C-L2-p1-B-diag",
+            "passed": true,
+            "loss": 4.041347906602142e-06
+          },
+          "complex-mix-p1": {
+            "id": "B-online-complex-mix-p1-B-diag",
+            "passed": false,
+            "loss": 0.10937781912518854
+          }
+        }
+      }
+    },
+    "base": {
+      "complex-mix-p1": {
+        "id": "S-long-complex-mix-p1-L0",
+        "passed": false,
+        "loss": 0.08927100811533274
+      },
+      "complex-mix-p2": {
+        "id": "S-long-complex-mix-p2-L0",
+        "passed": false,
+        "loss": 1.1325687046886638e-06
+      },
+      "complex-mix-C-p1": {
+        "id": "S-long-complex-mix-C-p1-L0",
+        "passed": false,
+        "loss": 0.1130836095263992
+      },
+      "complex-mix-C-p2": {
+        "id": "S-long-complex-mix-C-p2-L0",
+        "passed": false,
+        "loss": 2.4590405067543505e-06
+      },
+      "complex-double-C-p2": {
+        "id": "S-long-complex-double-C-p2-L0",
+        "passed": true,
+        "loss": 1.41926034582291e-08
+      },
+      "complex-S3-C-L2-p1": {
+        "id": "S-long-complex-S3-C-L2-p1-L0",
+        "passed": true,
+        "loss": 5.314715289198165e-06
+      },
+      "independent-fixed-p1": {
+        "id": "S-long-independent-fixed-p1-L0",
+        "passed": false,
+        "loss": 0.0022260392041197037
+      },
+      "independent-fixed-p2": {
+        "id": "S-long-independent-fixed-p2-L0",
+        "passed": false,
+        "loss": 0.0024610999274930693
+      },
+      "independent-color-p1": {
+        "id": "S-long-independent-color-p1-L0",
+        "passed": false,
+        "loss": 0.011810042108381855
+      },
+      "independent-color-p2": {
+        "id": "S-long-independent-color-p2-L0",
+        "passed": false,
+        "loss": 0.0066302347796935585
+      }
+    }
+  },
+  "gate-gpu-gram": {
+    "gate": "gpu_gram_numeric",
+    "passed": true,
+    "fixed": [
+      {
+        "id": "U8-parity-OK20-full",
+        "pass_numeric": true,
+        "dimensions": 28,
+        "present": true
+      },
+      {
+        "id": "U8-parity-OK20-gram-final-full",
+        "pass_numeric": true,
+        "dimensions": 28,
+        "present": true
+      },
+      {
+        "id": "U8-parity-color-full-911-xyziuv-full",
+        "pass_numeric": true,
+        "dimensions": 42,
+        "present": true
+      },
+      {
+        "id": "U8-parity-color-full-911-xyziuv-gram-final-full",
+        "pass_numeric": true,
+        "dimensions": 42,
+        "present": true
+      },
+      {
+        "id": "U8-parity-complex-mix-C-p2-full",
+        "pass_numeric": true,
+        "dimensions": 48,
+        "present": true
+      },
+      {
+        "id": "U8-parity-complex-mix-C-p2-gram-final-full",
+        "pass_numeric": true,
+        "dimensions": 48,
+        "present": true
+      }
+    ]
+  },
+  "B1_equivalence": {
+    "measured": 12,
+    "passed": 12
+  },
+  "U6_real_reuse": {
+    "reused_models": 16,
+    "reused_columns": 356,
+    "executed_all": true,
+    "exercised_real_reuse": true
+  },
+  "U1_proofs": {
+    "u1-C13-S": {
+      "old_arm": "C13-S",
+      "old_case_target": "03ee8b2375f3f57ce51d3d2397bc3c5ab466d160783aca9fdcf8d80070b5afcd",
+      "old_case_initial_sha256": "8615af867118dd37b01c8d8e2ff7e817f8fdf87ca7841746a41711dfc760bec0",
+      "e28_archive_sha256": "294a252aacbdee1ff3c18c9abc4e08055b07f853720f261a13a5d9fd6af1fa7f",
+      "e28_state_members": [],
+      "e29_nearby_state_members": [],
+      "archived_prefix_receipt": "A-C13-A0",
+      "historical_exact": false,
+      "matched_local_target": "1ec18e4f42de62d1644b13aff2846298de18c7def2669f46b581f17f9e16251e",
+      "historical_target": "03ee8b2375f3f57ce51d3d2397bc3c5ab466d160783aca9fdcf8d80070b5afcd",
+      "witness": "E28 archive contains no serialized trust boundary; any E29 state is from a distinct local experiment and target environment."
+    },
+    "u1-C16-S": {
+      "old_arm": "C16-S",
+      "old_case_target": "03ee8b2375f3f57ce51d3d2397bc3c5ab466d160783aca9fdcf8d80070b5afcd",
+      "old_case_initial_sha256": "0bdbf8460b0d1c713af7ac1d1ce34361ff1a67cd3832c82051170b44eba88042",
+      "e28_archive_sha256": "294a252aacbdee1ff3c18c9abc4e08055b07f853720f261a13a5d9fd6af1fa7f",
+      "e28_state_members": [],
+      "e29_nearby_state_members": [],
+      "archived_prefix_receipt": "A-C16-A0",
+      "historical_exact": false,
+      "matched_local_target": "1ec18e4f42de62d1644b13aff2846298de18c7def2669f46b581f17f9e16251e",
+      "historical_target": "03ee8b2375f3f57ce51d3d2397bc3c5ab466d160783aca9fdcf8d80070b5afcd",
+      "witness": "E28 archive contains no serialized trust boundary; any E29 state is from a distinct local experiment and target environment."
+    },
+    "u1-color-full-4211-xyziuv": {
+      "old_arm": "color-full-4211-xyziuv",
+      "old_case_target": "a5c905547294955aefabf79619ab3976229f6023833c1ba5107558933ea963b1",
+      "old_case_initial_sha256": "1685e9ebaa855172d0996697ef50c45f2708c6c6fb8d765e4690658b32b19d48",
+      "e28_archive_sha256": "294a252aacbdee1ff3c18c9abc4e08055b07f853720f261a13a5d9fd6af1fa7f",
+      "e28_state_members": [],
+      "e29_nearby_state_members": [
+        "arms/G-checkpoint-color-full-4211-xyziuv-restart/checkpoint-v2.state"
+      ],
+      "archived_prefix_receipt": "R-color-full-4211-xyziuv-baseline",
+      "historical_exact": false,
+      "matched_local_target": "6dc482abf8dfc1df60631f0b150ce071383b6c9e4a877adacc7f252a45a80b07",
+      "historical_target": "a5c905547294955aefabf79619ab3976229f6023833c1ba5107558933ea963b1",
+      "witness": "E28 archive contains no serialized trust boundary; any E29 state is from a distinct local experiment and target environment."
+    },
+    "u1-L6-S": {
+      "old_arm": "L6-S",
+      "old_case_target": "2c5a254873d509bf7fac26df85fa3d9d431a74c42a9cdd2664676d8c01f4930a",
+      "old_case_initial_sha256": "01ce1219788bf81390536614a9f396cccb4cb59f8720a2c43e6c576e7e9a4fd8",
+      "e28_archive_sha256": "294a252aacbdee1ff3c18c9abc4e08055b07f853720f261a13a5d9fd6af1fa7f",
+      "e28_state_members": [],
+      "e29_nearby_state_members": [],
+      "archived_prefix_receipt": "R-L6-I-baseline",
+      "historical_exact": false,
+      "matched_local_target": "d972ce1d42846e9f560983d9ddd881a0a65bfec43385f7e74c6d65ae5434d547",
+      "historical_target": "2c5a254873d509bf7fac26df85fa3d9d431a74c42a9cdd2664676d8c01f4930a",
+      "witness": "E28 archive contains no serialized trust boundary; any E29 state is from a distinct local experiment and target environment."
+    },
+    "u1-new-4211": {
+      "old_arm": "new-4211",
+      "old_case_target": "11f6406d8415c73c73ac0bd10e285e2683f105f1d29eed390a1e09ce7dd71565",
+      "old_case_initial_sha256": "7837bd6461ae7da311bb4d0ff4a3742999d1da5accf48f5204229ec22af59a5e",
+      "e28_archive_sha256": "294a252aacbdee1ff3c18c9abc4e08055b07f853720f261a13a5d9fd6af1fa7f",
+      "e28_state_members": [],
+      "e29_nearby_state_members": [],
+      "archived_prefix_receipt": "R-new-4211-baseline",
+      "historical_exact": false,
+      "matched_local_target": "aaabcaec99593f1555cbd8c1da60bd5496ad9121d595c4a52069688333b57c73",
+      "historical_target": "11f6406d8415c73c73ac0bd10e285e2683f105f1d29eed390a1e09ce7dd71565",
+      "witness": "E28 archive contains no serialized trust boundary; any E29 state is from a distinct local experiment and target environment."
+    },
+    "u1-WF35-S": {
+      "old_arm": "WF35-S",
+      "old_case_target": "66c0497315073f46a239f581a40afb8381cde5fb94cae5647249ed92f32bafe3",
+      "old_case_initial_sha256": "6e9cf9e159e6229b655173dab9b36d35e1dfc9119f01a4816894fd8668a8e4a0",
+      "e28_archive_sha256": "294a252aacbdee1ff3c18c9abc4e08055b07f853720f261a13a5d9fd6af1fa7f",
+      "e28_state_members": [],
+      "e29_nearby_state_members": [
+        "arms/G-checkpoint-WF35-restart/checkpoint-v2.state"
+      ],
+      "archived_prefix_receipt": "R-WF35-baseline",
+      "historical_exact": false,
+      "matched_local_target": "09b44baefe3f42bff6c2972857cfea8bffa48e1a5a81d8d50a0d61308aaaa204",
+      "historical_target": "66c0497315073f46a239f581a40afb8381cde5fb94cae5647249ed92f32bafe3",
+      "witness": "E28 archive contains no serialized trust boundary; any E29 state is from a distinct local experiment and target environment."
+    }
+  },
+  "U7_prior": {
+    "visual_native": 15,
+    "calibration_valid": 35,
+    "invalid_gauge": 8
+  },
+  "D3": {
+    "method": "L0",
+    "measured_mixed_starts": 20,
+    "fixed_twenty_cm_passes": 2,
+    "fixed_twenty_cm_distinct_gt": 2,
+    "new_color_gt_passes": 1,
+    "point_controls_measured": 2,
+    "point_controls_passed": 2,
+    "spot_controls_measured": 2,
+    "spot_controls_passed": 2,
+    "design_gate_pass": true
+  }
+}

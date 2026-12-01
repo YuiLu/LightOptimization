@@ -1,0 +1,18 @@
+{
+  "distance": 0,
+  "rationale": "frozen before independent trials",
+  "distances": [
+    {
+      "distance": 2,
+      "retains_controls": true,
+      "mixed_additional_pass": 0,
+      "mixed_dual_gain": 0
+    },
+    {
+      "distance": 0.5,
+      "retains_controls": false,
+      "mixed_additional_pass": 0,
+      "mixed_dual_gain": 1
+    }
+  ]
+}

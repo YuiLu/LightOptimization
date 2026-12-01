@@ -1,0 +1,42 @@
+{
+  "E": {
+    "source_cases": [
+      "OK20",
+      "color-full-911-xyziuv",
+      "complex-mix-C-p2"
+    ],
+    "accepted_pair_indices": [
+      "first",
+      "middle",
+      "last"
+    ],
+    "controlled_log_power_encoded_delta": 0.025,
+    "chart_or_stencil_change_requires_refresh": true,
+    "position_refresh_m": 0.03,
+    "relative_log_power_refresh": 0.03,
+    "angle_refresh_deg": 1,
+    "min_unrebuilt_columns": 0.2
+  },
+  "F": {
+    "hold_nominal_gauge": "pin L1 power or color axes to frozen initial values",
+    "visual_cases": [
+      "OK20",
+      "W35-2003",
+      "color-full-911-xyziuv",
+      "complex-mix-p1",
+      "complex-mix-C-p2"
+    ],
+    "reference_cases": [
+      "complex-GT-P28",
+      "complex-GT-P42",
+      "room-GT-P35"
+    ],
+    "ev": [
+      -0.5,
+      0.5
+    ],
+    "temperature_or_chroma_domain": "linear RGB",
+    "visual_snapshot": "A-online-complex-mix-C-p2-L0.5",
+    "max_refine_fraction": 0.1
+  }
+}

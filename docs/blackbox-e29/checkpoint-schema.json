@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "encoding": "BinaryWriter UTF-8 variable-length JSON; little-endian binary64 state and float32 residual vectors; trailing SHA256",
+  "boundaries": [
+    "before next full FD model",
+    "completed CMA phase before LM handoff"
+  ],
+  "not_supported": [
+    "partially scored candidate",
+    "live secant cache",
+    "view branch",
+    "live CMA generation",
+    "stochastic exploration"
+  ],
+  "journal": "validated query and decision prefix, append after explicit process restart",
+  "approximate": {
+    "max_encoded_delta": 1e-05,
+    "absolute_F": 1e-08,
+    "relative_F": 0.001,
+    "equal_param_pass": true
+  }
+}

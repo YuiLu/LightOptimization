@@ -1,0 +1,19 @@
+{
+  "parent_sha256": "23634bdf4e21cf8515debd356b4d5595419b3877b87ade6ea2cf5ace108a26e1",
+  "reason": "A2 uses the archived spherical natural terminal state. The earlier 4,470-image sphere state remains the short control and the reference for a new paired hot boundary.",
+  "cases": {
+    "historical-sphere": {
+      "kind": "snapshot",
+      "parent": "complex-mix-C-p2",
+      "receipt": "C-long-complex-mix-C-p2-L0",
+      "charge": true
+    }
+  },
+  "historical": [
+    {
+      "requirement": "A2/R",
+      "receipt": "C-long-complex-mix-C-p2-L0",
+      "use": "natural_terminal_snapshot"
+    }
+  ]
+}

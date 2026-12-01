@@ -1,0 +1,42 @@
+{
+  "G-parity-room-S2-L2-p1-numerics": {
+    "archive": "parity-pixels-01.zip",
+    "member": "arms/G-parity-room-S2-L2-p1-numerics/parity-pixels-v1.gz",
+    "sha256": "0609a458cbc435bf874f7d8a51c32abbbadf93570e8d53c352c0db919e2e2b7e"
+  },
+  "G-parity-room-S3-W-L2-p1-white-spectrum": {
+    "archive": "parity-pixels-01.zip",
+    "member": "arms/G-parity-room-S3-W-L2-p1-white-spectrum/parity-pixels-v1.gz",
+    "sha256": "a8fdaef8bda5a0aadc42170c07a9faa8589289a25aab72f0899d1221fcadc8e4"
+  },
+  "G-parity-room-S3-C-L2-p1-numerics": {
+    "archive": "parity-pixels-02.zip",
+    "member": "arms/G-parity-room-S3-C-L2-p1-numerics/parity-pixels-v1.gz",
+    "sha256": "5a6b5af41d073e3380ab753f78cbcdce96064ee8dbcf80f04ca96f214448e242"
+  },
+  "G-parity-room-S2-L5-p1-numerics": {
+    "archive": "parity-pixels-02.zip",
+    "member": "arms/G-parity-room-S2-L5-p1-numerics/parity-pixels-v1.gz",
+    "sha256": "f8c54b390c89b1f09490481452f7aca0c28b9bf9bdeb7df4ff9d4c6d2d975a16"
+  },
+  "G-parity-room-S3-W-L5-p1-white-spectrum": {
+    "archive": "parity-pixels-03.zip",
+    "member": "arms/G-parity-room-S3-W-L5-p1-white-spectrum/parity-pixels-v1.gz",
+    "sha256": "f63f44be76e9e704d113afd58d71bb51f649f401973125d61682f752b759728e"
+  },
+  "G-parity-room-S3-C-L5-p1-numerics": {
+    "archive": "parity-pixels-03.zip",
+    "member": "arms/G-parity-room-S3-C-L5-p1-numerics/parity-pixels-v1.gz",
+    "sha256": "cae3efc45c859aa4f5823c5f33d1709b63551b7a536b8d6fcf7241a9bedd60a5"
+  },
+  "G-parity-complex-cones-L2-audit": {
+    "archive": "parity-pixels-04.zip",
+    "member": "arms/G-parity-complex-cones-L2-audit/parity-pixels-v1.gz",
+    "sha256": "1a685983997cd4c0f239d0aa1257ce5e66d5a65e5267bd468fdd6e1dd88b816d"
+  },
+  "G-parity-complex-cones-L5-audit": {
+    "archive": "parity-pixels-05.zip",
+    "member": "arms/G-parity-complex-cones-L5-audit/parity-pixels-v1.gz",
+    "sha256": "ef4576886aa757942570cf0d7ebbcca0681f730acb23141a3374947114939082"
+  }
+}

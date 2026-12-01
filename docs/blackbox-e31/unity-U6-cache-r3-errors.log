@@ -1,0 +1,4 @@
+E27 FAIL U6-cache-OK20-once: System.NullReferenceException: Object reference not set to an instance of an object
+E27 FAIL U6-cache-OK20-selective: System.NullReferenceException: Object reference not set to an instance of an object
+E27 FAIL U6-cache-color-full-911-xyziuv-once: System.NullReferenceException: Object reference not set to an instance of an object
+E27 FAIL U6-cache-color-full-911-xyziuv-selective: System.NullReferenceException: Object reference not set to an instance of an object

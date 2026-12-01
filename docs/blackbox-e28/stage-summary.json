@@ -1,0 +1,157 @@
+{
+  "baseline": "d73e7570736d952d99d69b293528444d25bc5da6",
+  "rows": 638,
+  "required": 366,
+  "completed": 362,
+  "completed_required": 360,
+  "matched_trials": 333,
+  "recovered": 185,
+  "historical_cases": 18,
+  "historic_exact_targets": 0,
+  "historical_target_exact_all": false,
+  "stages": {
+    "R": {
+      "required": 19,
+      "completed": 19,
+      "passes": 11,
+      "states": {
+        "completed_fail": 8,
+        "completed_pass": 11
+      }
+    },
+    "C": {
+      "required": 22,
+      "completed": 22,
+      "passes": 19,
+      "states": {
+        "completed_fail": 3,
+        "completed_pass": 19
+      }
+    },
+    "A1": {
+      "required": 60,
+      "completed": 54,
+      "passes": 20,
+      "states": {
+        "not_run": 6,
+        "completed_fail": 34,
+        "completed_pass": 20
+      }
+    },
+    "A2": {
+      "required": 12,
+      "completed": 12,
+      "passes": 6,
+      "states": {
+        "completed_pass": 6,
+        "not_triggered": 24,
+        "completed_fail": 6
+      }
+    },
+    "B": {
+      "required": 53,
+      "completed": 53,
+      "passes": 33,
+      "states": {
+        "completed_fail": 20,
+        "completed_pass": 33,
+        "not_triggered": 60
+      }
+    },
+    "B2": {
+      "required": 1,
+      "completed": 1,
+      "passes": 0,
+      "states": {
+        "not_triggered": 1,
+        "completed_fail": 1
+      }
+    },
+    "D2": {
+      "required": 88,
+      "completed": 88,
+      "passes": 46,
+      "states": {
+        "completed_pass": 46,
+        "completed_fail": 42
+      }
+    },
+    "D1": {
+      "required": 8,
+      "completed": 8,
+      "passes": 6,
+      "states": {
+        "completed_pass": 6,
+        "completed_fail": 2
+      }
+    },
+    "D1W": {
+      "required": 4,
+      "completed": 4,
+      "passes": 3,
+      "states": {
+        "completed_pass": 3,
+        "completed_fail": 1
+      }
+    },
+    "D2X": {
+      "required": 6,
+      "completed": 6,
+      "passes": 5,
+      "states": {
+        "completed_pass": 5,
+        "completed_fail": 1
+      }
+    },
+    "D3": {
+      "required": 26,
+      "completed": 26,
+      "passes": 6,
+      "states": {
+        "completed_pass": 6,
+        "not_triggered": 58,
+        "completed_fail": 20
+      }
+    },
+    "D4": {
+      "required": 20,
+      "completed": 20,
+      "passes": 14,
+      "states": {
+        "completed_fail": 6,
+        "completed_pass": 14
+      }
+    },
+    "E1": {
+      "required": 18,
+      "completed": 18,
+      "passes": 12,
+      "states": {
+        "completed_pass": 12,
+        "not_triggered": 57,
+        "completed_fail": 6
+      }
+    },
+    "E2": {
+      "required": 12,
+      "completed": 12,
+      "passes": 2,
+      "states": {
+        "completed_fail": 10,
+        "not_triggered": 18,
+        "completed_pass": 2
+      }
+    },
+    "F": {
+      "required": 17,
+      "completed": 19,
+      "passes": 17,
+      "states": {
+        "completed_pass": 17,
+        "not_triggered": 52,
+        "completed_fail": 2
+      }
+    }
+  },
+  "ledger_errors": []
+}

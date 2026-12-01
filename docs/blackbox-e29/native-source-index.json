@@ -1,0 +1,22 @@
+{
+  "224699871e10df6f9357bb54fc409892b725bfe19d7198edeff4093c1d457ba9": {
+    "file": "native-source-r1.zip",
+    "sha256": "692bdff9d6604ae8b9f1ea862466ed8ab40b278426c933b78206979812316f6e",
+    "manifest": "manifest-r1.json"
+  },
+  "c0a2b6948656da83f2588ae5739e2d3cbcff830879cb62dd286f619c615e9548": {
+    "file": "native-source-r2foundation.zip",
+    "sha256": "cf7dfa8ab9511ffe8f1990223a887d45ffdbc691220faaeb66743915c35af5ce",
+    "manifest": "manifest-r2foundation.json"
+  },
+  "5ae7960d5c49ee24c94d31468758ba912adbaa765b1d32b35607537592bf207b": {
+    "file": "native-source-r2mechlane.zip",
+    "sha256": "bcdc94f62b97fa01117fbf05b04e2230d68b08e817f65c437385ebf294c12843",
+    "manifest": "manifest-r2mechlane.json"
+  },
+  "ab7dd2dd0f06f19233b4018043036265a7c37562b05ac109739afb137dcc991e": {
+    "file": "native-source-r2.zip",
+    "sha256": "2e494c8aedcc85429704cdaf7ff35915b838656cee0cfe859e04169741e9ce99",
+    "manifest": "manifest-r2.json"
+  }
+}
