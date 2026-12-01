@@ -1,0 +1,5 @@
+scene,seed,scene_hash,mesh_renderers,unreadable,no_direct_enabled_collider,enabled_colliders,triangles,plane_groups,eligible_groups,mesh_area_m2,eligible_area_m2,legality,collider_caveat
+room,1109,5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084,15,0,0,15,180,57,33,502.141204670072,496.838003963232,global_box_and_enabled_colliders_6cm,direct component association only; a mesh may lack collider coverage
+room,2903,5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084,15,0,0,15,180,57,33,502.141204670072,496.838003963232,global_box_and_enabled_colliders_6cm,direct component association only; a mesh may lack collider coverage
+complex,1109,f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501,99,0,49,50,2616,438,90,675.84542852224,664.035624485929,global_box_and_enabled_colliders_6cm,direct component association only; a mesh may lack collider coverage
+complex,2903,f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501,99,0,49,50,2616,438,90,675.84542852224,664.035624485929,global_box_and_enabled_colliders_6cm,direct component association only; a mesh may lack collider coverage

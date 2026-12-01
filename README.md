@@ -10,6 +10,7 @@ Unity 插件用**场景自身渲染的最终 RGB**优化可编辑的 3D 灯具�
 - E22 的七灯联合求解、HDR 损失对照和 OLAT 验证见 [混合 RGB 联合恢复、HDR 压缩与几何分组](docs/blackbox-e22/README.md)。
 - E23–E24 的原生有限差分、有效可见性与扰动尺度对照见 [E23](docs/blackbox-e23/README.md) 和 [E24](docs/blackbox-e24/README.md)。
 - E28 的方向消融、自适应探索、Spot、独立 GT 及分阶段台账见 [E28 实验报告](docs/blackbox-e28/README.md)。
+- E32-C 的候选灯位覆盖、原生响应字典与冻结 L0 恢复见 [Candidate MVP 实验报告](docs/blackbox-e32-c/README.md)。
 
 | 路径 | 内容 |
 |---|---|

@@ -1,0 +1,15 @@
+source,scope,train_views,xyz_cm_bin,max_abs_logI_bin,initial_F_bin,weakest_response_l2_bin,n,pass_count,success_fraction,wilson_low,wilson_high,independent_targets,calibration,member_ids
+E32-C,core,1,gt_60,gt_1,gt_0.1,gt_0.2,6,2,0.3333333333333333,0.09677141110578041,0.700006684861608,3,insufficient_sample,room-near2-1109-C2;room-free3-1109-C2;room-free3-2903-C2;complex-near3-1109-C1;complex-near3-1109-C2;complex-near3-2903-C2
+E32-C,core,1,gt_60,gt_1,gt_0.1,le_0.2,3,1,0.3333333333333333,0.06149194472039621,0.7923403991979522,2,insufficient_sample,complex-free2-2903-C2;complex-free2-2903-C1;room-free3-2903-C1
+E32-C,core,1,gt_60,le_0.25,le_0.1,gt_0.2,1,1,1.0,0.20654931437723745,1.0,1,insufficient_sample,complex-free2-1109-C1
+E32-C,core,1,gt_60,le_0.5,gt_0.1,gt_0.2,7,1,0.14285714285714285,0.02567962434474355,0.5131278292743189,3,insufficient_sample,room-near2-1109-C0;room-near2-2903-C0;complex-free2-1109-C0;complex-free2-2903-C0;room-free3-1109-C0;room-free3-1109-C1;room-free3-2903-C0
+E32-C,core,1,gt_60,le_1,gt_0.1,gt_0.2,4,3,0.75,0.30064184258240184,0.9544127391902995,2,insufficient_sample,room-near2-1109-C1;room-near2-2903-C1;room-near2-2903-C2;complex-near3-2903-C1
+E32-C,core,1,gt_60,le_1,gt_0.1,le_0.2,2,0,0.0,0.0,0.6576197724933469,1,insufficient_sample,complex-near3-1109-C0;complex-near3-2903-C0
+E32-C,core,1,gt_60,le_1,le_0.1,gt_0.2,1,1,1.0,0.20654931437723745,1.0,1,insufficient_sample,complex-free2-1109-C2
+E32-C,multiview,3,gt_60,le_1,gt_0.1,gt_0.2,1,1,1.0,0.20654931437723745,1.0,1,insufficient_sample,room-free3-multi-1109-C1
+E31_frozen_D,historical_combined,,10,,,,4,0,0.0,0.0,0.4898908364545973,,unestablished,
+E31_frozen_D,historical_combined,,20,,,,4,0,0.0,0.0,0.4898908364545973,,unestablished,
+E31_frozen_D,historical_combined,,30,,,,4,0,0.0,0.0,0.4898908364545973,,unestablished,
+E31_frozen_D,historical_independent,,20,,,,4,3,0.75,0.30064184258240184,0.9544127391902995,,unestablished,
+E31_frozen_D,historical_independent,,30,,,,4,0,0.0,0.0,0.4898908364545973,,unestablished,
+E31_frozen_D,historical_pooled,,,,,,20,3,0.15,0.052368745896216595,0.36041886474075696,,unestablished,

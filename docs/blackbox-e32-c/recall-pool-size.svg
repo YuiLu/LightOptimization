@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 756 430">
+<rect width="100%" height="100%" fill="#fff"/>
+<g fill="#20252b" font-family="Arial, sans-serif" font-size="13">
+<text x="84" y="30" font-size="19" font-weight="bold">Nearest-lamp recall by nested pool size</text>
+<text x="19" y="200" text-anchor="middle" transform="rotate(-90 19 200)">Per-lamp recall</text>
+<line x1="84" y1="357.0" x2="596" y2="357.0" stroke="#dce2e7"/>
+<text x="72" y="361.0" text-anchor="end">0%</text>
+<line x1="84" y1="296.0" x2="596" y2="296.0" stroke="#dce2e7"/>
+<text x="72" y="300.0" text-anchor="end">20%</text>
+<line x1="84" y1="235.0" x2="596" y2="235.0" stroke="#dce2e7"/>
+<text x="72" y="239.0" text-anchor="end">40%</text>
+<line x1="84" y1="173.99999999999997" x2="596" y2="173.99999999999997" stroke="#dce2e7"/>
+<text x="72" y="177.99999999999997" text-anchor="end">60%</text>
+<line x1="84" y1="113.0" x2="596" y2="113.0" stroke="#dce2e7"/>
+<text x="72" y="117.0" text-anchor="end">80%</text>
+<line x1="84" y1="52.0" x2="596" y2="52.0" stroke="#dce2e7"/>
+<text x="72" y="56.0" text-anchor="end">100%</text>
+<line x1="84" y1="52" x2="84" y2="357" stroke="#59636f"/>
+<line x1="84" y1="357" x2="596" y2="357" stroke="#59636f"/>
+<text x="84.0" y="377" text-anchor="middle">32</text>
+<text x="254.66666666666666" y="377" text-anchor="middle">64</text>
+<text x="596.0" y="377" text-anchor="middle">128</text>
+<text x="340.0" y="405" text-anchor="middle">Candidates in pool</text>
+<polyline points="84,341.75 254.667,341.75 596,341.75" fill="none" stroke="#126f9a" stroke-width="2.6" />
+<circle cx="84" cy="341.75" r="3.3" fill="#126f9a" stroke="#fff"/>
+<circle cx="254.667" cy="341.75" r="3.3" fill="#126f9a" stroke="#fff"/>
+<circle cx="596" cy="341.75" r="3.3" fill="#126f9a" stroke="#fff"/>
+<line x1="617" y1="76" x2="645" y2="76" stroke="#126f9a" stroke-width="2.6" />
+<text x="651" y="80" >U at 20 cm</text>
+<polyline points="84,357 254.667,357 596,357" fill="none" stroke="#126f9a" stroke-width="2.6" stroke-dasharray="8 5"/>
+<circle cx="84" cy="357" r="3.3" fill="#126f9a" stroke="#fff"/>
+<circle cx="254.667" cy="357" r="3.3" fill="#126f9a" stroke="#fff"/>
+<circle cx="596" cy="357" r="3.3" fill="#126f9a" stroke="#fff"/>
+<line x1="617" y1="103" x2="645" y2="103" stroke="#126f9a" stroke-width="2.6" stroke-dasharray="8 5"/>
+<text x="651" y="107" >G at 20 cm</text>
+<polyline points="84,341.75 254.667,341.75 596,311.25" fill="none" stroke="#af451f" stroke-width="2.6" />
+<circle cx="84" cy="341.75" r="3.3" fill="#af451f" stroke="#fff"/>
+<circle cx="254.667" cy="341.75" r="3.3" fill="#af451f" stroke="#fff"/>
+<circle cx="596" cy="311.25" r="3.3" fill="#af451f" stroke="#fff"/>
+<line x1="617" y1="130" x2="645" y2="130" stroke="#af451f" stroke-width="2.6" />
+<text x="651" y="134" >U at 30 cm</text>
+<polyline points="84,341.75 254.667,341.75 596,341.75" fill="none" stroke="#af451f" stroke-width="2.6" stroke-dasharray="8 5"/>
+<circle cx="84" cy="341.75" r="3.3" fill="#af451f" stroke="#fff"/>
+<circle cx="254.667" cy="341.75" r="3.3" fill="#af451f" stroke="#fff"/>
+<circle cx="596" cy="341.75" r="3.3" fill="#af451f" stroke="#fff"/>
+<line x1="617" y1="157" x2="645" y2="157" stroke="#af451f" stroke-width="2.6" stroke-dasharray="8 5"/>
+<text x="651" y="161" >G at 30 cm</text>
+<polyline points="84,311.25 254.667,265.5 596,189.25" fill="none" stroke="#4c7e32" stroke-width="2.6" />
+<circle cx="84" cy="311.25" r="3.3" fill="#4c7e32" stroke="#fff"/>
+<circle cx="254.667" cy="265.5" r="3.3" fill="#4c7e32" stroke="#fff"/>
+<circle cx="596" cy="189.25" r="3.3" fill="#4c7e32" stroke="#fff"/>
+<line x1="617" y1="184" x2="645" y2="184" stroke="#4c7e32" stroke-width="2.6" />
+<text x="651" y="188" >U at 60 cm</text>
+<polyline points="84,311.25 254.667,296 596,265.5" fill="none" stroke="#4c7e32" stroke-width="2.6" stroke-dasharray="8 5"/>
+<circle cx="84" cy="311.25" r="3.3" fill="#4c7e32" stroke="#fff"/>
+<circle cx="254.667" cy="296" r="3.3" fill="#4c7e32" stroke="#fff"/>
+<circle cx="596" cy="265.5" r="3.3" fill="#4c7e32" stroke="#fff"/>
+<line x1="617" y1="211" x2="645" y2="211" stroke="#4c7e32" stroke-width="2.6" stroke-dasharray="8 5"/>
+<text x="651" y="215" >G at 60 cm</text>
+</g></svg>

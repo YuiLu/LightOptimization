@@ -1,0 +1,3634 @@
+{
+  "archives": {
+    "frozen-inputs.zip": {
+      "bytes": 18345110,
+      "members": {
+        "evaluator/core-held.json": {
+          "bytes": 4009,
+          "sha256": "57cefd468ed775ff734503b8d104ba1332a08ee65da2b5ecac7591d6b0fb547f"
+        },
+        "evaluator/core-held/complex-free2/pixels.rgb": {
+          "bytes": 2752512,
+          "sha256": "fe48b1df99da1d4282542ba9aac19973ba48c54cb40e19b8cac9d28f10dc4ef5"
+        },
+        "evaluator/core-held/complex-free2/render.json": {
+          "bytes": 338,
+          "sha256": "2b971c648733637945ebad95f5c3edeeb350f2ec452c5773ce05114586195075"
+        },
+        "evaluator/core-held/complex-free2/scene.json": {
+          "bytes": 3701,
+          "sha256": "0a646d26b06d1148d24f09e74fe78d60744373c0a4485d41520ceda0d916c30d"
+        },
+        "evaluator/core-held/complex-near3/pixels.rgb": {
+          "bytes": 2752512,
+          "sha256": "47944afd2aa375a93b5ca8623aa1dc28471301994ef13e71eb8631d669c8a4e2"
+        },
+        "evaluator/core-held/complex-near3/render.json": {
+          "bytes": 338,
+          "sha256": "eef520d96216e7fefbea0c3a82d425302162eb88ee8226d493f1f15f75e27d9f"
+        },
+        "evaluator/core-held/complex-near3/scene.json": {
+          "bytes": 3701,
+          "sha256": "0a646d26b06d1148d24f09e74fe78d60744373c0a4485d41520ceda0d916c30d"
+        },
+        "evaluator/core-held/room-free3-multi/pixels.rgb": {
+          "bytes": 1376256,
+          "sha256": "a2e89d059519d11ad07b5ba09d23b0d2b79ae85d54ad357ceb5795bfb16f064f"
+        },
+        "evaluator/core-held/room-free3-multi/render.json": {
+          "bytes": 312,
+          "sha256": "d047eecbce278b827667fa7c362e56e882333c5b7cedfacab8f9b44677d91069"
+        },
+        "evaluator/core-held/room-free3-multi/scene.json": {
+          "bytes": 2586,
+          "sha256": "6deedd13fa8fb545c5a66a132651f196b6ce04964d4ddb05f3bf2f85f186b847"
+        },
+        "evaluator/core-held/room-free3/pixels.rgb": {
+          "bytes": 2752512,
+          "sha256": "a950be0cf5dd7144b154e9fcf5501ab76b53657c9e928bb64e28f2af56f5bec1"
+        },
+        "evaluator/core-held/room-free3/render.json": {
+          "bytes": 348,
+          "sha256": "86de1c3c08b54de2c25b2fcd4432f3b161a7d954ff550b9f7eaa13b28a8a4b83"
+        },
+        "evaluator/core-held/room-free3/scene.json": {
+          "bytes": 3723,
+          "sha256": "7513320db8666fb112b4a97a84b1e1d68c7c01dfbf7557d7c7b1c5c08a916834"
+        },
+        "evaluator/core-held/room-near2/pixels.rgb": {
+          "bytes": 2752512,
+          "sha256": "a7fdaf67f6b863e726514af5054033e94d6054f5f833a85da7df51e93e7c9ffe"
+        },
+        "evaluator/core-held/room-near2/render.json": {
+          "bytes": 338,
+          "sha256": "4a7d34d491c6348386a1b0fe75f4f29f853afac64306960d859f40a1ce391aa4"
+        },
+        "evaluator/core-held/room-near2/scene.json": {
+          "bytes": 3723,
+          "sha256": "7513320db8666fb112b4a97a84b1e1d68c7c01dfbf7557d7c7b1c5c08a916834"
+        },
+        "evaluator/core-multi/room-free3-multi/pixels.rgb": {
+          "bytes": 4128768,
+          "sha256": "e29d5babb4b3d3f8363dee92f821acf858a41f7babacec5edf20c4164ddf36a6"
+        },
+        "evaluator/core-multi/room-free3-multi/render.json": {
+          "bytes": 363,
+          "sha256": "b822e2b2792dd6b37832f0ef56ea3c94c7839108c4ae76e5f1e5e084bd67dab6"
+        },
+        "evaluator/core-multi/room-free3-multi/scene.json": {
+          "bytes": 4920,
+          "sha256": "97a1a0e852d9667cf20143d6c8aaf91826fe96c4251f47dba8cd319236a3b464"
+        },
+        "evaluator/core-replay.json": {
+          "bytes": 3987,
+          "sha256": "c5e7d68f40c1013681a7cbf39080869b618956b8718f2aa223346635c908758b"
+        },
+        "evaluator/core-replay/complex-free2/render.json": {
+          "bytes": 311,
+          "sha256": "3190a716b3704426fbd2851bda4c479124de34a14ef9d480d7b6c1c0ccfd40c7"
+        },
+        "evaluator/core-replay/complex-free2/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "evaluator/core-replay/complex-near3/render.json": {
+          "bytes": 311,
+          "sha256": "2b4c737ebaee9607438f5d7a50029083db7f0fe0bcaa0ad9d08e33dc25fe4986"
+        },
+        "evaluator/core-replay/complex-near3/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "evaluator/core-replay/room-free3-multi/render.json": {
+          "bytes": 373,
+          "sha256": "b83a81045efafd8b5869bd5e3ba2cc3a5ba007e6d120cd68f859423a52b86beb"
+        },
+        "evaluator/core-replay/room-free3-multi/scene.json": {
+          "bytes": 4920,
+          "sha256": "97a1a0e852d9667cf20143d6c8aaf91826fe96c4251f47dba8cd319236a3b464"
+        },
+        "evaluator/core-replay/room-free3/render.json": {
+          "bytes": 312,
+          "sha256": "e70eeb9b3ecfdced6774068f99aaa3204a9884d5a96125fece8799c9244c35f6"
+        },
+        "evaluator/core-replay/room-free3/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "evaluator/core-replay/room-near2/render.json": {
+          "bytes": 321,
+          "sha256": "c838e84e6f32926a5ebb97b1a33d69ba8254a3170c81ba02d5dde99c4a8ed721"
+        },
+        "evaluator/core-replay/room-near2/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "evaluator/core-roundtrip.json": {
+          "bytes": 1702,
+          "sha256": "f79def985bd85e9b864b0e24e2d2ce39d2426dcae3f64dcc2f84d43c61041df6"
+        },
+        "evaluator/core-targets.json": {
+          "bytes": 3134,
+          "sha256": "2f57ccc070441c6adbe8e9a83d3b2872cba77b3d3861510c8d537343d87f97e8"
+        },
+        "evaluator/core-train.json": {
+          "bytes": 328573,
+          "sha256": "b796545cb32726fefe18bc0b453603b94141b45bc8e3b15e5d44515353638c74"
+        },
+        "evaluator/core-train/complex-free2/oracle-options.csv": {
+          "bytes": 4242,
+          "sha256": "416f424e97a1d011fc49b7bba6b1965d4f430958648d12153695d91c5cbeff1b"
+        },
+        "evaluator/core-train/complex-free2/pixels.rgb": {
+          "bytes": 1376256,
+          "sha256": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6"
+        },
+        "evaluator/core-train/complex-free2/render.json": {
+          "bytes": 311,
+          "sha256": "cc966f7a38a3ed99918770b2556898421e9209ca89ef262ff8e51d42c0384e0b"
+        },
+        "evaluator/core-train/complex-free2/rig.json": {
+          "bytes": 481,
+          "sha256": "d71ddcb1e5ea04113f52c709e3defb7f75e90d88922c8436b3364bef6b27c417"
+        },
+        "evaluator/core-train/complex-free2/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "evaluator/core-train/complex-near3/oracle-options.csv": {
+          "bytes": 6186,
+          "sha256": "0fa85f2702bf3f86cb8abe6ec7c76d82d9515a5a8770ce3f0436ee0115725d76"
+        },
+        "evaluator/core-train/complex-near3/pixels.rgb": {
+          "bytes": 1376256,
+          "sha256": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b"
+        },
+        "evaluator/core-train/complex-near3/render.json": {
+          "bytes": 321,
+          "sha256": "fa354e149ea1a44a1cba73d7cf92ee8fd01f6ea28c5ab6147df07d17319c0e12"
+        },
+        "evaluator/core-train/complex-near3/rig.json": {
+          "bytes": 702,
+          "sha256": "357a1932ae01556070be96197d166483915f878cec33daf7d1803a79d525d8d1"
+        },
+        "evaluator/core-train/complex-near3/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "evaluator/core-train/room-free3/oracle-options.csv": {
+          "bytes": 5891,
+          "sha256": "a7061fbb93d9aefd3905d8a30461768565c15a09926333042c61f99a4a716458"
+        },
+        "evaluator/core-train/room-free3/pixels.rgb": {
+          "bytes": 1376256,
+          "sha256": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b"
+        },
+        "evaluator/core-train/room-free3/render.json": {
+          "bytes": 322,
+          "sha256": "95e1a81dcc005bcb1e0776763df94659cd2e9464cbd7c1e369e3fb52ce1ac7c4"
+        },
+        "evaluator/core-train/room-free3/rig.json": {
+          "bytes": 701,
+          "sha256": "06cda24195791cb1bc0344ba747d480c390efb3fcfba957a98abfc0a7ab5cc62"
+        },
+        "evaluator/core-train/room-free3/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "evaluator/core-train/room-near2/oracle-options.csv": {
+          "bytes": 3837,
+          "sha256": "88ba6b6786fb7cdad430f3ae7520eea83da7d2b7cb6b2c0bbf6aba28c55c06cf"
+        },
+        "evaluator/core-train/room-near2/pixels.rgb": {
+          "bytes": 1376256,
+          "sha256": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6"
+        },
+        "evaluator/core-train/room-near2/render.json": {
+          "bytes": 312,
+          "sha256": "c7549cf4dea8f4c78bd60c0a84ead16949cd1de80c8f8b70fda63d2dd7d021b2"
+        },
+        "evaluator/core-train/room-near2/rig.json": {
+          "bytes": 483,
+          "sha256": "c1cecc1bbecfaca8029a135695f5b1dda2bf97258898997c71b8cf06106e369e"
+        },
+        "evaluator/core-train/room-near2/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "freeze.json": {
+          "bytes": 10890,
+          "sha256": "78c8b4b0754a1bb57e2d71a6ea9930fcc9774214ee18399238cb7fd08dc9fc45"
+        },
+        "unity-project/Assets/Scenes.meta": {
+          "bytes": 172,
+          "sha256": "08c0e8c465719d601c55ab5529cec94e27bb68072036794f737c9f7848bc40fa"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom.meta": {
+          "bytes": 172,
+          "sha256": "1d332486dc362756fc81b65e582c24998a61245d2df638a01940fcc40ba2522b"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom.unity": {
+          "bytes": 281831,
+          "sha256": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom.unity.meta": {
+          "bytes": 155,
+          "sha256": "9344f75c88a1b6c4d1623ea281f46e235d0a4394567f339656bc9e54d26e5b59"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat": {
+          "bytes": 3658,
+          "sha256": "9951bea52542ede766f3c3b90f5da795ae40c0c09eb8d61f3bf4f2661454c1f7"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat.meta": {
+          "bytes": 188,
+          "sha256": "d7343177c29a458ad4c31490b9650ad900e883e0b9edea8e7103ccafd1ac5c64"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat": {
+          "bytes": 3659,
+          "sha256": "d2e33d469b89a8ff65373542cc449015267fa5598f6867f47b65a3c0d2402fe7"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat.meta": {
+          "bytes": 188,
+          "sha256": "1af171199e90f325d1b2cea1299da068a887a75d86b11732af7d02fb18fee89d"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat": {
+          "bytes": 3658,
+          "sha256": "9575d273bbcd9b2933681b8d5ab70656713b214aaed8ed459b2b1310cb881acf"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat.meta": {
+          "bytes": 188,
+          "sha256": "5a8766cca30341de357bfadba1612548eb508e2f88fc48bb61645328b6b1a42a"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat": {
+          "bytes": 3659,
+          "sha256": "d66fc8a0da9ab5cafcace190d751d44e84ecc9b3a04cd17fb1f00feef8bcbafc"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat.meta": {
+          "bytes": 188,
+          "sha256": "fc9c29807ef5221980c77aba2389aa6c2dd6c5e9f7bf4e95c0dfbeeaaec14c56"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat": {
+          "bytes": 3649,
+          "sha256": "a90e0d8f17ecf550f92649bcd6f18232fc39dd0761b6e6b9fa07d5fb5fc46dee"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat.meta": {
+          "bytes": 188,
+          "sha256": "903e53ec716a76b8d006e87771117baf22a9e2e86968370c9e4191d43c889b48"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat": {
+          "bytes": 3659,
+          "sha256": "18c3fbad09e1920cfee72b6687437758236bfb7ffa6eacb2e48c88f762141e52"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat.meta": {
+          "bytes": 188,
+          "sha256": "59f1113c8641933ca1e2c00353bf952480dff48de3991d17f9347c3d98b31408"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting": {
+          "bytes": 1879,
+          "sha256": "f1707aa128db32f0e2fa73e6304f0f3b0ed77d6c7472051a1cb0675e2c0696c1"
+        },
+        "unity-project/Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting.meta": {
+          "bytes": 200,
+          "sha256": "b023fd82b73ca5966785195f3b2aaf415424f5b7025de5cd2691342fc81eace0"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom.meta": {
+          "bytes": 172,
+          "sha256": "df245bd6d87739f50b7ef71a8aa76ce177c945709cfc72fddcc3f824b45ce3ab"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom.unity": {
+          "bytes": 66374,
+          "sha256": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom.unity.meta": {
+          "bytes": 155,
+          "sha256": "680245cca7b3aa6c96e1a8db930dd316fcb882b3b584a51db07220f9c5e8c642"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomDark.mat": {
+          "bytes": 3656,
+          "sha256": "ab6273f0801bebba8fff483d38b387a72cfaa25c3ebaf54233f8d2e97921a3ef"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomDark.mat.meta": {
+          "bytes": 188,
+          "sha256": "5eb258b096ca5d77820b23fcd751a28f4bd95ad4e7fa54ba39dc7095d25a9e8b"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomFabric.mat": {
+          "bytes": 3657,
+          "sha256": "9bec616e7c361df7e87abbdfdf89466cf723bf7f8c879b38f4dd9a15d37c9526"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomFabric.mat.meta": {
+          "bytes": 188,
+          "sha256": "1bd626315126cb8c5e50344a3ac5310d8c982929310705002a3ced50b5897891"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomFloor.mat": {
+          "bytes": 3656,
+          "sha256": "bd06183fffa9b5fe7fb78e03c805898553d46d56a5a32a78bd99bb0eee2ba96c"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomFloor.mat.meta": {
+          "bytes": 188,
+          "sha256": "3f4495d36b8213e6bceca271e616366c6a5ae28c2d27f90b4d91b1ce52394578"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomWall.mat": {
+          "bytes": 3644,
+          "sha256": "646c523fc8ac798ec9d645a8702e5a8ea8c58879cfa16f6b6db7945437b17b5e"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomWall.mat.meta": {
+          "bytes": 188,
+          "sha256": "c6a5e68107ea7fdc2f57068a1337e21d41e7757f78a4418e746be9e33cc11d72"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomWood.mat": {
+          "bytes": 3648,
+          "sha256": "c2d9739e15f0b61eabc2402f399d221f5c0a6d4ab4d600f151772f1873a5daa5"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/RoomWood.mat.meta": {
+          "bytes": 188,
+          "sha256": "3ddaa096f7e54710347a9d9a924ea79199f24b535adfb218cb9905c2c255acaa"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting": {
+          "bytes": 1872,
+          "sha256": "919f57cf273febd03e05e2e32063205cd2484e02f04423bb9863d52214edcc16"
+        },
+        "unity-project/Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting.meta": {
+          "bytes": 200,
+          "sha256": "81a5d08d809805bedec11181de82d35fdfba4ba8f7db474d98ae44dc4c0fb379"
+        },
+        "unity-project/Assets/Settings.meta": {
+          "bytes": 172,
+          "sha256": "4890d40f11644719d6e15e13baff844f7882710742b48c6b38cd8505e6cd78a8"
+        },
+        "unity-project/Assets/Settings/URP-HighFidelity-Renderer.asset": {
+          "bytes": 2630,
+          "sha256": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662"
+        },
+        "unity-project/Assets/Settings/URP-HighFidelity-Renderer.asset.meta": {
+          "bytes": 189,
+          "sha256": "6b8ffb65d8598ee8ed5903900d32a76ac540b1c24a954d31eeb491a2e85187e4"
+        },
+        "unity-project/Assets/Settings/URP-HighFidelity.asset": {
+          "bytes": 3721,
+          "sha256": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c"
+        },
+        "unity-project/Assets/Settings/URP-HighFidelity.asset.meta": {
+          "bytes": 189,
+          "sha256": "c99b7cfe7ce74e18246eafb025a3b4b2e14c30214548253f598e347eba7b4cc8"
+        },
+        "unity-project/Assets/UniversalRenderPipelineGlobalSettings.asset": {
+          "bytes": 933,
+          "sha256": "bdac5e6c90cf14fc41a2ee0152632b26464873a2c46926eff322ba060f4dd5c5"
+        },
+        "unity-project/Assets/UniversalRenderPipelineGlobalSettings.asset.meta": {
+          "bytes": 189,
+          "sha256": "38c2cde2fc96f18c2da56d8ead6ef636cc5bea5782672aaf49e8fdf334170060"
+        },
+        "unity-project/Packages/manifest.json": {
+          "bytes": 1943,
+          "sha256": "388807461572c3ed65b1185267c24a306d79fe2d0f302e0b596387f309e322bb"
+        },
+        "unity-project/Packages/packages-lock.json": {
+          "bytes": 11442,
+          "sha256": "252ae752c1b072f43566c3a3737a5a3e7e34b7eef50173075059883caee4e00f"
+        },
+        "unity-project/ProjectSettings/GraphicsSettings.asset": {
+          "bytes": 2528,
+          "sha256": "e776e619751a9f77a46aa0100ef62664ecc95395557f16455c896f27c21a0e68"
+        },
+        "unity-project/ProjectSettings/ProjectSettings.asset": {
+          "bytes": 25702,
+          "sha256": "1532330f38f79a24e8c8bbdb32fbdc7162836db68c67a702869ea4e34e27dc4f"
+        },
+        "unity-project/ProjectSettings/ProjectVersion.txt": {
+          "bytes": 91,
+          "sha256": "93eba324bad77e6764a40d1b8a2020e7b69424102a2b2f3b17b69afdf7dd67a0"
+        },
+        "unity-project/ProjectSettings/QualitySettings.asset": {
+          "bytes": 4952,
+          "sha256": "01f26df77dd27248646bf3d35959b18abf38114d96f6eaa02ec31c274575e422"
+        }
+      },
+      "sha256": "0d84357152d053b5706f7d6c905c672c9a1ef4738009f06252addd72c6145c00"
+    },
+    "native-evidence.zip": {
+      "bytes": 1154674,
+      "members": {
+        "blind/comparisons.json": {
+          "bytes": 440,
+          "sha256": "09f54e0414323e1b1f10e3a1ecc3c4ee22eb127f83b83983a320f6caecb6619a"
+        },
+        "blind/comparisons/room-free3-multi-1109-C1/choice.csv": {
+          "bytes": 23509,
+          "sha256": "222a1a2a5712c51b4c95f5dc8d8d259a3f9c404c923c964eddad1cb2a845eb3e"
+        },
+        "blind/comparisons/room-free3-multi-1109-C1/draws.csv": {
+          "bytes": 37085,
+          "sha256": "a108b1337627bbbf024285c790228ce636a0956829fe3c85ca05b439f472792d"
+        },
+        "blind/comparisons/room-free3-multi-1109-C1/online-pool.csv": {
+          "bytes": 6722,
+          "sha256": "5e25ad9d3b2a96e86ebe31c6028e416de7929734a8a4127af9a4f7ced9cf4a20"
+        },
+        "blind/comparisons/room-free3-multi-1109-C1/result.json": {
+          "bytes": 2922,
+          "sha256": "92cf7ba321d0735ca6cfd885ea3bdd8368b879fe1ff162dd2ea18bc526ddbec4"
+        },
+        "blind/comparisons/room-free3-multi-1109-C1/scene.json": {
+          "bytes": 4920,
+          "sha256": "97a1a0e852d9667cf20143d6c8aaf91826fe96c4251f47dba8cd319236a3b464"
+        },
+        "blind/comparisons/room-free3-multi-1109-C1/scores.csv": {
+          "bytes": 53562,
+          "sha256": "6111440e75a6f32021991ac6758003ee88f9ee4034ba41cd3be0605e665defeb"
+        },
+        "blind/comparisons/room-free3-multi-1109-C1/selected.csv": {
+          "bytes": 163,
+          "sha256": "7e1fa7b19d4ae26e8c6538a45208d73f7b5f60e46d6f425a6db49662cb1d9304"
+        },
+        "blind/main.json": {
+          "bytes": 9001,
+          "sha256": "827351e0c62033c9ea56ed3bfa8196b0670e14d5f33baa2fafda042d1fe0b7ce"
+        },
+        "blind/main/complex-free2-1109-C0/draws.csv": {
+          "bytes": 4092,
+          "sha256": "51319735905880b2f84033ed78b0acc0b5e420506435d707dbd3b779811608c4"
+        },
+        "blind/main/complex-free2-1109-C0/online-pool.csv": {
+          "bytes": 380,
+          "sha256": "d67da2a0f9cef27bec3a501283da288d44078b40be4c4d86ab556af29b9070ce"
+        },
+        "blind/main/complex-free2-1109-C0/result.json": {
+          "bytes": 2334,
+          "sha256": "573ca7f10554bd6730e16941a19e1b0ac26d484bc2e6e58baa8ad4268c6e1496"
+        },
+        "blind/main/complex-free2-1109-C0/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-free2-1109-C0/scores.csv": {
+          "bytes": 4844,
+          "sha256": "ea41c41e501287f8b041d9344061782f7652578624881abac952fc83c228daab"
+        },
+        "blind/main/complex-free2-1109-C1/choice.csv": {
+          "bytes": 16020,
+          "sha256": "d62b9abb80057c5536f2e57abd99f1e8ff56a400f064d69426d065c33ce7a857"
+        },
+        "blind/main/complex-free2-1109-C1/draws.csv": {
+          "bytes": 12045,
+          "sha256": "8ab2745eff848d7b289301553a938817151a63e95151decea6e17792c4fe891b"
+        },
+        "blind/main/complex-free2-1109-C1/online-pool.csv": {
+          "bytes": 6825,
+          "sha256": "92f6b58572f961155f225158b599083b2f6b2d0295bbef9f608bd066d5b24076"
+        },
+        "blind/main/complex-free2-1109-C1/result.json": {
+          "bytes": 2423,
+          "sha256": "621449b59005e1dd5d35bf7c3783a0ce8543d0586fe83c65695ccbfe5a57c358"
+        },
+        "blind/main/complex-free2-1109-C1/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-free2-1109-C1/scores.csv": {
+          "bytes": 12112,
+          "sha256": "4065bf9c6efc1714bc35404149982a65a0fd47b323fcd1e33c39f485023f9021"
+        },
+        "blind/main/complex-free2-1109-C1/selected.csv": {
+          "bytes": 120,
+          "sha256": "ac7f05d5232038a8d4a96a2d6e4352da160d1bb032ff742f1091f7eb6909d0fa"
+        },
+        "blind/main/complex-free2-1109-C2/choice.csv": {
+          "bytes": 16007,
+          "sha256": "fb656fac8dd3536a9fbe27f1ea1ecb8fee4129f99db8e7179f59ff10c4dec88e"
+        },
+        "blind/main/complex-free2-1109-C2/draws.csv": {
+          "bytes": 19825,
+          "sha256": "9dd15f9e923fa7a2c51117ecec8908aa119aa155f13ad5262b7f8643b65464da"
+        },
+        "blind/main/complex-free2-1109-C2/geometry.csv": {
+          "bytes": 196,
+          "sha256": "5f0ff25f443af7c2e84bb55c7f7b2fae5b52b2a2a321e8d34400ecb68d4a7d68"
+        },
+        "blind/main/complex-free2-1109-C2/online-pool.csv": {
+          "bytes": 6743,
+          "sha256": "32ab6e02cf7e7eabb63666d8c81561e2d8c53febd1a31c8068643cc1c41277fe"
+        },
+        "blind/main/complex-free2-1109-C2/planes.csv": {
+          "bytes": 3165,
+          "sha256": "690ac6a98c942a3d3bb15169f60363febd1478dae680c9d70035230e8b4df14a"
+        },
+        "blind/main/complex-free2-1109-C2/result.json": {
+          "bytes": 2453,
+          "sha256": "84477e2707e25e900df32c6ece16627e7f0df85d48cea9888e34ad6adaf6f7c9"
+        },
+        "blind/main/complex-free2-1109-C2/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-free2-1109-C2/scores.csv": {
+          "bytes": 23463,
+          "sha256": "803763d4bc9c8d6c1763c4c2343a5a8031cab63c26c414b3375dc1a270f9ec2a"
+        },
+        "blind/main/complex-free2-1109-C2/selected.csv": {
+          "bytes": 121,
+          "sha256": "e1b634a3b8950cbcc4508569877b3bb8bfd1d6232a3eb5866c4849d678e0ae6e"
+        },
+        "blind/main/complex-free2-2903-C0/draws.csv": {
+          "bytes": 8494,
+          "sha256": "ccdedf4abc8e7c9d549755ae610142389538ed2040b827d716e7e15f35a7a646"
+        },
+        "blind/main/complex-free2-2903-C0/online-pool.csv": {
+          "bytes": 381,
+          "sha256": "e4740a0c279f89a1e942cde22ffba6e29d588dbfa94242bdade666df19b57a2d"
+        },
+        "blind/main/complex-free2-2903-C0/result.json": {
+          "bytes": 2368,
+          "sha256": "ea4668a91d1a1a2e11c0b6ab9075a0222c15fd8518c3731a126f6c98665e357c"
+        },
+        "blind/main/complex-free2-2903-C0/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-free2-2903-C0/scores.csv": {
+          "bytes": 10729,
+          "sha256": "dc36b25d84cf34fad0ac72bf3c34312038ddb060ff6b117294b56bd8146ec02b"
+        },
+        "blind/main/complex-free2-2903-C1/choice.csv": {
+          "bytes": 15893,
+          "sha256": "ca595a5c894e822eb52242445f464645f36630a172080bccf12cf90650065371"
+        },
+        "blind/main/complex-free2-2903-C1/draws.csv": {
+          "bytes": 26865,
+          "sha256": "fe0b85df71010bc50cf970e17865d90b9b7637871fe259817026b2c8273e9d93"
+        },
+        "blind/main/complex-free2-2903-C1/online-pool.csv": {
+          "bytes": 6815,
+          "sha256": "bf7d4c1beaa84e56de5fecc1d0c8d18b96f9712f59600fbe54b73cb48cbb3cf3"
+        },
+        "blind/main/complex-free2-2903-C1/result.json": {
+          "bytes": 2450,
+          "sha256": "aa7dce70c5a0d2a08461f4ea24de06b7df2ac4f71fd2a65a49632ab2ff2c768c"
+        },
+        "blind/main/complex-free2-2903-C1/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-free2-2903-C1/scores.csv": {
+          "bytes": 30801,
+          "sha256": "4a1b1d35766b1e8c03a162ad33f0d7ca3722cdb727367cd258a1f747e06dbeb1"
+        },
+        "blind/main/complex-free2-2903-C1/selected.csv": {
+          "bytes": 122,
+          "sha256": "95710838eeac34247d9c26151a5c6bc657bf6982a3f99b648831339c2e3198c3"
+        },
+        "blind/main/complex-free2-2903-C2/choice.csv": {
+          "bytes": 16011,
+          "sha256": "b4a29ad5d5564dbfb03531b0ba3de63494621f7dfb5119b4bcbb12653ab1ae4d"
+        },
+        "blind/main/complex-free2-2903-C2/draws.csv": {
+          "bytes": 42232,
+          "sha256": "6e62ad34ac117458d20f36e129c2bc74fcb42d5f31f27c3d263b1cd25ed7cec3"
+        },
+        "blind/main/complex-free2-2903-C2/geometry.csv": {
+          "bytes": 196,
+          "sha256": "5f0ff25f443af7c2e84bb55c7f7b2fae5b52b2a2a321e8d34400ecb68d4a7d68"
+        },
+        "blind/main/complex-free2-2903-C2/online-pool.csv": {
+          "bytes": 6905,
+          "sha256": "6f415bfee252fea222402fd2df13b8cd8e26c45d57029f42398ab5d70f7c4502"
+        },
+        "blind/main/complex-free2-2903-C2/planes.csv": {
+          "bytes": 3165,
+          "sha256": "690ac6a98c942a3d3bb15169f60363febd1478dae680c9d70035230e8b4df14a"
+        },
+        "blind/main/complex-free2-2903-C2/result.json": {
+          "bytes": 2416,
+          "sha256": "21023d50dfb616ad1566e65bda4e0666ed64f39c53a899b64268160429a583b3"
+        },
+        "blind/main/complex-free2-2903-C2/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-free2-2903-C2/scores.csv": {
+          "bytes": 49012,
+          "sha256": "30b4fbca53ab94528143038d26ba23098c520280cd8efea6684c262eea96d8d1"
+        },
+        "blind/main/complex-free2-2903-C2/selected.csv": {
+          "bytes": 121,
+          "sha256": "35e31adf82cb0a1aeac78b7ce771bc6a30b5804371cf409f7e9e5d490fbc1b6d"
+        },
+        "blind/main/complex-near3-1109-C0/draws.csv": {
+          "bytes": 26917,
+          "sha256": "1cd96a417d98d7f88467031297ac9ca52ab69b0585d9319a2bf665297f33ddeb"
+        },
+        "blind/main/complex-near3-1109-C0/online-pool.csv": {
+          "bytes": 482,
+          "sha256": "0d3596d49e34a5af93c4db74ea5e6d058d5830c53155ec1387c1337e07ef8ad7"
+        },
+        "blind/main/complex-near3-1109-C0/result.json": {
+          "bytes": 2780,
+          "sha256": "600facbd648313ec84fb8044e1c62b7f1bccb796ff6ed5eca44c8b09fd5bc858"
+        },
+        "blind/main/complex-near3-1109-C0/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-near3-1109-C0/scores.csv": {
+          "bytes": 46113,
+          "sha256": "8d496ce7474565ea8ad9be5de015b09d17b7498b794c0cde5e561b9ab896e6ea"
+        },
+        "blind/main/complex-near3-1109-C1/choice.csv": {
+          "bytes": 23633,
+          "sha256": "ce0b42cdfa632f5e977777e612fe72005f050606d7d3d5603df36de52bd201ce"
+        },
+        "blind/main/complex-near3-1109-C1/draws.csv": {
+          "bytes": 16690,
+          "sha256": "ce264e29b50931764bbe66136149d21c1285f8f1a666d63fc45ba14d11204d90"
+        },
+        "blind/main/complex-near3-1109-C1/online-pool.csv": {
+          "bytes": 6839,
+          "sha256": "dd89e224c968b2d7167eca280d992f100a7aba2b0130349a148836bc2d7787fe"
+        },
+        "blind/main/complex-near3-1109-C1/result.json": {
+          "bytes": 2892,
+          "sha256": "a2a4ed4e9e172b954dd55f782f419d044718c45f280f840076a21044cc52c89f"
+        },
+        "blind/main/complex-near3-1109-C1/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-near3-1109-C1/scores.csv": {
+          "bytes": 22353,
+          "sha256": "54dab13f34c5f1aeb3af26f991b2cfbe72288293599ba41f73088590c47c0993"
+        },
+        "blind/main/complex-near3-1109-C1/selected.csv": {
+          "bytes": 161,
+          "sha256": "44a312a1e391994fd4b61c95925a4f290e2b2a3b67026bd0cadb7ec2abde2258"
+        },
+        "blind/main/complex-near3-1109-C2/choice.csv": {
+          "bytes": 23687,
+          "sha256": "53c256552fcda5a4e0b727a8587ca4a37c2b0b04634f37f42a07fe0a9a1acbea"
+        },
+        "blind/main/complex-near3-1109-C2/draws.csv": {
+          "bytes": 29367,
+          "sha256": "4ad4df3060f9a04db83722cf3aa03369a76ce74095a98d2c109e73dd6a33c1e3"
+        },
+        "blind/main/complex-near3-1109-C2/geometry.csv": {
+          "bytes": 196,
+          "sha256": "5f0ff25f443af7c2e84bb55c7f7b2fae5b52b2a2a321e8d34400ecb68d4a7d68"
+        },
+        "blind/main/complex-near3-1109-C2/online-pool.csv": {
+          "bytes": 6700,
+          "sha256": "4fd26c727e901e87720e0e3a645a25abfe7e407de24444933ab167a54f6cc8ad"
+        },
+        "blind/main/complex-near3-1109-C2/planes.csv": {
+          "bytes": 3165,
+          "sha256": "690ac6a98c942a3d3bb15169f60363febd1478dae680c9d70035230e8b4df14a"
+        },
+        "blind/main/complex-near3-1109-C2/result.json": {
+          "bytes": 2881,
+          "sha256": "c753f569ba1d1b99e5a0b4ddb860eaa1ad540d1fa9612a30c85210d4a7532a88"
+        },
+        "blind/main/complex-near3-1109-C2/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-near3-1109-C2/scores.csv": {
+          "bytes": 46013,
+          "sha256": "822c4847af6e2572d9e79bf6510468ce588139e87c7e282dc43c0bb074bfc93b"
+        },
+        "blind/main/complex-near3-1109-C2/selected.csv": {
+          "bytes": 163,
+          "sha256": "01b0e85d82e564fdab8aca90e2d2a7ee10ab2115c797fb2f5332bdcbc7dd9831"
+        },
+        "blind/main/complex-near3-2903-C0/draws.csv": {
+          "bytes": 10481,
+          "sha256": "2206fcfd57650c87ea0fc3a128dd60aa95217cc389d5f3c4907ce570b03f972a"
+        },
+        "blind/main/complex-near3-2903-C0/online-pool.csv": {
+          "bytes": 482,
+          "sha256": "e114b760085d6c4ffc0b1c2411f2af97f4cac92bf31b10a5f51397822b83d6c9"
+        },
+        "blind/main/complex-near3-2903-C0/result.json": {
+          "bytes": 2762,
+          "sha256": "87401b960f09ddf17c4142e323d8686a9a328e53115da107206f7843b14c42e4"
+        },
+        "blind/main/complex-near3-2903-C0/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-near3-2903-C0/scores.csv": {
+          "bytes": 17884,
+          "sha256": "f43ae1fd93757c9e1728bf4b1db35c0f2ca4b02c5a06f3969f9c2be1c45e4ef1"
+        },
+        "blind/main/complex-near3-2903-C1/choice.csv": {
+          "bytes": 23694,
+          "sha256": "9de6abd3866a9a96f47d01101565a5f78efed949372195a78b8d2e634ff8cf52"
+        },
+        "blind/main/complex-near3-2903-C1/draws.csv": {
+          "bytes": 41348,
+          "sha256": "1121a9aa6e5b249939ccf4b6492cd434a7de2168e1ec9ae2003302f19bb11d0c"
+        },
+        "blind/main/complex-near3-2903-C1/online-pool.csv": {
+          "bytes": 6828,
+          "sha256": "bb7ca8f8f5a2b6fb0635f0e1f96a2196e3b4aba372231a00dd561887795a316e"
+        },
+        "blind/main/complex-near3-2903-C1/result.json": {
+          "bytes": 2892,
+          "sha256": "d1bc64f22a986f716411c19fbf1a083508469be618a81f6675931961736cd105"
+        },
+        "blind/main/complex-near3-2903-C1/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-near3-2903-C1/scores.csv": {
+          "bytes": 60364,
+          "sha256": "39a15932607b79ce212348b5fd9b04e0795ac665bc731dcf4d4fb87bb4ca8279"
+        },
+        "blind/main/complex-near3-2903-C1/selected.csv": {
+          "bytes": 165,
+          "sha256": "8fa7ce15a342d5dce2df3e791eff1f5bdf246ff142e870c871bc4f821724ac40"
+        },
+        "blind/main/complex-near3-2903-C2/choice.csv": {
+          "bytes": 23690,
+          "sha256": "412c4f380d612b73ba96452963c42d5915e715a6c98184eb34d3c9c16d6cd8c8"
+        },
+        "blind/main/complex-near3-2903-C2/draws.csv": {
+          "bytes": 23905,
+          "sha256": "c5436435dbc74ffccbabe6e1e685992d271c014b2af7d8a9e1f140caf217f326"
+        },
+        "blind/main/complex-near3-2903-C2/geometry.csv": {
+          "bytes": 196,
+          "sha256": "5f0ff25f443af7c2e84bb55c7f7b2fae5b52b2a2a321e8d34400ecb68d4a7d68"
+        },
+        "blind/main/complex-near3-2903-C2/online-pool.csv": {
+          "bytes": 6845,
+          "sha256": "144e738b8fcf51b9d67bdaa160bf8e60efd0229d3959bcdb463eb8b4befa3992"
+        },
+        "blind/main/complex-near3-2903-C2/planes.csv": {
+          "bytes": 3165,
+          "sha256": "690ac6a98c942a3d3bb15169f60363febd1478dae680c9d70035230e8b4df14a"
+        },
+        "blind/main/complex-near3-2903-C2/result.json": {
+          "bytes": 2867,
+          "sha256": "e992e4701004568df0337727dc566a9b4050b9ddfd99580d605446e42b2b5734"
+        },
+        "blind/main/complex-near3-2903-C2/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/main/complex-near3-2903-C2/scores.csv": {
+          "bytes": 33572,
+          "sha256": "945f683895fb346d64d10675ebc9c1f8151934d87cc26bb944504a7e04fb7886"
+        },
+        "blind/main/complex-near3-2903-C2/selected.csv": {
+          "bytes": 164,
+          "sha256": "018ed7bfc6ccd64589fcfb2f374128f52ebc8b8364d2aa34a411af44cc7e7e78"
+        },
+        "blind/main/room-free3-1109-C0/draws.csv": {
+          "bytes": 49312,
+          "sha256": "f775c423892536ca6926a8c53e8d040d32622ad67e15f8a8d67107dd7fff4048"
+        },
+        "blind/main/room-free3-1109-C0/online-pool.csv": {
+          "bytes": 472,
+          "sha256": "867f7e362af3eff7310d714f9b2181e204dcc29a3f14551ae0b2b25a62a509c7"
+        },
+        "blind/main/room-free3-1109-C0/result.json": {
+          "bytes": 2771,
+          "sha256": "f19725347c003c27d22d560e3577b9d5855a844292113991a7095324b0e5e58a"
+        },
+        "blind/main/room-free3-1109-C0/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-free3-1109-C0/scores.csv": {
+          "bytes": 82979,
+          "sha256": "eb25e1a491d5f1be070e1032aba385e086841893af37ea9cc7ddefb38a8fda69"
+        },
+        "blind/main/room-free3-1109-C1/choice.csv": {
+          "bytes": 23574,
+          "sha256": "56fbd4650e46ab4cbe8ef15fea403ece455707e2a7e8995cd9d06315dc1977d7"
+        },
+        "blind/main/room-free3-1109-C1/draws.csv": {
+          "bytes": 12355,
+          "sha256": "829bb550484ab7ac0dbed5fe962239be4bfeb9d15a1fd0e8c863c2c84da2f971"
+        },
+        "blind/main/room-free3-1109-C1/online-pool.csv": {
+          "bytes": 6818,
+          "sha256": "66791f2f906642f012df56d3ac3003bf85283ac82c889290e32ad64f7e4088ff"
+        },
+        "blind/main/room-free3-1109-C1/result.json": {
+          "bytes": 2865,
+          "sha256": "90d68fb73f613ea6a8a4b04092bb551929f958cc5f93e47bfa210aaf3d3acf85"
+        },
+        "blind/main/room-free3-1109-C1/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-free3-1109-C1/scores.csv": {
+          "bytes": 15515,
+          "sha256": "17653447e943f4cc7b0c3eb9a6e3d5b2f6d5ca7b138c0d6b3b2062bffcc5d3f3"
+        },
+        "blind/main/room-free3-1109-C1/selected.csv": {
+          "bytes": 164,
+          "sha256": "6ebae0adbc9ac9a76245fe8312a9f59f131ecca84ceb363ac29c97708b63b47d"
+        },
+        "blind/main/room-free3-1109-C2/choice.csv": {
+          "bytes": 23630,
+          "sha256": "93df6843d83018202d986ef9e145cdb757d77ca40e53c03898b0cf2f925c782e"
+        },
+        "blind/main/room-free3-1109-C2/draws.csv": {
+          "bytes": 34954,
+          "sha256": "52ad67e17f59bf5d8a16721d7517c2b1170847dacec345e41ae37a4b7a3e5211"
+        },
+        "blind/main/room-free3-1109-C2/geometry.csv": {
+          "bytes": 194,
+          "sha256": "c591cb0ad8dca5def8d4aa98e08d9fd228a63883a020c7d407fabe9accfc789e"
+        },
+        "blind/main/room-free3-1109-C2/online-pool.csv": {
+          "bytes": 6913,
+          "sha256": "65187b5eadd9402fb83c67275b4417bff776339b99e6f422b630c98c43e3f6f2"
+        },
+        "blind/main/room-free3-1109-C2/planes.csv": {
+          "bytes": 1174,
+          "sha256": "0a3f3cff732691a2b40ff303e0aaaffe1a40edeb3e730df6eb4f9e84d2705356"
+        },
+        "blind/main/room-free3-1109-C2/result.json": {
+          "bytes": 2863,
+          "sha256": "64f258bd7767bd81f47a7a9557b38cd431665502e2d0b110e509ca3cc23adc7c"
+        },
+        "blind/main/room-free3-1109-C2/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-free3-1109-C2/scores.csv": {
+          "bytes": 53955,
+          "sha256": "70af31813469f6bd7e099d17315dad10226f7bee6eb8a551f4256b0a07ea5dc0"
+        },
+        "blind/main/room-free3-1109-C2/selected.csv": {
+          "bytes": 163,
+          "sha256": "526ff5f5e770db9ad1e4c4b86181c3496f6fcd8013191f47e772ac72b6771245"
+        },
+        "blind/main/room-free3-2903-C0/draws.csv": {
+          "bytes": 17886,
+          "sha256": "7fefb3af6bb4142cc446818c1e19f5289659794199da6dc13fdd6d9002877412"
+        },
+        "blind/main/room-free3-2903-C0/online-pool.csv": {
+          "bytes": 486,
+          "sha256": "80f6453af1fc7ba41e28a834b4576793083daa9a67dccac6d2e8a52d4cedaf24"
+        },
+        "blind/main/room-free3-2903-C0/result.json": {
+          "bytes": 2753,
+          "sha256": "78e074d61e20e51ff8698203d0526ffc2bd488a33da245a2fc42f2514fd5e4a9"
+        },
+        "blind/main/room-free3-2903-C0/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-free3-2903-C0/scores.csv": {
+          "bytes": 30608,
+          "sha256": "941f767d064b4242960098116faf1aeecb86e096fda858f2a6eebc4f068140bf"
+        },
+        "blind/main/room-free3-2903-C1/choice.csv": {
+          "bytes": 23564,
+          "sha256": "af428334c51702b187f04223221403ca25d5a62a1f9f863565eefca08aaea317"
+        },
+        "blind/main/room-free3-2903-C1/draws.csv": {
+          "bytes": 22458,
+          "sha256": "39006a2b7b116085995e0dbdfd13ffe5d1c354e4c98cfb749033cd5f399bdda5"
+        },
+        "blind/main/room-free3-2903-C1/online-pool.csv": {
+          "bytes": 6831,
+          "sha256": "c6bd03d099dc6458153fbd1aace19227f7f990d6c98b8dd408dce533ba0045a9"
+        },
+        "blind/main/room-free3-2903-C1/result.json": {
+          "bytes": 2887,
+          "sha256": "00e52b0d6041e3315015add1c2bff1d8bd1e321f490f552efea292f94cf33067"
+        },
+        "blind/main/room-free3-2903-C1/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-free3-2903-C1/scores.csv": {
+          "bytes": 31021,
+          "sha256": "708cd1a598884641136d89be9dffe3d5b6fb73b9d0f39f837c9baac341bb2657"
+        },
+        "blind/main/room-free3-2903-C1/selected.csv": {
+          "bytes": 164,
+          "sha256": "d55bd4a0be270155fba91f004014d21908940c1366944dae07448b1f2adaf696"
+        },
+        "blind/main/room-free3-2903-C2/choice.csv": {
+          "bytes": 23586,
+          "sha256": "4731df22ca6e953e42388801d2b92d78ce5052e87084567a668fa552abb20092"
+        },
+        "blind/main/room-free3-2903-C2/draws.csv": {
+          "bytes": 36681,
+          "sha256": "dba2331dce3d21fc1c3fe31f85082b8e6a7d9673213ba7e52ca800f5f9d1dbcc"
+        },
+        "blind/main/room-free3-2903-C2/geometry.csv": {
+          "bytes": 194,
+          "sha256": "c591cb0ad8dca5def8d4aa98e08d9fd228a63883a020c7d407fabe9accfc789e"
+        },
+        "blind/main/room-free3-2903-C2/online-pool.csv": {
+          "bytes": 6936,
+          "sha256": "29c5b0e4539fcc500c9264a87b7145479d57a85c059053957778927ef7a79157"
+        },
+        "blind/main/room-free3-2903-C2/planes.csv": {
+          "bytes": 1174,
+          "sha256": "0a3f3cff732691a2b40ff303e0aaaffe1a40edeb3e730df6eb4f9e84d2705356"
+        },
+        "blind/main/room-free3-2903-C2/result.json": {
+          "bytes": 2876,
+          "sha256": "34d588b75920fde97d8f4fa7dfe8f8163b7a752b05043550c81cac5245be9b7a"
+        },
+        "blind/main/room-free3-2903-C2/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-free3-2903-C2/scores.csv": {
+          "bytes": 56918,
+          "sha256": "f602da495d2ffa375617dcc55c89355de0a318a0d1113be51cd1c4a103801cdf"
+        },
+        "blind/main/room-free3-2903-C2/selected.csv": {
+          "bytes": 159,
+          "sha256": "ef5bf70d0d1c71efa557e2d501c757891e2098f396bf157fcce64cc6b130d0e2"
+        },
+        "blind/main/room-near2-1109-C0/draws.csv": {
+          "bytes": 41655,
+          "sha256": "bbb194a0c1019638c3f5b58db2f9002ace7018aa62d7249ad51ca50ca21004b0"
+        },
+        "blind/main/room-near2-1109-C0/online-pool.csv": {
+          "bytes": 379,
+          "sha256": "1a984c3bed6cf8a86310aee7fa1b139b7bf4fd2466356bb0b7f23784f1561415"
+        },
+        "blind/main/room-near2-1109-C0/result.json": {
+          "bytes": 2342,
+          "sha256": "a9a3470dda618b501d7fce75f6f3043b848a215d2bfde12b95869e21fd6ca9dd"
+        },
+        "blind/main/room-near2-1109-C0/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-near2-1109-C0/scores.csv": {
+          "bytes": 52298,
+          "sha256": "beb5eb7c40e7d76e90495100d1628d25374c81b95f7ea0d5082179a6b4f57eb6"
+        },
+        "blind/main/room-near2-1109-C1/choice.csv": {
+          "bytes": 15865,
+          "sha256": "410aa7617ea1950902d3e3b90d304a93120fa77f37cbf2901107435f972c5db3"
+        },
+        "blind/main/room-near2-1109-C1/draws.csv": {
+          "bytes": 10574,
+          "sha256": "42f7b14940a39c942a67368d768bea641100c3f6c564a9cf51802d7e97a55795"
+        },
+        "blind/main/room-near2-1109-C1/online-pool.csv": {
+          "bytes": 6820,
+          "sha256": "942b2e81755e128011d64c4ce2c599b049ecca585a9daa79fbd4acba8a4f5538"
+        },
+        "blind/main/room-near2-1109-C1/result.json": {
+          "bytes": 2397,
+          "sha256": "5fe19eaa7036ba0586017fa2d758532134b8e4241cbe8f8e836f17c59dca4671"
+        },
+        "blind/main/room-near2-1109-C1/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-near2-1109-C1/scores.csv": {
+          "bytes": 8979,
+          "sha256": "52fcdb423a6272b21c9a6cf81604884ed3286e651f5d92478fe318f7bd74706d"
+        },
+        "blind/main/room-near2-1109-C1/selected.csv": {
+          "bytes": 121,
+          "sha256": "06b8827072a49302dae83dc922092565c30d91e53adef8d53e0b4c4f3efd9f64"
+        },
+        "blind/main/room-near2-1109-C2/choice.csv": {
+          "bytes": 16019,
+          "sha256": "8a765e2043a746c27f6cbce5c939b7a656a8ed591b9e9b2e850652c8cf4d91d2"
+        },
+        "blind/main/room-near2-1109-C2/draws.csv": {
+          "bytes": 11562,
+          "sha256": "fcfe4bb13a032e11f0ca9935015d8fa7514711aaf8b2da32f24f37c1ae58fb0a"
+        },
+        "blind/main/room-near2-1109-C2/geometry.csv": {
+          "bytes": 194,
+          "sha256": "c591cb0ad8dca5def8d4aa98e08d9fd228a63883a020c7d407fabe9accfc789e"
+        },
+        "blind/main/room-near2-1109-C2/online-pool.csv": {
+          "bytes": 6243,
+          "sha256": "ab7656896130dcc0eaf72ccec0bb020a0c2cd5e2b69b5c7ef1fa43a52064bb1a"
+        },
+        "blind/main/room-near2-1109-C2/planes.csv": {
+          "bytes": 1174,
+          "sha256": "0a3f3cff732691a2b40ff303e0aaaffe1a40edeb3e730df6eb4f9e84d2705356"
+        },
+        "blind/main/room-near2-1109-C2/result.json": {
+          "bytes": 2417,
+          "sha256": "ff03fcb9d5db4fba31519e22bb383de936768af5942bf6ff0f6a1329a52ea0bf"
+        },
+        "blind/main/room-near2-1109-C2/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-near2-1109-C2/scores.csv": {
+          "bytes": 10132,
+          "sha256": "8607c8e505a65fc670704dc9f57c8630d6a5e87c043aba026e0b7cd30a3e670b"
+        },
+        "blind/main/room-near2-1109-C2/selected.csv": {
+          "bytes": 123,
+          "sha256": "80d5606b0947aa4868a6a61568774757cb026ecbeea75c04683716cbcf82c06d"
+        },
+        "blind/main/room-near2-2903-C0/draws.csv": {
+          "bytes": 343278,
+          "sha256": "dc33d664fd09897a4faec1864e0f7f2e6a0edbac3ac2bb2b557123ef96a7e470"
+        },
+        "blind/main/room-near2-2903-C0/online-pool.csv": {
+          "bytes": 383,
+          "sha256": "06d9784874b96a09a9e96d25da3378d329794a3a4484131931592ce3234ec8bd"
+        },
+        "blind/main/room-near2-2903-C0/result.json": {
+          "bytes": 2352,
+          "sha256": "2eb5c645eaa40119d16b9acc83fac095fbdc414b8797fd2452e8a4132b3950c9"
+        },
+        "blind/main/room-near2-2903-C0/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-near2-2903-C0/scores.csv": {
+          "bytes": 408581,
+          "sha256": "965c1302688416a205a5a5033711832687f2e837196dbaae4bbd082bebfcf7b0"
+        },
+        "blind/main/room-near2-2903-C1/choice.csv": {
+          "bytes": 15861,
+          "sha256": "585777a000d5813e73a094af3c2c8d21926a3be020c95f7befb5484877f92571"
+        },
+        "blind/main/room-near2-2903-C1/draws.csv": {
+          "bytes": 10558,
+          "sha256": "d95c1e105328895ae361e3512efb6a29930f9e195d9a53dc93e8e40d207cf9ef"
+        },
+        "blind/main/room-near2-2903-C1/online-pool.csv": {
+          "bytes": 6835,
+          "sha256": "cc7260b8b03a6c7326977e0f9217cb64aef4d85f3c8b171eaebe3efa29877f7e"
+        },
+        "blind/main/room-near2-2903-C1/result.json": {
+          "bytes": 2409,
+          "sha256": "2ff341e131d71a467a77810f5035a29cde3f7bbc0c0410ad41420fe869f2501a"
+        },
+        "blind/main/room-near2-2903-C1/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-near2-2903-C1/scores.csv": {
+          "bytes": 8906,
+          "sha256": "192c50fa0d11f144ec9546583d15da51b74d79e5e133d4c43ecd930e28d12820"
+        },
+        "blind/main/room-near2-2903-C1/selected.csv": {
+          "bytes": 122,
+          "sha256": "166f5d2969c0b09847be477b870c34470475cdeec13eb978811b193057cba00c"
+        },
+        "blind/main/room-near2-2903-C2/choice.csv": {
+          "bytes": 16033,
+          "sha256": "ab583b014907bb9eb5ad02b00826da6d3218b5350b9e01416c4758149460217c"
+        },
+        "blind/main/room-near2-2903-C2/draws.csv": {
+          "bytes": 10563,
+          "sha256": "4bc39a525c7bf5e4a40fe21c67ecae68d52210f617616c617a2730bf3d5bf878"
+        },
+        "blind/main/room-near2-2903-C2/geometry.csv": {
+          "bytes": 194,
+          "sha256": "c591cb0ad8dca5def8d4aa98e08d9fd228a63883a020c7d407fabe9accfc789e"
+        },
+        "blind/main/room-near2-2903-C2/online-pool.csv": {
+          "bytes": 6933,
+          "sha256": "9286152429f5b7735ebade7bae2b295903da953cb33fe754bc591db0cd122ed9"
+        },
+        "blind/main/room-near2-2903-C2/planes.csv": {
+          "bytes": 1174,
+          "sha256": "0a3f3cff732691a2b40ff303e0aaaffe1a40edeb3e730df6eb4f9e84d2705356"
+        },
+        "blind/main/room-near2-2903-C2/result.json": {
+          "bytes": 2418,
+          "sha256": "a5d56cc35f892afd6599b275316c3eae8d171f546ba5f3c2c5ae0b6b5271e90f"
+        },
+        "blind/main/room-near2-2903-C2/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/main/room-near2-2903-C2/scores.csv": {
+          "bytes": 8917,
+          "sha256": "da4fd280c20c5da0741eaaa1b97d21abe0914c7099e4b843f26a1b438bb5b73c"
+        },
+        "blind/main/room-near2-2903-C2/selected.csv": {
+          "bytes": 119,
+          "sha256": "e872cabc2b0c30389426e627fcb814a5238b9636070362c378104b8073d5b890"
+        },
+        "blind/pools.json": {
+          "bytes": 1048,
+          "sha256": "1be8139136ff5f6546d056af3ef2f2e1787a3ae15553d90108931d380a89ab42"
+        },
+        "blind/pools/complex-1109/G.csv": {
+          "bytes": 13154,
+          "sha256": "c2d80e679b52db64624218d5e38e313b898e115d4bfd9d027611cc2e647679ae"
+        },
+        "blind/pools/complex-1109/U.csv": {
+          "bytes": 13603,
+          "sha256": "9b2609527a8e057bc95d78f5b64873f73ae2e5e200ffd2de65cafa4a5ded0f51"
+        },
+        "blind/pools/complex-1109/geometry.csv": {
+          "bytes": 196,
+          "sha256": "5f0ff25f443af7c2e84bb55c7f7b2fae5b52b2a2a321e8d34400ecb68d4a7d68"
+        },
+        "blind/pools/complex-1109/planes.csv": {
+          "bytes": 3165,
+          "sha256": "690ac6a98c942a3d3bb15169f60363febd1478dae680c9d70035230e8b4df14a"
+        },
+        "blind/pools/complex-1109/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/pools/complex-2903/G.csv": {
+          "bytes": 13360,
+          "sha256": "5af0939e603fa0fe659db3057806bf90d54cfce4f86f2ccc72023fcb7a48bc42"
+        },
+        "blind/pools/complex-2903/U.csv": {
+          "bytes": 13501,
+          "sha256": "3e4b9ccb41c77f68c37508df7bd4808a9bc78676e7469dc5bdc8f128fda5cd93"
+        },
+        "blind/pools/complex-2903/geometry.csv": {
+          "bytes": 196,
+          "sha256": "5f0ff25f443af7c2e84bb55c7f7b2fae5b52b2a2a321e8d34400ecb68d4a7d68"
+        },
+        "blind/pools/complex-2903/planes.csv": {
+          "bytes": 3165,
+          "sha256": "690ac6a98c942a3d3bb15169f60363febd1478dae680c9d70035230e8b4df14a"
+        },
+        "blind/pools/complex-2903/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "blind/pools/room-1109/G.csv": {
+          "bytes": 12377,
+          "sha256": "47eeea9fab9f4006126b27055e6b93337583358c63424d9f2dffc9a54cacf035"
+        },
+        "blind/pools/room-1109/U.csv": {
+          "bytes": 13083,
+          "sha256": "ef28b7574442e305a56787fa8b0216c6e02453f24c4b1ec62432688025be9467"
+        },
+        "blind/pools/room-1109/geometry.csv": {
+          "bytes": 194,
+          "sha256": "c591cb0ad8dca5def8d4aa98e08d9fd228a63883a020c7d407fabe9accfc789e"
+        },
+        "blind/pools/room-1109/planes.csv": {
+          "bytes": 1174,
+          "sha256": "0a3f3cff732691a2b40ff303e0aaaffe1a40edeb3e730df6eb4f9e84d2705356"
+        },
+        "blind/pools/room-1109/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/pools/room-2903/G.csv": {
+          "bytes": 13288,
+          "sha256": "8e3b5c66559ebd07f225f6c554233e076bff8e235b2bba27d43a96b75073377e"
+        },
+        "blind/pools/room-2903/U.csv": {
+          "bytes": 13498,
+          "sha256": "99649da2166f68203e4f00818c59795f288ee98834d680e1ed82109bc08262ea"
+        },
+        "blind/pools/room-2903/geometry.csv": {
+          "bytes": 194,
+          "sha256": "c591cb0ad8dca5def8d4aa98e08d9fd228a63883a020c7d407fabe9accfc789e"
+        },
+        "blind/pools/room-2903/planes.csv": {
+          "bytes": 1174,
+          "sha256": "0a3f3cff732691a2b40ff303e0aaaffe1a40edeb3e730df6eb4f9e84d2705356"
+        },
+        "blind/pools/room-2903/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/spot.json": {
+          "bytes": 287,
+          "sha256": "af951b5b62e75616865cc2e263ff73ec3152904bc0b6dffbf7544e59d69676da"
+        },
+        "blind/spot/spot-room/choice.txt": {
+          "bytes": 2,
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+        },
+        "blind/spot/spot-room/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "blind/spot/spot-room/spot.csv": {
+          "bytes": 1311,
+          "sha256": "f69643e1907a78ccc3d56e6fecf2aea99ae1d1f11b8a280c9f50c78915aebc8d"
+        },
+        "blind/spot/spot-room/timing.csv": {
+          "bytes": 28,
+          "sha256": "eff75e8ef9c71b21372c86c6e6ebdf0cda76888e537458aeff3c3cf1cf80eaf7"
+        },
+        "dev/blind/main/dev-C0/result.json": {
+          "bytes": 2319,
+          "sha256": "c4b7014199fb44b7c93d2e93208150b069fa94ea62cc8a83de132de9a4293f87"
+        },
+        "dev/blind/main/dev-C1/result.json": {
+          "bytes": 2386,
+          "sha256": "710423197f7b69182dc974bdf53e3a94ad690ea7ad6c4bb7c71f0579cd05326f"
+        },
+        "dev/blind/main/dev-C2/result.json": {
+          "bytes": 2414,
+          "sha256": "ba02d3238dffcdf4583b1d8dc03203df05816e3270d58233a8d6f57597d75b49"
+        },
+        "diagnostic/lm-only.json": {
+          "bytes": 3029,
+          "sha256": "770ffc0c9697b53019b67f080b22c76a0aa4e46346005bf6fc7904323d236ba5"
+        },
+        "diagnostic/lm-only/room-free3-1109-C0-lm-only/draws.csv": {
+          "bytes": 49280,
+          "sha256": "9eb3f9bea1b1a4a65b7e6e786ab3f385495e6ebb2f335fde65ccec7c2d35f558"
+        },
+        "diagnostic/lm-only/room-free3-1109-C0-lm-only/result.json": {
+          "bytes": 2798,
+          "sha256": "64be59e7fc315d56cec2d81f7f35da162c73755b662c3a77a703afba05dbdbb8"
+        },
+        "diagnostic/lm-only/room-free3-1109-C0-lm-only/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "diagnostic/lm-only/room-free3-1109-C0-lm-only/scores.csv": {
+          "bytes": 82976,
+          "sha256": "e1ffd12f2eed1ed6e5255f1b3e14d630122afe2b9acef88021e037a09ffbe670"
+        },
+        "diagnostic/lm-only/room-free3-1109-C1-lm-only/draws.csv": {
+          "bytes": 8985,
+          "sha256": "7c23b8f1979f84f8221443797e91f80dc19cb1e097346943bbeceac0d81a7871"
+        },
+        "diagnostic/lm-only/room-free3-1109-C1-lm-only/result.json": {
+          "bytes": 2790,
+          "sha256": "1aabe5dd0e937b5945286db34cb6358093f30f496cb6067677570185cd5e35c7"
+        },
+        "diagnostic/lm-only/room-free3-1109-C1-lm-only/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "diagnostic/lm-only/room-free3-1109-C1-lm-only/scores.csv": {
+          "bytes": 15498,
+          "sha256": "8635f950580feb0831547fef1d6ad3a3fcc10fb36663df4ce3ad683c1b3951ac"
+        },
+        "diagnostic/lm-only/room-free3-1109-C2-lm-only/draws.csv": {
+          "bytes": 31312,
+          "sha256": "c97085ddced0ed7e8d8bf95f0f93e885bb751930e72fe1e4aeaf66c8acad7e7b"
+        },
+        "diagnostic/lm-only/room-free3-1109-C2-lm-only/result.json": {
+          "bytes": 2842,
+          "sha256": "689f290a7a7a66ed4f1d2dba99033d8d2ada9dbd04ca84c6c41b8ed14238bf62"
+        },
+        "diagnostic/lm-only/room-free3-1109-C2-lm-only/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "diagnostic/lm-only/room-free3-1109-C2-lm-only/scores.csv": {
+          "bytes": 53845,
+          "sha256": "d131647e7e56a2d28bdac700319c24fe0332c8fd3a19e9d6aa7601fd49fd38a4"
+        },
+        "diagnostic/oracle.json": {
+          "bytes": 6604,
+          "sha256": "84549336b4878d501cc31c92e03816a872d4c5628ee282c91041aec613cf0a20"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-bottleneck/draws.csv": {
+          "bytes": 9836,
+          "sha256": "2a56e6f1605cfc43c390daf1e9838d5b1398fa47f9c4655853625a9e8ea6471f"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-bottleneck/result.json": {
+          "bytes": 2366,
+          "sha256": "402ff56c51900e73224d70186f8a0eff7e1c2e1a1a774cd044e5895f459fdb49"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-bottleneck/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-bottleneck/scores.csv": {
+          "bytes": 13949,
+          "sha256": "f3e6e8ee95e4191a60d441b434197a63a528ae0783c83816951fa99052e720e1"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-injection/choice.csv": {
+          "bytes": 16035,
+          "sha256": "d91f0793809fc726eea4cc5b7a9524615cd3743d724ca0ed7c9b999fe9b73f71"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-injection/draws.csv": {
+          "bytes": 14658,
+          "sha256": "5d903c5aa356bd276a328bd2d46899ec95822ccd62f14c6877eb123fc3216f4a"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-injection/online-pool.csv": {
+          "bytes": 6821,
+          "sha256": "f107ce73c709262e91f7cc420cd1f8e2a0cac822ca818e730484292c0190ea11"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-injection/result.json": {
+          "bytes": 2471,
+          "sha256": "9aa28feb34b6ed1747803a531a0624eddb7eace5a5c7f38b9f8d861cacd09685"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-injection/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-injection/scores.csv": {
+          "bytes": 16788,
+          "sha256": "6f1e592903ff7a63b5daa168e518f41518f4a2fd80866f5376719d5ee5f9fa89"
+        },
+        "diagnostic/oracle/complex-free2-1109-oracle-injection/selected.csv": {
+          "bytes": 121,
+          "sha256": "b399c11b74e15290e5756103a470c5fab5113f63845a02e735b0cae7c528dc85"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-bottleneck/draws.csv": {
+          "bytes": 8971,
+          "sha256": "27c5822d73867a8f08523f3a426ee36d0b326db990158f7fa1556f7a1e79229e"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-bottleneck/result.json": {
+          "bytes": 2813,
+          "sha256": "114151f94c58a526fab0cfb8b97726b5d328ea8e35eebacd22058eb80799168e"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-bottleneck/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-bottleneck/scores.csv": {
+          "bytes": 15154,
+          "sha256": "ee4d4cc67148bb34543c8ed26581b5d58663402925e3e31b9985d48f20ce28a3"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-injection/choice.csv": {
+          "bytes": 23619,
+          "sha256": "da909153bb806fde6ef99fdde441505cbabd7eaf105cc0211513d39a671abe11"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-injection/draws.csv": {
+          "bytes": 21998,
+          "sha256": "69ac9ff32bd78ef1ac639b349306e4c4e65e56736be5aa705cfd970e21654729"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-injection/online-pool.csv": {
+          "bytes": 6813,
+          "sha256": "a7fd0207d35e191367a1d8b4a8571f78ba0f81459a744a3935ad32b480c32044"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-injection/result.json": {
+          "bytes": 2913,
+          "sha256": "f992c219ee3474c516224bc6fea36d153b5de2203e7380a24556f9aa685469a0"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-injection/scene.json": {
+          "bytes": 2676,
+          "sha256": "e166382165a7965dee2196390629df168f506d65598a83fa9562a10edc07633a"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-injection/scores.csv": {
+          "bytes": 34302,
+          "sha256": "3267d80dbb9f6595a0641bcb8479f933fe1e2396757ec5aa3d141679506e5ef4"
+        },
+        "diagnostic/oracle/complex-near3-1109-oracle-injection/selected.csv": {
+          "bytes": 163,
+          "sha256": "cf80089b89f4fa7f593bb0acf5cfc8c8382c6a481c9c66cf1d2efcf3af040c6d"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-bottleneck/draws.csv": {
+          "bytes": 8943,
+          "sha256": "301ed85954bfc30fc16b2ed421cfc8b8f00b7b1cda03efcd2ff01f060ca298d1"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-bottleneck/result.json": {
+          "bytes": 2769,
+          "sha256": "3d94cc4bb3d7a0ed36a54d4ae269906ad51857822c33ba8d3fb2621fd19e0f42"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-bottleneck/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-bottleneck/scores.csv": {
+          "bytes": 15158,
+          "sha256": "c0b71c556f2cf12286e467096e3182cb36d6775a76fd79c25aa83277dd8febab"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-injection/choice.csv": {
+          "bytes": 23636,
+          "sha256": "f08a9e5d1ee546e10b343bb96aaf7d6f679dde0c5b0ab9959831703b424fcc48"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-injection/draws.csv": {
+          "bytes": 24625,
+          "sha256": "f5ebb99b14ce8aa91021a9505c87d40cbf7fb8f82ca82731e0accb4f418cc86f"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-injection/online-pool.csv": {
+          "bytes": 6794,
+          "sha256": "52a974a2a29025eb9031b7d4528af916a208e9a34ec177d28db3fab7ee586cb0"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-injection/result.json": {
+          "bytes": 2888,
+          "sha256": "502b3303fd5de9df534b1027cd8b408a75fe16b6127c31a262ece3ace2b6e3af"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-injection/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-injection/scores.csv": {
+          "bytes": 37227,
+          "sha256": "ad506bf59cd9a05b05abfb511385034c6c6904662689bd47d6a82cf8b736ab5e"
+        },
+        "diagnostic/oracle/room-free3-1109-oracle-injection/selected.csv": {
+          "bytes": 163,
+          "sha256": "8d9b7c1bd3a1475e168d52728864e5051aa98ab9d305e1ddbfd8bbe0d6c9d62d"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-bottleneck/draws.csv": {
+          "bytes": 8405,
+          "sha256": "8bdd77de5d51e805086da9640d0f49fe0c00c8ca11b5826cb4eb07565e145d84"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-bottleneck/result.json": {
+          "bytes": 2397,
+          "sha256": "dc06fc6cc0401df7a67358145a14544ab4ee22c14fa1e472b995b5b57411a2a1"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-bottleneck/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-bottleneck/scores.csv": {
+          "bytes": 11134,
+          "sha256": "c1a08942bb74523e61d2f105fbc1d96028702c3fafd57b3c473908b9261f3c28"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-injection/choice.csv": {
+          "bytes": 16028,
+          "sha256": "7b4ab9254dfc62d7ca835f663e50686ad0de6f83c8b263549bf7f635b78eb80f"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-injection/draws.csv": {
+          "bytes": 8572,
+          "sha256": "176078e7c6174e9f2ad84e149aec8e684293313d011165c5c9487bd961f355a9"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-injection/online-pool.csv": {
+          "bytes": 6639,
+          "sha256": "7555ee5442b0e7b7bf64033e0defab7023bec2c0f3d0f3313ba7c7f2757d6bf1"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-injection/result.json": {
+          "bytes": 2473,
+          "sha256": "fb328994048af9ba343d0068c72e31ac90cd8e43bcf567522b8f96704e5bea64"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-injection/scene.json": {
+          "bytes": 2663,
+          "sha256": "5073755b25073e2621f3f34727a31c6e9a7f1ba5e31bf036df12d5df0f61c13e"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-injection/scores.csv": {
+          "bytes": 6551,
+          "sha256": "5926ba571e5250be4acbd78acad99f0786106a1e64b958cb8373ac08345f8d54"
+        },
+        "diagnostic/oracle/room-near2-1109-oracle-injection/selected.csv": {
+          "bytes": 122,
+          "sha256": "00f19a6df024bc066627b0c72caedefc969f02e54165e741dbc578e17f46dda2"
+        },
+        "evaluator/audit-ranks.json": {
+          "bytes": 7833,
+          "sha256": "22d9f2b138454e46920d4d534964cafc80576f1189d9cf9921849613f5415efb"
+        },
+        "evaluator/olat.json": {
+          "bytes": 1638,
+          "sha256": "20fa687dcbe7022d59fbdb366fcecb205102d13b02cc692040b0e6313d31b3be"
+        },
+        "evaluator/olat/complex-pack1/audit-pool.csv": {
+          "bytes": 1412,
+          "sha256": "46f28a1f6cc686d681efbbcd45714aeb3264836048dc3a5f1fd15d6766e95208"
+        },
+        "evaluator/olat/complex-pack1/olat.csv": {
+          "bytes": 25853,
+          "sha256": "1872f26614d4e6b053086ba6c4188f96857f46414c6a5f742c7ff0a3828383f8"
+        },
+        "evaluator/olat/complex-pack1/scene.json": {
+          "bytes": 3814,
+          "sha256": "6eb10bef6ef7989f582bab68332679890f83e1567cb72927b1ba4eba48f84d44"
+        },
+        "evaluator/olat/complex-pack1/timing.csv": {
+          "bytes": 151,
+          "sha256": "788484289e488f9b67df3b5db85db02ff808985fb4c421dcb00e76ab43911baf"
+        },
+        "evaluator/olat/complex-pack2/audit-pool.csv": {
+          "bytes": 1404,
+          "sha256": "53280db41759b6287c0782e3624d641637ca0a05cdd3a5374859fa416ea66062"
+        },
+        "evaluator/olat/complex-pack2/olat.csv": {
+          "bytes": 35507,
+          "sha256": "5ea181c267fe0f64eadff561abc00c281080e7c557a58bd9e01b3f8fabee4ee5"
+        },
+        "evaluator/olat/complex-pack2/scene.json": {
+          "bytes": 3814,
+          "sha256": "6eb10bef6ef7989f582bab68332679890f83e1567cb72927b1ba4eba48f84d44"
+        },
+        "evaluator/olat/complex-pack2/timing.csv": {
+          "bytes": 151,
+          "sha256": "59d6b42900fe9dcf1e629272c78e240defed31e73110bfcf2e259732218c48b1"
+        },
+        "evaluator/olat/complex-pack3/audit-pool.csv": {
+          "bytes": 1407,
+          "sha256": "7cee9efaab9fb65a4c47df6584d72a80c841ac699a4a7b2377d19558fe637a5b"
+        },
+        "evaluator/olat/complex-pack3/olat.csv": {
+          "bytes": 35514,
+          "sha256": "6eedfcb88bebfde50ef737cfef112a8474ca30501e94e90736ce9c11ada4fd49"
+        },
+        "evaluator/olat/complex-pack3/scene.json": {
+          "bytes": 3814,
+          "sha256": "6eb10bef6ef7989f582bab68332679890f83e1567cb72927b1ba4eba48f84d44"
+        },
+        "evaluator/olat/complex-pack3/timing.csv": {
+          "bytes": 150,
+          "sha256": "a5010884c42ccc52af6b5cf84d04819adbfcfd8a8dfc280cb54739f1430d54b9"
+        },
+        "evaluator/olat/room-pack1/audit-pool.csv": {
+          "bytes": 1378,
+          "sha256": "01db51124bdba892f411f7d8bb2b30da89caeca40f86e7605c98469d244ddaa7"
+        },
+        "evaluator/olat/room-pack1/olat.csv": {
+          "bytes": 25809,
+          "sha256": "ac9910f804a50c13aab2cdd925709f7ae93438a91820a6b1ff63efcedffc0637"
+        },
+        "evaluator/olat/room-pack1/scene.json": {
+          "bytes": 3801,
+          "sha256": "5931bd41d061a0fe5e75eb33901deb3a8450390f506ec6ed20a6007cf428d9ef"
+        },
+        "evaluator/olat/room-pack1/timing.csv": {
+          "bytes": 152,
+          "sha256": "236ee7af64d9cceff8fac2d835d2033cb758bae0d287e4cc734d0bb86f52e69c"
+        },
+        "evaluator/olat/room-pack2/audit-pool.csv": {
+          "bytes": 1404,
+          "sha256": "82e78224050e1620165a5f4cfc336c82705fba6463ed23ab18177cff26afe766"
+        },
+        "evaluator/olat/room-pack2/olat.csv": {
+          "bytes": 35564,
+          "sha256": "1049591567189eba1c51bbe9dac54fcf8d42e61cd93918e889df3edb719d3613"
+        },
+        "evaluator/olat/room-pack2/scene.json": {
+          "bytes": 3801,
+          "sha256": "5931bd41d061a0fe5e75eb33901deb3a8450390f506ec6ed20a6007cf428d9ef"
+        },
+        "evaluator/olat/room-pack2/timing.csv": {
+          "bytes": 150,
+          "sha256": "f6dab1686ae21d69698543df58855148aa25ca9b76076e9ef37d9ce787396eaa"
+        },
+        "evaluator/olat/room-pack3/audit-pool.csv": {
+          "bytes": 1405,
+          "sha256": "fc08964f88afb39ae50acbb675b0914f0fdc52d3a8d7692663eccc198dd70376"
+        },
+        "evaluator/olat/room-pack3/olat.csv": {
+          "bytes": 35540,
+          "sha256": "63fa7579349dd88d1b1d3b819eafe9a26a99be18730613eff5c21771c40d7698"
+        },
+        "evaluator/olat/room-pack3/scene.json": {
+          "bytes": 3801,
+          "sha256": "5931bd41d061a0fe5e75eb33901deb3a8450390f506ec6ed20a6007cf428d9ef"
+        },
+        "evaluator/olat/room-pack3/timing.csv": {
+          "bytes": 151,
+          "sha256": "2041854969fcad6207612e5c25f0a9c593fe54389b4991a0647178aa08d63cb6"
+        },
+        "evaluator/retakes.json": {
+          "bytes": 60210,
+          "sha256": "dd256f5a7eb8ca7cb87b2f5b839368d32129343c189f942984104784f6cd9fe2"
+        },
+        "evaluator/retakes/complex-free2-1109-C0-final/render.json": {
+          "bytes": 373,
+          "sha256": "468a43a4722cd540b3f04d45852a131acc4034a3dd2c158bcc6ea32047f868a4"
+        },
+        "evaluator/retakes/complex-free2-1109-C0-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-1109-C0-initial/render.json": {
+          "bytes": 365,
+          "sha256": "58bac791f7021c2785b5840acbfcdb55b33537284060a48082380f7be14ab919"
+        },
+        "evaluator/retakes/complex-free2-1109-C0-initial/response.csv": {
+          "bytes": 181,
+          "sha256": "99bff4d0eed2b41141bd64a8623822c6ddb23bac26057a450249eb8e4ae339a0"
+        },
+        "evaluator/retakes/complex-free2-1109-C0-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-1109-C1-final/render.json": {
+          "bytes": 364,
+          "sha256": "269167988cbe849cc7f08d336d23bdbe5ad7b82baaf97c7a2ef95ee51e3317c8"
+        },
+        "evaluator/retakes/complex-free2-1109-C1-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-1109-C1-initial/render.json": {
+          "bytes": 374,
+          "sha256": "fa207a24c66f4171736fbfdd328b9435e899d8f27da6ca7207ae914a4d63e5e1"
+        },
+        "evaluator/retakes/complex-free2-1109-C1-initial/response.csv": {
+          "bytes": 179,
+          "sha256": "b98c4a6de6abd884254fb2c31e41941476a7f88ce8cc9a2608fd3a5ee2a088b2"
+        },
+        "evaluator/retakes/complex-free2-1109-C1-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-1109-C2-final/render.json": {
+          "bytes": 363,
+          "sha256": "404223beefbf876a36ecb0ef197de97dc707db8a8965f957d00cd92848077750"
+        },
+        "evaluator/retakes/complex-free2-1109-C2-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-1109-C2-initial/render.json": {
+          "bytes": 374,
+          "sha256": "f21d68b9505a8f2a5881b29c3d5d4197db3621d1ddbb9a8eef4a776c45119dbd"
+        },
+        "evaluator/retakes/complex-free2-1109-C2-initial/response.csv": {
+          "bytes": 180,
+          "sha256": "736f6936fe1630dab4a033072faa678d6b73bc53a5dea813a7a46b7ff6746e01"
+        },
+        "evaluator/retakes/complex-free2-1109-C2-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-bottleneck-final/render.json": {
+          "bytes": 373,
+          "sha256": "c170829384f3ffec3933f73904ca7d0e012ecda02f61a8d7c4a9b133589b1f1b"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-bottleneck-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-bottleneck-initial/render.json": {
+          "bytes": 365,
+          "sha256": "700ac4c812a605b68044746418ef588f65efffae0ef122e1febe0303d88e6d7b"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-bottleneck-initial/response.csv": {
+          "bytes": 180,
+          "sha256": "9eaa2f0ddf3ea792c8ee3265ee50bb7edc837fbadca6f02fb0c12ce4a5614eb6"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-bottleneck-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-injection-final/render.json": {
+          "bytes": 364,
+          "sha256": "5c4e4bf68d9b9d66a0cc404855ee3f9b4c6e5c6fed87f76bea956021047f2b8e"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-injection-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-injection-initial/render.json": {
+          "bytes": 373,
+          "sha256": "2d10eb23dd206246311d58c00d7ecc257f715ca825d062df40dbe1b2550073c5"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-injection-initial/response.csv": {
+          "bytes": 179,
+          "sha256": "34f08974745554edbc91b7db9d2d9873a6fc129aa5710115b52075bc254401d8"
+        },
+        "evaluator/retakes/complex-free2-1109-oracle-injection-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-2903-C0-final/render.json": {
+          "bytes": 364,
+          "sha256": "44111c8a4938a762eb46d2cbfa9dfdda2f5c39d04edd7593318cf23a60a25223"
+        },
+        "evaluator/retakes/complex-free2-2903-C0-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-2903-C0-initial/render.json": {
+          "bytes": 365,
+          "sha256": "8a3f70070a50b59224d1bb322ef0da6ede6598b14043f7d305114b1d486ba6b3"
+        },
+        "evaluator/retakes/complex-free2-2903-C0-initial/response.csv": {
+          "bytes": 180,
+          "sha256": "58bea2e94ef809cc59978bad97f660df12b6cecd5b1223d2e66cac57d66093c6"
+        },
+        "evaluator/retakes/complex-free2-2903-C0-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-2903-C1-final/render.json": {
+          "bytes": 364,
+          "sha256": "c1b71cdcdb6e7cb503b004c979e75373ec753f3d4a5bd620f65e9e4d4ea7dc75"
+        },
+        "evaluator/retakes/complex-free2-2903-C1-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-2903-C1-initial/render.json": {
+          "bytes": 365,
+          "sha256": "b9a97e68e7629c6df455ddfbd31067affd0d36065d884dadfc5d7a8b8f44281f"
+        },
+        "evaluator/retakes/complex-free2-2903-C1-initial/response.csv": {
+          "bytes": 182,
+          "sha256": "cbe2a6ebee14d3e78d02b18411452365650e84ab6b63715fb17b5beab13c2816"
+        },
+        "evaluator/retakes/complex-free2-2903-C1-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-2903-C2-final/render.json": {
+          "bytes": 365,
+          "sha256": "b61541316b2e6e237c45ddd12849fb586b3848c830eca1b8b5164a61a77ce925"
+        },
+        "evaluator/retakes/complex-free2-2903-C2-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-free2-2903-C2-initial/render.json": {
+          "bytes": 365,
+          "sha256": "aa9671d035a50734d61c50139b56e552bd5ee8eaa350c8a9ebe825f21a24384a"
+        },
+        "evaluator/retakes/complex-free2-2903-C2-initial/response.csv": {
+          "bytes": 181,
+          "sha256": "e6e8e7033683e3c70f9382a5c05e2accee92f75f40a4de50abbe77d7a0e74dfd"
+        },
+        "evaluator/retakes/complex-free2-2903-C2-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-C0-final/render.json": {
+          "bytes": 373,
+          "sha256": "342c97d6add27e9f3114c0d6150dfc78614e13a6bf9ad73e611965ac0f34664d"
+        },
+        "evaluator/retakes/complex-near3-1109-C0-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-C0-initial/render.json": {
+          "bytes": 373,
+          "sha256": "c5c6baa8e6a87227fe7701c83beecd0a18a1116ef3d2ead1e1af5d8b6d7690d2"
+        },
+        "evaluator/retakes/complex-near3-1109-C0-initial/response.csv": {
+          "bytes": 248,
+          "sha256": "83e074837c1d9b008ca4b143d0684936e321da499ae60dc6d8d2ffc505d80039"
+        },
+        "evaluator/retakes/complex-near3-1109-C0-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-C1-final/render.json": {
+          "bytes": 364,
+          "sha256": "5726fb1acc5425bb4e304ca002d8d0ef80c50b658839598fc0abf9803e800fbe"
+        },
+        "evaluator/retakes/complex-near3-1109-C1-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-C1-initial/render.json": {
+          "bytes": 374,
+          "sha256": "a5dd00673b19b028b996b7a0dc9a232504a0772a4ca28aa696c1da124f0d7601"
+        },
+        "evaluator/retakes/complex-near3-1109-C1-initial/response.csv": {
+          "bytes": 249,
+          "sha256": "d128903c1a3834b8c33b823a570a035a3a051cd7af76eefb4c243f38a99b5517"
+        },
+        "evaluator/retakes/complex-near3-1109-C1-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-C2-final/render.json": {
+          "bytes": 364,
+          "sha256": "ddf5422ee501bb52e948731d208682eec4d500c7894d8375db0b4d1b04b57165"
+        },
+        "evaluator/retakes/complex-near3-1109-C2-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-C2-initial/render.json": {
+          "bytes": 364,
+          "sha256": "4f3f4b5c84662a7f6a43c424e01e604b9f69ca0230d8e1f58605ec0d8c819260"
+        },
+        "evaluator/retakes/complex-near3-1109-C2-initial/response.csv": {
+          "bytes": 249,
+          "sha256": "0f760827a002da55c4e5b72e7fce782d25d418ab6c702917261da3ed6432035c"
+        },
+        "evaluator/retakes/complex-near3-1109-C2-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-bottleneck-final/render.json": {
+          "bytes": 364,
+          "sha256": "69fcd9dba8f0b606fc29a80f17a7e7d004644da53a980987d94a2b5d2cf9562f"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-bottleneck-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-bottleneck-initial/render.json": {
+          "bytes": 374,
+          "sha256": "308baef12727ebbc02fbf157c298efa53230c53e7da616bd8666a30ccad7e38e"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-bottleneck-initial/response.csv": {
+          "bytes": 249,
+          "sha256": "59bffd787cb3c83220af24a1b239fb15ff4415253e1501d6f0d21ef218abf65a"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-bottleneck-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-injection-final/render.json": {
+          "bytes": 372,
+          "sha256": "304d684e76a00be2c3e6c481599f26220b8da2cc9ab1db9319428e998794de9d"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-injection-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-injection-initial/render.json": {
+          "bytes": 364,
+          "sha256": "012465ce04aae59815be5031349b0303cdbd2a1c4de52f5527b936692337e99d"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-injection-initial/response.csv": {
+          "bytes": 249,
+          "sha256": "e0cf7fa68158477fb2e85512db55f4b7649bc236ee8ab9cc3853a90a16484c60"
+        },
+        "evaluator/retakes/complex-near3-1109-oracle-injection-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-2903-C0-final/render.json": {
+          "bytes": 364,
+          "sha256": "5035d53d70318a28a04c42d1fcb4f0913a2ac8891b727b19e9184a788b96762d"
+        },
+        "evaluator/retakes/complex-near3-2903-C0-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-2903-C0-initial/render.json": {
+          "bytes": 365,
+          "sha256": "e143c8e29083a94daaecb9758f49a7a28ad1365c94d74d40a4ff06d41ef03fc0"
+        },
+        "evaluator/retakes/complex-near3-2903-C0-initial/response.csv": {
+          "bytes": 248,
+          "sha256": "a0c5eb014ce824162e9f704faa74d60099a3f5c17b3eceac6453a414ef0a3943"
+        },
+        "evaluator/retakes/complex-near3-2903-C0-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-2903-C1-final/render.json": {
+          "bytes": 363,
+          "sha256": "66903e8c1381a837887764f12dff094dfcc9de3b62504491f120dfe709b1931f"
+        },
+        "evaluator/retakes/complex-near3-2903-C1-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-2903-C1-initial/render.json": {
+          "bytes": 364,
+          "sha256": "98f9a368adb53368f5b0de5f26e2ef43037dd1ae278320e605e8175ae0157e42"
+        },
+        "evaluator/retakes/complex-near3-2903-C1-initial/response.csv": {
+          "bytes": 251,
+          "sha256": "cbd8ba3de8c9adfbc02b97908b40c4c4a3f25349e69a7b679dcfeebe06d4bbaf"
+        },
+        "evaluator/retakes/complex-near3-2903-C1-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-2903-C2-final/render.json": {
+          "bytes": 373,
+          "sha256": "40bdb6ed7ef57a5f136cbf9ae97aae1c67fb039fbfca4c96da5d4aff3674e235"
+        },
+        "evaluator/retakes/complex-near3-2903-C2-final/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/complex-near3-2903-C2-initial/render.json": {
+          "bytes": 364,
+          "sha256": "680fe5bcaeec526a84290bc68e6faf71a039860748bcf02c2b33fc8a3cdaa55b"
+        },
+        "evaluator/retakes/complex-near3-2903-C2-initial/response.csv": {
+          "bytes": 249,
+          "sha256": "dc0727c6cc370d1b1a4ac5f239b87f06f0c1a163e9df2a5c7d97d846602df5a4"
+        },
+        "evaluator/retakes/complex-near3-2903-C2-initial/scene.json": {
+          "bytes": 4835,
+          "sha256": "a2ef3a785f8ed80333ac72bf63fe56900fce3292f729ff30c176ced141382480"
+        },
+        "evaluator/retakes/room-free3-1109-C0-final/render.json": {
+          "bytes": 373,
+          "sha256": "bf9bd19e18a7bd9a7c9a61dad261e36c12eb45d15a9c6318dd3e1a63691e693f"
+        },
+        "evaluator/retakes/room-free3-1109-C0-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C0-initial/render.json": {
+          "bytes": 374,
+          "sha256": "5ce6bab88fd00ee97bfdd26f489ab9c5abf0a5ae48f6c2048a2ef6a108c75767"
+        },
+        "evaluator/retakes/room-free3-1109-C0-initial/response.csv": {
+          "bytes": 248,
+          "sha256": "566724451fcdcd4673549b817c30e830030b88a02bcfcf1d30e9535a5072b213"
+        },
+        "evaluator/retakes/room-free3-1109-C0-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C0-lm-only-final/render.json": {
+          "bytes": 373,
+          "sha256": "3a9ec8825591b45f0fb3ce976c68e718807fd64eda6fe25e1c3eacc2c030b107"
+        },
+        "evaluator/retakes/room-free3-1109-C0-lm-only-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C0-lm-only-initial/render.json": {
+          "bytes": 365,
+          "sha256": "ed9304804caf226a3c05e0131ff4d8b7734d3dccf0d763220731d1f276fd6925"
+        },
+        "evaluator/retakes/room-free3-1109-C0-lm-only-initial/response.csv": {
+          "bytes": 250,
+          "sha256": "54a2a2a7dfcc78366b78369d8830a01a8fbf8a3ec09df442c4a945cdc981fd5e"
+        },
+        "evaluator/retakes/room-free3-1109-C0-lm-only-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C1-final/render.json": {
+          "bytes": 364,
+          "sha256": "93f0e5013e2995c45e14f640067dd3a99a1629658d3906c998be3487481d1f8f"
+        },
+        "evaluator/retakes/room-free3-1109-C1-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C1-initial/render.json": {
+          "bytes": 363,
+          "sha256": "ca4a9ce8550fd8e98c32ffec9447312d0f0657b1c6484b8112d9efdd353f89cc"
+        },
+        "evaluator/retakes/room-free3-1109-C1-initial/response.csv": {
+          "bytes": 249,
+          "sha256": "9b187fec8566a3a1dd4c2ae8ce8c32ce35f39cddc5979ea0455815888cd98647"
+        },
+        "evaluator/retakes/room-free3-1109-C1-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C1-lm-only-final/render.json": {
+          "bytes": 364,
+          "sha256": "ddcc7825e5e860f534c81517e61a90601a8b43bf7dccf6128ef3415468d97fcb"
+        },
+        "evaluator/retakes/room-free3-1109-C1-lm-only-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C1-lm-only-initial/render.json": {
+          "bytes": 363,
+          "sha256": "b873b3118118918c863d1c6ae2cb289f01209d5aa6a7a574a0f50f7fd131667d"
+        },
+        "evaluator/retakes/room-free3-1109-C1-lm-only-initial/response.csv": {
+          "bytes": 247,
+          "sha256": "ba87233cee26bd9ff1fafd069e58c8382d6e45247cdb5d169ddf09e1eb3fb797"
+        },
+        "evaluator/retakes/room-free3-1109-C1-lm-only-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C2-final/render.json": {
+          "bytes": 364,
+          "sha256": "a019256ef35e858269e7d398841e0be9b2c11a508889de394ce13a58d6e0e40d"
+        },
+        "evaluator/retakes/room-free3-1109-C2-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C2-initial/render.json": {
+          "bytes": 364,
+          "sha256": "99326e4d24ba3186e93fcaedfcaa70e45e0d9f94e448b38bfe7397d6e1c5f7bb"
+        },
+        "evaluator/retakes/room-free3-1109-C2-initial/response.csv": {
+          "bytes": 252,
+          "sha256": "de028bb6154d305d1ff69672e6fcdebe110e3dceccfa5400eb429667bc068cb6"
+        },
+        "evaluator/retakes/room-free3-1109-C2-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C2-lm-only-final/render.json": {
+          "bytes": 363,
+          "sha256": "2af870f85740b2fb4d77a3519044f3bfbf8c8a7f25bf3a94a66f85183533a458"
+        },
+        "evaluator/retakes/room-free3-1109-C2-lm-only-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-C2-lm-only-initial/render.json": {
+          "bytes": 364,
+          "sha256": "65e8328e426ac2fdb1c758be1c2877654adfa6552245d098fba6b1233b1ddc0c"
+        },
+        "evaluator/retakes/room-free3-1109-C2-lm-only-initial/response.csv": {
+          "bytes": 252,
+          "sha256": "39493c3d4e606f0a5bbb0cd933fda103fddd5e8f12a92d9f5dd4e213a05974e7"
+        },
+        "evaluator/retakes/room-free3-1109-C2-lm-only-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-bottleneck-final/render.json": {
+          "bytes": 364,
+          "sha256": "af8e3996c25617de588737298ff162759b7645edb9195d6eda39d071b0d19b73"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-bottleneck-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-bottleneck-initial/render.json": {
+          "bytes": 365,
+          "sha256": "a0ff1804dcb5f1e70def962e0af90cf238df2eb54f550748911a82b1b2084989"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-bottleneck-initial/response.csv": {
+          "bytes": 248,
+          "sha256": "dcd74bdb4a562114c73aeac62eefc9ac7c3c2438bfce2590224e77dc43936f00"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-bottleneck-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-injection-final/render.json": {
+          "bytes": 363,
+          "sha256": "48943f544f6a1bef15d2fa57a0fd582f4be4663313342fe69aa3583e4e37029d"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-injection-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-injection-initial/render.json": {
+          "bytes": 364,
+          "sha256": "d0731bde49d9a9ffb118dae44cf86b22a83a0f92e728d5b7ba13d9f478312f0a"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-injection-initial/response.csv": {
+          "bytes": 247,
+          "sha256": "5241b8f58117bfa5f8335fbdd6fb6ccf1ac435c08c93ed8c30e1d993bb0a1ed6"
+        },
+        "evaluator/retakes/room-free3-1109-oracle-injection-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-2903-C0-final/render.json": {
+          "bytes": 373,
+          "sha256": "8b824c532c276a66d70344cd4f54c4dd31284ed51e8098fa25da344c5639a962"
+        },
+        "evaluator/retakes/room-free3-2903-C0-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-2903-C0-initial/render.json": {
+          "bytes": 365,
+          "sha256": "fb92289e42e61e45e37c4d64db77e033316dd669a14ca55c66466d90cfdd49b3"
+        },
+        "evaluator/retakes/room-free3-2903-C0-initial/response.csv": {
+          "bytes": 249,
+          "sha256": "70e4f1b13ba1aba01cefdfbc112b7fc26497ae0dd76925cec03794b289eeccaf"
+        },
+        "evaluator/retakes/room-free3-2903-C0-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-2903-C1-final/render.json": {
+          "bytes": 364,
+          "sha256": "43fed96967166f7475b53ccad7f3f816ad3512e3d0edcb0dd3e52209710f9e5d"
+        },
+        "evaluator/retakes/room-free3-2903-C1-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-2903-C1-initial/render.json": {
+          "bytes": 364,
+          "sha256": "db40195c5faed4d54712ed076b67bc1a76646defe0ca879baea06dff27e516ae"
+        },
+        "evaluator/retakes/room-free3-2903-C1-initial/response.csv": {
+          "bytes": 252,
+          "sha256": "3ea5e2e6d7c3f5fe736ed6a013bb42204ff2c14bb6334fc87e3faaa7bc6e9b7e"
+        },
+        "evaluator/retakes/room-free3-2903-C1-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-2903-C2-final/render.json": {
+          "bytes": 364,
+          "sha256": "64a4fd5caee0345ca3a2b99b485ca29439852e4956c311d05e18b9dab3b20729"
+        },
+        "evaluator/retakes/room-free3-2903-C2-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-2903-C2-initial/render.json": {
+          "bytes": 364,
+          "sha256": "56dbc80e22b7344fda97f37a8e5f3ca22944a86a8b75e2e91cce174e2931cad5"
+        },
+        "evaluator/retakes/room-free3-2903-C2-initial/response.csv": {
+          "bytes": 250,
+          "sha256": "ed174c2c1bc6bfcef69ed6861116634a33979d4178a6470f87c80b9e8d9c6765"
+        },
+        "evaluator/retakes/room-free3-2903-C2-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-free3-multi-1109-C1-final/render.json": {
+          "bytes": 391,
+          "sha256": "93978dc2a69e80b27320c3ce6a79eeffc7c85b55f862a8d7b5ce7dfcf4a41cd5"
+        },
+        "evaluator/retakes/room-free3-multi-1109-C1-final/scene.json": {
+          "bytes": 5962,
+          "sha256": "d4911091862cde14d6aeab512f034fc5e0326693b2a9ad1e2dfaec63da8affea"
+        },
+        "evaluator/retakes/room-free3-multi-1109-C1-initial/render.json": {
+          "bytes": 399,
+          "sha256": "dcf2d2857cb851fde3ce38298127a64b97af08676f6a4957eb568b89edb97176"
+        },
+        "evaluator/retakes/room-free3-multi-1109-C1-initial/response.csv": {
+          "bytes": 315,
+          "sha256": "66034f9ac8927c7c15ab2ed4273848b62cf4cf0a6aeece173ffd8d8dd82c8566"
+        },
+        "evaluator/retakes/room-free3-multi-1109-C1-initial/scene.json": {
+          "bytes": 5962,
+          "sha256": "d4911091862cde14d6aeab512f034fc5e0326693b2a9ad1e2dfaec63da8affea"
+        },
+        "evaluator/retakes/room-near2-1109-C0-final/render.json": {
+          "bytes": 364,
+          "sha256": "6e5d98bfe4ac438c97b52809b66b8a1b11c4d92469d6b086142b94836228ff81"
+        },
+        "evaluator/retakes/room-near2-1109-C0-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-1109-C0-initial/render.json": {
+          "bytes": 373,
+          "sha256": "264c1e927920c6341e59fc1fcff530bf8c484923eafdaa5a78ed4794c5662c34"
+        },
+        "evaluator/retakes/room-near2-1109-C0-initial/response.csv": {
+          "bytes": 180,
+          "sha256": "127168cff3a3dbf3fed1953ba2d2d3a768ec951871ab18d143547888e5b58671"
+        },
+        "evaluator/retakes/room-near2-1109-C0-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-1109-C1-final/render.json": {
+          "bytes": 364,
+          "sha256": "e80c0458f87cd3a95630060939fbd3edc6ab3ec12df6d8aff549ae09c7e39759"
+        },
+        "evaluator/retakes/room-near2-1109-C1-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-1109-C1-initial/render.json": {
+          "bytes": 374,
+          "sha256": "bed4b4c30afbd6baa567195692168a221e3adf109e493ea505f7c804086cddf9"
+        },
+        "evaluator/retakes/room-near2-1109-C1-initial/response.csv": {
+          "bytes": 180,
+          "sha256": "c1899fc456c28b3d2a0ba3e2b72a8545683e72c7ed571aba5c09a131e8ac5957"
+        },
+        "evaluator/retakes/room-near2-1109-C1-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-1109-C2-final/render.json": {
+          "bytes": 364,
+          "sha256": "fa06390074e6fd3a1d99246c90537a645d69d8b7fa73b74fa73d743c48c96281"
+        },
+        "evaluator/retakes/room-near2-1109-C2-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-1109-C2-initial/render.json": {
+          "bytes": 374,
+          "sha256": "246a1f5f45986afaa4efddb4ad5427d9cc7f121e329614be66880904ac09522a"
+        },
+        "evaluator/retakes/room-near2-1109-C2-initial/response.csv": {
+          "bytes": 179,
+          "sha256": "0be8bc9dda68b828115371c80cefd3e5283db9fafc502ac381118695d252e078"
+        },
+        "evaluator/retakes/room-near2-1109-C2-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-bottleneck-final/render.json": {
+          "bytes": 364,
+          "sha256": "4d8af11ace767a329d46efcc7d6af726259083ee49816d53ade653e77de42f79"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-bottleneck-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-bottleneck-initial/render.json": {
+          "bytes": 373,
+          "sha256": "8d7900e1d190f3465700c54888794e7ea03d2404219b8bc86cc8f73d266d78bb"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-bottleneck-initial/response.csv": {
+          "bytes": 179,
+          "sha256": "5e76cf2cf66c07aa6b05ad3ca18f63269a0b4a8fa8a12aafc4ddd23a7209173b"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-bottleneck-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-injection-final/render.json": {
+          "bytes": 364,
+          "sha256": "35adbc53a3568753c8730b6defe0f3e79ca13a0c0e6f427fb91bd0155af82982"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-injection-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-injection-initial/render.json": {
+          "bytes": 373,
+          "sha256": "049e10ea9d926139dbaba81a20f264616c15aceb7f8fb00fc7d504c5ceecd589"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-injection-initial/response.csv": {
+          "bytes": 180,
+          "sha256": "8a693c2bd2c10e2b36aae98932b140ffd55a0a6e736c69d0236e3f80cfa7f094"
+        },
+        "evaluator/retakes/room-near2-1109-oracle-injection-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-2903-C0-final/render.json": {
+          "bytes": 364,
+          "sha256": "bcaa24705a41b31f0bdeb6c29a86ad8dfdaf1e762e57b0cd2d7836d0c6df3a1b"
+        },
+        "evaluator/retakes/room-near2-2903-C0-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-2903-C0-initial/render.json": {
+          "bytes": 365,
+          "sha256": "b4279eb949304a5a3beee5d80b74390d9180c7d7ba9cc089cae62586cb379d44"
+        },
+        "evaluator/retakes/room-near2-2903-C0-initial/response.csv": {
+          "bytes": 178,
+          "sha256": "d0b38936766605d0ff97e0821236f52c7b619eda48b3648ff5f24fcbdef1ee5e"
+        },
+        "evaluator/retakes/room-near2-2903-C0-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-2903-C1-final/render.json": {
+          "bytes": 364,
+          "sha256": "5208f3960b2dc1b760b3ba19fcd14f7fcbbafb7ae8a9473fa46d89e6facf136b"
+        },
+        "evaluator/retakes/room-near2-2903-C1-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-2903-C1-initial/render.json": {
+          "bytes": 365,
+          "sha256": "970018d4f6215465c25b4277e40fe1159407887fea1d3159a8f2dca7c586ab61"
+        },
+        "evaluator/retakes/room-near2-2903-C1-initial/response.csv": {
+          "bytes": 180,
+          "sha256": "d701eb2b43b9a5e3c2d8354fc093f0e4730a5c7c3ff07a9612e8f17041fc1700"
+        },
+        "evaluator/retakes/room-near2-2903-C1-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-2903-C2-final/render.json": {
+          "bytes": 364,
+          "sha256": "84a04f240dad69729bccefe18c7206e513347cadd310144bf905812d9923f1a2"
+        },
+        "evaluator/retakes/room-near2-2903-C2-final/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "evaluator/retakes/room-near2-2903-C2-initial/render.json": {
+          "bytes": 365,
+          "sha256": "fdc42a7b703c756a341fa1e31f2312b4b383453b1b64a99aad8317498cf59144"
+        },
+        "evaluator/retakes/room-near2-2903-C2-initial/response.csv": {
+          "bytes": 179,
+          "sha256": "9cee8e63255e3ec3f9fc0156de1c5bf13f36de17fbc5b3314d2d6feac9dee866"
+        },
+        "evaluator/retakes/room-near2-2903-C2-initial/scene.json": {
+          "bytes": 4842,
+          "sha256": "77e09bb39a3160bce4c0cbf02d2d8465e4c885e9022605c0c74ba8e06d6ba378"
+        },
+        "executed-driver.py": {
+          "bytes": 25354,
+          "sha256": "99d7fe73d1140ec6a5afd0195e153d3a48d5e81ba4917ed69db033be59132931"
+        },
+        "expansion-gate.json": {
+          "bytes": 382,
+          "sha256": "b97e9d1e518363f4eb62b0d34da7731c69c0a0ff10e2a60e1c8a92133bf6f10f"
+        },
+        "release-amendment.json": {
+          "bytes": 395,
+          "sha256": "a8f7796d68a4a5c71dff214d13e775e5624b09c62dff5ea1225c77b5943e0079"
+        },
+        "workflow-amendment.json": {
+          "bytes": 494,
+          "sha256": "21d6223f5906c43959b3254cefc417d79b465d6eb502877805e74f48b194511d"
+        }
+      },
+      "sha256": "7f1eb9e859fe95e6a07410f49dd96b82066ad847438757e4b0cf0ca4ac90ef57"
+    }
+  },
+  "baseline": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+  "cross_replay": {
+    "complex-free2": {
+      "cross_raw_loss": [
+        0.0
+      ],
+      "cross_signed_log_loss": [
+        0.0
+      ],
+      "first_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+      "replay_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6"
+    },
+    "complex-near3": {
+      "cross_raw_loss": [
+        1.7394787729605885e-15
+      ],
+      "cross_signed_log_loss": [
+        8.96694660377033e-16
+      ],
+      "first_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+      "replay_hash": "7440fd07168d52f9ab17444d9c524af7e624e0ed86fb7cbdcff4371105dc193f"
+    },
+    "room-free3": {
+      "cross_raw_loss": [
+        1.0396917818721653e-15
+      ],
+      "cross_signed_log_loss": [
+        6.479345125163916e-16
+      ],
+      "first_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+      "replay_hash": "7b4788a7c10397ec3b7f374ef3667b675ec27fbc6e7a88b4f83d8572b5412e59"
+    },
+    "room-free3-multi": {
+      "cross_raw_loss": [
+        1.7315553810761665e-15,
+        2.0897201533503277e-15,
+        1.9755657352628006e-15
+      ],
+      "cross_signed_log_loss": [
+        1.2214078159443066e-15,
+        1.2622453224720919e-15,
+        1.0558380683338108e-15
+      ],
+      "first_hash": "e29d5babb4b3d3f8363dee92f821acf858a41f7babacec5edf20c4164ddf36a6",
+      "replay_hash": "694167a86b52d8dd320b2af2cc56949fec03459ed04017461f8209a22cd7effa"
+    },
+    "room-near2": {
+      "cross_raw_loss": [
+        1.6459302894015483e-15
+      ],
+      "cross_signed_log_loss": [
+        6.33301616198528e-16
+      ],
+      "first_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+      "replay_hash": "d50d879bfd5298d2a6af648e316835327dd8ee1276b420f005d2282083ead204"
+    }
+  },
+  "diagnostics": {
+    "lm_only_count": 3,
+    "multiview_count": 1,
+    "native_shortlist_count": 0,
+    "oracle_count": 8
+  },
+  "expansion": {
+    "metrics": {
+      "C1": {
+        "both_scenes": true,
+        "distinct_recovered_targets": 3,
+        "paired_training_wins": 8,
+        "pool_full_at_60cm": 0,
+        "recovered": 4
+      },
+      "C2": {
+        "both_scenes": true,
+        "distinct_recovered_targets": 3,
+        "paired_training_wins": 8,
+        "pool_full_at_60cm": 0,
+        "recovered": 4
+      }
+    },
+    "triggered": false
+  },
+  "experiment": "E32-C",
+  "freeze": {
+    "camera_safety_limit": 1000000,
+    "candidate_separation_m": 0.05,
+    "collider_radius_m": 0.06,
+    "color_linear_rgb": [
+      1,
+      1,
+      1
+    ],
+    "column_floor": 1e-06,
+    "complex_domain": [
+      [
+        -4.2,
+        0.35,
+        -3.35
+      ],
+      [
+        4.2,
+        2.8,
+        3.35
+      ]
+    ],
+    "core_trials": 24,
+    "development": {
+      "C0": {
+        "final_F": 0.5594548888634128,
+        "gpu_columns": 12,
+        "initial_F": 0.6805205352438854,
+        "stop": "iteration_cap",
+        "target_hash": "4a8742eac92c1a887e3af0d2bc4a6c11ea4da2be40dfb10249d211755a78b582",
+        "total_cameras": 42
+      },
+      "C1": {
+        "final_F": 0.0033538607425410835,
+        "gpu_columns": 12,
+        "initial_F": 0.08653641405947295,
+        "stop": "iteration_cap",
+        "target_hash": "4a8742eac92c1a887e3af0d2bc4a6c11ea4da2be40dfb10249d211755a78b582",
+        "total_cameras": 106
+      },
+      "C2": {
+        "final_F": 0.00034908873209127644,
+        "gpu_columns": 12,
+        "initial_F": 0.06014090711519125,
+        "stop": "iteration_cap",
+        "target_hash": "4a8742eac92c1a887e3af0d2bc4a6c11ea4da2be40dfb10249d211755a78b582",
+        "total_cameras": 106
+      }
+    },
+    "execution": "One D3D11 native process at a time; one frozen L0 call per core arm",
+    "expansion_gate": {
+      "distinct_recovered_targets": 2,
+      "paired_training_wins": 6,
+      "pool_full_at_60cm": 4,
+      "recovered": 4,
+      "require_both_scenes": true
+    },
+    "experiment": "E32-C",
+    "first_capture_and_cross_replay_loss_tolerance": 1e-12,
+    "g_free_separation_m": 0.42,
+    "image_marks": [
+      4725,
+      9450,
+      14175
+    ],
+    "intensity_bounds": [
+      0.055,
+      9
+    ],
+    "lm_only": {
+      "budget_s": 300,
+      "methods": [
+        "C0",
+        "C1",
+        "C2"
+      ],
+      "seed": 1109,
+      "source": "room-free3"
+    },
+    "main_pool_size": 64,
+    "methods": [
+      "C0",
+      "C1",
+      "C2"
+    ],
+    "min_group_area_m2": 0.5,
+    "multiview": {
+      "method": "C1",
+      "seed": 1109,
+      "source": "room-free3"
+    },
+    "nominal_intensity": 2.0,
+    "objective": "E31 Signed Log positive pooled P90, per-camera unit-energy residual, native Hard",
+    "oracle": {
+      "injection_radius_m": [
+        0.04,
+        0.08
+      ],
+      "pool": "U64",
+      "replace_tail_count": "K",
+      "seed": 1109
+    },
+    "plane_distance_quantum_m": 0.035,
+    "plane_normal_quantum": 0.01,
+    "plane_offset_m": [
+      0.1,
+      0.3,
+      0.5
+    ],
+    "plane_proposal_limit": 128,
+    "point_range_m": 9.0,
+    "pool_sizes": [
+      32,
+      64,
+      128
+    ],
+    "pool_slot_proposal_limit": 4096,
+    "preregistration_version": 1,
+    "provenance": {
+      "adapter": {
+        "E32CandidateAudit.cs": "0a3304ed36abb59ab4de680a365653e2c3447ef70452cea214cd6a5cc9703dd9",
+        "E32CandidateExperiment.cs": "dd0d462d7063468d6dfa1494a7d9ce1c689e70888804b88ed960779f9c7b3060",
+        "E32CandidateLm.cs": "cc1b3b43e968bf3d84825e695d011c7d229a84f6157c3d7dcc184d6ced9a48ed",
+        "E32CandidatePool.cs": "5bb3b38cfa643aaeff8fd17d42eee8bdb3fd1fa17f5a56bce9d6291a06f837a8"
+      },
+      "assets": {
+        "Assets/Scenes/UrpNativeComplexRoom.unity": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat": "9951bea52542ede766f3c3b90f5da795ae40c0c09eb8d61f3bf4f2661454c1f7",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat.meta": "d7343177c29a458ad4c31490b9650ad900e883e0b9edea8e7103ccafd1ac5c64",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat": "d2e33d469b89a8ff65373542cc449015267fa5598f6867f47b65a3c0d2402fe7",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat.meta": "1af171199e90f325d1b2cea1299da068a887a75d86b11732af7d02fb18fee89d",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat": "9575d273bbcd9b2933681b8d5ab70656713b214aaed8ed459b2b1310cb881acf",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat.meta": "5a8766cca30341de357bfadba1612548eb508e2f88fc48bb61645328b6b1a42a",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat": "d66fc8a0da9ab5cafcace190d751d44e84ecc9b3a04cd17fb1f00feef8bcbafc",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat.meta": "fc9c29807ef5221980c77aba2389aa6c2dd6c5e9f7bf4e95c0dfbeeaaec14c56",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat": "a90e0d8f17ecf550f92649bcd6f18232fc39dd0761b6e6b9fa07d5fb5fc46dee",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat.meta": "903e53ec716a76b8d006e87771117baf22a9e2e86968370c9e4191d43c889b48",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat": "18c3fbad09e1920cfee72b6687437758236bfb7ffa6eacb2e48c88f762141e52",
+        "Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat.meta": "59f1113c8641933ca1e2c00353bf952480dff48de3991d17f9347c3d98b31408",
+        "Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting": "f1707aa128db32f0e2fa73e6304f0f3b0ed77d6c7472051a1cb0675e2c0696c1",
+        "Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting.meta": "b023fd82b73ca5966785195f3b2aaf415424f5b7025de5cd2691342fc81eace0",
+        "Assets/Scenes/UrpNativeRoom.unity": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "Assets/Scenes/UrpNativeRoom/RoomDark.mat": "ab6273f0801bebba8fff483d38b387a72cfaa25c3ebaf54233f8d2e97921a3ef",
+        "Assets/Scenes/UrpNativeRoom/RoomDark.mat.meta": "5eb258b096ca5d77820b23fcd751a28f4bd95ad4e7fa54ba39dc7095d25a9e8b",
+        "Assets/Scenes/UrpNativeRoom/RoomFabric.mat": "9bec616e7c361df7e87abbdfdf89466cf723bf7f8c879b38f4dd9a15d37c9526",
+        "Assets/Scenes/UrpNativeRoom/RoomFabric.mat.meta": "1bd626315126cb8c5e50344a3ac5310d8c982929310705002a3ced50b5897891",
+        "Assets/Scenes/UrpNativeRoom/RoomFloor.mat": "bd06183fffa9b5fe7fb78e03c805898553d46d56a5a32a78bd99bb0eee2ba96c",
+        "Assets/Scenes/UrpNativeRoom/RoomFloor.mat.meta": "3f4495d36b8213e6bceca271e616366c6a5ae28c2d27f90b4d91b1ce52394578",
+        "Assets/Scenes/UrpNativeRoom/RoomWall.mat": "646c523fc8ac798ec9d645a8702e5a8ea8c58879cfa16f6b6db7945437b17b5e",
+        "Assets/Scenes/UrpNativeRoom/RoomWall.mat.meta": "c6a5e68107ea7fdc2f57068a1337e21d41e7757f78a4418e746be9e33cc11d72",
+        "Assets/Scenes/UrpNativeRoom/RoomWood.mat": "c2d9739e15f0b61eabc2402f399d221f5c0a6d4ab4d600f151772f1873a5daa5",
+        "Assets/Scenes/UrpNativeRoom/RoomWood.mat.meta": "3ddaa096f7e54710347a9d9a924ea79199f24b535adfb218cb9905c2c255acaa",
+        "Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting": "919f57cf273febd03e05e2e32063205cd2484e02f04423bb9863d52214edcc16",
+        "Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting.meta": "81a5d08d809805bedec11181de82d35fdfba4ba8f7db474d98ae44dc4c0fb379",
+        "Assets/Settings/URP-HighFidelity-Renderer.asset": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+        "Assets/Settings/URP-HighFidelity.asset": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+        "Packages/packages-lock.json": "252ae752c1b072f43566c3a3737a5a3e7e34b7eef50173075059883caee4e00f",
+        "ProjectSettings/GraphicsSettings.asset": "e776e619751a9f77a46aa0100ef62664ecc95395557f16455c896f27c21a0e68",
+        "ProjectSettings/ProjectSettings.asset": "1532330f38f79a24e8c8bbdb32fbdc7162836db68c67a702869ea4e34e27dc4f",
+        "ProjectSettings/QualitySettings.asset": "01f26df77dd27248646bf3d35959b18abf38114d96f6eaa02ec31c274575e422"
+      },
+      "backend_hash": "d6557af650de1c576c96e8f4f79fc6fa524c09fe658bc44785a1e1a87cd71557",
+      "driver": "251b2ccf7970fa81a0f052353e25a462c9cc3558f2ac39b742e54a1d3f9568ca",
+      "e31_backend_hash": "5be06c9f12bc713a4c49203c8c371a523ca0dfce4929ebede34a2233fb3739a8",
+      "e31_commit": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+      "e31_sources": {
+        "Light/Assets/LightingMvp/Editor/E23AtlasStudy.cs": "c5682147d0898ab2d267f332579de3c9bfe12c35d40d2f24350716f993672f86",
+        "Light/Assets/LightingMvp/Editor/E23Study.cs": "31d7494f43d2c0fae9ac138ab7b715412fde3e280379efe610b8f7a708047b89",
+        "Light/Assets/LightingMvp/Editor/E24Jacobian.cs": "0793bbd589510aa266f4b14aefac75c4540c9eaffd1705b37bd931207681ef3d",
+        "Light/Assets/LightingMvp/Editor/E25Gpu.cs": "662d5b689f25345fb82a27638dbbf184ada5ca68905f00f64b56576563a31ae3",
+        "Light/Assets/LightingMvp/Editor/E25Observations.cs": "964319247fe01302ac38f00820ee73f4a0648b8af3cc988c2fadffe7cbac02f9",
+        "Light/Assets/LightingMvp/Editor/E26Study.cs": "420719a47fc9a2f63ab144489570f37f38e0ac51e222afe38016754d8ff0bc9a",
+        "Light/Assets/LightingMvp/Editor/E27Search.cs": "66308484babd191dd31ffc90dbc20ecea3daac752f38035371887f88397e8621",
+        "Light/Assets/LightingMvp/Editor/E28Spot.cs": "56ad3e6728eeaf2de498cdf19ac066448a86d082a1fbdfeba0c68d48411a29af",
+        "Light/Assets/LightingMvp/Editor/E31Budget.cs": "117ed6d8068d9472b3e83077c524656a56b6fc58b2ad571350511fcebd6a9c8f",
+        "Light/Assets/LightingMvp/Editor/NativeRecoveryExperiment.cs": "39be74e08c3d3e3c08b73a18dd451a3ff48aeb73d0e8a171a7161acf3cd5b3a2",
+        "Light/Assets/LightingMvp/Runtime/E31TrustDamping.cs": "a00bae7eb2b74a9046a049ed42c6c028a42d49fa4178dc0334bcecadb135ba1a",
+        "Light/Assets/LightingMvp/Runtime/ImageJacobianLm.cs": "012a47f20089b48f240032c1ca185a1431d160f2ce12775ddc1318b196420965",
+        "Light/Assets/LightingMvp/Runtime/ImageJacobianLmLayout.cs": "97b451ddd87daab207e41d0e3b07ba86d30679d5d0f9e205a9f603ca6d0d0cfd",
+        "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustBoundary.cs": "fb5fc43bfce37a9efd0f10844cbc34ce197f85bdf19770216867980036912f18",
+        "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs": "0bfaa07d212db2702b5be08b1629d477ad7a0af7b18fa4c63e7d8e23be62b940",
+        "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustSecant.cs": "44347e14f5ccd7b61789d89d814c8f8e954a5edbd41d92ab1f981df0d9eeb359",
+        "Light/Assets/LightingMvp/Runtime/NativeRenderBackend.cs": "5865b534a9cf6f2b16f116cef93b4ff965108912d107ab85df931f87604ab58d",
+        "Light/Assets/LightingMvp/Shaders/E25AnchoredFd.compute": "dc99c64c86337689b5522ffa0de951974212c519fa53069fd89cc908046e97e0"
+      },
+      "metrics": "45e5d69ad56a1f024bebbcef66a74282a7f6023ff8fdf32f3bf5ccae69d6743a"
+    },
+    "rank_gate": {
+      "median_spearman_min": 0.9,
+      "top1_min": 0.75
+    },
+    "raw_weight": "single fixed whole-view T energy normalizer",
+    "recovery_gate": {
+      "color_uv_when_active": 0.05,
+      "intensity_rel": 0.05,
+      "mired_when_active": 10,
+      "position_cm": 5,
+      "spot_angle_deg_when_active": 3
+    },
+    "requirements_sha256": "f63d6519221998021265f2e3124505e816e4910fec532fd05fb8ce276f9fa61e",
+    "room_domain": [
+      [
+        -3.6,
+        0.3,
+        -3.6
+      ],
+      [
+        3.6,
+        2.85,
+        3.6
+      ]
+    ],
+    "seeds": [
+      1109,
+      2903
+    ],
+    "shortlist_width": 4,
+    "view_indices": {
+      "multi_held": [
+        4
+      ],
+      "multi_train": [
+        0,
+        1,
+        2
+      ],
+      "primary_held": [
+        3,
+        4
+      ],
+      "primary_train": [
+        0
+      ]
+    },
+    "wall_budget_s": 300,
+    "wall_marks": [
+      60,
+      120,
+      180,
+      240,
+      300
+    ]
+  },
+  "freeze_sha256": "78c8b4b0754a1bb57e2d71a6ea9930fcc9774214ee18399238cb7fd08dc9fc45",
+  "frozen_environment": {
+    "complex-free2": {
+      "ambient": {
+        "a": 1.0,
+        "b": 0.03500000014901161,
+        "g": 0.029999999329447746,
+        "r": 0.029999999329447746
+      },
+      "ambient_mode": "Flat",
+      "auto_exposure": false,
+      "baked_gi": false,
+      "camera_ids": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.683941125869751,
+            -0.06625315546989441,
+            0.7265225648880005,
+            0.0,
+            3.725290298461914e-09,
+            0.9958677291870117,
+            0.09081532806158066,
+            0.0,
+            0.7295372486114502,
+            -0.062112338840961456,
+            0.681114912033081,
+            0.0,
+            0.1732649803161621,
+            -1.1351028680801392,
+            -4.620229721069336,
+            1.0
+          ]
+        }
+      ],
+      "color_space": "Linear",
+      "device": "Direct3D11",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "fixed_color": {
+        "a": 1.0,
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+      },
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "hdr": true,
+      "height": 256,
+      "max": {
+        "x": 4.199999809265137,
+        "y": 2.799999952316284,
+        "z": 3.3499999046325684
+      },
+      "min": {
+        "x": -4.199999809265137,
+        "y": 0.3499999940395355,
+        "z": -3.3499999046325684
+      },
+      "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+      "point_capacity": 8,
+      "post_processing": false,
+      "range": 9.0,
+      "realtime_gi": false,
+      "removed_lights": 7,
+      "render_scale": 1.0,
+      "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+      "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "shadow_atlas": 2048,
+      "shadow_bias": 0.05000000074505806,
+      "shadow_distance": 22.0,
+      "shadow_near": 0.20000000298023224,
+      "shadow_normal_bias": 0.4000000059604645,
+      "shadow_tier": 2,
+      "taa": false,
+      "target_format": "R32G32B32A32_SFloat",
+      "unity": "2022.3.62f3c1",
+      "urp": "14.0.12",
+      "warm_cameras": 0,
+      "width": 448
+    },
+    "complex-near3": {
+      "ambient": {
+        "a": 1.0,
+        "b": 0.03500000014901161,
+        "g": 0.029999999329447746,
+        "r": 0.029999999329447746
+      },
+      "ambient_mode": "Flat",
+      "auto_exposure": false,
+      "baked_gi": false,
+      "camera_ids": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.683941125869751,
+            -0.06625315546989441,
+            0.7265225648880005,
+            0.0,
+            3.725290298461914e-09,
+            0.9958677291870117,
+            0.09081532806158066,
+            0.0,
+            0.7295372486114502,
+            -0.062112338840961456,
+            0.681114912033081,
+            0.0,
+            0.1732649803161621,
+            -1.1351028680801392,
+            -4.620229721069336,
+            1.0
+          ]
+        }
+      ],
+      "color_space": "Linear",
+      "device": "Direct3D11",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "fixed_color": {
+        "a": 1.0,
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+      },
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "hdr": true,
+      "height": 256,
+      "max": {
+        "x": 4.199999809265137,
+        "y": 2.799999952316284,
+        "z": 3.3499999046325684
+      },
+      "min": {
+        "x": -4.199999809265137,
+        "y": 0.3499999940395355,
+        "z": -3.3499999046325684
+      },
+      "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+      "point_capacity": 8,
+      "post_processing": false,
+      "range": 9.0,
+      "realtime_gi": false,
+      "removed_lights": 7,
+      "render_scale": 1.0,
+      "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+      "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "shadow_atlas": 2048,
+      "shadow_bias": 0.05000000074505806,
+      "shadow_distance": 22.0,
+      "shadow_near": 0.20000000298023224,
+      "shadow_normal_bias": 0.4000000059604645,
+      "shadow_tier": 2,
+      "taa": false,
+      "target_format": "R32G32B32A32_SFloat",
+      "unity": "2022.3.62f3c1",
+      "urp": "14.0.12",
+      "warm_cameras": 0,
+      "width": 448
+    },
+    "room-free3": {
+      "ambient": {
+        "a": 1.0,
+        "b": 0.03999999910593033,
+        "g": 0.03500000014901161,
+        "r": 0.03500000014901161
+      },
+      "ambient_mode": "Flat",
+      "auto_exposure": false,
+      "baked_gi": false,
+      "camera_ids": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.7071068286895752,
+            -0.08012574166059494,
+            0.7025523781776428,
+            0.0,
+            0.0,
+            0.9935591220855713,
+            0.1133149117231369,
+            0.0,
+            0.7071067690849304,
+            -0.08012574911117554,
+            0.7025525569915771,
+            0.0,
+            -0.10606575012207031,
+            -1.0552558898925781,
+            -4.426080703735352,
+            1.0
+          ]
+        }
+      ],
+      "color_space": "Linear",
+      "device": "Direct3D11",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "fixed_color": {
+        "a": 1.0,
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+      },
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "hdr": true,
+      "height": 256,
+      "max": {
+        "x": 3.5999999046325684,
+        "y": 2.8499999046325684,
+        "z": 3.5999999046325684
+      },
+      "min": {
+        "x": -3.5999999046325684,
+        "y": 0.30000001192092896,
+        "z": -3.5999999046325684
+      },
+      "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+      "point_capacity": 8,
+      "post_processing": false,
+      "range": 9.0,
+      "realtime_gi": false,
+      "removed_lights": 7,
+      "render_scale": 1.0,
+      "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+      "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "shadow_atlas": 2048,
+      "shadow_bias": 0.05000000074505806,
+      "shadow_distance": 22.0,
+      "shadow_near": 0.20000000298023224,
+      "shadow_normal_bias": 0.4000000059604645,
+      "shadow_tier": 2,
+      "taa": false,
+      "target_format": "R32G32B32A32_SFloat",
+      "unity": "2022.3.62f3c1",
+      "urp": "14.0.12",
+      "warm_cameras": 0,
+      "width": 448
+    },
+    "room-free3-multi": {
+      "ambient": {
+        "a": 1.0,
+        "b": 0.03999999910593033,
+        "g": 0.03500000014901161,
+        "r": 0.03500000014901161
+      },
+      "ambient_mode": "Flat",
+      "auto_exposure": false,
+      "baked_gi": false,
+      "camera_ids": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.7071068286895752,
+            -0.08012574166059494,
+            0.7025523781776428,
+            0.0,
+            0.0,
+            0.9935591220855713,
+            0.1133149117231369,
+            0.0,
+            0.7071067690849304,
+            -0.08012574911117554,
+            0.7025525569915771,
+            0.0,
+            -0.10606575012207031,
+            -1.0552558898925781,
+            -4.426080703735352,
+            1.0
+          ]
+        },
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 1,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.7484539747238159,
+            0.05634342133998871,
+            -0.6607891321182251,
+            0.0,
+            3.725290298461914e-09,
+            0.9963845014572144,
+            0.08495858311653137,
+            0.0,
+            -0.6631869077682495,
+            -0.06358757615089417,
+            0.7457479238510132,
+            0.0,
+            -0.23969531059265137,
+            -1.1574374437332153,
+            -4.669891834259033,
+            1.0
+          ]
+        },
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 2,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            0.6882603168487549,
+            -0.05383043736219406,
+            0.7234638929367065,
+            0.0,
+            0.0,
+            0.9972432851791382,
+            0.07420141249895096,
+            0.0,
+            0.7254637479782104,
+            0.051069892942905426,
+            -0.6863629817962646,
+            0.0,
+            0.11905097961425781,
+            -1.1601837873458862,
+            -4.622748374938965,
+            1.0
+          ]
+        }
+      ],
+      "color_space": "Linear",
+      "device": "Direct3D11",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "fixed_color": {
+        "a": 1.0,
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+      },
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "hdr": true,
+      "height": 256,
+      "max": {
+        "x": 3.5999999046325684,
+        "y": 2.8499999046325684,
+        "z": 3.5999999046325684
+      },
+      "min": {
+        "x": -3.5999999046325684,
+        "y": 0.30000001192092896,
+        "z": -3.5999999046325684
+      },
+      "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+      "point_capacity": 8,
+      "post_processing": false,
+      "range": 9.0,
+      "realtime_gi": false,
+      "removed_lights": 7,
+      "render_scale": 1.0,
+      "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+      "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "shadow_atlas": 2048,
+      "shadow_bias": 0.05000000074505806,
+      "shadow_distance": 22.0,
+      "shadow_near": 0.20000000298023224,
+      "shadow_normal_bias": 0.4000000059604645,
+      "shadow_tier": 2,
+      "taa": false,
+      "target_format": "R32G32B32A32_SFloat",
+      "unity": "2022.3.62f3c1",
+      "urp": "14.0.12",
+      "warm_cameras": 0,
+      "width": 448
+    },
+    "room-near2": {
+      "ambient": {
+        "a": 1.0,
+        "b": 0.03999999910593033,
+        "g": 0.03500000014901161,
+        "r": 0.03500000014901161
+      },
+      "ambient_mode": "Flat",
+      "auto_exposure": false,
+      "baked_gi": false,
+      "camera_ids": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.7071068286895752,
+            -0.08012574166059494,
+            0.7025523781776428,
+            0.0,
+            0.0,
+            0.9935591220855713,
+            0.1133149117231369,
+            0.0,
+            0.7071067690849304,
+            -0.08012574911117554,
+            0.7025525569915771,
+            0.0,
+            -0.10606575012207031,
+            -1.0552558898925781,
+            -4.426080703735352,
+            1.0
+          ]
+        }
+      ],
+      "color_space": "Linear",
+      "device": "Direct3D11",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "fixed_color": {
+        "a": 1.0,
+        "b": 1.0,
+        "g": 1.0,
+        "r": 1.0
+      },
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "hdr": true,
+      "height": 256,
+      "max": {
+        "x": 3.5999999046325684,
+        "y": 2.8499999046325684,
+        "z": 3.5999999046325684
+      },
+      "min": {
+        "x": -3.5999999046325684,
+        "y": 0.30000001192092896,
+        "z": -3.5999999046325684
+      },
+      "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+      "point_capacity": 8,
+      "post_processing": false,
+      "range": 9.0,
+      "realtime_gi": false,
+      "removed_lights": 7,
+      "render_scale": 1.0,
+      "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+      "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "shadow_atlas": 2048,
+      "shadow_bias": 0.05000000074505806,
+      "shadow_distance": 22.0,
+      "shadow_near": 0.20000000298023224,
+      "shadow_normal_bias": 0.4000000059604645,
+      "shadow_tier": 2,
+      "taa": false,
+      "target_format": "R32G32B32A32_SFloat",
+      "unity": "2022.3.62f3c1",
+      "urp": "14.0.12",
+      "warm_cameras": 0,
+      "width": 448
+    }
+  },
+  "frozen_targets": {
+    "complex-free2": {
+      "k": 2,
+      "p90": 0.3335292935371399,
+      "scene": "complex",
+      "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+      "train": [
+        0
+      ],
+      "views": [
+        0,
+        3,
+        4
+      ]
+    },
+    "complex-near3": {
+      "k": 3,
+      "p90": 0.1561361700296402,
+      "scene": "complex",
+      "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+      "train": [
+        0
+      ],
+      "views": [
+        0,
+        3,
+        4
+      ]
+    },
+    "room-free3": {
+      "k": 3,
+      "p90": 0.15147265791893005,
+      "scene": "room",
+      "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+      "train": [
+        0
+      ],
+      "views": [
+        0,
+        3,
+        4
+      ]
+    },
+    "room-free3-multi": {
+      "k": 3,
+      "p90": 0.12072241306304932,
+      "scene": "room",
+      "target_hash": "e29d5babb4b3d3f8363dee92f821acf858a41f7babacec5edf20c4164ddf36a6",
+      "train": [
+        0,
+        1,
+        2
+      ],
+      "views": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    "room-near2": {
+      "k": 2,
+      "p90": 0.17023135721683502,
+      "scene": "room",
+      "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+      "train": [
+        0
+      ],
+      "views": [
+        0,
+        3,
+        4
+      ]
+    }
+  },
+  "published_date": "2026-12-01",
+  "release_amendment": {
+    "actual_driver": "c04bfd43d40bfe4c4622b28d836c3ef0c64666a013ee5ccb90dbf362208ce8d6",
+    "authoring_date": "2026-12-01",
+    "previous_driver": "99d7fe73d1140ec6a5afd0195e153d3a48d5e81ba4917ed69db033be59132931",
+    "reason": "Offline distribution only: restore the exact published input revision, with an E30 r5 bootstrap fallback. Preserve the executed driver source and all native receipts."
+  },
+  "required": {
+    "C_M1": "completed_pass",
+    "C_M2": "completed_pass",
+    "C_M3": "completed_pass",
+    "C_M4": "completed_pass",
+    "C_P": "completed_pass",
+    "C_R": "completed_pass",
+    "C_S": "completed_pass",
+    "LM_only": "completed_pass",
+    "all_24_native": "completed_pass",
+    "conditional_color": "not_triggered",
+    "conditional_mixed_point_spot": "not_triggered",
+    "conditional_native_shortlist": "not_triggered",
+    "conditional_seven_point": "not_triggered",
+    "development": "completed_pass",
+    "exact_GT_cross_process": "completed_pass",
+    "multiview": "completed_pass",
+    "oracle": "completed_pass",
+    "spot_direction_feasibility": "completed_pass"
+  },
+  "results": {
+    "audit": {
+      "Hard": {
+        "0": {
+          "max_proxy_relative_l2": 0.0388577593264521,
+          "median_proxy_relative_l2": 1.592865230952715e-05,
+          "median_rho": 1.0,
+          "packs": 6,
+          "top1": 6,
+          "top3_mean": 3.0
+        },
+        "all": {
+          "max_proxy_relative_l2": 0.0527553699131383,
+          "median_proxy_relative_l2": 1.833585264483795e-05,
+          "median_rho": 1.0,
+          "packs": 6,
+          "top1": 6,
+          "top3_mean": 3.0
+        }
+      },
+      "Off": {
+        "0": {
+          "max_proxy_relative_l2": 6.68968736004089e-08,
+          "median_proxy_relative_l2": 5.85029113493227e-08,
+          "median_rho": 1.0,
+          "packs": 6,
+          "top1": 5,
+          "top3_mean": 2.8333333333333335
+        },
+        "all": {
+          "max_proxy_relative_l2": 6.75279396381972e-08,
+          "median_proxy_relative_l2": 5.8820766047360106e-08,
+          "median_rho": 0.9880952380952381,
+          "packs": 6,
+          "top1": 6,
+          "top3_mean": 3.0
+        }
+      }
+    },
+    "candidate_count": 24,
+    "core": {
+      "C0": {
+        "final_median_F": 0.23295644790423722,
+        "final_median_held_log": 0.6600870325880984,
+        "initial_median_F": 1.0404690086120147,
+        "initial_median_location_cm": 413.7815870210067,
+        "median_cameras": 426.5,
+        "median_candidate": 0.10548949999999999,
+        "median_wall": 6.262605199999999,
+        "n": 8,
+        "physical_pass": 1,
+        "wilson_high": 0.4708881822128535,
+        "wilson_low": 0.02241749145005667
+      },
+      "C1": {
+        "final_median_F": 0.00014584617433132844,
+        "final_median_held_log": 0.031594901362516865,
+        "initial_median_F": 0.17692961329970633,
+        "initial_median_location_cm": 135.24568054951482,
+        "median_cameras": 276.5,
+        "median_candidate": 4.9869595,
+        "median_wall": 8.21342915,
+        "n": 8,
+        "physical_pass": 4,
+        "wilson_high": 0.7847839377861224,
+        "wilson_low": 0.21521606221387757
+      },
+      "C2": {
+        "final_median_F": 0.00909531507089181,
+        "final_median_held_log": 0.08801023114751916,
+        "initial_median_F": 0.15043144557562932,
+        "initial_median_location_cm": 129.47685734028065,
+        "median_cameras": 503.0,
+        "median_candidate": 4.94180145,
+        "median_wall": 11.3890534,
+        "n": 8,
+        "physical_pass": 4,
+        "wilson_high": 0.7847839377861224,
+        "wilson_low": 0.21521606221387757
+      }
+    },
+    "coverage": {
+      "G": {
+        "128": {
+          "10": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "20": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "30": {
+            "full": 0,
+            "hit": 1,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "5": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "60": {
+            "full": 1,
+            "hit": 6,
+            "lamps": 20,
+            "rigs": 8
+          }
+        },
+        "32": {
+          "10": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "20": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "30": {
+            "full": 0,
+            "hit": 1,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "5": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "60": {
+            "full": 0,
+            "hit": 3,
+            "lamps": 20,
+            "rigs": 8
+          }
+        },
+        "64": {
+          "10": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "20": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "30": {
+            "full": 0,
+            "hit": 1,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "5": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "60": {
+            "full": 0,
+            "hit": 4,
+            "lamps": 20,
+            "rigs": 8
+          }
+        }
+      },
+      "U": {
+        "128": {
+          "10": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "20": {
+            "full": 0,
+            "hit": 1,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "30": {
+            "full": 0,
+            "hit": 3,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "5": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "60": {
+            "full": 1,
+            "hit": 11,
+            "lamps": 20,
+            "rigs": 8
+          }
+        },
+        "32": {
+          "10": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "20": {
+            "full": 0,
+            "hit": 1,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "30": {
+            "full": 0,
+            "hit": 1,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "5": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "60": {
+            "full": 0,
+            "hit": 3,
+            "lamps": 20,
+            "rigs": 8
+          }
+        },
+        "64": {
+          "10": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "20": {
+            "full": 0,
+            "hit": 1,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "30": {
+            "full": 0,
+            "hit": 1,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "5": {
+            "full": 0,
+            "hit": 0,
+            "lamps": 20,
+            "rigs": 8
+          },
+          "60": {
+            "full": 0,
+            "hit": 6,
+            "lamps": 20,
+            "rigs": 8
+          }
+        }
+      }
+    },
+    "max_core_seconds": 85.2848747,
+    "total_core_cameras": 16107,
+    "trial_count": 36
+  },
+  "spot_direction_index": 1,
+  "tables_and_previews": {
+    "README.md": "c44c9d56f2b41302197bbef3bffa3aa0eb29dfbf60179c8b100814486e55b883",
+    "case-complex-free2.png": "1c894cfcfa13e0204bf10fa7b509662880005ab428d0bca9347125bc9e565d22",
+    "case-complex-near3.png": "732980642e921f838fd16a5a955ac96c86cd08d84db7cbd989b2c37633eb5a37",
+    "case-room-free3-multi.png": "d422bc15fe3ce108d1abb48bae89e9157c5002f9ca97e21936ff5bd0f4ccdc3e",
+    "case-room-free3.png": "f77114228c0731442eed53fb664301151f40db8131cfca7794b67c64a5bfc492",
+    "case-room-near2.png": "63213c6341b22f93e5c980cf85771bac3c8dc37b0b36b3277f193a9ce2252166",
+    "checkpoints.csv": "21dec120d88a286d14c44bc8f21a6a3748e820659aafbe9067cdad372bbbd855",
+    "coverage.csv": "b8952f5c14b012ae65b846190ad5202c5aafe331ff8568c16719371c71bbd992",
+    "failure-ledger.csv": "3dabf4122ae3051fe3440991368e21b3b727258c0d1e852884e6694442169ad4",
+    "geometry-audit.csv": "4f38361fd6254a572c1cf5c3d620623d70d2b863daa3f6eab2ecdabb50b2f241",
+    "initial-rigs.jsonl": "f9ccf713515eafcaa4bba594ed79e44d025c29b59fcdc01dd200b6cb71a2c191",
+    "olat-audit.csv": "a0949d5c76bb05f5ba4f0407879f9103a35552d78e450c300755fbef7eef595b",
+    "olat-rank.csv": "db898b50abcd513842d99b99f7b1757c039213a6c44b380feae8e0a79b4640bb",
+    "paired.csv": "ef5a511476679f82cf2643a1a1395850dc34f5b2be07e830a68cc9ecdd8ca508",
+    "pool.csv": "b988b2e8b87ba7e4a73fcf5de88d218e19450a9a424a07ad3ae6adbde766fbeb",
+    "recall-pool-size.svg": "103cc39f24c0341cc0d6e899c5c93446746165307c44c1d312c0ae5e22584463",
+    "recall-radius.svg": "f2a8d5e1da4b4900ccd9c794a2c51cb83adc6a12c663fca71e9a64d07c94c74c",
+    "recovery-envelope.csv": "0f31ce1abd7d8cfa4e3980169a7cba2c13eb2bece64618fe20924ffe87bae933",
+    "selection.csv": "cc68a7d234c4b6ca397abeb2bc9371dd514859d31e2e1169ec0d523c4e608ab5",
+    "timing.csv": "fa813e6b8593339d53e51d7a1788c6257a1b5b2121100e69687c11192aa17a25",
+    "trials.csv": "bdb1bcfb6b2cd956ce9041171c896a0c99677e8f62062e7618a72bb40d892ebe"
+  },
+  "workflow_amendment": {
+    "actual_driver": "99d7fe73d1140ec6a5afd0195e153d3a48d5e81ba4917ed69db033be59132931",
+    "authoring_date": "2026-12-01",
+    "previous_driver": "251b2ccf7970fa81a0f052353e25a462c9cc3558f2ac39b742e54a1d3f9568ca",
+    "reason": "Use preregistered E31 1e-12 per-view normalized squared Raw and Signed Log error for independent-process exact-rig replay. Preserve both pixel hashes. Stage the original multiview render. No native code, targets, sampling, ranking, solver, or physical gate changed."
+  }
+}
