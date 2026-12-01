@@ -1,0 +1,5 @@
+role,selection,input_sha256,input_target_sha256,input_backend,status,reason
+success_control,C-recorded successful stop label or converged low training loss,,,,blocked,"No verified E32-C handoff with candidate rig, target, cameras, legal-domain and backend receipt"
+failure_high_residual,"non-success stop label, highest registered final training residual",,,,blocked,"No verified E32-C handoff with candidate rig, target, cameras, legal-domain and backend receipt"
+failure_low_residual,"non-success stop label, lowest registered final training residual",,,,blocked,"No verified E32-C handoff with candidate rig, target, cameras, legal-domain and backend receipt"
+displaced_candidate,"upper displacement from candidate-source proposal in C, without GT",,,,blocked,"No verified E32-C handoff with candidate rig, target, cameras, legal-domain and backend receipt"

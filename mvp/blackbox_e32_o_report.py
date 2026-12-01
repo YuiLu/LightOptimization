@@ -309,7 +309,7 @@ def run(args):
     manifest["view_pair_protocol"] = pairs
     if (out/"design-view-pair-policy.json").is_file():
         manifest["view_pair_preregistration"]=read(out/"design-view-pair-policy.json")
-    for p in sorted(out.glob("realized-*.json"),key=lambda p:("retry" in p.name,p.name)):
+    for p in sorted(out.glob("realized-*.json"),key=lambda p:(any(tag in p.stem for tag in ("-retry", "-resume")),p.name)):
         spec=read(p)
         manifest["batches"][p.stem]=spec
         realized.update(spec["cases"])
@@ -561,6 +561,14 @@ def report(dest,trials,relations,gates,figures):
         lo,hi=wilson(k,n)
         bounds=f"[{lo:.0%}, {hi:.0%}]" if n else "—"
         lines.append(f"| {fam} / {views} view | {cm:.0f} cm | {k}/{n} | {bounds} |")
+    base=[t for t in trials if t["stage"]=="O-B" and t["status"] in ("pass","fail")]
+    by_scene=[]
+    for f in ("room","complex"):
+        group=[t for t in base if t["views"]==1 and t["scene"]==f]
+        by_scene.append(f"{f} {sum(t['status']=='pass' for t in group)}/{len(group)}")
+    point=[t for t in base if t["views"]==1]
+    mixed=[t for t in base if t["views"]==3]
+    lines += ["",f"单视角 Point 通过 {sum(t['status']=='pass' for t in point)}/{len(point)}（{', '.join(by_scene)}）；三视角混合通过 {sum(t['status']=='pass' for t in mixed)}/{len(mixed)}。不同灯型、扰动和目标的通过率分别报告。"]
     p=gates["O-B-view-pairs"]
     if p["paired"]:
         lines += ["",f"单／三视角配对门槛触发；共登记 {p['paired']} 对。同一初值、同一主视角与 Signed Log scale；仅增加 v1、v2。见[视角配对](view-pairs.csv)。"]
@@ -571,7 +579,9 @@ def report(dest,trials,relations,gates,figures):
     for s in relations:
         lines.append(f'| {s["arm"]} | {metric(s.get("f0_half"))} | {metric(s.get("gradient_cos"),".3f")} | {len(s.get("multiscale_directions",[]))} | '
                      f'{metric(s.get("best_model_drop"))} / {metric(s.get("best_direct_drop"))} | {s.get("model_and_center_images","—")} + {s.get("scan_images","—")} |')
-    lines += ["",f"同时通过两个尺度、噪声下限与等相机成本比较的失败状态：{len(gates['O-C3']['matched_cost_qualifying_states_before_confirmation'])}/4。C3 在线状态：`{gates['O-C3']['status']}`。负中心差分、合法下降端点和超过直接试探是独立证据；硬阴影处的有限差分不等同于经典 Hessian 特征值；跨尺度信号也不等同于异次端点复拍。", "",
+    beyond=gates['O-C3']['matched_cost_qualifying_states_before_confirmation']
+    named=f"（{', '.join(beyond)}）" if beyond else ""
+    lines += ["",f"同时通过两个尺度、噪声下限与等相机成本比较的失败状态：{len(beyond)}/4{named}。C3 在线状态：`{gates['O-C3']['status']}`。负中心差分、合法下降端点和超过直接试探是独立证据；硬阴影处的有限差分不等同于经典 Hessian 特征值；跨尺度信号也不等同于异次端点复拍。", "",
               "## O-D · 真实 Candidate 回放", "", "`blocked`：本地与远端两条分支均未找到可核验的 E32-C 实际候选灯阵、主相机、训练目标、合法域和冻结后端回执。Point 主机位使用冻结 E31 v0；与 C 实际机位是否一致尚无法核验。O-A 的标称起点单列。", "",
               "## 成本与证据", ""]
     active=[t for t in trials if t.get("optimization_s") is not None]
@@ -582,7 +592,7 @@ def report(dest,trials,relations,gates,figures):
     lines += ["[清单与输入散列](manifest.json) · [全部恢复试次](trials.csv) · [预算检查点](checkpoints.csv) · [重复捕获](input-repeat.csv) · [曲率扫描](curvature-scan.csv) · [模型审计](model-audit.csv) · [单灯原生响应](lamp-response.csv) · [门槛](gates.json)", ""]
     for fig in figures:
         lines.append(f'- [{fig["arm"]}：训练/独立留出，GT/初值/返回灯阵]({fig["path"]})')
-    lines += ["", "复验：在仓库根目录运行 `python mvp/blackbox_e32_o.py --unity <Unity.exe>`，然后运行 `python mvp/blackbox_e32_o_report.py --archive`。原生 Assets 和冻结目标来自归档；Unity 运行在 `tmp/e32-o/project`。控制和标定的全部 native receipt、逐查询数值台账、关键原生图以及新训练 RGB 随报告归档；逐步截图、缓存和完整高分辨率 HDR 不入库。",""]
+    lines += ["", "复验：在仓库根目录运行 `python mvp/blackbox_e32_o.py --project tmp/e32-o/repro-project --output tmp/e32-o/repro --unity <Unity.exe>`，然后运行 `python mvp/blackbox_e32_o_report.py --output tmp/e32-o/repro --dest tmp/e32-o/repro-report --archive`。原生 Assets 和历史冻结目标来自归档。控制和标定的全部 native receipt、逐查询数值台账、关键原生图以及新训练 RGB 随报告归档；逐步截图、缓存和完整高分辨率 HDR 不入库。",""]
     lines += ["Classroom 纹理补件为 Christophe Seux 的 Classroom 样例（CC0，[来源](https://www.blender.org/download/demo-files/#classroom)）。补件字节与 E31 冻结 SHA-256 一致，仅用于恢复历史 Classroom L6 Off 场景。",""]
     (dest/"README.md").write_text("\n".join(lines),encoding="utf-8")
 
