@@ -16,7 +16,7 @@ namespace LightingMvp.Editor
             // predicate, not a box proxy, decides whether the frozen manifest receives a valid pose.
             private void E28BuildFixture(E27Case c, string dir)
             {
-                if (c.e28Fixture is "e31-existing" or "e31-neutral")
+                if (c.e28Fixture is "e31-existing" or "e31-neutral" or "e32-point")
                 {
                     E31BuildFrozenStart(c, dir);
                     return;

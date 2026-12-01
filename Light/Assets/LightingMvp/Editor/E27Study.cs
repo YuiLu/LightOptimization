@@ -27,6 +27,8 @@ namespace LightingMvp.Editor
             public int e28GtSeed, e28InputSeed, e28Overlap;
             public double e28Distance, e28PerturbDegrees, e28IntensityStep, e28ColorStep;
             public string e28Fixture, e28Failure;
+            public bool e32PointOnly;
+            public double[] e32ReplayFinal;
             public int[] e28Rejected;
             public double[] e28Distances;
         }
@@ -53,6 +55,7 @@ namespace LightingMvp.Editor
             public int e31PrefixImages, e31PrefixModels, e31Models, e31View, e31ViewMask, e31BoundaryImages;
             public string e31Stop, e31Damping, e31Chart, e31BranchKind, e31ControllerCheckpoint, e31Cache;
             public bool e31Ledger, e31Warm, e31NormalGpu, e31SharesIncumbent;
+            public bool e32InputAudit, e32SingleView, e32SharedScale;
         }
         [Serializable] private sealed class E27Result
         {
@@ -197,6 +200,8 @@ namespace LightingMvp.Editor
                 if (sample.e28Spots != null && sample.e28Spots.Length > 0)
                 { E28ApplyRig(rig, sample, mode); return; }
                 Apply(rig, mode != LightShadows.None, mode);
+                if (sample.e32PointOnly)
+                    for (int i = 0; i < lights.Length; ++i) lights[i].enabled = sample.active.Contains(i);
                 int width = room.Count * 4;
                 for (int i = 0; i < lights.Length && sample.mode != "original"; ++i)
                 {
@@ -311,11 +316,12 @@ namespace LightingMvp.Editor
                 private void MakeLayout(double step, double colorStep = .03)
                 {
                     if (sample.e28Spots != null && sample.e28Spots.Length > 0) { E28MakeLayout(step, colorStep); return; }
-                    if (arm.e30PerLampAxes && (sample.e28Axes == null || sample.e28Axes.Length != h.room.Count ||
+                    bool perLampAxes = arm.e30PerLampAxes || sample.e32PointOnly;
+                    if (perLampAxes && (sample.e28Axes == null || sample.e28Axes.Length != h.room.Count ||
                         sample.active.Any(lamp => string.IsNullOrEmpty(sample.e28Axes[lamp]))))
                         throw new InvalidDataException("The fixed Point gauge requires a nonempty layout for every active lamp.");
                     var baseAxes = h.E26Axes(step);
-                    var blocks = sample.active.Select(lamp => (arm.e30PerLampAxes ? sample.e28Axes[lamp] : sample.axes).Select(c => c switch {
+                    var blocks = sample.active.Select(lamp => (perLampAxes ? sample.e28Axes[lamp] : sample.axes).Select(c => c switch {
                         'x' => baseAxes[0], 'y' => baseAxes[1], 'z' => baseAxes[2], 'i' => baseAxes[3],
                         't' => new Lm.TrustAxis(Lm.TrustCoordinate.Mired, MiredSpan, 5, 20, 50, MinMired),
                         'u' => new Lm.TrustAxis(Lm.TrustCoordinate.LogRedGreen, 6, colorStep, .25, .75, -3),
@@ -368,7 +374,7 @@ namespace LightingMvp.Editor
                     result.config = $"{sample.scene}:{sample.target}:{sample.mode}:{sample.axes}";
                     // The room descriptor includes live authored Light values. Canonicalize its
                     // starting rig before hashing: a preceding batch arm can leave different poses.
-                    if (!string.IsNullOrEmpty(arm.e29Checkpoint)) h.E27Apply(sample.initial,sample,E27Mode(sample));
+                    if (arm.e32InputAudit || !string.IsNullOrEmpty(arm.e29Checkpoint)) h.E27Apply(sample.initial,sample,E27Mode(sample));
                     var description = JsonUtility.ToJson(h.room.Describe(),true);
                     var sceneReceipt=Path.Combine(dir,"scene.json");
                     if (arm.e29Resume && File.ReadAllText(sceneReceipt)!=description)
@@ -387,14 +393,16 @@ namespace LightingMvp.Editor
                     FreezeReceipt();
                     if (!Legal(sample.initial)) { Fail(new InvalidDataException("Frozen initial is not collider-legal.")); return; }
                     main = arm.method == "H0" ? new E23FrameObjective(target.packed, Mapping.Raw, target.scale) : target.log;
+                    if (arm.e32SharedScale) main = new E23FrameObjective(target.packed, Mapping.SignedLog, E32Primary().scale);
                     gc0 = GC.CollectionCount(0); gc1 = GC.CollectionCount(1); gc2 = GC.CollectionCount(2);
                     audit = arm.policy is "audit" or "color-audit" or "temperature-audit" or "gpu-parity" or "mixed-layout" or "e28-spot-audit" or "e28-parity" or "e29-spot-audit" or "e29-replay-target" or "e29-gauge"
                         or "e30-plane-audit" or "e30-view-audit" or "e30-render-replay" or "e30-response" or "e31-damping-audit" or "e31-gram-parity"
-                        or "e31-three-view-audit";
+                        or "e31-three-view-audit" or "e32-curvature" or "e32-evidence";
                     if (arm.e30FitViews >= 3 || arm.policy == "e30-view-audit") E30Observations();
                     E29ValidateResume();
                     if (arm.e28 && !arm.e29Resume) E28WarmStart();
                     if (arm.e31Warm || arm.policy is "gpu-timed" or "e28-timed") Warmup();
+                    if (arm.e32InputAudit) E32CheckInput();
                     render0 = h.low.RenderSeconds; read0 = h.low.ReadbackSeconds;
                     double clock0 = watch.Elapsed.TotalSeconds;
                     optimizeStart = clock0-e29PastSeconds;
@@ -541,7 +549,7 @@ namespace LightingMvp.Editor
                     h.E27Apply(rig, sample, E27Mode(sample));
                     double rh = 0, lh = 0, dh = 0; int held = 0;
                     var fitTargets = arm.e30FitViews == 5 ? e30ObservedLow : target.low;
-                    for (int v = 0; v < fitTargets.Length; ++v)
+                    for (int v = 0; v < (arm.e32SingleView ? 1 : fitTargets.Length); ++v)
                     {
                         var f = h.low.Capture(v); ++scoreCamera;
                         scores.WriteLine(string.Join(",", arm.id, label, E19FitW, "fit_retake", v,
@@ -551,16 +559,22 @@ namespace LightingMvp.Editor
                     {
                         var frame = h.high.Capture(v); ++scoreCamera;
                         var m = E29FrameMetrics(frame, target.high[v], target.scale, sample);
-                        bool heldRole = v >= 3 && arm.e30FitViews < 3;
+                        bool heldRole = arm.e32SingleView ? v > 0 : v >= 3 && arm.e30FitViews < 3;
                         scores.WriteLine(string.Join(",", arm.id, label, E19HighW, heldRole ? "held" : "train_retake", v, T(m).Replace(';', ',')));
-                        if (heldRole) { rh += m[0] * m[0]; lh += m[1] * m[1]; dh += m[2] * m[2]; ++held; }
+                        if (heldRole && !arm.e32InputAudit) { rh += m[0] * m[0]; lh += m[1] * m[1]; dh += m[2] * m[2]; ++held; }
                         if (save && v is 0 or 3) NativeRenderBackend.Save(frame, E19HighW, E19HighH, Path.Combine(dir, label + "-v" + v));
                     }
                     if (arm.e30FitViews >= 3)
                     {
                         for (int v = 0; v < 2; ++v)
                         {
-                            var m = E25FrameScores(e30Held.Capture(v), e30ObservedHeld[v], target.scale);
+                            var frame = e30Held.Capture(v);
+                            if (save && arm.e32InputAudit && v == 0)
+                            {
+                                NativeRenderBackend.Save(frame, E19HighW, E19HighH, Path.Combine(dir, label + "-held"));
+                                if (label == "initial") NativeRenderBackend.Save(e30ObservedHeld[v], E19HighW, E19HighH, Path.Combine(dir, "gt-held"));
+                            }
+                            var m = E25FrameScores(frame, e30ObservedHeld[v], E32Scale);
                             ++scoreCamera;
                             scores.WriteLine(string.Join(",", arm.id, label, E19HighW, "held", 5 + v, T(m).Replace(';', ',')));
                             rh += m[0] * m[0]; lh += m[1] * m[1]; dh += m[2] * m[2]; ++held;
@@ -642,8 +656,8 @@ namespace LightingMvp.Editor
                 }
                 private double Full(double[] rig, string phase, bool observe = true)
                 {
-                    var views = arm.e30FitViews == 5 ? E30Views : E27Views;
-                    var fit = arm.e30FitViews == 5 ? e30FullFit : main;
+                    var views = TrainingViews;
+                    var fit = arm.e32SingleView ? E32Primary() : arm.e30FitViews == 5 ? e30FullFit : main;
                     var buf = fullQueryRgb ??= new float[fit.Size];
                     var mode = E27Mode(sample);
                     Capture(rig, mode, views, buf);

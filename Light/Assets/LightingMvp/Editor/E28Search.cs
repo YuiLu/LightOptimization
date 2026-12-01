@@ -75,6 +75,8 @@ namespace LightingMvp.Editor
                         case "e31-view-branches": E31ViewBranches(); break;
                         case "e31-single-view": E31SingleView(); break;
                         case "e31-three-view-audit": E31ThreeViewAudit(); break;
+                        case "e32-curvature": E32Curvature(); break;
+                        case "e32-evidence": E32Evidence(); break;
                         case "e31-gram-parity": E31GramParity(); break;
                         case "e28-x1": return RunSearch("X1");
                         case "e28-legacy-branch": return RunSearch("A3");

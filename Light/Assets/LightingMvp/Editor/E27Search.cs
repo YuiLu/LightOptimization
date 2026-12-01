@@ -45,10 +45,10 @@ namespace LightingMvp.Editor
                     Lm.TrustFallback localFallback = Lm.TrustFallback.None, bool completeBranchModels = false,
                     Func<Lm.TrustBoundary, double[], bool> boundary = null)
                 {
-                    views ??= arm.e30FitViews == 5 ? E30Views : E27Views;
+                    views ??= TrainingViews;
                     int count = views.Length;
-                    int fullCount = arm.e30FitViews == 5 ? 5 : 3;
-                    bool shared = views.SequenceEqual(arm.e30FitViews == 5 ? E30Views : E27Views) && viewWeight == null;
+                    int fullCount = TrainingViews.Length;
+                    bool shared = views.SequenceEqual(TrainingViews) && viewWeight == null;
                     int available = audit ? budget : Math.Min(budget, arm.cap - result.cameras);
                     // A subset's full scores are separately billed. Bound an unbounded model limit
                     // by the native cap before reserving full-target evaluations.
@@ -61,7 +61,7 @@ namespace LightingMvp.Editor
                     int minModel = 2 * layout.Count + 2 + (method is "C3" or "C4" ? 2 : 0);
                     if (queryBudget < minModel) return null;
                     segment = label;
-                    var obj = Objective(views, viewWeight);
+                    var obj = arm.e32SingleView && shared ? E32Primary() : Objective(views, viewWeight);
                     var sh = E27Mode(sample);
                     var frame = new float[obj.Size];
                     var units = Enumerable.Range(0, layout.Count).Select(i => layout.Axis(i).Unit).ToArray();

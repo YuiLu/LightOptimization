@@ -11,6 +11,7 @@ namespace LightingMvp.Editor
         {
             private void E31BuildFrozenStart(E27Case c, string dir)
             {
+                bool point = c.e28Fixture == "e32-point";
                 bool neutral = c.e28Fixture == "e31-neutral";
                 var start = (double[])(neutral ? c.initial : c.truth).Clone();
                 var baseTruth = c.truth.Take(room.Count * LampDofs).ToArray();
@@ -34,7 +35,7 @@ namespace LightingMvp.Editor
                             double radial = Math.Sqrt(1 - y * y);
                             var offset = new[] { radial * Math.Cos(phi) / units[0], y / units[1], radial * Math.Sin(phi) / units[2] };
                             accepted = true;
-                            foreach (double tier in new[] { .1, .2, .3 })
+                            foreach (double tier in point ? new[] { .05, .1, .2 } : new[] { .1, .2, .3 })
                             {
                                 for (int axis = 0; axis < 3; ++axis) test[k + axis] = baseTruth[k + axis] + tier * offset[axis];
                                 bool legal = room.Contains(test);
@@ -55,13 +56,13 @@ namespace LightingMvp.Editor
                         double power = sign * c.e28IntensityStep / LogPowerSpan;
                         if (!(start[k + 3] + power >= 0 && start[k + 3] + power <= 1))
                         { c.e28Failure = "E31 frozen power perturbation outside bounds for lamp " + (lamp + 1); return; }
-                        start[k + 3] += power;
+                        start[k + 3] = point ? room.Truth[k + 3] : start[k + 3] + power;
                         int color = E28ColorIndex(c, lamp);
                         if (c.e28Colors[lamp] == "white") start[color] += sign * c.e28ColorStep / MiredSpan;
                         else if (c.e28Colors[lamp] == "colored")
                         {
-                            start[color] += sign * c.e28ColorStep / 6;
-                            start[color + 1] -= sign * c.e28ColorStep / 6;
+                            start[color] = point ? .5 : start[color] + sign * c.e28ColorStep / 6;
+                            start[color + 1] = point ? .5 : start[color + 1] - sign * c.e28ColorStep / 6;
                         }
                         if (c.e28Spots.Contains(lamp))
                         {
