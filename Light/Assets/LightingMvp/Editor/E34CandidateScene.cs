@@ -19,9 +19,12 @@ namespace LightingMvp.Editor
                 public Vector3 min, max;
                 public Vector3[] hold_eyes, hold_looks;
                 public float ambient;
+                public string asset_path;
+                public Vector3 train_eye, train_look;
+                public float fov;
             }
 
-            private static LightingSettings PrepareE34Scene(Scene scene, E34SceneProfile profile, out int stripped)
+            private static LightingSettings PrepareE34Scene(Scene scene, E34SceneProfile profile, out int stripped, bool authoredE35 = false)
             {
                 if (profile.hold_eyes?.Length != 2 || profile.hold_looks?.Length != 2 ||
                     profile.min.x >= profile.max.x || profile.min.y >= profile.max.y || profile.min.z >= profile.max.z)
@@ -33,7 +36,7 @@ namespace LightingMvp.Editor
                 foreach (var volume in Object.FindObjectsOfType<Volume>()) volume.enabled = false;
                 foreach (var probes in Object.FindObjectsOfType<ReflectionProbe>()) probes.enabled = false;
                 var properties = new MaterialPropertyBlock();
-                foreach (var mesh in Object.FindObjectsOfType<MeshRenderer>())
+                foreach (var mesh in authoredE35 ? Array.Empty<MeshRenderer>() : Object.FindObjectsOfType<MeshRenderer>())
                 {
                     if (!mesh.enabled) continue;
                     var materials = mesh.sharedMaterials;

@@ -45,6 +45,7 @@ namespace LightingMvp.Editor
                 internal string BestPhase;
                 internal int Hard, Off;
                 internal Action<string> Observer;
+                internal float[] CandidateInitialRgb;
                 internal bool Expiring => Watch.Elapsed.TotalSeconds - BudgetStart + Guard >= Budget;
 
                 internal Arm(Snapshot scene, E32Task task, string root, string dir, Stopwatch watch)
@@ -160,7 +161,7 @@ namespace LightingMvp.Editor
                 if (File.Exists(Path.Combine(dir, "selected.csv")))
                     weakest = File.ReadLines(Path.Combine(dir, "selected.csv")).Skip(1)
                         .Min(s => double.Parse(s.Split(',')[4], System.Globalization.CultureInfo.InvariantCulture));
-                var initialRgb = arm.Capture(initial, LightShadows.Hard, "initial_retake");
+                var initialRgb = arm.CandidateInitialRgb ?? arm.Capture(initial, LightShadows.Hard, "initial_retake");
                 double initialF = arm.Log.Evaluate(initialRgb);
                 arm.Record("initial_retake", initial, initialF);
                 double initialRaw = fitRaw.Evaluate(initialRgb);

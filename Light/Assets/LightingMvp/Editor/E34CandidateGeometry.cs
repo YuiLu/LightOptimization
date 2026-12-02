@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
+using Unity.Collections;
+using UnityEditor;
 using UnityEngine;
 
 namespace LightingMvp.Editor
@@ -18,7 +20,7 @@ namespace LightingMvp.Editor
                 internal int Queries, Rejected;
                 internal double Seconds;
 
-                internal E34Meshes()
+                internal E34Meshes(bool editorMeshAccess = false)
                 {
                     Colliders = UnityEngine.Object.FindObjectsOfType<Collider>()
                         .Where(c => c.enabled && !c.isTrigger && c.gameObject.activeInHierarchy).ToArray();
@@ -33,9 +35,12 @@ namespace LightingMvp.Editor
                             Related = Colliders.Count(c => c.transform.IsChildOf(renderer.transform) || renderer.transform.IsChildOf(c.transform)),
                             Overlap = Colliders.Count(c => c.bounds.Intersects(renderer.bounds)) };
                         result.Add(surface);
-                        if (!mesh || !mesh.isReadable) continue;
-                        var vertices = mesh.vertices.Select(renderer.transform.TransformPoint).ToArray();
-                        var triangles = mesh.triangles;
+                        if (!mesh || !mesh.isReadable && !editorMeshAccess) continue;
+                        Vector3[] local;
+                        int[] triangles;
+                        if (mesh.isReadable) { local = mesh.vertices; triangles = mesh.triangles; }
+                        else (local, triangles) = ReadImportedMesh(mesh);
+                        var vertices = local.Select(renderer.transform.TransformPoint).ToArray();
                         var indices = new Dictionary<Vector3Int, int>();
                         var edges = new Dictionary<(int, int), (int Count, int Direction)>();
                         int Vertex(Vector3 point)
@@ -78,6 +83,24 @@ namespace LightingMvp.Editor
                 }
 
                 private static string Hierarchy(Transform t) => t.parent == null ? t.name : Hierarchy(t.parent) + "/" + t.name;
+
+                private static (Vector3[], int[]) ReadImportedMesh(Mesh mesh)
+                {
+                    using var arrays = MeshUtility.AcquireReadOnlyMeshData(mesh);
+                    var data = arrays[0];
+                    using var vertices = new NativeArray<Vector3>(data.vertexCount, Allocator.Temp);
+                    data.GetVertices(vertices);
+                    var triangles = new List<int>();
+                    for (int i = 0; i < data.subMeshCount; ++i)
+                    {
+                        var subMesh = data.GetSubMesh(i);
+                        if (subMesh.topology != MeshTopology.Triangles) continue;
+                        using var indices = new NativeArray<int>(subMesh.indexCount, Allocator.Temp);
+                        data.GetIndices(indices, i);
+                        triangles.AddRange(indices);
+                    }
+                    return (vertices.ToArray(), triangles.ToArray());
+                }
             }
 
             private sealed class E34Surface
@@ -143,7 +166,7 @@ namespace LightingMvp.Editor
 
             private static void E34AuditMeshes(Snapshot scene, E32Task task, string dir, Stopwatch watch)
             {
-                var geometry = new E34Meshes();
+                var geometry = new E34Meshes(task.scene is "e35-museum" or "e35-alchemist");
                 using (var w = new StreamWriter(Path.Combine(dir, "mesh-renderers.csv")))
                 {
                     w.WriteLine("renderer_id,renderer,direct_colliders,hierarchy_colliders,aabb_overlaps,readable,oriented_closed,triangles,min_x,min_y,min_z,max_x,max_y,max_z");

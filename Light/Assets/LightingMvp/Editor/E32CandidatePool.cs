@@ -201,15 +201,21 @@ namespace LightingMvp.Editor
 
             private static (double[] amplitude, bool converged) Fit(float[][] columns, float[] y, int[] active, double[] previous)
             {
-                double lower = PowerMin / Reference, upper = PowerMax / Reference;
                 int n = active.Length;
-                var a = Enumerable.Range(0, n).Select(i => i < previous.Length ? previous[i] : lower).ToArray();
                 var b = new double[n]; var gram = new double[n, n];
                 for (int i = 0; i < n; ++i)
                 {
                     b[i] = Dot(y, columns[active[i]]);
                     for (int j = 0; j <= i; ++j) gram[j, i] = gram[i, j] = Dot(columns[active[i]], columns[active[j]]);
                 }
+                return FitCoordinates(b, gram, previous);
+            }
+
+            private static (double[] amplitude, bool converged) FitCoordinates(double[] b, double[,] gram, double[] previous)
+            {
+                double lower = PowerMin / Reference, upper = PowerMax / Reference;
+                int n = b.Length;
+                var a = Enumerable.Range(0, n).Select(i => i < previous.Length ? previous[i] : lower).ToArray();
                 for (int iteration = 0; iteration < 1500; ++iteration)
                 {
                     double maxUpdate = 0;

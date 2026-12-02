@@ -299,12 +299,22 @@ namespace LightingMvp.Editor
                     { ++duplicate; Trace(source, parent, p, "duplicate_or_reserved"); return false; }
                     int id = Count;
                     double render = arm.Scene.Backend.RenderSeconds, readback = arm.Scene.Backend.ReadbackSeconds, start = Now;
-                    arm.Capture(new[] { Nominal(p) }, LightShadows.Hard, "dictionary", capture, views);
-                    olatSeconds += Now - start;
+                    if (e35Frames?.NeedsFrame == true && !e35Frames.Writing)
+                    {
+                        e35Frames.Transfer(p, bytes);
+                        Buffer.BlockCopy(bytes, 0, capture, 0, bytes.Length);
+                        e35ReuseSeconds += Now - start;
+                    }
+                    else
+                    {
+                        arm.Capture(new[] { Nominal(p) }, LightShadows.Hard, "dictionary", capture, views);
+                        olatSeconds += Now - start;
+                    }
                     start = Now;
                     var col = columns[id] = WeightedDifference(capture, dark, raw.Weights);
                     energies.Add(Math.Sqrt(Dot(col, col)));
                     Buffer.BlockCopy(capture, 0, bytes, 0, bytes.Length);
+                    if (e35Frames?.NeedsFrame == true && e35Frames.Writing) e35Frames.Transfer(p, bytes);
                     string hash = digest.Hash(bytes);
                     positions.Add(p);
                     dictionarySeconds += Now - start;

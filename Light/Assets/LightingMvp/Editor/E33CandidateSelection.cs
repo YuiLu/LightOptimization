@@ -50,6 +50,12 @@ namespace LightingMvp.Editor
 
                 private double Mapped(State state)
                 {
+                    ComposeProxy(state);
+                    return log.Evaluate(mapped);
+                }
+
+                private void ComposeProxy(State state)
+                {
                     Array.Copy(dark, mapped, dark.Length);
                     for (int a = 0; a < state.Ids.Length; ++a)
                     {
@@ -61,7 +67,6 @@ namespace LightingMvp.Editor
                             for (; i < end; ++i) mapped[i] += (float)(scale * col[i]);
                         }
                     }
-                    return log.Evaluate(mapped);
                 }
 
                 private Lamp[] Assemble(State state) => state.Ids.Select((id, i) => new Lamp {
