@@ -5,11 +5,11 @@ namespace LightingMvp
 {
     public static partial class ImageJacobianLm
     {
-        // E33 fixed schedules. No objective/GT information enters the schedule, other than an
+        // Frozen E33 schedules and the E34 direction-first schedule. No objective/GT information enters the schedule, other than an
         // ordinary solver stop at a completed model boundary (elapsed time is total online time).
         public sealed class TrustActiveSet
         {
-            private const int G = 1, I = 2, C = 4;
+            private const int P = 1, I = 2, C = 4, D = 8, G = P | D;
             private readonly int[] stages, modelLimits, group;
             private readonly Func<double> seconds;
             private int stage, completed;
@@ -18,22 +18,29 @@ namespace LightingMvp
             public bool[] NewAxes { get; private set; }
             public bool Full => stage == stages.Length - 1;
             public int FullModels { get; private set; }
-            public string Groups => ((stages[stage] & G) != 0 ? "G" : "") +
-                ((stages[stage] & I) != 0 ? "I" : "") + ((stages[stage] & C) != 0 ? "C" : "");
+            private readonly bool directionFirst;
+            public string Groups => (directionFirst
+                ? ((stages[stage]&D)!=0 ? "D" : "") + ((stages[stage]&P)!=0 ? "P" : "")
+                : ((stages[stage]&G)!=0 ? "G" : "")) +
+                ((stages[stage]&I)!=0 ? "I" : "") + ((stages[stage]&C)!=0 ? "C" : "");
             public Action<string, double[], double, double, double, double> Trace;
 
             public TrustActiveSet(TrustLayout layout, int arm, Func<double> seconds)
             {
-                if (arm < 0 || arm > 3) throw new ArgumentOutOfRangeException(nameof(arm));
+                if (arm < 0 || arm > 4) throw new ArgumentOutOfRangeException(nameof(arm));
                 this.seconds=seconds;
+                directionFirst=arm==4;
                 group=layout.Axes.Select(a => a.Coordinate switch
                 {
-                    TrustCoordinate.X or TrustCoordinate.Y or TrustCoordinate.Z or TrustCoordinate.SpotTangentU or TrustCoordinate.SpotTangentV => G,
+                    TrustCoordinate.X or TrustCoordinate.Y or TrustCoordinate.Z => P,
+                    TrustCoordinate.SpotTangentU or TrustCoordinate.SpotTangentV => D,
                     TrustCoordinate.LogIntensity => I,
                     TrustCoordinate.Mired or TrustCoordinate.LogRedGreen or TrustCoordinate.LogBlueGreen => C,
                     _ => throw new ArgumentException("E33 keeps both cone angles fixed.")
                 }).ToArray();
-                if (!group.Contains(G) || !group.Contains(I)) throw new ArgumentException("E33 requires geometry and intensity.");
+                if (!group.Any(g=>(g&G)!=0) || !group.Contains(I)) throw new ArgumentException("Unlock schedules require geometry and intensity.");
+                if (directionFirst && (!group.Contains(D) || !group.Contains(P)))
+                    throw new ArgumentException("U4 requires Spot direction and position axes.");
                 bool color=group.Contains(C);
                 int full=G|I|(color?C:0);
                 stages=arm switch
@@ -41,9 +48,10 @@ namespace LightingMvp
                     0 => new[]{ full },
                     1 => color ? new[]{ G, G|I, full } : new[]{ G,full },
                     2 => color ? new[]{ G|I,full } : new[]{ full },
-                    _ => color ? new[]{ I,G|I,full } : new[]{ I,full }
+                    3 => color ? new[]{ I,G|I,full } : new[]{ I,full },
+                    _ => color ? new[]{ D,G,G|I,full } : new[]{ D,G,full }
                 };
-                modelLimits=arm==2?new[]{ 6 }:new[]{ 3,3 };
+                modelLimits=arm==4?new[]{ 2,2,2 }:arm==2?new[]{ 6 }:new[]{ 3,3 };
                 Active=group.Select(g => (g&stages[0])!=0).ToArray();
                 NewAxes=new bool[group.Length];
             }
@@ -61,7 +69,7 @@ namespace LightingMvp
             internal void AtBoundary(double[] x, double f, double lambda, double pr, double ir)
             {
                 while (!Full && seconds() >= 75) Advance("deadline_full",x,f,lambda,pr,ir);
-                if (!Full && stages.Length==3 && stage==0 && seconds()>=37.5) Advance("deadline_first",x,f,lambda,pr,ir);
+                if (!directionFirst && !Full && stages.Length==3 && stage==0 && seconds()>=37.5) Advance("deadline_first",x,f,lambda,pr,ir);
                 if (!Full && completed>=modelLimits[stage]) Advance("model_limit",x,f,lambda,pr,ir);
                 while (!Full && f<1e-12) Advance("near_zero_residual",x,f,lambda,pr,ir);
             }

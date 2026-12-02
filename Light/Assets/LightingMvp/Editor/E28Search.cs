@@ -79,6 +79,8 @@ namespace LightingMvp.Editor
                         case "e33-spot-scan": E33SpotScan(); break;
                         case "e33-residual": E33ResidualAudit(); break;
                         case "e33-spot-gram": E33SpotGram(); break;
+                        case "e34-same-target": E34SameTarget(); break;
+                        case "e34-heldout": E34HeldOut(); break;
                         case "e33-unlock": E33UnlockRun(); break;
                         case "e33-unlock-parity": E33UnlockParity(); break;
                         case "e33-correction": E33CorrectionRun(false); break;

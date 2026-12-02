@@ -59,6 +59,7 @@ namespace LightingMvp.Editor
             public bool e32InputAudit, e32SingleView, e32SharedScale;
             public int e33Lamp, e33Unlock, e33Correction;
             public bool e33Grid, e33Finite;
+            public string e34Residual;
             public E33Endpoint[] e33Endpoints;
         }
         [Serializable] private sealed class E27Result
@@ -407,7 +408,7 @@ namespace LightingMvp.Editor
                     gc0 = GC.CollectionCount(0); gc1 = GC.CollectionCount(1); gc2 = GC.CollectionCount(2);
                     audit = arm.policy is "audit" or "color-audit" or "temperature-audit" or "gpu-parity" or "mixed-layout" or "e28-spot-audit" or "e28-parity" or "e29-spot-audit" or "e29-replay-target" or "e29-gauge"
                         or "e30-plane-audit" or "e30-view-audit" or "e30-render-replay" or "e30-response" or "e31-damping-audit" or "e31-gram-parity"
-                        or "e31-three-view-audit" or "e32-curvature" or "e32-evidence" or "e33-spot-scan" or "e33-residual" or "e33-unlock-parity" or "e33-correction-parity" or "e33-spot-gram";
+                        or "e31-three-view-audit" or "e32-curvature" or "e32-evidence" or "e33-spot-scan" or "e33-residual" or "e33-unlock-parity" or "e33-correction-parity" or "e33-spot-gram" or "e34-same-target" or "e34-heldout";
                     if (arm.e30FitViews >= 3 || arm.policy == "e30-view-audit") E30Observations();
                     E29ValidateResume();
                     if (arm.e28 && !arm.e29Resume) E28WarmStart();

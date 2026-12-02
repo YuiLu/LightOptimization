@@ -1,0 +1,15 @@
+arm,sample,seed,variant,group_order,pre_models,model_count_by_phase,full_models,first_full_s,deadline_met,model_limits_met
+U1-point-color-4211-U1,Point-color,4211,U1,G;GI;GIC,6,G:3;GI:3;GIC:7,7,8.730783299999999,True,True
+U1-point-color-34017-U1,Point-color,34017,U1,G;GI;GIC,6,G:3;GI:3;GIC:12,12,9.2022142,True,True
+U1-mix-axis-2421-U1,Mix-axis,2421,U1,G;GI;GIC,6,G:3;GI:3;GIC:14,14,10.0107698,True,True
+U1-mix-axis-34021-U1,Mix-axis,34021,U1,G;GI;GIC,5,G:3;GI:2;GIC:4,4,8.2701157,True,True
+U1-mix-color-2421-U1,Mix-color,2421,U1,G;GI;GIC,6,G:3;GI:3;GIC:13,13,10.262048299999998,True,True
+U1-mix-color-34021-U1,Mix-color,34021,U1,G;GI;GIC,6,G:3;GI:3;GIC:7,7,10.1035753,True,True
+U4-complex-L2-34001-U1,complex-L2,34001,U1,G;GI;GIC,6,G:3;GI:3;GIC:4,4,3.1771922999999997,True,True
+U4-complex-L2-34001-U4,complex-L2,34001,U4,D;DP;DPI;DPIC,5,D:2;DP:2;DPI:1;DPIC:1,1,2.1746282,True,True
+U4-complex-L2-34002-U1,complex-L2,34002,U1,G;GI;GIC,6,G:3;GI:3;GIC:9,9,2.3773444,True,True
+U4-complex-L2-34002-U4,complex-L2,34002,U4,D;DP;DPI;DPIC,6,D:2;DP:2;DPI:2;DPIC:1,1,1.9616443999999997,True,True
+U4-double-34001-U1,double,34001,U1,G;GI;GIC,6,G:3;GI:3;GIC:3,3,3.5273843,True,True
+U4-double-34001-U4,double,34001,U4,D;DP;DPI;DPIC,6,D:2;DP:2;DPI:2;DPIC:21,21,3.003777,True,True
+U4-double-34002-U1,double,34002,U1,G;GI;GIC,6,G:3;GI:3;GIC:7,7,3.7004188000000005,True,True
+U4-double-34002-U4,double,34002,U4,D;DP;DPI;DPIC,6,D:2;DP:2;DPI:2;DPIC:11,11,3.0652678,True,True

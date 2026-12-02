@@ -1,0 +1,116 @@
+{
+  "U1": {
+    "status": "not_replicated",
+    "full_physical_benefits_by_positive_class": {
+      "Point-color": 1,
+      "Mix-axis": 1
+    },
+    "matched_benefit_marks": {
+      "Point-color": 2,
+      "Mix-axis": 2
+    },
+    "historical_success_controls": {
+      "OK20": true,
+      "Double Spot": true
+    },
+    "mix_color_systematic_degradation": true,
+    "degraded_pairs": [
+      "U1-mix-axis-34021-U1",
+      "U1-mix-color-2421-U1",
+      "U1-mix-color-34021-U1"
+    ],
+    "lost_success_controls": [],
+    "paired_trials": 6,
+    "all_gic_deadlines_met": true
+  },
+  "U4": {
+    "status": "triggered",
+    "stable_native_direction": true,
+    "complex_d_recovered_seeds": [
+      34001,
+      34002
+    ],
+    "complex_position_compensation_seeds": [
+      34001,
+      34002
+    ],
+    "u1_g_compensation": [
+      {
+        "arm": "U1-mix-axis-2421-U1",
+        "lamp": 4,
+        "step": 1,
+        "cm": 19.216018682004027,
+        "angle": 3.7765063205304745
+      },
+      {
+        "arm": "U1-mix-axis-2421-U1",
+        "lamp": 5,
+        "step": 1,
+        "cm": 24.000000000000043,
+        "angle": 1.0144598976564285
+      },
+      {
+        "arm": "U1-mix-axis-2421-U1",
+        "lamp": 4,
+        "step": 2,
+        "cm": 9.99625180991936,
+        "angle": 0.7628994188809941
+      },
+      {
+        "arm": "U1-mix-axis-2421-U1",
+        "lamp": 2,
+        "step": 3,
+        "cm": 9.739233463427663,
+        "angle": 2.6684031142865163
+      },
+      {
+        "arm": "U1-mix-axis-34021-U1",
+        "lamp": 2,
+        "step": 1,
+        "cm": 23.99999999999999,
+        "angle": 2.794108661245051
+      },
+      {
+        "arm": "U1-mix-axis-34021-U1",
+        "lamp": 4,
+        "step": 1,
+        "cm": 19.100309490663054,
+        "angle": 2.784215691946702
+      },
+      {
+        "arm": "U1-mix-axis-34021-U1",
+        "lamp": 5,
+        "step": 1,
+        "cm": 23.042766685039005,
+        "angle": 3.090967059415
+      },
+      {
+        "arm": "U1-mix-axis-34021-U1",
+        "lamp": 2,
+        "step": 2,
+        "cm": 9.759001495498028,
+        "angle": 1.4194716009427546
+      },
+      {
+        "arm": "U1-mix-axis-34021-U1",
+        "lamp": 4,
+        "step": 2,
+        "cm": 10.901392569323633,
+        "angle": 0.9691282115142072
+      }
+    ],
+    "paired_comparisons": 8,
+    "finished_starts": 4,
+    "recovered_from_u0": 2,
+    "recovered_from_u1": 1,
+    "dropped_u0_controls": 0,
+    "all_u4_deadlines_met": true
+  },
+  "low_rank": {
+    "status": "not_triggered",
+    "independently_qualified_failure_states": [],
+    "all_qualified": [],
+    "required_distinct_failure_states": 2,
+    "requires_spot": true
+  }
+}

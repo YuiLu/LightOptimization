@@ -41,6 +41,7 @@ namespace LightingMvp.Editor
 
                 private void E33ResidualAudit()
                 {
+                    bool e34 = !string.IsNullOrEmpty(arm.e34Residual);
                     var pose = sample.initial;
                     var chart = Local(pose);
                     var scale = TrustScale();
@@ -103,9 +104,18 @@ namespace LightingMvp.Editor
                     var random=new System.Random(32023);
                     var axis=new double[scale.Length]; axis[random.Next(axis.Length)]=1; Add("control_axis",axis);
                     Add("control_joint",scale.Select(_=>2*random.NextDouble()-1).ToArray());
+                    if (e34)
+                    {
+                        dirs.RemoveAll(d => !d.name.EndsWith("_LM",StringComparison.Ordinal) &&
+                            !(arm.e34Residual=="spot" ? d.name.StartsWith("spot_joint",StringComparison.Ordinal) :
+                              arm.e34Residual=="mixed" ? d.name=="C3_weak_"+Enumerable.Range(0,scale.Length).First(k=>E28Eigen(hs[1]).values[k]>Math.Max(1e-24,1e-9*E28Eigen(hs[1]).values.Last())) :
+                              d.name=="C3_weak_1") && d.name!="control_axis" && d.name!="control_joint");
+                    }
                     var center=Measure(pose,"joint_center");
                     E33SaveVector("joint-center",center);
                     var centerRep=new[]{Measure(pose,"joint_center_repeat"),Measure(pose,"joint_center_repeat")};
+                    if(e34) for(int k=0;k<centerRep.Length;++k) E33SaveVector("joint-center-repeat-"+(k+1),centerRep[k]);
+                    using var verification=e34?Open("e34-residual-replications.csv", "arm,direction,scale,model,view,repeat,noise_r,noise_f,du_norm,ju_norm,error_norm,du_cos,f0,fplus,fminus,pred_gain_plus,pred_gain_minus,closure_slope,closure_curv,max_pixel_error_share"):null;
                     using var log=Open("e33-joint.csv", "arm,direction,probe,model,view,scale,h,legal_plus,legal_minus,symmetric,noise_r,noise_f,center_repeat_norm,center_repeat_f,actual_sigma_plus,actual_sigma_minus,f0,fplus,fminus,du_norm,ju_norm,du_minus_ju,du_cos,rt_d,gt_u,energy_odd,rt_q,energy_even,gn_curv,actual_curv,actual_slope,closure_slope,closure_curv,err_plus,err_minus,pred_gain_plus,pred_gain_minus,actual_step_plus,actual_step_minus,trust_direction,plus_theta,minus_theta,repeat_count,unique_images");
                     using var repeats=Open("e33-joint-repeats.csv", "arm,probe,scale,sign,repeat,F,noise_r,residual_key,images,theta");
                     foreach(var (name,u,lmRadius) in dirs)
@@ -115,8 +125,8 @@ namespace LightingMvp.Editor
                         var available=active.Where(j=>Math.Abs(steps[0][j])>0 && Math.Abs(steps[1][j])>0).ToArray();
                         double baseH=available.Length==0?double.NaN:available.Min(j=>Math.Min(Math.Abs(steps[0][j]),Math.Abs(steps[1][j]))/(Math.Abs(delta[j])*layout.Axis(j).Unit));
                         var span=new List<(string tag,double relative,double h)>();
-                        if(double.IsFinite(baseH)) foreach(double m in new[]{.25,.5,1d,2d}) span.Add(("fd",m,baseH*m));
-                        if(lmRadius>0) foreach(double m in new[]{.25,.5,1d}) span.Add(("lm",m,lmRadius*m));
+                        if(double.IsFinite(baseH)) foreach(double m in e34 ? new[]{.5,1d,2d} : new[]{.25,.5,1d,2d}) span.Add(("fd",m,baseH*m));
+                        if(!e34 && lmRadius>0) foreach(double m in new[]{.25,.5,1d}) span.Add(("lm",m,lmRadius*m));
                         var p0=Project(cols[0],delta); var p1=Project(cols[1],delta);
                         foreach(var (tag,m,step) in span) Pair(name,tag,m,step,u,delta,p0,p1);
                     }
@@ -170,7 +180,7 @@ namespace LightingMvp.Editor
                             E32Norm(am.Select((v,j)=>v+u[j]*step).ToArray())<.001*step;
                         var rp=lpOk?Measure(xp,"joint_plus"):null;
                         var rm=lmOk?Measure(xm,"joint_minus"):null;
-                        int nRepeat=tag=="fd" && (relative==.5 || relative==1) ? 3 : 1;
+                        int nRepeat=e34 || (tag=="fd" && (relative==.5 || relative==1)) ? 3 : 1;
                         var pp=Repeat(rp,xp,1); var mm=Repeat(rm,xm,-1);
                         for(int model=0;model<2;++model)
                         for(int v=-1;v<views.Length;++v)
@@ -199,6 +209,25 @@ namespace LightingMvp.Editor
                             log.WriteLine(string.Join(",",arm.id,name,tag,model==0?"H1":"C3",v,F(relative),F(step),Flag(lpOk),Flag(lmOk),Flag(sym),F(noiseR),F(noiseF),F(rn),F(fn),F(sp),F(sm),F(f0),F(fp),F(fm),
                                 S(Math.Sqrt(du2)),F(Math.Sqrt(ju2)),S(Math.Sqrt(de2)),S(dot/Math.Max(1e-30,Math.Sqrt(du2*ju2))),S(rd),F(rj),S(odd),S(rq),S(even),F(ju2),S(curv),S(slope),S(slope-rd-odd),S(curv-rq-even),
                                 lpOk?F(Math.Sqrt(ep)):"",lmOk?F(Math.Sqrt(em)):"",lpOk?F(-step*rj-.5*step*step*ju2):"",lmOk?F(step*rj-.5*step*step*ju2):"",T(ap),T(am),T(u),T(xp),T(xm),nRepeat,v<0&&model==0?result.auditCameras-begin:0));
+                            if (e34 && sym) for (int k=0;k<3;++k)
+                            {
+                                var c=k==0?center:centerRep[k-1];
+                                double fc=Half(c,a,b), fP=Half(pp[k],a,b), fM=Half(mm[k],a,b);
+                                double d2=0, e2=0, product=0, rDot=0, rQuad=0, p2=0, m2=0, maxPixel=0, pixel=0, rModel=0;
+                                for (int i=a;i<b;++i)
+                                {
+                                    double p=(double)pp[k][i]-c[i], m=(double)mm[k][i]-c[i];
+                                    double d=(p-m)/(2*step), error=d-pred[i];
+                                    d2+=d*d; e2+=error*error; product+=d*pred[i]; rDot+=c[i]*d; rModel+=c[i]*pred[i];
+                                    rQuad+=c[i]*(p+m)/(step*step); p2+=p*p; m2+=m*m;
+                                    pixel+=error*error;
+                                    if((i-a)%3==2){maxPixel=Math.Max(maxPixel,pixel);pixel=0;}
+                                }
+                                verification.WriteLine(string.Join(",", arm.id,name,F(relative),model==0?"H1":"C3-A",v,k,F(noiseR),F(noiseF),
+                                    F(Math.Sqrt(d2)),F(Math.Sqrt(ju2)),F(Math.Sqrt(e2)),F(product/Math.Max(1e-30,Math.Sqrt(d2*ju2))),F(fc),F(fP),F(fM),
+                                    F(-step*rModel-.5*step*step*ju2),F(step*rModel-.5*step*step*ju2),F((fP-fM)/(2*step)-rDot-(p2-m2)/(4*step)),
+                                    F((fP+fM-2*fc)/(step*step)-rQuad-(p2+m2)/(2*step*step)),F(maxPixel/Math.Max(1e-30,e2))));
+                            }
                             double Noise(float[][] arr)=>arr.Length<2?0:arr.Skip(1).Max(x=>NormDiff(arr[0],x,a,b));
                             double NoiseF(float[][] arr)=>arr.Length<2?0:arr.Skip(1).Max(x=>Math.Abs(Half(arr[0],a,b)-Half(x,a,b)));
                         }

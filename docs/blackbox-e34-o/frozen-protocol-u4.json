@@ -1,0 +1,42 @@
+{
+  "baseline": "0e462402c5c2342949c65f774ea386aa02204b10",
+  "code": "09c1e35b50ce503ddb4db67bde92b1e7ddc212b88f4921fbdd57ec840473e662",
+  "scenes": {
+    "complex": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+    "room": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+    "classroom": "7bf132a88258927de8a29290f12d6c22201dac96cf60d5ba47c77562d8d3e4eb"
+  },
+  "settings": {
+    "AudioManager.asset": "282586eacd02fca9b7b803b93641647abee5a9d1a7369381025546f0c9808ccf",
+    "ClusterInputManager.asset": "06a192320121e445dcff1ae8ddad2a948ff671ca134603c043d9f4e920427ea9",
+    "DynamicsManager.asset": "7bf32032957eb76dea137d4521b8f057ffdb55259acbf130d0954c2d201eec68",
+    "EditorBuildSettings.asset": "f6a30776960ebcaef3cb381bc36bd801d80e7c55dcea4fe60a9c9c9c05b31453",
+    "EditorSettings.asset": "2702f317d35952146794d4b795d5a202d5139ee2a5a4540ac5df015ff4d89a86",
+    "GraphicsSettings.asset": "525f7a6b2cf3647807ea4e3db95cd46fc720b87e2eafd71af100315c88aa2ecc",
+    "InputManager.asset": "776c8b6c71e1101973e1f3ab569cf9058b857372a8a19210b50b3c1c6a1a42a6",
+    "MemorySettings.asset": "a660cb9890d880df92f3b80fa40723f183cc5ef2cb3ecc850b366191f05834c7",
+    "NavMeshAreas.asset": "deca65f3094943a1af148cf64fd6c0deb503219d12de0e172b7f948d07a8e6a8",
+    "PackageManagerSettings.asset": "beded17924cc1d79fad75b5a99a3786f5b83b8709ed59cd07a1dfc44098416d4",
+    "Physics2DSettings.asset": "f8853353aac1bc6a33d1999b08ec2661abc374402ed4790a0b82eb64585b731e",
+    "PresetManager.asset": "6ba879310e2be2e5ba18702578cda93b26b030ecd88e883fef22ab456a9f9697",
+    "ProjectSettings.asset": "1532330f38f79a24e8c8bbdb32fbdc7162836db68c67a702869ea4e34e27dc4f",
+    "QualitySettings.asset": "01f26df77dd27248646bf3d35959b18abf38114d96f6eaa02ec31c274575e422",
+    "ShaderGraphSettings.asset": "91b34076dbdb68e7ef980d06b89a53ee5e2afb72d3b60f5bd4041e6206395ed4",
+    "TagManager.asset": "9234e7ac4d5cd6d4d21b26fbbb2530b754e87a147df38e852bf774ccf5179b44",
+    "TimeManager.asset": "6c320ee59ae1e55aa74558f012437f63cb9de59d69fda62fc321c4f1971c52cb",
+    "UnityConnectSettings.asset": "e45d9e165b69e2bf8a3163e8c5c02eca381a1a78874fa9dd819ddb0d6d7e7370",
+    "URPProjectSettings.asset": "c734f086cf686d5bfeee501b13d114f54543da2de89ad1a474e98fea8c988dcd",
+    "VersionControlSettings.asset": "b693342eb84fb0378d21cd2a4557d900777709ad00c2ff5041c2d8451b6da246",
+    "VFXManager.asset": "a8950860670c6fa8f83a43e37deb966beacfd7b535721c4cd9c2a7e5b46305e8",
+    "XRSettings.asset": "71f175773593ba28d42bf1af0543b2a465e0316d3b8f435aebf48ea66b31b621"
+  },
+  "renderer": {
+    "Assets/Settings/ForwardRenderer.asset": "93647155cb275747e4be0bd80eeefb4ae19f30f591ad04cbb624ac275e6fe39f",
+    "Assets/Settings/SampleSceneProfile.asset": "bf1c9f173cdfefef5d9e0489ecf6d2b6404fe1564d335b6e2cfd12a1c2e4b7e9",
+    "Assets/Settings/UniversalRP-HighQuality.asset": "f2a51f884c80ee939ba87b80ad09ba4dad1b3a5e534bad50edad67a979b2cfe7",
+    "Assets/Settings/UniversalRP-LowQuality.asset": "a43da13da083b34911c632a5d18668aaad030766ab79a993c13fb2c3324cef5c",
+    "Assets/Settings/UniversalRP-MediumQuality.asset": "947fbe770fbb559b931303aa1934d7ca5a11ccc33c48e1c7b6d9ac60c7ed0268",
+    "Assets/Settings/URP-HighFidelity-Renderer.asset": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+    "Assets/Settings/URP-HighFidelity.asset": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c"
+  }
+}
