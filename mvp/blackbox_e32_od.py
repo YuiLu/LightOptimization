@@ -161,7 +161,13 @@ def prepare(args):
                         # git archive can apply Windows checkout EOL conversion.
                         data = data.replace(b"\r\n", b"\n")
                         export.checked(data, meta["freeze"]["provenance"]["adapter"][Path(rel).name], rel)
-                    put(project / rel, data)
+                    destination = project/rel
+                    if rel.startswith("ProjectSettings/") and destination.is_file() and (
+                            destination.read_bytes().replace(b"\r\n", b"\n") == data.replace(b"\r\n", b"\n")):
+                        # Unity can rewrite the line endings of unrelated generated defaults.
+                        # The archived render settings still require their exact published bytes below.
+                        continue
+                    put(destination, data)
     input_bytes = loader("frozen-inputs.zip")
     with zipfile.ZipFile(io.BytesIO(input_bytes)) as z:
         for name, info in published_assets.items():
@@ -243,7 +249,7 @@ def checked_run(path, task, target, export, published=None):
     actual = read(path/"result.json")
     scores = table((path/"scores.csv").read_bytes())
     start_hash = export.digest(export.packed_rig(task["rig"]))
-    if (not (path/"complete").is_file() or actual["id"] != task["id"] or actual["method"] != "lm-only"
+    if (not (path/"complete").is_file() or len(scores) < 2 or actual["id"] != task["id"] or actual["method"] != "lm-only"
             or actual["case_id"] != task["case_id"] or actual["scene"] != task["scene"] or actual["k"] != task["k"]
             or actual["camera_ids"] != task["views"] or actual["scene_hash"] != task["scene_hash"]
             or actual["target_hash"] != task["target_hash"] or actual["initial_hash"] != start_hash
@@ -301,7 +307,7 @@ B_RECIPES = {"room": (3, 32929, "room-free3"), "complex": (2, 32933, "complex-fr
 B_SEEDS = (32011, 32017)
 
 
-def calibration(args, study, blind, dist):
+def calibration(args, export, study, blind, dist):
     """Redo the single-view calibration on the actual C primary pose and white Point domain."""
     import random
 
@@ -366,7 +372,6 @@ def calibration(args, study, blind, dist):
                                        unit_directions=options[chosen]))
     freeze(work/"design-calibration.json", design)
     fitted = launch(args, study, work/"blind", "ob-l0", "run", trial_tasks)
-    export, _ = load_adapter(args.work)
     captures = []
     for task in trial_tasks:
         ref = domains[task["case_id"]]
@@ -463,11 +468,11 @@ def with_held(scene, held_scene):
 
 def calibration_camera_audit(blind):
     result = {}
+    source_manifest = json.loads(source(OLD_PUBLICATION, "docs/blackbox-e32-o/manifest.json"))
     for scene, (_,_,case) in B_RECIPES.items():
         name = f"arms/OB-point-{scene}-32011-05/observation-cameras.csv"
         reference = blind["cases"][case]["native_scene_receipt"]["camera_ids"][0]
         # Read the archived observation so no unpublished O-B run directory is needed.
-        source_manifest = json.loads(source(OLD_PUBLICATION, "docs/blackbox-e32-o/manifest.json"))
         for filename in source_manifest["native_archives"]:
             path = ROOT/"docs/blackbox-e32-o"/filename
             with zipfile.ZipFile(path) as z:
@@ -635,21 +640,21 @@ def report(args):
     gates["O-B-C-matched"] = dict(status="pass", expected=12, counts=regular, prior_camera_comparison=camera_audit)
     gates["new_recovery_counts"].update({"O-D":od_count,"O-B-C-matched":regular,"O-B-far":far})
     dump(dest/"gates.json",gates)
-    (dest/"README.md").write_text(summary(old("README.md").decode(), replay, bands, gates, dist, gt_repeats),
+    (dest/"README.md").write_text(summary(old("README.md").decode(), replay, bands, gates, dist, gt_repeats, trials),
                                   encoding="utf8", newline="\n")
     manifest = json.loads(old("manifest.json"))
     manifest["followup"] = dict(code_commit=git("rev-parse","HEAD").decode().strip(), handoff_commit=HANDOFF,
         predecessor=OLD_PUBLICATION, candidate_source_commit=C_SOURCE, backend=design["backend"],
         design=design, b_camera_audit=camera_audit, old_protocol_preserved=True,
         archive=dict(file=evidence_archive.name, sha256=sha(evidence_archive), members={k:sha(p) for k,p in evidence.items()}),
-        files={k:sha(dest/k) for k in ["README.md","trials.csv","candidate-replay.csv","candidate-distance-audit.csv",
+        files={k:published_sha(dest/k) for k in ["README.md","trials.csv","candidate-replay.csv","candidate-distance-audit.csv",
                  "calibration-c-matched.csv","checkpoints.csv","input-repeat.csv","timing.csv","recovery-envelope.csv",
                  "gates.json",*fig_paths]})
     dump(dest/"manifest.json", manifest)
     verify(dest)
 
 
-def summary(original, replay, bands, gates, dist, repeats):
+def summary(original, replay, bands, gates, dist, repeats, trials):
     status = lambda r: "通过" if r["status"] == "pass" else "未达标"
     original = original.replace("| O-D | C 线真实 Candidate 输入副本 | `blocked` |", "| O-D | C 线真实 Candidate 原生回放 | `pass`（4 例完成） |")
     original = original.replace("Point 为 Room / Complex 各一套独立", "首批（E31 配置）Point 为 Room / Complex 各一套独立")
@@ -659,7 +664,7 @@ def summary(original, replay, bands, gates, dist, repeats):
         "首批 O-B 的 Room `v0` 与 C 的主机位矩阵不同；Complex `v0` 一致。补测使用 C 实际相机、白色 Point、严格碰撞域和冻结 C 后端。"
         "Room 3 灯、Complex 2 灯各用一套新独立 GT，强度从 C 的标称值 2.0 开始，XYZ 与 logI 从第一步同时开放。该批与首批 O-B 不合并。",
         f"C 的 16 套排序初值中，{dist['above_cm']['20']}/16 整套一对一瓶颈超过 20 cm，{dist['above_cm']['60']}/16 超过 60 cm。"
-        "远距门槛触发。每个场景各取一个固定方向种子补 30/60 cm；同一种子下各档沿同一组合法方向。该分布不参与选解。", "",
+        "远距门槛触发。每个场景各取一个固定方向种子补 30/60 cm；各方向先在各自最大档通过合法性筛选，再冻结所有较小档的同向初值。该分布不参与选解。", "",
         "| 场景 | 位移 | 物理通过 | 95% Wilson CI |", "|---|---:|---:|---:|"]
     for b in bands:
         lines.append(f"| {b['family']} | {b['initial_xyz_band_cm']} cm | {b['cell_pass']}/{b['cell_n']} | "
@@ -689,14 +694,23 @@ def summary(original, replay, bands, gates, dist, repeats):
               "[回执与必要训练/留出目标](od-native-evidence.zip)", "", ""]
     prefix = original[:original.index("## O-D · 真实 Candidate 回放")]
     tail = original[original.index("## 成本与证据"):].replace("原生恢复批次（含匹配重拍）", "首批原生恢复（含匹配重拍）")
+    new_cost = (f"交接补批新增 {len(trials)} 个原生优化试次，合计 {sum(r['optimization_s'] for r in trials):.1f} 秒 LM 和 "
+                f"{sum(r['images'] for r in trials):,} 张在线相机图；初始化、留出重拍和 Unity 进程启动另列。\n\n")
+    tail = tail.replace("首批原生恢复", new_cost+"首批原生恢复", 1)
     return prefix+"\n".join(lines)+tail
+
+
+def published_sha(path):
+    if path.suffix in {".md", ".csv", ".json"}:
+        return sha_blob(path.read_bytes().replace(b"\r\n", b"\n"))
+    return sha(path)
 
 
 def verify(dest):
     manifest = read(dest/"manifest.json")["followup"]
     archive = manifest["archive"]
     for name, expected in manifest["files"].items():
-        if sha(dest/name) != expected:
+        if published_sha(dest/name) != expected:
             raise ValueError(f"Follow-up report hash differs: {name}")
     if sha(dest/archive["file"]) != archive["sha256"]:
         raise ValueError("Follow-up evidence archive hash differs")
@@ -738,7 +752,7 @@ def main():
         blind, offline, design, starts = replay_inputs(args.work, export)
         evaluate_od(args, export, study, blind, offline, design, starts)
         distribution = offline_distribution(args.work, starts, offline)
-        calibration(args, study, blind, distribution)
+        calibration(args, export, study, blind, distribution)
     else:
         _, study = prepare(args)
         if args.phase == "run":
