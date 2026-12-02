@@ -1,0 +1,78 @@
+{
+  "active_unity_runner_commit": "d2b90e282a4d038fd5017dc72b27fdbf1a10d9bd",
+  "blind_package_sha256": "b24caa7c3bb45c496e85cb036305947e2e34d2ec3208e4aa7af5dee8e3a7cb1c",
+  "candidate_records": 25,
+  "date": "2026-12-02",
+  "exact_selection_hashes_verified": 25,
+  "native_checks": [
+    {
+      "absolute_initial_F_delta": 0.0,
+      "actual_first_lm_hash": "1bc4a966b53c53133993fa34d57e1ee6453f16eb3b8fdfbe2e765ced8444673f",
+      "actual_lm_cameras": 726,
+      "camera_ids": [
+        0
+      ],
+      "completed": true,
+      "id": "complex-free2-2903-C2",
+      "initial_F": 0.12190626883798077,
+      "initial_hash": "df17b5ee14a56fc9388e1e390cbff52881ee9e9f753a3c5a833cadff3547348e",
+      "native_stop": "no_decreasing_step",
+      "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "source_initial_F": 0.12190626883798077,
+      "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6"
+    },
+    {
+      "absolute_initial_F_delta": 3.807931747701332e-11,
+      "actual_first_lm_hash": "af692e4812e22035e942a9d7d95e7d3558736e42b8f5bfca4127b39fdced0298",
+      "actual_lm_cameras": 746,
+      "camera_ids": [
+        0
+      ],
+      "completed": true,
+      "id": "complex-near3-2903-C1",
+      "initial_F": 0.1774101328184465,
+      "initial_hash": "994ec4b51315f8e00392b762fd1cd21a67154ebd515f9c8d1535facee79d0f86",
+      "native_stop": "no_decreasing_step",
+      "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "source_initial_F": 0.17741013278036719,
+      "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b"
+    },
+    {
+      "absolute_initial_F_delta": 0.0,
+      "actual_first_lm_hash": "92eb45be4dec86e6f01dd441cd3608dd913cdda8bf6572b9d49677dce67ce9c6",
+      "actual_lm_cameras": 169,
+      "camera_ids": [
+        0
+      ],
+      "completed": true,
+      "id": "room-free3-1109-C1",
+      "initial_F": 0.13581332672867663,
+      "initial_hash": "e6d65e4ad6b32c74176b69984e41d18c359d7859d7af8032e15438da143d4916",
+      "native_stop": "no_decreasing_step",
+      "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "source_initial_F": 0.13581332672867663,
+      "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b"
+    },
+    {
+      "absolute_initial_F_delta": 1.9021736963331648e-10,
+      "actual_first_lm_hash": "9dc2b98a25db27a0c65ff4f11090ee7b765df0ab4b30b487a4514b79fc092ef8",
+      "actual_lm_cameras": 134,
+      "camera_ids": [
+        0
+      ],
+      "completed": true,
+      "id": "room-near2-1109-C1",
+      "initial_F": 0.1910387594733667,
+      "initial_hash": "d956a2e03daf21be4d6fdf7c8bcb691b7c1b75c17ec75360fb20c6011fb96231",
+      "native_stop": "near_zero_residual",
+      "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "source_initial_F": 0.19103875928314934,
+      "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6"
+    }
+  ],
+  "offline_evaluator_package_sha256": "fc6a386e27b35891ed87343b7aefa23582c3792674c9023279f59651f1767bae",
+  "random_controls": 8,
+  "ranked_single_view": 16,
+  "role": "native_input_verification",
+  "three_view_controls": 1
+}
