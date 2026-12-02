@@ -1,0 +1,43 @@
+{
+  "A_mesh": {
+    "gt_conflict": [],
+    "meshfree": []
+  },
+  "B_additivity": {
+    "actual_cameras": 564,
+    "fixtures": 36,
+    "max_complex_near3_hard": 0.06082945360572815,
+    "max_off": 7.266167088072904e-08,
+    "protocol": "Oracle I fitting uses actual Hard references. F and physical decisions always use full native Hard frames.",
+    "significant_off_matched": []
+  },
+  "C_exact": true,
+  "D_unseen_geometry": {
+    "G0": 2,
+    "G0_candidate_max_seconds": 2.7469104,
+    "U64": 3,
+    "initial_bottleneck_median_cm": {
+      "G0": 263.2306495835796,
+      "U64": 358.40125138476003
+    },
+    "keep_G0_for_this_geometry": false,
+    "paired_new_fail": 2,
+    "paired_new_pass": 1,
+    "pairs": 4,
+    "relative_improvement": 0.2655420466124726,
+    "rule": {
+      "application_multiview": "no matched application roaming input specified; synthetic held views reserved for evaluation",
+      "primary": "number of complete physical successes, paired with U64",
+      "scope": "engineering rule on one new scene only",
+      "tied_gate": {
+        "maximum_candidate_seconds": 60,
+        "median_initial_bottleneck_relative_improvement_at_least": 0.2,
+        "no_paired_losses": true
+      }
+    }
+  },
+  "E_multiview": {
+    "reason": "no matched application roaming input specified; synthetic held views reserved for evaluation",
+    "triggered": false
+  }
+}

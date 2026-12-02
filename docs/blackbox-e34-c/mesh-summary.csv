@@ -1,0 +1,17 @@
+scene,group,positions,hit_non_direct,hit_strict_missing,inside,sphere
+complex,final,150,0,0,0,0
+complex,final-failed,72,0,0,0,0
+complex,gt,17,0,0,0,0
+complex,pool,11648,313,95,88,313
+complex,pool-failed,4032,111,34,32,111
+complex,selected,150,0,0,0,0
+complex,selected-failed,72,0,0,0,0
+complex,seven-initial,28,0,0,0,0
+room,final,150,0,0,0,0
+room,final-failed,61,0,0,0,0
+room,gt,17,0,0,0,0
+room,pool,11648,0,0,0,0
+room,pool-failed,3136,0,0,0,0
+room,selected,150,0,0,0,0
+room,selected-failed,61,0,0,0,0
+room,seven-initial,28,0,0,0,0

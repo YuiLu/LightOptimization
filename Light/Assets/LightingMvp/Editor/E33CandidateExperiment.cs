@@ -25,11 +25,13 @@ namespace LightingMvp.Editor
                 private readonly Random random;
                 private readonly double[] shift;
                 private readonly Stopwatch watch;
+                private readonly Func<Vector3, bool> positionFilter;
                 private readonly List<PoolEntry> points = new();
                 private int attempts, collisions, duplicates;
-                internal FreeSequence(Snapshot scene, int seed, bool halton, Stopwatch watch)
+                internal FreeSequence(Snapshot scene, int seed, bool halton, Stopwatch watch, Func<Vector3, bool> positionFilter = null)
                 {
                     this.scene = scene; this.watch = watch;
+                    this.positionFilter = positionFilter;
                     random = new Random(seed);
                     if (halton) shift = new[] { random.NextDouble(), random.NextDouble(), random.NextDouble() };
                 }
@@ -49,6 +51,7 @@ namespace LightingMvp.Editor
                         var p = shift == null ? BoxPoint(scene, random.NextDouble(), random.NextDouble(), random.NextDouble()) :
                             BoxPoint(scene, Quasi(2, 0), Quasi(3, 1), Quasi(5, 2));
                         if (!scene.Free(p)) { ++collisions; continue; }
+                        if (positionFilter != null && !positionFilter(p)) continue;
                         if (points.Any(q => TooClose(p, q.Position, Separation))) { ++duplicates; continue; }
                         var result = new PoolEntry { Position = p, Source = shift == null ? "free" : "halton", Plane = -1,
                             Attempts = attempts, BoundOrCollider = collisions, Duplicate = duplicates, Seconds = watch.Elapsed.TotalSeconds };
@@ -92,25 +95,36 @@ namespace LightingMvp.Editor
                 }
             }
 
-            private static void RunE33(Snapshot scene, string root, E32Task task, string dir, Stopwatch watch)
+            private static void RunE33(Snapshot scene, string root, E32Task task, string dir, Stopwatch watch, bool e34Oracle = false)
             {
-                if (task.rig?.Length > 0 || task.pool_override?.Length > 0 || task.rig_options?.Length > 0 ||
+                if (e34Oracle) ValidateE34Oracle(task);
+                else if (task.rig?.Length > 0 || task.pool_override?.Length > 0 || task.rig_options?.Length > 0 ||
                     task.pool_size is < 64 or > 512 || task.generator is not ("G0" or "G1" or "G2" or "G3" or "G4") ||
                     task.selector is not ("S0" or "S1" or "S2" or "Braw" or "Bpath") ||
                     ((task.generator is "G2" or "G3" or "G4") && task.pool_size != 256))
                     throw new InvalidDataException("Invalid blind E33 task or hidden data presented to the candidate method.");
                 using var stats = new E33Telemetry(dir, watch);
                 E33Search search = null;
+                E34Meshes geometry = null;
+                double meshBuildSeconds = 0;
                 try
                 {
                     RunArm(scene, root, task, dir, watch, (arm, dark) =>
                     {
                         arm.Observer = stats.Sample;
-                        search = new E33Search(arm, root, dark, dir, stats);
-                        return search.Run();
+                        if (e34Oracle && task.method == "K7-A") return task.rig;
+                        if (task.mesh_free)
+                        {
+                            double before = watch.Elapsed.TotalSeconds;
+                            geometry = new E34Meshes();
+                            meshBuildSeconds = watch.Elapsed.TotalSeconds - before;
+                        }
+                        var oracle = e34Oracle ? task.pool_override : null;
+                        search = new E33Search(arm, root, dark, dir, stats, geometry, oracle);
+                        return search.Run(oracle, e34Oracle && task.method == "K7-B");
                     });
                     stats.Sample("complete");
-                    search.Audit();
+                    search?.Audit();
                 }
                 catch (TimeLimit)
                 {
@@ -118,7 +132,13 @@ namespace LightingMvp.Editor
                     File.WriteAllLines(Path.Combine(dir, "limited.csv"), new[] { "stop,elapsed_s,cameras,queried",
                         Fields("wall_clock_before_l0", watch.Elapsed.TotalSeconds, scene.Backend.RenderCount, search?.Count ?? 0) });
                 }
-                finally { search?.Dispose(); }
+                finally
+                {
+                    search?.Dispose();
+                    if (geometry != null)
+                        File.WriteAllLines(Path.Combine(dir, "mesh-filter.csv"), new[] { "queries,rejected,build_seconds,test_seconds",
+                            Fields(geometry.Queries, geometry.Rejected, meshBuildSeconds, geometry.Seconds) });
+                }
             }
 
             private sealed class E33Telemetry : IDisposable
@@ -229,7 +249,8 @@ namespace LightingMvp.Editor
                 private State final;
                 internal int Count => positions.Count;
 
-                internal E33Search(Arm arm, string root, float[] lmDark, string dir, E33Telemetry telemetry)
+                internal E33Search(Arm arm, string root, float[] lmDark, string dir, E33Telemetry telemetry,
+                    E34Meshes mesh = null, Vector3[] oracle = null)
                 {
                     this.arm = arm; this.dir = dir; this.telemetry = telemetry;
                     var task = arm.Task;
@@ -244,7 +265,9 @@ namespace LightingMvp.Editor
                     capture = new float[y.Length]; residual = new float[y.Length]; mapped = new float[y.Length];
                     bytes = new byte[y.Length * sizeof(float)];
                     columns = new float[task.pool_size][];
-                    global = new FreeSequence(arm.Scene, task.seed, task.generator == "G1", arm.Watch);
+                    bool LegalProposal(Vector3 p) => (mesh == null || mesh.Free(p)) && (oracle == null || !oracle.Any(q => TooClose(p, q, Separation)));
+                    global = new FreeSequence(arm.Scene, task.seed, task.generator == "G1", arm.Watch,
+                        mesh != null || oracle != null ? (Func<Vector3, bool>)LegalProposal : null);
                     points = new StreamWriter(Path.Combine(dir, "online-pool.csv"));
                     points.WriteLine("index,source,x,y,z,round,seconds,cameras,column_l2,guide_score,render_s,readback_s,column_sha256,proposals,collider_or_bounds,duplicates,global_stream_proposals,global_stream_blocked,global_stream_duplicates");
                     proposals = new StreamWriter(Path.Combine(dir, "proposal-trace.csv"));
@@ -313,11 +336,18 @@ namespace LightingMvp.Editor
                     return true;
                 }
 
-                internal Lamp[] Run()
+                internal Lamp[] Run(Vector3[] oracle = null, bool fitAll = false)
                 {
                     double start = Now, scoringStart = scoringSeconds;
                     Array.Copy(y, residual, y.Length);
-                    if (arm.Task.generator is "G0" or "G1")
+                    if (oracle != null)
+                    {
+                        while (Count < columns.Length - oracle.Length) AddGlobal(NextGlobal(), "uniform");
+                        foreach (var p in oracle)
+                            if (!Probe(p, fitAll ? "fixed_position" : "oracle_injection"))
+                                throw new InvalidDataException("Oracle position is illegal or not unique.");
+                    }
+                    else if (arm.Task.generator is "G0" or "G1")
                     {
                         while (Count < columns.Length) AddGlobal(NextGlobal(), arm.Task.generator == "G1" ? "halton" : "uniform");
                     }
@@ -328,7 +358,7 @@ namespace LightingMvp.Editor
                     using (var decisions = new StreamWriter(Path.Combine(dir, "selection-branches.csv")))
                     {
                         decisions.WriteLine("method,depth,ids,added,correlation,column_l2,converged,powers,raw_proxy,mapped_proxy_F,hard_F,kept,fallback");
-                        final = Select(Count, arm.Task.k, arm.Task.selector, decisions);
+                        final = fitAll ? FitOracle(decisions) : Select(Count, arm.Task.k, arm.Task.selector, decisions);
                     }
                     var initial = Assemble(final);
                     arm.ProxyLoss = final.Raw;

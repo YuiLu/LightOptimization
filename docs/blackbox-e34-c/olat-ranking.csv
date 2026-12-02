@@ -1,0 +1,17 @@
+case,predictor,proxy_space,combinations,comparable_pairs,pair_inversions,proxy_top_id,native_top_id
+room-near2,matched,raw,6,14,8,B-room-near2-2903-G0,B-room-near2-2903-S2
+room-near2,matched,log,6,14,0,B-room-near2-2903-S2,B-room-near2-2903-S2
+room-near2,scaled_olat,raw,6,14,8,B-room-near2-2903-G0,B-room-near2-2903-S2
+room-near2,scaled_olat,log,6,14,0,B-room-near2-2903-S2,B-room-near2-2903-S2
+complex-free2,matched,raw,6,11,0,B-complex-free2-1109-G0,B-complex-free2-1109-G0
+complex-free2,matched,log,6,11,0,B-complex-free2-1109-G0,B-complex-free2-1109-G0
+complex-free2,scaled_olat,raw,6,11,0,B-complex-free2-1109-G0,B-complex-free2-1109-G0
+complex-free2,scaled_olat,log,6,11,0,B-complex-free2-1109-G0,B-complex-free2-1109-G0
+room-free3,matched,raw,6,14,2,B-room-free3-1109-S2,B-room-free3-1109-S2
+room-free3,matched,log,6,14,0,B-room-free3-1109-S2,B-room-free3-1109-S2
+room-free3,scaled_olat,raw,6,14,2,B-room-free3-1109-S2,B-room-free3-1109-S2
+room-free3,scaled_olat,log,6,14,0,B-room-free3-1109-S2,B-room-free3-1109-S2
+complex-near3,matched,raw,6,14,2,B-complex-near3-2903-S1,B-complex-near3-2903-S1
+complex-near3,matched,log,6,14,0,B-complex-near3-2903-S1,B-complex-near3-2903-S1
+complex-near3,scaled_olat,raw,6,14,2,B-complex-near3-2903-S1,B-complex-near3-2903-S1
+complex-near3,scaled_olat,log,6,14,0,B-complex-near3-2903-S1,B-complex-near3-2903-S1

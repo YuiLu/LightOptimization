@@ -1,0 +1,552 @@
+{
+  "artifacts": {
+    "README.md": "ecee853a56b658b4362d9d4a1d0cb1e2670d464c72b107fabbfd4273078f0ad0",
+    "capture-amendment.json": "56033d645746007dbabf69b7d3d9b287309ae697e493582a4f529f4a68da861e",
+    "delivery-verification.json": "7f73261120e692eb757c6b7254233acf141fbfade06d238eaa2808e1641bde16",
+    "failure-ledger.csv": "f80ce442b369046a5ca2052aa442d5d8ade505b89b6d86985c298b96c8d6ed45",
+    "gates.json": "0b35207577c8d71b27838ab9bd9b5efa0ca38dd394ae1ebe97b5a501c0c5e0d8",
+    "inside-stage-native.zip": "10b20b08b262786f5e405c12ab6665a82b2cec9b0ad925e929cdd71e8ec94b7a",
+    "k7-initial-rigs.jsonl": "e8431bdf01bdcc7c2faae66477a78b711f33106237561dfddf5e2bd29ae639eb",
+    "k7-oracle-ladder.csv": "809cea7b369cf1b2cb419744da88cc17b8f807fdec8884579932d1948fb26b5d",
+    "mesh-candidate-overlap.csv": "3419174ea3e368de23e4a1c0b99cfdd4981d93fb5b1bccfcbf81a3333babca22",
+    "mesh-renderers.csv": "22888adea34aacab4501ed6eb03a0080472790db3e32168641ade2a10014df48",
+    "mesh-summary.csv": "7d595b7741aafc79e1cf8ec019c27a8b4fa8d428a37a7de922db69734d0495a7",
+    "native-evidence.zip": "1941be3ea17a68a8dd7235d594e6ca030ea0b5291942e1448d919085aaad3e6b",
+    "new-scene-blind-inputs.zip": "6afbdef9b3a15d30a5285d0de841ef9fac4e4c12cae00a2ec009f124fc923930",
+    "new-scene-initial-rigs.jsonl": "eeed201d482989a0c3858f038c17ce4ddcc27030473ab9babae82e8d9b58912f",
+    "new-scene-mesh-acquired.csv": "edc347f768367089bac991ee6ef0f9c9f92866e824014c3e994e7023898f88dc",
+    "new-scene-mesh-preflight.csv": "b8de16c8208bdb751133403c3acdf9221dd4633f5faf29b55dec5157d6326d07",
+    "new-scene-native.png": "1f1a7e3e9a6739eeb0f6a6ec656f66ec36910e085479e5ec0d8615430822bac5",
+    "new-scene-offline-evaluator.zip": "8e93b5f0deca3ebeab06a336d8d8cc172d853238ccea2b5f47da20bdaea9fd4c",
+    "new-scene-paired.csv": "766202ca0c074c570cfb1a52c93dae025280e958fef2c91b18b616aad61e7c59",
+    "new-scene-renderers.csv": "6b09cc0c859427af215547dd2ab903088da9e93b22e3dd5c235c07e52b61fe8d",
+    "new-scene-trials.csv": "9d0d2700930daea68f37f370f501fecacf55ed128ae8b26debbd3444ec45d710",
+    "olat-additivity.csv": "48b728398e645160c14df6eabcaf9d5905f0c34e7597c4b9f7d85e19551ff3d7",
+    "olat-native-frames.csv": "6adaa02b627ba777024ec7c3cb5ca1941cd687009dbfce3a2900e2d0b9a90c59",
+    "olat-ranking.csv": "d6b55ea5123c6de7b8d25ba82c08d777238eea6cd4edb48899f0f2b01771f27a",
+    "scene-source-lock.json": "e36d80b9cab32d1c0efddadae4fda5c5789b636902d10f5d8f4171f9c5526f4d"
+  },
+  "historical_native_trials_reused": 8,
+  "new_oracle_trials": 8,
+  "new_scene_trials": 8,
+  "new_target_identities": {
+    "e34-stage-three": {
+      "gt_k": 3,
+      "held_cameras": [
+        {
+          "far": 220.0,
+          "fov": 30.0,
+          "id": 1,
+          "near": 0.30000001192092896,
+          "projection": [
+            2.1326003074645996,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.732050657272339,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0027309656143188,
+            -1.0,
+            0.0,
+            0.0,
+            -0.6008192896842957,
+            0.0
+          ],
+          "view": [
+            0.719401478767395,
+            -0.17767977714538574,
+            0.6714844703674316,
+            0.0,
+            7.450580596923828e-09,
+            0.9667287468910217,
+            0.2558036148548126,
+            0.0,
+            0.6945945024490356,
+            0.18402549624443054,
+            -0.695466160774231,
+            0.0,
+            -6.042972087860107,
+            -2.5677504539489746,
+            -0.46004629135131836,
+            1.0
+          ]
+        },
+        {
+          "far": 220.0,
+          "fov": 30.0,
+          "id": 2,
+          "near": 0.30000001192092896,
+          "projection": [
+            2.1326003074645996,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.732050657272339,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0027309656143188,
+            -1.0,
+            0.0,
+            0.0,
+            -0.6008192896842957,
+            0.0
+          ],
+          "view": [
+            -0.6950221061706543,
+            0.14621862769126892,
+            -0.7039633989334106,
+            0.0,
+            -7.450580596923828e-09,
+            0.9791025519371033,
+            0.2033671736717224,
+            0.0,
+            -0.7189884185791016,
+            -0.14134469628334045,
+            0.6804978847503662,
+            0.0,
+            5.1407670974731445,
+            0.03151208162307739,
+            -11.461305618286133,
+            1.0
+          ]
+        }
+      ],
+      "held_sha256": "f02238d1260f8914c70553f2ca1fc2d172f13e67d51d0a9e8ede1ad88d06def0",
+      "target_sha256": "94dbc016e524ed9d6d3ccd41670435e3bcf6ab87c7099c1962575e638229d2aa",
+      "train_cameras": [
+        {
+          "far": 220.0,
+          "fov": 30.0,
+          "id": 0,
+          "near": 0.30000001192092896,
+          "projection": [
+            2.1326003074645996,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.732050657272339,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0027309656143188,
+            -1.0,
+            0.0,
+            0.0,
+            -0.6008192896842957,
+            0.0
+          ],
+          "view": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.9969173073768616,
+            0.07845910638570786,
+            0.0,
+            0.0,
+            0.07845910638570786,
+            -0.9969173073768616,
+            0.0,
+            0.6000000238418579,
+            -3.645604133605957,
+            -13.327113151550293,
+            1.0
+          ]
+        }
+      ]
+    },
+    "e34-stage-two": {
+      "gt_k": 2,
+      "held_cameras": [
+        {
+          "far": 220.0,
+          "fov": 30.0,
+          "id": 1,
+          "near": 0.30000001192092896,
+          "projection": [
+            2.1326003074645996,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.732050657272339,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0027309656143188,
+            -1.0,
+            0.0,
+            0.0,
+            -0.6008192896842957,
+            0.0
+          ],
+          "view": [
+            0.719401478767395,
+            -0.17767977714538574,
+            0.6714844703674316,
+            0.0,
+            7.450580596923828e-09,
+            0.9667287468910217,
+            0.2558036148548126,
+            0.0,
+            0.6945945024490356,
+            0.18402549624443054,
+            -0.695466160774231,
+            0.0,
+            -6.042972087860107,
+            -2.5677504539489746,
+            -0.46004629135131836,
+            1.0
+          ]
+        },
+        {
+          "far": 220.0,
+          "fov": 30.0,
+          "id": 2,
+          "near": 0.30000001192092896,
+          "projection": [
+            2.1326003074645996,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.732050657272339,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0027309656143188,
+            -1.0,
+            0.0,
+            0.0,
+            -0.6008192896842957,
+            0.0
+          ],
+          "view": [
+            -0.6950221061706543,
+            0.14621862769126892,
+            -0.7039633989334106,
+            0.0,
+            -7.450580596923828e-09,
+            0.9791025519371033,
+            0.2033671736717224,
+            0.0,
+            -0.7189884185791016,
+            -0.14134469628334045,
+            0.6804978847503662,
+            0.0,
+            5.1407670974731445,
+            0.03151208162307739,
+            -11.461305618286133,
+            1.0
+          ]
+        }
+      ],
+      "held_sha256": "c6d0d1ae188a831b2240fc48d9f0322cdf69a25b9019169271ea7d031b3d09b0",
+      "target_sha256": "cfbe6cdfcc6e6c56d693e6d035e36bc8b53b72afb57934996c2c41360f6ce5da",
+      "train_cameras": [
+        {
+          "far": 220.0,
+          "fov": 30.0,
+          "id": 0,
+          "near": 0.30000001192092896,
+          "projection": [
+            2.1326003074645996,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.732050657272339,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0027309656143188,
+            -1.0,
+            0.0,
+            0.0,
+            -0.6008192896842957,
+            0.0
+          ],
+          "view": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.9969173073768616,
+            0.07845910638570786,
+            0.0,
+            0.0,
+            0.07845910638570786,
+            -0.9969173073768616,
+            0.0,
+            0.6000000238418579,
+            -3.645604133605957,
+            -13.327113151550293,
+            1.0
+          ]
+        }
+      ]
+    }
+  },
+  "pipeline": {
+    "adapter": {
+      "E32CandidateAudit.cs": "9d6f0350d8021d24f7b3aee2798e7eb07a48f91d06478fb251367f1c468d58d3",
+      "E32CandidateExperiment.cs": "2b814cd98c17e2898ce8d51416b930135096284aae45dc5f45105fa5c55c6055",
+      "E32CandidateLm.cs": "7fafcb87759fa1e2d5ab90480167e38bf645d528008568da3113ac3a5a1717ff",
+      "E32CandidatePool.cs": "07a1a8618b7e9457db7726f947b9918f5fac3a11b06b2ab1dab8980e9f7ea960",
+      "NativeExperimentRendering.cs": "824f81f31ab8d3f275947af9342d49244a8c3ab65030e96614aea5e51ff3854e"
+    },
+    "assets": {
+      "Assets/Scenes/UrpNativeComplexRoom.unity": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat": "9951bea52542ede766f3c3b90f5da795ae40c0c09eb8d61f3bf4f2661454c1f7",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat.meta": "d7343177c29a458ad4c31490b9650ad900e883e0b9edea8e7103ccafd1ac5c64",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat": "d2e33d469b89a8ff65373542cc449015267fa5598f6867f47b65a3c0d2402fe7",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat.meta": "1af171199e90f325d1b2cea1299da068a887a75d86b11732af7d02fb18fee89d",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat": "9575d273bbcd9b2933681b8d5ab70656713b214aaed8ed459b2b1310cb881acf",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat.meta": "5a8766cca30341de357bfadba1612548eb508e2f88fc48bb61645328b6b1a42a",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat": "d66fc8a0da9ab5cafcace190d751d44e84ecc9b3a04cd17fb1f00feef8bcbafc",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat.meta": "fc9c29807ef5221980c77aba2389aa6c2dd6c5e9f7bf4e95c0dfbeeaaec14c56",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat": "a90e0d8f17ecf550f92649bcd6f18232fc39dd0761b6e6b9fa07d5fb5fc46dee",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat.meta": "903e53ec716a76b8d006e87771117baf22a9e2e86968370c9e4191d43c889b48",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat": "18c3fbad09e1920cfee72b6687437758236bfb7ffa6eacb2e48c88f762141e52",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat.meta": "59f1113c8641933ca1e2c00353bf952480dff48de3991d17f9347c3d98b31408",
+      "Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting": "f1707aa128db32f0e2fa73e6304f0f3b0ed77d6c7472051a1cb0675e2c0696c1",
+      "Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting.meta": "b023fd82b73ca5966785195f3b2aaf415424f5b7025de5cd2691342fc81eace0",
+      "Assets/Scenes/UrpNativeRoom.unity": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "Assets/Scenes/UrpNativeRoom/RoomDark.mat": "ab6273f0801bebba8fff483d38b387a72cfaa25c3ebaf54233f8d2e97921a3ef",
+      "Assets/Scenes/UrpNativeRoom/RoomDark.mat.meta": "5eb258b096ca5d77820b23fcd751a28f4bd95ad4e7fa54ba39dc7095d25a9e8b",
+      "Assets/Scenes/UrpNativeRoom/RoomFabric.mat": "9bec616e7c361df7e87abbdfdf89466cf723bf7f8c879b38f4dd9a15d37c9526",
+      "Assets/Scenes/UrpNativeRoom/RoomFabric.mat.meta": "1bd626315126cb8c5e50344a3ac5310d8c982929310705002a3ced50b5897891",
+      "Assets/Scenes/UrpNativeRoom/RoomFloor.mat": "bd06183fffa9b5fe7fb78e03c805898553d46d56a5a32a78bd99bb0eee2ba96c",
+      "Assets/Scenes/UrpNativeRoom/RoomFloor.mat.meta": "3f4495d36b8213e6bceca271e616366c6a5ae28c2d27f90b4d91b1ce52394578",
+      "Assets/Scenes/UrpNativeRoom/RoomWall.mat": "646c523fc8ac798ec9d645a8702e5a8ea8c58879cfa16f6b6db7945437b17b5e",
+      "Assets/Scenes/UrpNativeRoom/RoomWall.mat.meta": "c6a5e68107ea7fdc2f57068a1337e21d41e7757f78a4418e746be9e33cc11d72",
+      "Assets/Scenes/UrpNativeRoom/RoomWood.mat": "c2d9739e15f0b61eabc2402f399d221f5c0a6d4ab4d600f151772f1873a5daa5",
+      "Assets/Scenes/UrpNativeRoom/RoomWood.mat.meta": "3ddaa096f7e54710347a9d9a924ea79199f24b535adfb218cb9905c2c255acaa",
+      "Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting": "919f57cf273febd03e05e2e32063205cd2484e02f04423bb9863d52214edcc16",
+      "Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting.meta": "81a5d08d809805bedec11181de82d35fdfba4ba8f7db474d98ae44dc4c0fb379",
+      "Assets/Settings/URP-HighFidelity-Renderer.asset": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+      "Assets/Settings/URP-HighFidelity.asset": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+      "Packages/packages-lock.json": "252ae752c1b072f43566c3a3737a5a3e7e34b7eef50173075059883caee4e00f",
+      "ProjectSettings/GraphicsSettings.asset": "c9ddf065bdc1e16c14121e3335858838f687b5a02023dae3000cf3d0376c4968",
+      "ProjectSettings/ProjectSettings.asset": "1532330f38f79a24e8c8bbdb32fbdc7162836db68c67a702869ea4e34e27dc4f",
+      "ProjectSettings/QualitySettings.asset": "d2d27f571645a402b0434b18cc86e2595d11c68899eb5bdcd51ae74b8612e3e5"
+    },
+    "backend_hash": "e8de50b86cce400281655c1ae1e4a1553e1891587a4c153494c5860ec2d367f2",
+    "driver": "40889342b0b1c35dc87f713cc77c270c62c9b0d35a78002f0696738e4ac97d6a",
+    "e31_backend_hash": "5be06c9f12bc713a4c49203c8c371a523ca0dfce4929ebede34a2233fb3739a8",
+    "e31_commit": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+    "e31_sources": {
+      "Light/Assets/LightingMvp/Editor/E23AtlasStudy.cs": "c5682147d0898ab2d267f332579de3c9bfe12c35d40d2f24350716f993672f86",
+      "Light/Assets/LightingMvp/Editor/E23Study.cs": "31d7494f43d2c0fae9ac138ab7b715412fde3e280379efe610b8f7a708047b89",
+      "Light/Assets/LightingMvp/Editor/E24Jacobian.cs": "0793bbd589510aa266f4b14aefac75c4540c9eaffd1705b37bd931207681ef3d",
+      "Light/Assets/LightingMvp/Editor/E25Gpu.cs": "662d5b689f25345fb82a27638dbbf184ada5ca68905f00f64b56576563a31ae3",
+      "Light/Assets/LightingMvp/Editor/E25Observations.cs": "964319247fe01302ac38f00820ee73f4a0648b8af3cc988c2fadffe7cbac02f9",
+      "Light/Assets/LightingMvp/Editor/E26Study.cs": "420719a47fc9a2f63ab144489570f37f38e0ac51e222afe38016754d8ff0bc9a",
+      "Light/Assets/LightingMvp/Editor/E27Search.cs": "66308484babd191dd31ffc90dbc20ecea3daac752f38035371887f88397e8621",
+      "Light/Assets/LightingMvp/Editor/E28Spot.cs": "56ad3e6728eeaf2de498cdf19ac066448a86d082a1fbdfeba0c68d48411a29af",
+      "Light/Assets/LightingMvp/Editor/E31Budget.cs": "117ed6d8068d9472b3e83077c524656a56b6fc58b2ad571350511fcebd6a9c8f",
+      "Light/Assets/LightingMvp/Editor/NativeRecoveryExperiment.cs": "39be74e08c3d3e3c08b73a18dd451a3ff48aeb73d0e8a171a7161acf3cd5b3a2",
+      "Light/Assets/LightingMvp/Runtime/E31TrustDamping.cs": "a00bae7eb2b74a9046a049ed42c6c028a42d49fa4178dc0334bcecadb135ba1a",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLm.cs": "012a47f20089b48f240032c1ca185a1431d160f2ce12775ddc1318b196420965",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmLayout.cs": "97b451ddd87daab207e41d0e3b07ba86d30679d5d0f9e205a9f603ca6d0d0cfd",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustBoundary.cs": "fb5fc43bfce37a9efd0f10844cbc34ce197f85bdf19770216867980036912f18",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs": "0bfaa07d212db2702b5be08b1629d477ad7a0af7b18fa4c63e7d8e23be62b940",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustSecant.cs": "44347e14f5ccd7b61789d89d814c8f8e954a5edbd41d92ab1f981df0d9eeb359",
+      "Light/Assets/LightingMvp/Runtime/NativeRenderBackend.cs": "5865b534a9cf6f2b16f116cef93b4ff965108912d107ab85df931f87604ab58d",
+      "Light/Assets/LightingMvp/Shaders/E25AnchoredFd.compute": "dc99c64c86337689b5522ffa0de951974212c519fa53069fd89cc908046e97e0"
+    },
+    "metrics": "d5f16e00a1d0183a2d1ed5d9b8baa5c6e5132bdfdc12292c2b2f3418a6f030de"
+  },
+  "preregistration": {
+    "additivity": {
+      "boundary_proxy": "top 10% of nonzero Hard minus Off screen-space gradient; not a visibility mask",
+      "development_cases": [
+        "room-near2",
+        "complex-free2",
+        "room-free3",
+        "complex-near3"
+      ],
+      "methods": [
+        "G0",
+        "S1",
+        "S2"
+      ],
+      "modes": [
+        "matched_intensity",
+        "reference_2_scaled"
+      ],
+      "nested_seven_prefix": [
+        1,
+        2,
+        3,
+        7
+      ],
+      "numerical_relative_raw": 1e-05,
+      "significant_relative_raw": 0.005
+    },
+    "candidate": "G0 uniform 256 + S0",
+    "duplicate_radius_m": 0.05,
+    "e31_l0": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+    "e31_sources": "5be06c9f12bc713a4c49203c8c371a523ca0dfce4929ebede34a2233fb3739a8",
+    "e32_o_replay": "bbb4628e7dc39a8d5bc4296ef892b79d903687a7",
+    "e33_main": "573e7bbfe4ec5a43d96cdfa6e02af3b838b65f09",
+    "experiment": "E34-C",
+    "historical_replay": {
+      "archive_sha256": {
+        "blind-inputs.zip": "d5b96e1dac1c494de4139b9545601fb197e81c924c70f249bb18fa551a7033af",
+        "native-evidence.zip": "59b6a04ceddabb6da654a343a06ff293dca83e665acacac4f9f94d3ee89fc193",
+        "offline-evaluator.zip": "ffce4e7b4983eb6417d05b7543e6016dd4d6f5bfef6aebfa75b7edaf2e73cd38",
+        "olat-audit.csv": "70b024ff8e0eb5922ad3ed21ffc865c9aa08c1263867489254bbff85fe50a11d",
+        "trials.csv": "9a88f49d79546680f40ed35765e5d25921e9b9d66c8d1169b617f37465250ad8"
+      },
+      "trials": 104
+    },
+    "intensity_bounds": [
+      0.055,
+      9
+    ],
+    "mesh": {
+      "containment": "oriented closed manifold solid angle; open surfaces tested for intersection only",
+      "rerun": "all G0 single-view history pairs in affected scene; historical controls reused",
+      "strict_missing": "no direct or related collider and no broad-phase overlap",
+      "topology_weld_m": 1e-05,
+      "trigger": "selected position at a non-direct-collider mesh conflict"
+    },
+    "native_height": 256,
+    "native_width": 448,
+    "new_geometry": {
+      "matrix": "K2/K3 x two seeds x U64/G0, one training camera plus held-out",
+      "multiview": "conditional on reliable references outside synthetic captures and application acquisition context",
+      "seeds": [
+        3407,
+        3433
+      ],
+      "source_policy": "existing publisher-authored Unity scene, single existing project"
+    },
+    "pass_position_cm": 5,
+    "pass_relative_intensity": 0.05,
+    "pipeline": "Unity URP Forward+ Hard",
+    "range_m": 9,
+    "recovery_seconds": 300,
+    "reference_intensity": 2,
+    "seven": {
+      "a": "exact GT",
+      "b": "GT positions only with Hard OLAT bounded NNLS",
+      "c": "replace last seven accepted uniform positions with GT, S0 only; keep 249 uniform positions distinct from GT",
+      "cases": [
+        "e33-room-seven",
+        "e33-complex-seven"
+      ],
+      "input_revision": "apply candidate MeshFree to background if triggered. Keep historical GT and document any incompatibility",
+      "seeds": [
+        3301,
+        3319
+      ]
+    },
+    "specification_sha256": "74ef5dc40a032e508c99153f319723c73c228a80944df61b7a492d3ad5c1176b",
+    "sphere_radius_m": 0.06,
+    "white_point": true
+  },
+  "scene_source": {
+    "actual_source_light_components": 9,
+    "asset_archive_sha256": "10b20b08b262786f5e405c12ab6665a82b2cec9b0ad925e929cdd71e8ec94b7a",
+    "assets": {
+      "Assets/E34InsideStage/InsideWetFloor.shader": "a9a0a4be350f726a993408b32f3b5c38d423e0d467619b9aa458b4fee1e88263",
+      "Assets/E34InsideStage/InsideWetFloor.shader.meta": "66cb7e36076f635d29f9ea09b41ec77eb8cab3a20d96ade07387a80b46f0471b",
+      "Assets/E34InsideStage/Materials.meta": "b33eb155f29e56c06a6e46df0a4a6db738c3cecdd39007824ff277eb3220192b",
+      "Assets/E34InsideStage/Materials/InsideBulb.mat": "ea0b1d9ceb6c1629be10efd4fe3403f97c21517df9a8eb6c2dcf09410db44d5f",
+      "Assets/E34InsideStage/Materials/InsideBulb.mat.meta": "d97b58fa87ab38d08a5a623b1e792fd3ea6fada074d233193f120cd1e51a8aa0",
+      "Assets/E34InsideStage/Materials/InsideConcrete.mat": "670269d2748b2344839e8b05866c83b80783ecc6d510e4a3262dc1a140aa59ad",
+      "Assets/E34InsideStage/Materials/InsideConcrete.mat.meta": "d21d0c80def6c7eddeb5d28351c9cd8e391eab4edbc40fd03ad9eb7270eb5667",
+      "Assets/E34InsideStage/Materials/InsideDarkMetal.mat": "d49c5a1de4a2ca4600ec4a5f417eb01fe31716d52bd94aeb64ff325402ca1296",
+      "Assets/E34InsideStage/Materials/InsideDarkMetal.mat.meta": "978b7fd16f55ee9cb90f11490f712eac6e4c9ca2457f9da59bd65ced1f50c9a8",
+      "Assets/E34InsideStage/Materials/InsideSilhouette.mat": "b2e1b97cadaa1cd0ba448de8caa01811bdb3d08647bc879f67c9d7e06d95bf72",
+      "Assets/E34InsideStage/Materials/InsideSilhouette.mat.meta": "b34831644bc51d2e7a05bea94d1c78c3648c1b4fb931e4f95b66abf39116bf33",
+      "Assets/E34InsideStage/Materials/InsideWetFloor.mat": "68c3010032aa4cdb943e5318b7705b9aa2fe6121ab26a5ba672c194b72947fee",
+      "Assets/E34InsideStage/Materials/InsideWetFloor.mat.meta": "021f19cfc271b3cd789b8d50399e9ae9c337ed5ccfaf839116c3075f2a7745fa",
+      "Assets/E34InsideStage/Meshes.meta": "e6b2ad8ba05639f48785881ed89a4923dd31ece4edebc4160da949ee28858192",
+      "Assets/E34InsideStage/Meshes/InsideLampShade.asset": "188b3c32180beef07fe19177fed19b1be775f018afb83bf98a1484f92d5039b8",
+      "Assets/E34InsideStage/Meshes/InsideLampShade.asset.meta": "4db4432486fc7d52b68d470b884bc2aa715fafca2223d1c09859ca5a3293a5cb",
+      "Assets/E34InsideStage/Meshes/InsidePuddle.asset": "228360faa2084dbd295b4d006fb401f6a3c0cec358684acbb47c4e7855c08589",
+      "Assets/E34InsideStage/Meshes/InsidePuddle.asset.meta": "9beeba453b622865d3290fcb4a2f4387b66886051be213c1ecda5ab889990225",
+      "Assets/E34InsideStage/Scn_InsideMood.unity": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+      "Assets/E34InsideStage/Scn_InsideMood.unity.meta": "0c60d5663689f519cf8fa2c3edb6d47b9b963c7c115b345da9db4368de5607cb",
+      "LICENSE.md": "8d922c6d581bb68f5226bdcf87a1402ddc7932f6a60d6abfed5efdcd8c5a6783"
+    },
+    "held_views": [
+      1,
+      2
+    ],
+    "license": "MIT",
+    "profile": {
+      "ambient": 0.035,
+      "hold_eyes": [
+        {
+          "x": 4.2,
+          "y": 2.6,
+          "z": 4.35
+        },
+        {
+          "x": -4.5,
+          "y": 2.3,
+          "z": 11.5
+        }
+      ],
+      "hold_looks": [
+        {
+          "x": 0,
+          "y": 1.0,
+          "z": 8.7
+        },
+        {
+          "x": 0,
+          "y": 1.0,
+          "z": 7.15
+        }
+      ],
+      "max": {
+        "x": 4.8,
+        "y": 3.0,
+        "z": 11.8
+      },
+      "min": {
+        "x": -4.8,
+        "y": 0.2,
+        "z": 4.2
+      }
+    },
+    "repository": "freesleeperr/inside-stage-unity",
+    "runtime": "existing meshes, transforms, colliders and supported authored materials. Stock Forward+; authored lights, reflection, fog, optional effects and GI cleared on load.",
+    "scene_asset": "Assets/E34InsideStage/Scn_InsideMood.unity",
+    "scene_sha256": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+    "source_archive_sha256": "6f3a1b3dc7547894586202e2ba3edc33fd34400c18e22320687418a795f01175",
+    "source_commit": "f55fb25a9031a940821998470cd87336ad75ef6b",
+    "training_camera": "original Main Camera"
+  },
+  "source_sha256_lf": {
+    "E32CandidateExperiment.cs": "2b814cd98c17e2898ce8d51416b930135096284aae45dc5f45105fa5c55c6055",
+    "E32CandidateLm.cs": "7fafcb87759fa1e2d5ab90480167e38bf645d528008568da3113ac3a5a1717ff",
+    "E33CandidateExperiment.cs": "ec65555dcb873f178a185306594cc76a0a8472cc59ad4b6363526c11449243e6",
+    "E34CandidateDiagnostics.cs": "474e790cd26dd9611b5adb6c5bd3e0c80751cc5517add725f8be5d08d74c782b",
+    "E34CandidateGeometry.cs": "58a1dc583f686b135b258ab40a6f2bcb5c24a423c3da371aa18cb5e2423b88d2",
+    "E34CandidateScene.cs": "b20881df555da09a500641944a7224d05c2a74923a5ff8cc0215c5691078fa56",
+    "blackbox_e34c.py": "a7039d620001bb79202cecece6abf109ed4e5f25cbb4c39812ea1ff04a85bdbe",
+    "blackbox_e34c_experiments.py": "cdcc59a29f12a02c08118abfb6d55e86fa9c1e5e4a81712d77c05a6e98335e3b",
+    "blackbox_e34c_report.py": "ca6236e608428942751cce352ac42afaa27324c1db6496e0fb70ed4fa585ad42",
+    "blackbox_e34c_scene.py": "25886885e9a20f1d38e968c45106e2ef764f77ea8b1869bd718bfb00653ebe26"
+  }
+}

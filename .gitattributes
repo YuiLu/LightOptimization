@@ -1,2 +1,4 @@
 /docs/blackbox-e33-c/** -text
 /mvp/blackbox_e33c*.py text eol=lf
+/docs/blackbox-e34-c/** -text
+/mvp/blackbox_e34c*.py text eol=lf

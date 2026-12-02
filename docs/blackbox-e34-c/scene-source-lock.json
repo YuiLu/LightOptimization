@@ -1,0 +1,76 @@
+{
+  "actual_source_light_components": 9,
+  "asset_archive_sha256": "10b20b08b262786f5e405c12ab6665a82b2cec9b0ad925e929cdd71e8ec94b7a",
+  "assets": {
+    "Assets/E34InsideStage/InsideWetFloor.shader": "a9a0a4be350f726a993408b32f3b5c38d423e0d467619b9aa458b4fee1e88263",
+    "Assets/E34InsideStage/InsideWetFloor.shader.meta": "66cb7e36076f635d29f9ea09b41ec77eb8cab3a20d96ade07387a80b46f0471b",
+    "Assets/E34InsideStage/Materials.meta": "b33eb155f29e56c06a6e46df0a4a6db738c3cecdd39007824ff277eb3220192b",
+    "Assets/E34InsideStage/Materials/InsideBulb.mat": "ea0b1d9ceb6c1629be10efd4fe3403f97c21517df9a8eb6c2dcf09410db44d5f",
+    "Assets/E34InsideStage/Materials/InsideBulb.mat.meta": "d97b58fa87ab38d08a5a623b1e792fd3ea6fada074d233193f120cd1e51a8aa0",
+    "Assets/E34InsideStage/Materials/InsideConcrete.mat": "670269d2748b2344839e8b05866c83b80783ecc6d510e4a3262dc1a140aa59ad",
+    "Assets/E34InsideStage/Materials/InsideConcrete.mat.meta": "d21d0c80def6c7eddeb5d28351c9cd8e391eab4edbc40fd03ad9eb7270eb5667",
+    "Assets/E34InsideStage/Materials/InsideDarkMetal.mat": "d49c5a1de4a2ca4600ec4a5f417eb01fe31716d52bd94aeb64ff325402ca1296",
+    "Assets/E34InsideStage/Materials/InsideDarkMetal.mat.meta": "978b7fd16f55ee9cb90f11490f712eac6e4c9ca2457f9da59bd65ced1f50c9a8",
+    "Assets/E34InsideStage/Materials/InsideSilhouette.mat": "b2e1b97cadaa1cd0ba448de8caa01811bdb3d08647bc879f67c9d7e06d95bf72",
+    "Assets/E34InsideStage/Materials/InsideSilhouette.mat.meta": "b34831644bc51d2e7a05bea94d1c78c3648c1b4fb931e4f95b66abf39116bf33",
+    "Assets/E34InsideStage/Materials/InsideWetFloor.mat": "68c3010032aa4cdb943e5318b7705b9aa2fe6121ab26a5ba672c194b72947fee",
+    "Assets/E34InsideStage/Materials/InsideWetFloor.mat.meta": "021f19cfc271b3cd789b8d50399e9ae9c337ed5ccfaf839116c3075f2a7745fa",
+    "Assets/E34InsideStage/Meshes.meta": "e6b2ad8ba05639f48785881ed89a4923dd31ece4edebc4160da949ee28858192",
+    "Assets/E34InsideStage/Meshes/InsideLampShade.asset": "188b3c32180beef07fe19177fed19b1be775f018afb83bf98a1484f92d5039b8",
+    "Assets/E34InsideStage/Meshes/InsideLampShade.asset.meta": "4db4432486fc7d52b68d470b884bc2aa715fafca2223d1c09859ca5a3293a5cb",
+    "Assets/E34InsideStage/Meshes/InsidePuddle.asset": "228360faa2084dbd295b4d006fb401f6a3c0cec358684acbb47c4e7855c08589",
+    "Assets/E34InsideStage/Meshes/InsidePuddle.asset.meta": "9beeba453b622865d3290fcb4a2f4387b66886051be213c1ecda5ab889990225",
+    "Assets/E34InsideStage/Scn_InsideMood.unity": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+    "Assets/E34InsideStage/Scn_InsideMood.unity.meta": "0c60d5663689f519cf8fa2c3edb6d47b9b963c7c115b345da9db4368de5607cb",
+    "LICENSE.md": "8d922c6d581bb68f5226bdcf87a1402ddc7932f6a60d6abfed5efdcd8c5a6783"
+  },
+  "held_views": [
+    1,
+    2
+  ],
+  "license": "MIT",
+  "profile": {
+    "ambient": 0.035,
+    "hold_eyes": [
+      {
+        "x": 4.2,
+        "y": 2.6,
+        "z": 4.35
+      },
+      {
+        "x": -4.5,
+        "y": 2.3,
+        "z": 11.5
+      }
+    ],
+    "hold_looks": [
+      {
+        "x": 0,
+        "y": 1.0,
+        "z": 8.7
+      },
+      {
+        "x": 0,
+        "y": 1.0,
+        "z": 7.15
+      }
+    ],
+    "max": {
+      "x": 4.8,
+      "y": 3.0,
+      "z": 11.8
+    },
+    "min": {
+      "x": -4.8,
+      "y": 0.2,
+      "z": 4.2
+    }
+  },
+  "repository": "freesleeperr/inside-stage-unity",
+  "runtime": "existing meshes, transforms, colliders and supported authored materials. Stock Forward+; authored lights, reflection, fog, optional effects and GI cleared on load.",
+  "scene_asset": "Assets/E34InsideStage/Scn_InsideMood.unity",
+  "scene_sha256": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+  "source_archive_sha256": "6f3a1b3dc7547894586202e2ba3edc33fd34400c18e22320687418a795f01175",
+  "source_commit": "f55fb25a9031a940821998470cd87336ad75ef6b",
+  "training_camera": "original Main Camera"
+}

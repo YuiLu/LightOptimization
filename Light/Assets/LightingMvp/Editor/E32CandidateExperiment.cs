@@ -61,7 +61,8 @@ namespace LightingMvp.Editor
                 public string generator, selector, candidate_target_id, candidate_target_hash;
                 public int[] candidate_views;
                 public double fixed_scale;
-                public bool audit, export_dictionary;
+                public bool audit, export_dictionary, mesh_free;
+                public E34SceneProfile external_scene;
                 public Lamp[] rig;
                 public Vector3[] pool_override;
                 public RigOption[] rig_options;
@@ -99,7 +100,7 @@ namespace LightingMvp.Editor
             private sealed class SceneReceipt
             {
                 public string scene_hash, pipeline_hash, renderer_hash, unity, urp, gpu, device, driver, color_space, ambient_mode, target_format;
-                public int width, height, shadow_atlas, shadow_tier, removed_lights, point_capacity;
+                public int width, height, shadow_atlas, shadow_tier, removed_lights, point_capacity, originally_enabled_lights, stripped_missing_components;
                 public bool hdr, post_processing, taa, auto_exposure, baked_gi, realtime_gi;
                 public float range, shadow_bias, shadow_normal_bias, shadow_near, shadow_distance, render_scale;
                 public Color ambient, fixed_color;
@@ -149,6 +150,9 @@ namespace LightingMvp.Editor
                                 case "run": RunArm(scene, root, task, dir, watch); break;
                                 case "e33-density": E33Density(scene, task, dir, watch); break;
                                 case "e33-run": RunE33(scene, root, task, dir, watch); break;
+                                case "e34-mesh": E34AuditMeshes(scene, task, dir, watch); break;
+                                case "e34-additivity": E34Additivity(scene, task, dir, watch); break;
+                                case "e34-oracle": RunE33(scene, root, task, dir, watch, e34Oracle: true); break;
                                 default: throw new InvalidDataException("Unknown E32 role " + job.role);
                             }
                             Save(dir, "scene.json", scene.Receipt);
@@ -200,28 +204,40 @@ namespace LightingMvp.Editor
                 internal readonly Vector3 Min, Max;
                 internal readonly SceneReceipt Receipt;
                 internal readonly int Channels;
+                private readonly LightingSettings transientLighting;
                 private bool verifiedCameras;
 
                 internal Snapshot(E32Task task, UniversalRenderPipelineAsset pipeline)
                 {
                     bool room = task.scene == "room";
-                    if (!room && task.scene != "complex") throw new InvalidDataException("Unknown frozen native scene.");
-                    string path = room ? NativeRoomBuilder.ScenePath : NativeComplexRoomBuilder.ScenePath;
+                    var external = task.external_scene;
+                    if (external != null && task.scene != "inside-stage") throw new InvalidDataException("Unexpected external scene profile.");
+                    if (external == null && !room && task.scene != "complex") throw new InvalidDataException("Unknown frozen native scene.");
+                    string path = external != null ? E34SceneProfile.ScenePath : room ? NativeRoomBuilder.ScenePath : NativeComplexRoomBuilder.ScenePath;
                     string hash = Sha(File.ReadAllBytes(path));
                     if (hash != task.scene_hash) throw new InvalidDataException("Native scene hash changed: " + path);
                     var scene = EditorSceneManager.OpenScene(path, OpenSceneMode.Single);
                     if (scene.isDirty) throw new InvalidOperationException("The native scene loaded dirty.");
                     var authored = Object.FindObjectsOfType<Light>(true);
+                    int enabledAuthored = authored.Count(l => l.isActiveAndEnabled);
                     foreach (var light in authored) Object.DestroyImmediate(light);
-                    var camera = Object.FindObjectsOfType<Camera>().Single();
-                    camera.enabled = false;
+                    int stripped = 0;
+                    if (external != null) transientLighting = PrepareE34Scene(scene, external, out stripped);
+                    var cameras = Object.FindObjectsOfType<Camera>();
+                    var camera = external == null ? cameras.Single() : cameras.Single(c => c.name == "Main Camera");
+                    foreach (var source in cameras) source.enabled = false;
                     Vector3[] eye = room ? new[] { camera.transform.position, new Vector3(-3.2f, 1.55f, 3.25f),
                         new Vector3(3.2f, 1.5f, -3.2f), new Vector3(-3.2f, 1.55f, -3.2f), new Vector3(0, 1.65f, 3.35f) } : NativeComplexRoomBuilder.Eyes;
                     Vector3[] look = room ? new[] { Vector3.zero, new Vector3(.3f, 1.1f, -.7f),
                         new Vector3(-.7f, 1.1f, .5f), new Vector3(.5f, 1.1f, .7f), new Vector3(0, 1.1f, -1.6f) } : NativeComplexRoomBuilder.Look;
-                    var rotation = eye.Select((p, i) => room && i == 0 ? camera.transform.rotation : Quaternion.LookRotation(look[i] - p, Vector3.up)).ToArray();
-                    Min = room ? new Vector3(-3.6f, .30f, -3.6f) : new Vector3(-4.2f, .35f, -3.35f);
-                    Max = room ? new Vector3(3.6f, 2.85f, 3.6f) : new Vector3(4.2f, 2.80f, 3.35f);
+                    if (external != null)
+                    {
+                        eye = new[] { camera.transform.position }.Concat(external.hold_eyes).ToArray();
+                        look = new[] { camera.transform.position + camera.transform.forward }.Concat(external.hold_looks).ToArray();
+                    }
+                    var rotation = eye.Select((p, i) => (room || external != null) && i == 0 ? camera.transform.rotation : Quaternion.LookRotation(look[i] - p, Vector3.up)).ToArray();
+                    Min = external?.min ?? (room ? new Vector3(-3.6f, .30f, -3.6f) : new Vector3(-4.2f, .35f, -3.35f));
+                    Max = external?.max ?? (room ? new Vector3(3.6f, 2.85f, 3.6f) : new Vector3(4.2f, 2.80f, 3.35f));
                     if (task.k < 1 || task.views.Length == 0 || task.views.Distinct().Count() != task.views.Length)
                         throw new InvalidDataException("Invalid lamp count or camera list.");
                     Lights = new Light[task.k];
@@ -251,7 +267,8 @@ namespace LightingMvp.Editor
                             baked_gi = settings && settings.bakedGI, realtime_gi = settings && settings.realtimeGI,
                             ambient_mode = RenderSettings.ambientMode.ToString(), ambient = RenderSettings.ambientLight, fixed_color = Lights[0].color,
                             width = Backend.Width, height = Backend.Height, min = Min, max = Max, range = Lights[0].range,
-                            removed_lights = authored.Length, shadow_atlas = pipeline.additionalLightsShadowmapResolution,
+                            removed_lights = authored.Length, originally_enabled_lights = enabledAuthored, stripped_missing_components = stripped,
+                            shadow_atlas = pipeline.additionalLightsShadowmapResolution,
                             shadow_tier = Lights[0].GetUniversalAdditionalLightData().additionalLightsShadowResolutionTier,
                             shadow_bias = Lights[0].shadowBias, shadow_normal_bias = Lights[0].shadowNormalBias, shadow_near = Lights[0].shadowNearPlane,
                             shadow_distance = pipeline.shadowDistance, render_scale = pipeline.renderScale, point_capacity = pipeline.maxAdditionalLightsCount,
@@ -321,6 +338,7 @@ namespace LightingMvp.Editor
                 {
                     Backend?.Dispose();
                     foreach (var light in Lights) if (light) Object.DestroyImmediate(light.gameObject);
+                    if (transientLighting) Object.DestroyImmediate(transientLighting);
                 }
             }
 

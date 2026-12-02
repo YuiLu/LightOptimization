@@ -1,0 +1,13 @@
+{
+  "all_k7_injection_pairs_keep_first_249_points": true,
+  "all_new_scene_U64_pools_match_U256_prefix": true,
+  "archive_members_checked": true,
+  "k7_initial_pose_count": 16,
+  "native_replay": {
+    "first_lm_hash": "f7fdc2d213c7c026e7259895abe4722d248162fe9942d804421b917ed9e63281",
+    "id": "e34-stage-three-3407-G0",
+    "initial_hard_F_delta": 6.301976410334753e-12,
+    "initial_hash": "9a303d23ca96785e6652dce09f0d52003550e773aa0fc9a0bdb9da6e88f47099"
+  },
+  "new_scene_initial_pose_count": 8
+}

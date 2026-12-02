@@ -1,0 +1,15 @@
+scene,renderer_id,renderer,direct_colliders,hierarchy_colliders,aabb_overlaps,readable,oriented_closed,triangles,min_x,min_y,min_z,max_x,max_y,max_z
+inside-stage,0,Inside Mood/Environment/Mid Ground/Figure,0,0,0,True,True,832,1.02,-0.06,6.22,1.58,1.66,6.78
+inside-stage,1,Inside Mood/Environment/Mid Ground/Lamp/Lamp Arm,0,0,0,True,True,80,2.3,6.2,12.94,3.8,6.32,13.06
+inside-stage,2,Inside Mood/Environment/Mid Ground/Lamp/Lamp Bulb,0,0,0,True,True,768,2.2,5.18,12.85,2.5,5.48,13.15
+inside-stage,3,Inside Mood/Environment/Mid Ground/Lamp/Lamp Mount,0,0,0,True,True,12,3.25,6.19,12.84,4.25,6.45,13.16
+inside-stage,4,Inside Mood/Environment/Mid Ground/Lamp/Lamp Shade,0,0,0,True,False,128,1.65,5.32,12.3,3.05,5.84,13.7
+inside-stage,5,Inside Mood/Environment/Mid Ground/Lamp/Lamp Stem,0,0,0,True,True,80,2.305,5.72,12.955,2.395,6.32,13.045
+inside-stage,6,Inside Mood/Environment/Room/Cube,1,1,1,True,True,12,-1.592139,0.01999998,9.3,-0.5921391,1.02,10.3
+inside-stage,7,Inside Mood/Environment/Room/Cube (1),1,1,1,True,True,12,3.11,0.01999998,10.54,4.11,1.02,11.54
+inside-stage,8,Inside Mood/Environment/Room/Cube (2),1,1,1,True,True,12,-1.592139,0.01999998,16.18,-0.5921391,1.02,17.18
+inside-stage,9,Inside Mood/Environment/Room/Floor,0,0,1,True,True,12,-5,-1,4,5,0,12
+inside-stage,10,Inside Mood/Environment/Room/Floor/Wet Surface/Puddle Corner,0,0,0,True,False,648,0.6421371,0.0004199743,7.947114,3.179345,0.0004199743,10.0103
+inside-stage,11,Inside Mood/Environment/Room/Floor/Wet Surface/Puddle Far,0,0,1,True,False,648,-3.171102,0.0004900098,8.370834,-1.049584,0.0004900098,10.07193
+inside-stage,12,Inside Mood/Environment/Room/Floor/Wet Surface/Puddle Stage,0,0,0,True,False,648,-2.31988,0.0003499985,5.945858,1.98397,0.0003499985,9.277129
+inside-stage,13,Inside Mood/Environment/Room/Wall,1,1,1,True,True,12,-3.09,-0.11,5.73885,-2.8338,2.4686,8.820351

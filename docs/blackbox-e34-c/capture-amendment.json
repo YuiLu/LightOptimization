@@ -1,0 +1,8 @@
+{
+  "asset_bytes_changed": false,
+  "cause": "InsideWetFloor.shader computes ripple phase from _Time.y multiplied by _RippleSpeed",
+  "change": "set _RippleSpeed to zero in per-renderer material overrides; recapture training and both held views before online trials",
+  "initial_failure": "the original animated Wet Floor failed exact repeat in the held cameras",
+  "original_scene_geometry_retained": true,
+  "threshold": 1e-12
+}

@@ -1,0 +1,115 @@
+scene,renderer_id,renderer,direct_colliders,hierarchy_colliders,aabb_overlaps,readable,oriented_closed,triangles,min_x,min_y,min_z,max_x,max_y,max_z
+complex,0,Urp Native Complex Room/Cabinet West,1,1,3,True,True,12,-4.47,0,-2.8,-4.03,1.6,-0.9
+complex,1,Urp Native Complex Room/Ceiling,1,1,5,True,True,12,-4.6,3,-3.7,4.6,3.2,3.7
+complex,2,Urp Native Complex Room/Ceiling Beam 1,1,1,3,True,True,12,-4.6,2.47,-2.48,4.6,2.77,-2.22
+complex,3,Urp Native Complex Room/Ceiling Beam 2,1,1,5,True,True,12,-4.6,2.47,-0.13,4.6,2.77,0.13
+complex,4,Urp Native Complex Room/Ceiling Beam 3,1,1,3,True,True,12,-4.6,2.47,2.22,4.6,2.77,2.48
+complex,5,Urp Native Complex Room/Chair 1 Back,0,0,0,True,True,12,-3,0.47,-0.695,-2.5,1.09,-0.6249999
+complex,6,Urp Native Complex Room/Chair 1 Foot,1,1,3,True,True,12,-2.96,0,-1.11,-2.54,0.06,-0.69
+complex,7,Urp Native Complex Room/Chair 1 Post,1,1,3,True,True,12,-2.79,0,-0.94,-2.71,0.44,-0.86
+complex,8,Urp Native Complex Room/Chair 1 Seat,0,0,1,True,True,12,-3,0.42,-1.15,-2.5,0.48,-0.65
+complex,9,Urp Native Complex Room/Chair 2 Back,0,0,0,True,True,12,-0.25,0.47,-0.695,0.25,1.09,-0.6249999
+complex,10,Urp Native Complex Room/Chair 2 Foot,1,1,3,True,True,12,-0.21,0,-1.11,0.21,0.06,-0.69
+complex,11,Urp Native Complex Room/Chair 2 Post,1,1,3,True,True,12,-0.04,0,-0.94,0.04,0.44,-0.86
+complex,12,Urp Native Complex Room/Chair 2 Seat,0,0,1,True,True,12,-0.25,0.42,-1.15,0.25,0.48,-0.65
+complex,13,Urp Native Complex Room/Chair 3 Back,0,0,0,True,True,12,2.5,0.47,-0.695,3,1.09,-0.6249999
+complex,14,Urp Native Complex Room/Chair 3 Foot,1,1,3,True,True,12,2.54,0,-1.11,2.96,0.06,-0.69
+complex,15,Urp Native Complex Room/Chair 3 Post,1,1,3,True,True,12,2.71,0,-0.94,2.79,0.44,-0.86
+complex,16,Urp Native Complex Room/Chair 3 Seat,0,0,1,True,True,12,2.5,0.42,-1.15,3,0.48,-0.65
+complex,17,Urp Native Complex Room/Chair 4 Back,0,0,0,True,True,12,-3,0.47,2.405,-2.5,1.09,2.475
+complex,18,Urp Native Complex Room/Chair 4 Foot,1,1,3,True,True,12,-2.96,0,1.99,-2.54,0.06,2.41
+complex,19,Urp Native Complex Room/Chair 4 Post,1,1,3,True,True,12,-2.79,0,2.16,-2.71,0.44,2.24
+complex,20,Urp Native Complex Room/Chair 4 Seat,0,0,1,True,True,12,-3,0.42,1.95,-2.5,0.48,2.45
+complex,21,Urp Native Complex Room/Chair 5 Back,0,0,0,True,True,12,-0.25,0.47,2.405,0.25,1.09,2.475
+complex,22,Urp Native Complex Room/Chair 5 Foot,1,1,3,True,True,12,-0.21,0,1.99,0.21,0.06,2.41
+complex,23,Urp Native Complex Room/Chair 5 Post,1,1,3,True,True,12,-0.04,0,2.16,0.04,0.44,2.24
+complex,24,Urp Native Complex Room/Chair 5 Seat,0,0,1,True,True,12,-0.25,0.42,1.95,0.25,0.48,2.45
+complex,25,Urp Native Complex Room/Chair 6 Back,0,0,0,True,True,12,2.5,0.47,2.405,3,1.09,2.475
+complex,26,Urp Native Complex Room/Chair 6 Foot,1,1,3,True,True,12,2.54,0,1.99,2.96,0.06,2.41
+complex,27,Urp Native Complex Room/Chair 6 Post,1,1,3,True,True,12,2.71,0,2.16,2.79,0.44,2.24
+complex,28,Urp Native Complex Room/Chair 6 Seat,0,0,1,True,True,12,2.5,0.42,1.95,3,0.48,2.45
+complex,29,Urp Native Complex Room/Column East,1,1,3,True,True,12,2.84,0,-0.16,3.26,2.6,0.26
+complex,30,Urp Native Complex Room/Column West,1,1,5,True,True,12,-3.26,0,-0.16,-2.84,2.6,0.26
+complex,31,Urp Native Complex Room/Desk 1 Leg E,1,1,2,True,True,12,-2,0,-2.11,-1.94,0.72,-1.39
+complex,32,Urp Native Complex Room/Desk 1 Leg W,1,1,2,True,True,12,-3.56,0,-2.11,-3.5,0.72,-1.39
+complex,33,Urp Native Complex Room/Desk 1 Modesty,0,0,2,True,True,12,-3.55,0.41,-2.095,-1.95,0.69,-2.045
+complex,34,Urp Native Complex Room/Desk 1 Top,0,0,2,True,True,12,-3.6,0.72,-2.15,-1.9,0.78,-1.35
+complex,35,Urp Native Complex Room/Desk 2 Leg E,1,1,2,True,True,12,0.75,0,-2.11,0.8099999,0.72,-1.39
+complex,36,Urp Native Complex Room/Desk 2 Leg W,1,1,2,True,True,12,-0.8099999,0,-2.11,-0.75,0.72,-1.39
+complex,37,Urp Native Complex Room/Desk 2 Modesty,0,0,2,True,True,12,-0.8,0.41,-2.095,0.8,0.69,-2.045
+complex,38,Urp Native Complex Room/Desk 2 Top,0,0,2,True,True,12,-0.85,0.72,-2.15,0.85,0.78,-1.35
+complex,39,Urp Native Complex Room/Desk 3 Leg E,1,1,2,True,True,12,3.5,0,-2.11,3.56,0.72,-1.39
+complex,40,Urp Native Complex Room/Desk 3 Leg W,1,1,2,True,True,12,1.94,0,-2.11,2,0.72,-1.39
+complex,41,Urp Native Complex Room/Desk 3 Modesty,0,0,2,True,True,12,1.95,0.41,-2.095,3.55,0.69,-2.045
+complex,42,Urp Native Complex Room/Desk 3 Top,0,0,2,True,True,12,1.9,0.72,-2.15,3.6,0.78,-1.35
+complex,43,Urp Native Complex Room/Desk 4 Leg E,1,1,2,True,True,12,-2,0,0.99,-1.94,0.72,1.71
+complex,44,Urp Native Complex Room/Desk 4 Leg W,1,1,2,True,True,12,-3.56,0,0.99,-3.5,0.72,1.71
+complex,45,Urp Native Complex Room/Desk 4 Modesty,0,0,2,True,True,12,-3.55,0.41,1.005,-1.95,0.69,1.055
+complex,46,Urp Native Complex Room/Desk 4 Top,0,0,2,True,True,12,-3.6,0.72,0.95,-1.9,0.78,1.75
+complex,47,Urp Native Complex Room/Desk 5 Leg E,1,1,2,True,True,12,0.75,0,0.99,0.8099999,0.72,1.71
+complex,48,Urp Native Complex Room/Desk 5 Leg W,1,1,2,True,True,12,-0.8099999,0,0.99,-0.75,0.72,1.71
+complex,49,Urp Native Complex Room/Desk 5 Modesty,0,0,2,True,True,12,-0.8,0.41,1.005,0.8,0.69,1.055
+complex,50,Urp Native Complex Room/Desk 5 Top,0,0,2,True,True,12,-0.85,0.72,0.95,0.85,0.78,1.75
+complex,51,Urp Native Complex Room/Desk 6 Leg E,1,1,2,True,True,12,3.5,0,0.99,3.56,0.72,1.71
+complex,52,Urp Native Complex Room/Desk 6 Leg W,1,1,2,True,True,12,1.94,0,0.99,2,0.72,1.71
+complex,53,Urp Native Complex Room/Desk 6 Modesty,0,0,2,True,True,12,1.95,0.41,1.005,3.55,0.69,1.055
+complex,54,Urp Native Complex Room/Desk 6 Top,0,0,2,True,True,12,1.9,0.72,0.95,3.6,0.78,1.75
+complex,55,Urp Native Complex Room/Door Frame West,1,1,4,True,True,12,-4.55,0,-3.55,-4.45,2.1,-2.55
+complex,56,Urp Native Complex Room/Fixture L01 Ring,0,0,0,True,True,80,-0.185,2.38,-0.1850001,0.185,2.4,0.185
+complex,57,Urp Native Complex Room/Fixture L01 Shade,0,0,1,True,True,80,-0.18,2.405,-0.1800001,0.18,2.475,0.18
+complex,58,Urp Native Complex Room/Fixture L01 Stem,0,0,1,True,True,80,-0.015,2.46,-0.01500001,0.015,2.94,0.015
+complex,59,Urp Native Complex Room/Fixture L02 Ring,0,0,0,True,True,80,-2.485,2.38,-1.685,-2.115,2.4,-1.315
+complex,60,Urp Native Complex Room/Fixture L02 Shade,0,0,0,True,True,80,-2.48,2.405,-1.68,-2.12,2.475,-1.32
+complex,61,Urp Native Complex Room/Fixture L02 Stem,0,0,0,True,True,80,-2.315,2.46,-1.515,-2.285,2.94,-1.485
+complex,62,Urp Native Complex Room/Fixture L03 Ring,0,0,0,True,True,80,2.115,2.38,-1.685,2.485,2.4,-1.315
+complex,63,Urp Native Complex Room/Fixture L03 Shade,0,0,0,True,True,80,2.12,2.405,-1.68,2.48,2.475,-1.32
+complex,64,Urp Native Complex Room/Fixture L03 Stem,0,0,0,True,True,80,2.285,2.46,-1.515,2.315,2.94,-1.485
+complex,65,Urp Native Complex Room/Fixture L04 Ring,0,0,0,True,True,80,-2.485,2.38,1.315,-2.115,2.4,1.685
+complex,66,Urp Native Complex Room/Fixture L04 Shade,0,0,0,True,True,80,-2.48,2.405,1.32,-2.12,2.475,1.68
+complex,67,Urp Native Complex Room/Fixture L04 Stem,0,0,0,True,True,80,-2.315,2.46,1.485,-2.285,2.94,1.515
+complex,68,Urp Native Complex Room/Fixture L05 Ring,0,0,0,True,True,80,2.115,2.38,1.315,2.485,2.4,1.685
+complex,69,Urp Native Complex Room/Fixture L05 Shade,0,0,0,True,True,80,2.12,2.405,1.32,2.48,2.475,1.68
+complex,70,Urp Native Complex Room/Fixture L05 Stem,0,0,0,True,True,80,2.285,2.46,1.485,2.315,2.94,1.515
+complex,71,Urp Native Complex Room/Fixture L06 Ring,0,0,0,True,True,80,-3.885,2.25,-1.285,-3.515,2.27,-0.915
+complex,72,Urp Native Complex Room/Fixture L06 Shade,0,0,0,True,True,80,-3.88,2.275,-1.28,-3.52,2.345,-0.92
+complex,73,Urp Native Complex Room/Fixture L06 Stem,0,0,0,True,True,80,-3.715,2.33,-1.115,-3.685,2.81,-1.085
+complex,74,Urp Native Complex Room/Fixture L07 Ring,0,0,0,True,True,80,3.515,2.25,0.915,3.885,2.27,1.285
+complex,75,Urp Native Complex Room/Fixture L07 Shade,0,0,0,True,True,80,3.52,2.275,0.92,3.88,2.345,1.28
+complex,76,Urp Native Complex Room/Fixture L07 Stem,0,0,0,True,True,80,3.685,2.33,1.085,3.715,2.81,1.115
+complex,77,Urp Native Complex Room/Floor,1,1,41,True,True,12,-4.6,-0.2,-3.7,4.6,0,3.7
+complex,78,Urp Native Complex Room/Hanging Baffle A,1,1,1,True,True,12,-0.5,1.71,0.22,0.8,2.13,0.28
+complex,79,Urp Native Complex Room/Hanging Baffle B,1,1,1,True,True,12,-2.9,1.77,-2.03,-1.9,2.13,-1.97
+complex,80,Urp Native Complex Room/Partition,1,1,4,True,True,12,-3.4,0,-0.22,-0.5,1.35,-0.08000001
+complex,81,Urp Native Complex Room/Partition Cap,1,1,3,True,True,12,-3.45,1.35,-0.27,-0.45,1.43,-0.03000001
+complex,82,Urp Native Complex Room/Radiator,1,1,2,True,True,12,0.15,0.04999998,3.43,1.95,0.65,3.61
+complex,83,Urp Native Complex Room/Shelf East,1,1,2,True,True,12,4.04,0,-0.55,4.46,1.9,1.65
+complex,84,Urp Native Complex Room/Shelf North East,1,1,2,True,True,12,2.5,0,3.06,4.2,2,3.54
+complex,85,Urp Native Complex Room/Shelf North West,1,1,2,True,True,12,-4.2,0,3.06,-2.5,2,3.54
+complex,86,Urp Native Complex Room/Teacher Chair Back,0,0,0,True,True,12,-1.45,0.47,-3.345,-0.95,1.09,-3.275
+complex,87,Urp Native Complex Room/Teacher Chair Foot,1,1,4,True,True,12,-1.41,0,-3.76,-0.9900001,0.06,-3.34
+complex,88,Urp Native Complex Room/Teacher Chair Post,1,1,3,True,True,12,-1.24,0,-3.59,-1.16,0.44,-3.51
+complex,89,Urp Native Complex Room/Teacher Chair Seat,0,0,2,True,True,12,-1.45,0.42,-3.8,-0.95,0.48,-3.3
+complex,90,Urp Native Complex Room/Teacher Desk Leg E,1,1,2,True,True,12,-0.4500001,0,-3.41,-0.3900001,0.72,-2.69
+complex,91,Urp Native Complex Room/Teacher Desk Leg W,1,1,2,True,True,12,-2.01,0,-3.41,-1.95,0.72,-2.69
+complex,92,Urp Native Complex Room/Teacher Desk Modesty,0,0,2,True,True,12,-2,0.41,-3.395,-0.4,0.69,-3.345
+complex,93,Urp Native Complex Room/Teacher Desk Top,0,0,2,True,True,12,-2.05,0.72,-3.45,-0.35,0.78,-2.65
+complex,94,Urp Native Complex Room/Wall East,1,1,8,True,True,12,4.5,0,-3.7,4.7,3,3.7
+complex,95,Urp Native Complex Room/Wall North,1,1,7,True,True,12,-4.6,0,3.6,4.6,3,3.8
+complex,96,Urp Native Complex Room/Wall South,1,1,6,True,True,12,-4.6,0,-3.8,4.6,3,-3.6
+complex,97,Urp Native Complex Room/Wall West,1,1,9,True,True,12,-4.7,0,-3.7,-4.5,3,3.7
+complex,98,Urp Native Complex Room/Window Frame North,1,1,2,True,True,12,0.04999995,1.3,3.55,2.05,2.6,3.65
+room,0,Urp Native Room/Cabinet,1,1,2,True,True,12,-3.4,0,0.3,-2.9,1.8,2.5
+room,1,Urp Native Room/Ceiling,1,1,5,True,True,12,-3.9,3,-3.9,3.9,3.2,3.9
+room,2,Urp Native Room/Chair Back,1,1,2,True,True,12,-0.6,0.47,0.68,-0.09999999,1.09,0.7600001
+room,3,Urp Native Room/Chair Seat,1,1,2,True,True,12,-0.6,0.4,0.7,-0.09999999,0.48,1.2
+room,4,Urp Native Room/Desk,1,1,4,True,True,12,0,0.68,0.7500001,1.8,0.7600001,1.65
+room,5,Urp Native Room/Desk Leg East,1,1,3,True,True,12,1.64,0,0.8000001,1.72,0.7,1.6
+room,6,Urp Native Room/Desk Leg West,1,1,4,True,True,12,0.08,0,0.8000001,0.16,0.7,1.6
+room,7,Urp Native Room/Floor,1,1,11,True,True,12,-3.9,-0.2,-3.9,3.9,0,3.9
+room,8,Urp Native Room/Partition,1,1,4,True,True,12,0.125,0,-1.25,0.275,2.1,1.35
+room,9,Urp Native Room/Pedestal,1,1,2,True,True,12,-1.9,0,-2.2,-1.3,0.7,-1.6
+room,10,Urp Native Room/Shelf,1,1,2,True,True,12,2.5,0,-1.85,3.7,1.8,-1.35
+room,11,Urp Native Room/Wall East,1,1,5,True,True,12,3.8,0,-3.9,4,3,3.9
+room,12,Urp Native Room/Wall North,1,1,5,True,True,12,-3.9,0,3.8,3.9,3,4
+room,13,Urp Native Room/Wall South,1,1,5,True,True,12,-3.9,0,-4,3.9,3,-3.8
+room,14,Urp Native Room/Wall West,1,1,5,True,True,12,-4,0,-3.9,-3.8,3,3.9
