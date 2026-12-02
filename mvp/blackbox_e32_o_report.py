@@ -649,6 +649,9 @@ def verify_package(dest):
                     raise ValueError("changed Classroom texture")
                 tests+=1
     print(f"Verified {tests} native records, training targets, figures and source files",flush=True)
+    if "followup" in manifest:
+        from blackbox_e32_od import verify
+        verify(dest)
 
 
 def main():
