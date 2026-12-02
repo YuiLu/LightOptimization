@@ -1,0 +1,134 @@
+[
+  {
+    "current_pass": true,
+    "first_native_lm_hash": "52da026363d34c5c15051af1915b9545e6ed3690ad28916cc97e72e6893afebe",
+    "history_pass": true,
+    "id": "complex-free2-1109-U64",
+    "initial_F_abs_delta": 0.0,
+    "initial_bit_equal": true,
+    "intensity_rel_delta": 0.0,
+    "lm_first_bit_equal": true,
+    "selected_ids": [
+      23,
+      3
+    ],
+    "source": "complex-free2-1109-C1",
+    "targets_equal": true
+  },
+  {
+    "current_pass": false,
+    "first_native_lm_hash": "cb449d1d1ebe7cbe0ba5e7b3ca43f8e6cd1cca78a5c099fb2704b2af42df019f",
+    "history_pass": false,
+    "id": "complex-free2-2903-U64",
+    "initial_F_abs_delta": 0.0,
+    "initial_bit_equal": true,
+    "intensity_rel_delta": 0.0,
+    "lm_first_bit_equal": true,
+    "selected_ids": [
+      46,
+      48
+    ],
+    "source": "complex-free2-2903-C1",
+    "targets_equal": true
+  },
+  {
+    "current_pass": false,
+    "first_native_lm_hash": "cec209abbaaad877c798009d885a6ba81b6deb2b1b8d8ac4644aa25bf99497a2",
+    "history_pass": false,
+    "id": "complex-near3-1109-U64",
+    "initial_F_abs_delta": 0.0,
+    "initial_bit_equal": true,
+    "intensity_rel_delta": 0.0,
+    "lm_first_bit_equal": true,
+    "selected_ids": [
+      44,
+      37,
+      14
+    ],
+    "source": "complex-near3-1109-C1",
+    "targets_equal": true
+  },
+  {
+    "current_pass": false,
+    "first_native_lm_hash": "af692e4812e22035e942a9d7d95e7d3558736e42b8f5bfca4127b39fdced0298",
+    "history_pass": false,
+    "id": "complex-near3-2903-U64",
+    "initial_F_abs_delta": 0.0,
+    "initial_bit_equal": true,
+    "intensity_rel_delta": 0.0,
+    "lm_first_bit_equal": true,
+    "selected_ids": [
+      18,
+      15,
+      24
+    ],
+    "source": "complex-near3-2903-C1",
+    "targets_equal": true
+  },
+  {
+    "current_pass": false,
+    "first_native_lm_hash": "92eb45be4dec86e6f01dd441cd3608dd913cdda8bf6572b9d49677dce67ce9c6",
+    "history_pass": false,
+    "id": "room-free3-1109-U64",
+    "initial_F_abs_delta": 6.779912742338468e-11,
+    "initial_bit_equal": true,
+    "intensity_rel_delta": 0.0,
+    "lm_first_bit_equal": true,
+    "selected_ids": [
+      43,
+      30,
+      11
+    ],
+    "source": "room-free3-1109-C1",
+    "targets_equal": true
+  },
+  {
+    "current_pass": true,
+    "first_native_lm_hash": "661d818d626f905ae1c8e954b9bcc2ebe40956b125296aae8e0b0318bb61b1eb",
+    "history_pass": true,
+    "id": "room-free3-2903-U64",
+    "initial_F_abs_delta": 5.222794419168508e-12,
+    "initial_bit_equal": true,
+    "intensity_rel_delta": 0.0,
+    "lm_first_bit_equal": true,
+    "selected_ids": [
+      53,
+      56,
+      28
+    ],
+    "source": "room-free3-2903-C1",
+    "targets_equal": true
+  },
+  {
+    "current_pass": true,
+    "first_native_lm_hash": "9dc2b98a25db27a0c65ff4f11090ee7b765df0ab4b30b487a4514b79fc092ef8",
+    "history_pass": true,
+    "id": "room-near2-1109-U64",
+    "initial_F_abs_delta": 1.9021736963331648e-10,
+    "initial_bit_equal": true,
+    "intensity_rel_delta": 0.0,
+    "lm_first_bit_equal": true,
+    "selected_ids": [
+      63,
+      31
+    ],
+    "source": "room-near2-1109-C1",
+    "targets_equal": true
+  },
+  {
+    "current_pass": true,
+    "first_native_lm_hash": "4cd383fed8fb750d5db0a8c102932931c570178c7a142d9ccc1e4b6bd4332be0",
+    "history_pass": true,
+    "id": "room-near2-2903-U64",
+    "initial_F_abs_delta": 0.0,
+    "initial_bit_equal": true,
+    "intensity_rel_delta": 0.0,
+    "lm_first_bit_equal": true,
+    "selected_ids": [
+      39,
+      62
+    ],
+    "source": "room-near2-2903-C1",
+    "targets_equal": true
+  }
+]

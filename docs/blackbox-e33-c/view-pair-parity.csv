@@ -1,0 +1,5 @@
+case,seed,candidate_views,single_lm_id,triple_lm_id,initial_bitwise_equal,recaptured_v0_bitwise_equal,recaptured_v0_signed_log_F
+room-free3,1109,0,D-room-free3-1109-C1-L1,D-room-free3-1109-C1-L3,True,False,1.0844946184995183e-15
+room-free3,1109,0;1;2,D-room-free3-1109-C3-L1,D-room-free3-1109-C3-L3,True,False,1.0844946184995183e-15
+complex-near3,2903,0,D-complex-near3-2903-C1-L1,D-complex-near3-2903-C1-L3,True,True,0.0
+complex-near3,2903,0;1;2,D-complex-near3-2903-C3-L1,D-complex-near3-2903-C3-L3,True,True,0.0

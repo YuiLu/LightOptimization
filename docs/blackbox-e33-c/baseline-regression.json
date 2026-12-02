@@ -1,0 +1,126 @@
+{
+  "exact_gt": {
+    "complex-free2": {
+      "capture": {
+        "cameras": 3,
+        "repeat_log_loss": 0.0,
+        "repeat_raw_loss": 0.0,
+        "repeat_view_log": [
+          0.0
+        ],
+        "repeat_view_raw": [
+          0.0
+        ],
+        "scale": 0.3335292935371399,
+        "seconds": 0.3584864,
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6"
+      },
+      "cross_raw_loss": [
+        0.0
+      ],
+      "cross_signed_log_loss": [
+        0.0
+      ],
+      "first_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+      "replay_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6"
+    },
+    "complex-near3": {
+      "capture": {
+        "cameras": 3,
+        "repeat_log_loss": 0.0,
+        "repeat_raw_loss": 0.0,
+        "repeat_view_log": [
+          0.0
+        ],
+        "repeat_view_raw": [
+          0.0
+        ],
+        "scale": 0.1561361849308014,
+        "seconds": 0.2888292,
+        "target_hash": "b813da969f246262ad86fdedec49a5fea4de57494df928bab471a717252f5feb"
+      },
+      "cross_raw_loss": [
+        6.703457722062282e-16
+      ],
+      "cross_signed_log_loss": [
+        3.100300893034088e-16
+      ],
+      "first_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+      "replay_hash": "b813da969f246262ad86fdedec49a5fea4de57494df928bab471a717252f5feb"
+    },
+    "room-free3": {
+      "capture": {
+        "cameras": 3,
+        "repeat_log_loss": 0.0,
+        "repeat_raw_loss": 0.0,
+        "repeat_view_log": [
+          0.0
+        ],
+        "repeat_view_raw": [
+          0.0
+        ],
+        "scale": 0.15147265791893005,
+        "seconds": 0.2742229,
+        "target_hash": "c74b764293680f9a237718ce38e5e64d56656a1ca80343e8cb63bb9ff1b1f321"
+      },
+      "cross_raw_loss": [
+        1.4742190577069372e-15
+      ],
+      "cross_signed_log_loss": [
+        1.0215387097555944e-15
+      ],
+      "first_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+      "replay_hash": "c74b764293680f9a237718ce38e5e64d56656a1ca80343e8cb63bb9ff1b1f321"
+    },
+    "room-near2": {
+      "capture": {
+        "cameras": 3,
+        "repeat_log_loss": 0.0,
+        "repeat_raw_loss": 0.0,
+        "repeat_view_log": [
+          0.0
+        ],
+        "repeat_view_raw": [
+          0.0
+        ],
+        "scale": 0.17023135721683502,
+        "seconds": 0.47166779999999997,
+        "target_hash": "d50d879bfd5298d2a6af648e316835327dd8ee1276b420f005d2282083ead204"
+      },
+      "cross_raw_loss": [
+        1.6459302894015483e-15
+      ],
+      "cross_signed_log_loss": [
+        6.333016161985283e-16
+      ],
+      "first_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+      "replay_hash": "d50d879bfd5298d2a6af648e316835327dd8ee1276b420f005d2282083ead204"
+    }
+  },
+  "l0_controls": [
+    {
+      "cameras": 137,
+      "final_F": 3.4671423231602726e-13,
+      "first_native_lm_hash": "9dc2b98a25db27a0c65ff4f11090ee7b765df0ab4b30b487a4514b79fc092ef8",
+      "id": "R-room-near2-1109-C1",
+      "initial_F": 0.1910387594733667,
+      "initial_F_absolute_delta": 1.9021736963331648e-10,
+      "initial_hash": "d956a2e03daf21be4d6fdf7c8bcb691b7c1b75c17ec75360fb20c6011fb96231",
+      "pass_physical": true,
+      "seconds": 2.0810839,
+      "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6"
+    },
+    {
+      "cameras": 166,
+      "final_F": 2.5613579686909582e-05,
+      "first_native_lm_hash": "52da026363d34c5c15051af1915b9545e6ed3690ad28916cc97e72e6893afebe",
+      "id": "R-complex-free2-1109-C1",
+      "initial_F": 0.013460338240746515,
+      "initial_F_absolute_delta": 0.0,
+      "initial_hash": "7274ae211b19abed387712ce250b22a3d6374c93a0b6add918f1e38e03aa9ee5",
+      "pass_physical": true,
+      "seconds": 2.2694123,
+      "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6"
+    }
+  ]
+}

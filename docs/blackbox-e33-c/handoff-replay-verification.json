@@ -1,0 +1,24 @@
+{
+  "archive_member_hashes_verified": true,
+  "native_replays": [
+    {
+      "cameras": 759,
+      "first_lm_F_abs_delta": 1.2517986647253565e-11,
+      "first_native_lm_hash": "dbb5cc4034b25be2d359efddaea793cee5ef2a78a87a46abdb29cd7e22bba76c",
+      "id": "D-complex-near3-2903-C3-L3",
+      "initial_F_abs_delta": 2.2104679198164945e-11,
+      "seconds": 9.2132953,
+      "source_initial_hash": "c5d07537b17bf40b54cc8ecd162af58448bfab03205a6e0c53294852dcfa1d12"
+    },
+    {
+      "cameras": 137,
+      "first_lm_F_abs_delta": 0.0,
+      "first_native_lm_hash": "686c93b74e5531a73f98b2755494b1d9d2add565084cba9bd628cbe234d8370e",
+      "id": "e33-room-free2-3301-G0",
+      "initial_F_abs_delta": 0.0,
+      "seconds": 1.8108307,
+      "source_initial_hash": "35685f9c2ebef0c1ec63929a0262188c5f608ec76dbf381c04a5ed63b56f090c"
+    }
+  ],
+  "starts_verified": 104
+}

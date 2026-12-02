@@ -1,0 +1,115 @@
+scene,renderer,direct_enabled,same_hierarchy,aabb_overlap,aabb_contains_center
+room,Shelf,1,1,2,1
+room,Desk,1,1,4,1
+room,Pedestal,1,1,2,1
+room,Wall North,1,1,5,1
+room,Wall South,1,1,5,1
+room,Wall East,1,1,5,1
+room,Wall West,1,1,5,1
+room,Cabinet,1,1,2,1
+room,Chair Back,1,1,2,1
+room,Floor,1,1,11,1
+room,Ceiling,1,1,5,1
+room,Desk Leg East,1,1,3,1
+room,Desk Leg West,1,1,4,1
+room,Chair Seat,1,1,2,1
+room,Partition,1,1,4,1
+complex,Fixture L06 Shade,0,0,0,0
+complex,Fixture L01 Shade,0,0,1,0
+complex,Chair 1 Back,0,0,0,0
+complex,Chair 3 Post,1,1,3,1
+complex,Chair 3 Back,0,0,0,0
+complex,Fixture L04 Shade,0,0,0,0
+complex,Desk 1 Leg E,1,1,2,1
+complex,Cabinet West,1,1,3,1
+complex,Fixture L07 Ring,0,0,0,0
+complex,Shelf North East,1,1,2,1
+complex,Column East,1,1,3,1
+complex,Desk 2 Leg W,1,1,2,1
+complex,Wall South,1,1,6,1
+complex,Teacher Desk Leg W,1,1,2,1
+complex,Fixture L06 Stem,0,0,0,0
+complex,Chair 6 Seat,0,0,1,0
+complex,Chair 2 Back,0,0,0,0
+complex,Fixture L05 Shade,0,0,0,0
+complex,Fixture L02 Stem,0,0,0,0
+complex,Fixture L03 Shade,0,0,0,0
+complex,Hanging Baffle A,1,1,1,1
+complex,Desk 4 Modesty,0,0,2,0
+complex,Partition Cap,1,1,3,1
+complex,Chair 6 Back,0,0,0,0
+complex,Teacher Chair Foot,1,1,4,2
+complex,Chair 5 Post,1,1,3,1
+complex,Radiator,1,1,2,1
+complex,Fixture L04 Stem,0,0,0,0
+complex,Hanging Baffle B,1,1,1,1
+complex,Teacher Desk Top,0,0,2,0
+complex,Fixture L01 Ring,0,0,0,0
+complex,Fixture L04 Ring,0,0,0,0
+complex,Desk 3 Top,0,0,2,0
+complex,Floor,1,1,41,1
+complex,Fixture L01 Stem,0,0,1,1
+complex,Ceiling Beam 2,1,1,5,1
+complex,Desk 5 Leg E,1,1,2,1
+complex,Desk 6 Leg E,1,1,2,1
+complex,Fixture L03 Ring,0,0,0,0
+complex,Chair 3 Foot,1,1,3,2
+complex,Desk 4 Top,0,0,2,0
+complex,Fixture L05 Stem,0,0,0,0
+complex,Desk 1 Top,0,0,2,0
+complex,Teacher Chair Seat,0,0,2,0
+complex,Chair 5 Back,0,0,0,0
+complex,Desk 5 Modesty,0,0,2,0
+complex,Chair 6 Foot,1,1,3,2
+complex,Chair 2 Seat,0,0,1,0
+complex,Chair 1 Foot,1,1,3,2
+complex,Chair 1 Seat,0,0,1,0
+complex,Teacher Desk Modesty,0,0,2,0
+complex,Fixture L07 Stem,0,0,0,0
+complex,Chair 1 Post,1,1,3,1
+complex,Ceiling,1,1,5,1
+complex,Chair 3 Seat,0,0,1,0
+complex,Chair 5 Seat,0,0,1,0
+complex,Wall North,1,1,7,1
+complex,Desk 3 Modesty,0,0,2,0
+complex,Desk 4 Leg E,1,1,2,1
+complex,Fixture L02 Shade,0,0,0,0
+complex,Desk 3 Leg E,1,1,2,1
+complex,Teacher Desk Leg E,1,1,2,1
+complex,Desk 2 Leg E,1,1,2,1
+complex,Fixture L05 Ring,0,0,0,0
+complex,Ceiling Beam 3,1,1,3,1
+complex,Column West,1,1,5,1
+complex,Chair 6 Post,1,1,3,1
+complex,Chair 4 Back,0,0,0,0
+complex,Fixture L03 Stem,0,0,0,0
+complex,Chair 4 Seat,0,0,1,0
+complex,Ceiling Beam 1,1,1,3,1
+complex,Desk 2 Top,0,0,2,0
+complex,Chair 5 Foot,1,1,3,2
+complex,Desk 5 Top,0,0,2,0
+complex,Teacher Chair Back,0,0,0,0
+complex,Chair 4 Post,1,1,3,1
+complex,Wall East,1,1,8,1
+complex,Desk 4 Leg W,1,1,2,1
+complex,Desk 6 Leg W,1,1,2,1
+complex,Desk 3 Leg W,1,1,2,1
+complex,Fixture L07 Shade,0,0,0,0
+complex,Window Frame North,1,1,2,1
+complex,Desk 6 Top,0,0,2,0
+complex,Chair 2 Foot,1,1,3,2
+complex,Desk 2 Modesty,0,0,2,0
+complex,Door Frame West,1,1,4,2
+complex,Fixture L06 Ring,0,0,0,0
+complex,Wall West,1,1,9,1
+complex,Desk 6 Modesty,0,0,2,0
+complex,Teacher Chair Post,1,1,3,1
+complex,Chair 4 Foot,1,1,3,2
+complex,Desk 1 Modesty,0,0,2,0
+complex,Shelf East,1,1,2,1
+complex,Shelf North West,1,1,2,1
+complex,Fixture L02 Ring,0,0,0,0
+complex,Partition,1,1,4,1
+complex,Desk 1 Leg W,1,1,2,1
+complex,Chair 2 Post,1,1,3,1
+complex,Desk 5 Leg W,1,1,2,1

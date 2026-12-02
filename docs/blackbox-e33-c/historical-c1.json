@@ -1,0 +1,110 @@
+[
+  {
+    "backend_hash": "d6557af650de1c576c96e8f4f79fc6fa524c09fe658bc44785a1e1a87cd71557",
+    "camera_hash": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+    "first_native_lm_hash": "9dc2b98a25db27a0c65ff4f11090ee7b765df0ab4b30b487a4514b79fc092ef8",
+    "id": "room-near2-1109-C1",
+    "initial_hash": "d956a2e03daf21be4d6fdf7c8bcb691b7c1b75c17ec75360fb20c6011fb96231",
+    "pool_count": 64,
+    "selected_ids": [
+      63,
+      31
+    ],
+    "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6"
+  },
+  {
+    "backend_hash": "d6557af650de1c576c96e8f4f79fc6fa524c09fe658bc44785a1e1a87cd71557",
+    "camera_hash": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+    "first_native_lm_hash": "4cd383fed8fb750d5db0a8c102932931c570178c7a142d9ccc1e4b6bd4332be0",
+    "id": "room-near2-2903-C1",
+    "initial_hash": "7ae6a1d4dd44c628b255dbfca7e982a5a7afc0fb1ca2a717f75d43fe69c88045",
+    "pool_count": 64,
+    "selected_ids": [
+      39,
+      62
+    ],
+    "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6"
+  },
+  {
+    "backend_hash": "d6557af650de1c576c96e8f4f79fc6fa524c09fe658bc44785a1e1a87cd71557",
+    "camera_hash": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+    "first_native_lm_hash": "52da026363d34c5c15051af1915b9545e6ed3690ad28916cc97e72e6893afebe",
+    "id": "complex-free2-1109-C1",
+    "initial_hash": "7274ae211b19abed387712ce250b22a3d6374c93a0b6add918f1e38e03aa9ee5",
+    "pool_count": 64,
+    "selected_ids": [
+      23,
+      3
+    ],
+    "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6"
+  },
+  {
+    "backend_hash": "d6557af650de1c576c96e8f4f79fc6fa524c09fe658bc44785a1e1a87cd71557",
+    "camera_hash": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+    "first_native_lm_hash": "cb449d1d1ebe7cbe0ba5e7b3ca43f8e6cd1cca78a5c099fb2704b2af42df019f",
+    "id": "complex-free2-2903-C1",
+    "initial_hash": "69ae17b7553cb01218467cc974e9c41f9e2e46e91999fad8b50aea800b2b3e47",
+    "pool_count": 64,
+    "selected_ids": [
+      46,
+      48
+    ],
+    "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6"
+  },
+  {
+    "backend_hash": "d6557af650de1c576c96e8f4f79fc6fa524c09fe658bc44785a1e1a87cd71557",
+    "camera_hash": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+    "first_native_lm_hash": "92eb45be4dec86e6f01dd441cd3608dd913cdda8bf6572b9d49677dce67ce9c6",
+    "id": "room-free3-1109-C1",
+    "initial_hash": "e6d65e4ad6b32c74176b69984e41d18c359d7859d7af8032e15438da143d4916",
+    "pool_count": 64,
+    "selected_ids": [
+      43,
+      30,
+      11
+    ],
+    "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b"
+  },
+  {
+    "backend_hash": "d6557af650de1c576c96e8f4f79fc6fa524c09fe658bc44785a1e1a87cd71557",
+    "camera_hash": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+    "first_native_lm_hash": "661d818d626f905ae1c8e954b9bcc2ebe40956b125296aae8e0b0318bb61b1eb",
+    "id": "room-free3-2903-C1",
+    "initial_hash": "54de61514fbc103352af6eb2da9609b2df5ad31592d94d7e0f27c6ef11ac3c00",
+    "pool_count": 64,
+    "selected_ids": [
+      53,
+      56,
+      28
+    ],
+    "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b"
+  },
+  {
+    "backend_hash": "d6557af650de1c576c96e8f4f79fc6fa524c09fe658bc44785a1e1a87cd71557",
+    "camera_hash": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+    "first_native_lm_hash": "cec209abbaaad877c798009d885a6ba81b6deb2b1b8d8ac4644aa25bf99497a2",
+    "id": "complex-near3-1109-C1",
+    "initial_hash": "e068b58d03154a2c13ddbdf9a56cd60cd261f91b65c10ff79a1e7b082c3b7641",
+    "pool_count": 64,
+    "selected_ids": [
+      44,
+      37,
+      14
+    ],
+    "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b"
+  },
+  {
+    "backend_hash": "d6557af650de1c576c96e8f4f79fc6fa524c09fe658bc44785a1e1a87cd71557",
+    "camera_hash": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+    "first_native_lm_hash": "af692e4812e22035e942a9d7d95e7d3558736e42b8f5bfca4127b39fdced0298",
+    "id": "complex-near3-2903-C1",
+    "initial_hash": "994ec4b51315f8e00392b762fd1cd21a67154ebd515f9c8d1535facee79d0f86",
+    "pool_count": 64,
+    "selected_ids": [
+      18,
+      15,
+      24
+    ],
+    "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b"
+  }
+]

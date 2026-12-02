@@ -16,6 +16,9 @@ import numpy as np
 from blackbox_e32c_metrics import bottleneck, cardinality, distance, errors, rig_hash, xyz
 
 ROOT = Path(__file__).resolve().parent.parent
+PROJECT = ROOT / "Light"
+WORK = ROOT / "results/e32c"
+LOCAL_UNITY = ROOT / ".local/Unity/2022.3.62f3c1/Editor/Unity.exe"
 BASE = "96457d7a56842b6a8d0c1bdfe38dc11fab444c65"
 SCENE_HASHES = {
     "room": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
@@ -89,34 +92,22 @@ def git(*args):
 
 
 def restore(project):
+    if not (project / "ProjectSettings/ProjectVersion.txt").is_file():
+        raise ValueError(f"Expected the existing Unity project at {project}")
     published = ROOT / "docs/blackbox-e32-c"
     native = published / "frozen-inputs.zip"
+    receipt = load(published / "manifest.json")["archives"][native.name]
+    if sha_file(native) != receipt["sha256"]:
+        raise ValueError(f"Scene asset archive changed: {native}")
     selected = {}
-
-    def verified(path, receipt, members):
-        if sha_file(path) != receipt["sha256"]:
-            raise ValueError(f"Scene asset archive changed: {path}")
-        with zipfile.ZipFile(path) as archive:
-            for relative, member, expected in members:
-                data = archive.read(member)
-                if sha(data) != expected:
-                    raise ValueError(f"Asset snapshot differs from its index: {relative}")
-                selected[relative] = (expected, data)
-
-    if native.is_file():
-        receipt = load(published / "manifest.json")["archives"][native.name]
-        verified(native, receipt, ((name.removeprefix("unity-project/"), name, meta["sha256"])
-                                  for name, meta in receipt["members"].items() if name.startswith("unity-project/")))
-    else:
-        evidence = ROOT / "docs/blackbox-e30"
-        index = load(evidence / "evidence-index.json")
-        version = load(evidence / "source-r5.json")["source"]
-        allowed = ("Assets/Scenes/UrpNativeRoom", "Assets/Scenes/UrpNativeComplexRoom", "Assets/Settings",
-                   "Assets/UniversalRenderPipelineGlobalSettings.asset", "Assets/Scenes.meta")
-        for name, receipt in index["assets"].items():
-            members = ((r, member, digest) for member in receipt["members"] for _, digest, r in [member.split("/", 2)]
-                       if r.startswith(allowed) and version.get(r) == digest)
-            verified(evidence / name, receipt, members)
+    with zipfile.ZipFile(native) as archive:
+        for name, meta in receipt["members"].items():
+            if not name.startswith("unity-project/Assets/"):
+                continue
+            data = archive.read(name)
+            if sha(data) != meta["sha256"]:
+                raise ValueError(f"Asset snapshot differs from its index: {name}")
+            selected[name.removeprefix("unity-project/")] = (meta["sha256"], data)
     for scene, name in SCENES.items():
         if selected[f"Assets/Scenes/{name}.unity"][0] != SCENE_HASHES[scene]:
             raise ValueError(f"Archived scene differs from the frozen {scene} identity")
@@ -128,27 +119,27 @@ def restore(project):
         if not path.exists():
             destinations[path] = data
         elif sha_file(path) != expected:
-            raise ValueError(f"Project asset conflicts with frozen copy: {path}. Use an isolated project directory.")
+            raise ValueError(f"Project asset conflicts with the frozen copy: {path}")
     for path, data in destinations.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
-    print(f"Verified/restored {len(selected)} archived project files", flush=True)
+    print(f"Verified/restored {len(selected)} native scene assets in {project}", flush=True)
 
 
 def provenance(project):
     folder = Path("Assets/LightingMvp")
     frozen = {}
     for name in E31_FILES:
-        checkout = project / folder / name
         repo_file = "Light/" + (folder / name).as_posix()
         base = git("show", f"{BASE}:{repo_file}").replace(b"\r\n", b"\n")
-        actual = checkout.read_bytes().replace(b"\r\n", b"\n")
-        if actual != base:
-            raise ValueError(f"Frozen E31 source changed: {repo_file}")
+        if not name.startswith("Editor/"):
+            actual = (project / folder / name).read_bytes().replace(b"\r\n", b"\n")
+            if actual != base:
+                raise ValueError(f"Frozen E31 renderer, solver or kernel changed: {repo_file}")
         frozen[repo_file] = sha(base)
-    adapter = {path.name: sha_file(path) for path in sorted((project / folder / "Editor").glob("E32Candidate*.cs"))}
-    if len(adapter) != 4:
-        raise ValueError(f"Expected the four E32-C adapter files: {adapter}")
+    editor = project / folder / "Editor"
+    names = ("E32CandidateExperiment.cs", "E32CandidatePool.cs", "E32CandidateAudit.cs", "E32CandidateLm.cs", "NativeExperimentRendering.cs")
+    adapter = {name: sha((editor / name).read_bytes().replace(b"\r\n", b"\n")) for name in names}
     assets = {}
     for kind, name in SCENES.items():
         path = f"Assets/Scenes/{name}.unity"
@@ -164,7 +155,8 @@ def provenance(project):
             if asset.is_file():
                 assets[asset.relative_to(project).as_posix()] = sha_file(asset)
     return dict(e31_commit=BASE, e31_sources=frozen, adapter=adapter, assets=assets,
-                e31_backend_hash=sha(payload(frozen)), backend_hash=sha(payload([frozen, adapter["E32CandidateLm.cs"]])),
+                e31_backend_hash=sha(payload(frozen)),
+                backend_hash=sha(payload([frozen, adapter["E32CandidateLm.cs"], adapter["NativeExperimentRendering.cs"]])),
                 driver=sha_file(Path(__file__)), metrics=sha_file(Path(__file__).with_name("blackbox_e32c_metrics.py")))
 
 
@@ -232,15 +224,7 @@ def freeze(args):
     source = provenance(args.project)
     if path.is_file():
         frozen = load(path)
-        expected = dict(frozen["provenance"])
-        for name in ("workflow-amendment.json", "release-amendment.json"):
-            amendment = args.work / name
-            if amendment.is_file():
-                receipt = load(amendment)
-                if receipt["previous_driver"] != expected["driver"]:
-                    raise ValueError("Workflow amendment does not match the preceding source receipt")
-                expected["driver"] = receipt["actual_driver"]
-        if expected != source:
+        if frozen["provenance"] != source:
             raise ValueError("Source or native inputs changed after freeze")
         return frozen
     dev = development(args)
@@ -501,16 +485,18 @@ def formal(args):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("phase", choices=("restore", "dev", "freeze", "formal"))
-    p.add_argument("--unity", type=Path)
-    p.add_argument("--project", type=Path, default=ROOT / "Light")
-    p.add_argument("--work", type=Path, default=ROOT / "results/e32c-work")
+    p.add_argument("--unity", type=Path, default=LOCAL_UNITY)
+    p.add_argument("--project", type=Path, default=PROJECT)
+    p.add_argument("--work", type=Path, default=WORK)
     p.add_argument("--requirements", type=Path)
     args = p.parse_args()
     args.project, args.work = args.project.resolve(), args.work.resolve()
-    if args.phase != "restore" and (not args.unity or not args.unity.is_file()):
-        p.error("Native run requires --unity pointing to Unity.exe")
+    if args.phase != "restore" and not args.unity.is_file():
+        p.error("Supply --unity with the path to Unity 2022.3.62f3c1, or use the local editor under .local/Unity.")
     if args.phase in ("freeze", "formal") and not (args.work / "freeze.json").exists() and not args.requirements:
         p.error("Initial freeze requires --requirements")
+    if args.phase != "restore" and any(not (args.project / "Assets/Scenes" / f"{scene}.unity").is_file() for scene in SCENES.values()):
+        restore(args.project)
     {"restore": lambda a: restore(a.project), "dev": development, "freeze": freeze, "formal": formal}[args.phase](args)
 
 

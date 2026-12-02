@@ -1,0 +1,188 @@
+{
+  "B_ablations": {
+    "ablation": false,
+    "s2_new_pass": []
+  },
+  "B_offline_cameras_and_fit": {
+    "combination_Hard_cameras": 72,
+    "fit_cpu_wall_s": 1.7620412999822292,
+    "injected_OLAT_cameras": 15
+  },
+  "E7_scale": {
+    "condition": "independent gain across two GT, or frozen C1 >=6/8 and successes on all four independent GT",
+    "exploratory": true,
+    "methods": [
+      "U64",
+      "G0"
+    ],
+    "trigger": "stable_frozen_C1"
+  },
+  "E_freeze": {
+    "chosen": "G0",
+    "development_group_order": [
+      [
+        "complex-free2",
+        1109
+      ],
+      [
+        "complex-free2",
+        2903
+      ],
+      [
+        "complex-near3",
+        1109
+      ],
+      [
+        "complex-near3",
+        2903
+      ],
+      [
+        "room-free3",
+        1109
+      ],
+      [
+        "room-free3",
+        2903
+      ],
+      [
+        "room-near2",
+        1109
+      ],
+      [
+        "room-near2",
+        2903
+      ]
+    ],
+    "development_outcomes": {
+      "G0": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "G1": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "G2": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "G3": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "G4": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "S1": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "S2": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "U512": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "U64": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    "development_passes": {
+      "G0": 8,
+      "G1": 6,
+      "G2": 6,
+      "G3": 6,
+      "G4": 5,
+      "S1": 5,
+      "S2": 5,
+      "U512": 5,
+      "U64": 4
+    },
+    "generator": "G0",
+    "methods": [
+      "U64",
+      "G0"
+    ],
+    "queries": 256,
+    "rank": [
+      "G0",
+      "G1",
+      "G2",
+      "G3",
+      "S1",
+      "S2",
+      "G4",
+      "U512",
+      "U64"
+    ],
+    "same_selector_uniform": "G0",
+    "selector": "S0"
+  },
+  "E_independent": {
+    "advanced": false,
+    "condition": "two added passes across independent GT with no losses, or baseline-only stability",
+    "new_fail": [],
+    "new_pass": [],
+    "same_selector_extra_pass": [],
+    "same_selector_new_fail": [],
+    "stable_c1": true
+  }
+}

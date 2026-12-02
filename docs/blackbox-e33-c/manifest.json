@@ -1,0 +1,2658 @@
+{
+  "candidate_reference": "e83bb672a385861caf56c6833b4869b512af0f15",
+  "drivers": {
+    "blackbox_e33c.py": "57799c31a8c2d1f02dc565c78823f1623132f061e6733d74e59394bceae81944",
+    "blackbox_e33c_audit.py": "7805e52839d9b032fe23f120c87a8eab07c5564ff853e0d42dba0808b3f45315",
+    "blackbox_e33c_report.py": "d41e343cc68d2f69f342c725dc557199c7b96bc77410e726eb9b21fca46dce79",
+    "blackbox_e33c_stages.py": "cc6bef1c988458d8aaa1238abee613f0554cb2b183f1d190711a106f102dd721"
+  },
+  "environment": {
+    "adapter": {
+      "E32CandidateAudit.cs": "9d6f0350d8021d24f7b3aee2798e7eb07a48f91d06478fb251367f1c468d58d3",
+      "E32CandidateExperiment.cs": "bdbffeac548c92ecec095af58a4f9fe7a8326ea44972cc166f5d0ec50abfd882",
+      "E32CandidateLm.cs": "7fafcb87759fa1e2d5ab90480167e38bf645d528008568da3113ac3a5a1717ff",
+      "E32CandidatePool.cs": "07a1a8618b7e9457db7726f947b9918f5fac3a11b06b2ab1dab8980e9f7ea960",
+      "NativeExperimentRendering.cs": "824f81f31ab8d3f275947af9342d49244a8c3ab65030e96614aea5e51ff3854e"
+    },
+    "assets": {
+      "Assets/Scenes/UrpNativeComplexRoom.unity": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat": "9951bea52542ede766f3c3b90f5da795ae40c0c09eb8d61f3bf4f2661454c1f7",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat.meta": "d7343177c29a458ad4c31490b9650ad900e883e0b9edea8e7103ccafd1ac5c64",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat": "d2e33d469b89a8ff65373542cc449015267fa5598f6867f47b65a3c0d2402fe7",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat.meta": "1af171199e90f325d1b2cea1299da068a887a75d86b11732af7d02fb18fee89d",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat": "9575d273bbcd9b2933681b8d5ab70656713b214aaed8ed459b2b1310cb881acf",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat.meta": "5a8766cca30341de357bfadba1612548eb508e2f88fc48bb61645328b6b1a42a",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat": "d66fc8a0da9ab5cafcace190d751d44e84ecc9b3a04cd17fb1f00feef8bcbafc",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat.meta": "fc9c29807ef5221980c77aba2389aa6c2dd6c5e9f7bf4e95c0dfbeeaaec14c56",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat": "a90e0d8f17ecf550f92649bcd6f18232fc39dd0761b6e6b9fa07d5fb5fc46dee",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat.meta": "903e53ec716a76b8d006e87771117baf22a9e2e86968370c9e4191d43c889b48",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat": "18c3fbad09e1920cfee72b6687437758236bfb7ffa6eacb2e48c88f762141e52",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat.meta": "59f1113c8641933ca1e2c00353bf952480dff48de3991d17f9347c3d98b31408",
+      "Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting": "f1707aa128db32f0e2fa73e6304f0f3b0ed77d6c7472051a1cb0675e2c0696c1",
+      "Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting.meta": "b023fd82b73ca5966785195f3b2aaf415424f5b7025de5cd2691342fc81eace0",
+      "Assets/Scenes/UrpNativeRoom.unity": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "Assets/Scenes/UrpNativeRoom/RoomDark.mat": "ab6273f0801bebba8fff483d38b387a72cfaa25c3ebaf54233f8d2e97921a3ef",
+      "Assets/Scenes/UrpNativeRoom/RoomDark.mat.meta": "5eb258b096ca5d77820b23fcd751a28f4bd95ad4e7fa54ba39dc7095d25a9e8b",
+      "Assets/Scenes/UrpNativeRoom/RoomFabric.mat": "9bec616e7c361df7e87abbdfdf89466cf723bf7f8c879b38f4dd9a15d37c9526",
+      "Assets/Scenes/UrpNativeRoom/RoomFabric.mat.meta": "1bd626315126cb8c5e50344a3ac5310d8c982929310705002a3ced50b5897891",
+      "Assets/Scenes/UrpNativeRoom/RoomFloor.mat": "bd06183fffa9b5fe7fb78e03c805898553d46d56a5a32a78bd99bb0eee2ba96c",
+      "Assets/Scenes/UrpNativeRoom/RoomFloor.mat.meta": "3f4495d36b8213e6bceca271e616366c6a5ae28c2d27f90b4d91b1ce52394578",
+      "Assets/Scenes/UrpNativeRoom/RoomWall.mat": "646c523fc8ac798ec9d645a8702e5a8ea8c58879cfa16f6b6db7945437b17b5e",
+      "Assets/Scenes/UrpNativeRoom/RoomWall.mat.meta": "c6a5e68107ea7fdc2f57068a1337e21d41e7757f78a4418e746be9e33cc11d72",
+      "Assets/Scenes/UrpNativeRoom/RoomWood.mat": "c2d9739e15f0b61eabc2402f399d221f5c0a6d4ab4d600f151772f1873a5daa5",
+      "Assets/Scenes/UrpNativeRoom/RoomWood.mat.meta": "3ddaa096f7e54710347a9d9a924ea79199f24b535adfb218cb9905c2c255acaa",
+      "Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting": "919f57cf273febd03e05e2e32063205cd2484e02f04423bb9863d52214edcc16",
+      "Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting.meta": "81a5d08d809805bedec11181de82d35fdfba4ba8f7db474d98ae44dc4c0fb379",
+      "Assets/Settings/URP-HighFidelity-Renderer.asset": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+      "Assets/Settings/URP-HighFidelity.asset": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+      "Packages/packages-lock.json": "252ae752c1b072f43566c3a3737a5a3e7e34b7eef50173075059883caee4e00f",
+      "ProjectSettings/GraphicsSettings.asset": "c9ddf065bdc1e16c14121e3335858838f687b5a02023dae3000cf3d0376c4968",
+      "ProjectSettings/ProjectSettings.asset": "1532330f38f79a24e8c8bbdb32fbdc7162836db68c67a702869ea4e34e27dc4f",
+      "ProjectSettings/QualitySettings.asset": "d2d27f571645a402b0434b18cc86e2595d11c68899eb5bdcd51ae74b8612e3e5"
+    },
+    "backend_hash": "e8de50b86cce400281655c1ae1e4a1553e1891587a4c153494c5860ec2d367f2",
+    "driver": "40889342b0b1c35dc87f713cc77c270c62c9b0d35a78002f0696738e4ac97d6a",
+    "e31_backend_hash": "5be06c9f12bc713a4c49203c8c371a523ca0dfce4929ebede34a2233fb3739a8",
+    "e31_commit": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+    "e31_sources": {
+      "Light/Assets/LightingMvp/Editor/E23AtlasStudy.cs": "c5682147d0898ab2d267f332579de3c9bfe12c35d40d2f24350716f993672f86",
+      "Light/Assets/LightingMvp/Editor/E23Study.cs": "31d7494f43d2c0fae9ac138ab7b715412fde3e280379efe610b8f7a708047b89",
+      "Light/Assets/LightingMvp/Editor/E24Jacobian.cs": "0793bbd589510aa266f4b14aefac75c4540c9eaffd1705b37bd931207681ef3d",
+      "Light/Assets/LightingMvp/Editor/E25Gpu.cs": "662d5b689f25345fb82a27638dbbf184ada5ca68905f00f64b56576563a31ae3",
+      "Light/Assets/LightingMvp/Editor/E25Observations.cs": "964319247fe01302ac38f00820ee73f4a0648b8af3cc988c2fadffe7cbac02f9",
+      "Light/Assets/LightingMvp/Editor/E26Study.cs": "420719a47fc9a2f63ab144489570f37f38e0ac51e222afe38016754d8ff0bc9a",
+      "Light/Assets/LightingMvp/Editor/E27Search.cs": "66308484babd191dd31ffc90dbc20ecea3daac752f38035371887f88397e8621",
+      "Light/Assets/LightingMvp/Editor/E28Spot.cs": "56ad3e6728eeaf2de498cdf19ac066448a86d082a1fbdfeba0c68d48411a29af",
+      "Light/Assets/LightingMvp/Editor/E31Budget.cs": "117ed6d8068d9472b3e83077c524656a56b6fc58b2ad571350511fcebd6a9c8f",
+      "Light/Assets/LightingMvp/Editor/NativeRecoveryExperiment.cs": "39be74e08c3d3e3c08b73a18dd451a3ff48aeb73d0e8a171a7161acf3cd5b3a2",
+      "Light/Assets/LightingMvp/Runtime/E31TrustDamping.cs": "a00bae7eb2b74a9046a049ed42c6c028a42d49fa4178dc0334bcecadb135ba1a",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLm.cs": "012a47f20089b48f240032c1ca185a1431d160f2ce12775ddc1318b196420965",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmLayout.cs": "97b451ddd87daab207e41d0e3b07ba86d30679d5d0f9e205a9f603ca6d0d0cfd",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustBoundary.cs": "fb5fc43bfce37a9efd0f10844cbc34ce197f85bdf19770216867980036912f18",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs": "0bfaa07d212db2702b5be08b1629d477ad7a0af7b18fa4c63e7d8e23be62b940",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustSecant.cs": "44347e14f5ccd7b61789d89d814c8f8e954a5edbd41d92ab1f981df0d9eeb359",
+      "Light/Assets/LightingMvp/Runtime/NativeRenderBackend.cs": "5865b534a9cf6f2b16f116cef93b4ff965108912d107ab85df931f87604ab58d",
+      "Light/Assets/LightingMvp/Shaders/E25AnchoredFd.compute": "dc99c64c86337689b5522ffa0de951974212c519fa53069fd89cc908046e97e0"
+    },
+    "metrics": "d5f16e00a1d0183a2d1ed5d9b8baa5c6e5132bdfdc12292c2b2f3418a6f030de"
+  },
+  "evaluator_targets": {
+    "complex-free2": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+    "complex-near3": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+    "e33-complex-free3": "9a66f4433d183a67a4d733e3624a8347d5a6faad99ea79edf4a1cec9c08df0e7",
+    "e33-complex-near2": "dbef250c0239e525282e17376c097e4b9db8c276de50b610f7d4c79f4aa0569b",
+    "e33-complex-seven": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039",
+    "e33-room-free2": "d0b83a4f144d23a7c973e4b8321f46f6eb03f978116d6ed481b31285c68e91b6",
+    "e33-room-near3": "c286d8e9d2924acd8bfc0be7e3acf569285277808e224848a80d5fb101b52519",
+    "e33-room-seven": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e",
+    "room-free3": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+    "room-near2": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6"
+  },
+  "execution_amendments": [
+    "Switched the preflight dictionary evidence hashes to Windows CNG before the timed matrix. Both exported preflight dictionaries matched formal bytes.",
+    "Executed the fixed seven-light comparison under the independent frozen C1 stability clause when applicable."
+  ],
+  "files": {
+    "README.md": "69fb0ebdc515131d2eeca007972e2f4b5fec6aa067d438dc627e3e2b66bbabd8",
+    "baseline-regression.json": "7e1e6b7403c5a05552a77d38dfdedc0f8f37d488167b340e2eee4ebbd80f5bc4",
+    "blind-inputs.zip": "d5b96e1dac1c494de4139b9545601fb197e81c924c70f249bb18fa551a7033af",
+    "coverage-reference-budget.csv": "e162197ed5d955f35e73c2e8c70427560644208a2104298f53c33cc7eb836641",
+    "coverage-vs-budget.csv": "1668596936729f270b4208797086007aede3d0af497d72870a77f433cc8ff6ab",
+    "coverage.csv": "75fed3d8e40f7b1c2a7e3826de439b40d6a9933a7ba37b666ecd85c8c68124ed",
+    "current-c1-parity.json": "5e3e99ed391417f60d3272b9654a19e53304ae964c75653f54ec17530843b517",
+    "failure-ledger.csv": "c9292670888fb79087a5fe3033f9b6d512fc1f02898c6625d1ab33531fa3110e",
+    "gates.json": "c152c00e81078f5d4c0c99efef848afba67f5f867442d77dc4c7c16fcc6d6a5f",
+    "geometry-audit.csv": "0800208bd1486e840b49c519746824d840b95038193c0c2b4d1a34e195b7d3f3",
+    "graph-frontier.csv": "237d7fab94dcb3f92dbf52e2663f86d69da33417f00c7a1f889d1793d2c72e7c",
+    "handoff-manifest.json": "a0ec435de97e10b67c05bd32a096f1a8a84f85dbeabb9ac60f1e16c71b8c6bca",
+    "handoff-replay-verification.json": "1742f14bf5ce3e04947f20b939e11a77c67e9bfb0a7820766853004686e7a6db",
+    "historical-c1.json": "7eec1c3b47ebe838324358517e544b668bd38f81eebc4a5d2f7d92c9e1c549d9",
+    "historical-pool-prefixes.json": "7c5f6b2d080d84eafdd8418d63b4861b0aacdefe08345f56de61f6c73aeef6f4",
+    "initial-rigs.jsonl": "82730f058af8e98d02bc142ea01ddc84ea74682e779da5282996502d660642b1",
+    "legal-volume.csv": "cb1d08b1243a38afd081018c03553992fb1fcf33cf0f592f5b23782981c04d66",
+    "manifest-status.csv": "b5a6928fb1133fb9613a53936cb1fc63cf50b109fbf59fb7d73fd2bcabc9d995",
+    "memory.csv": "e8d9fcdc390aa7bba148c907fd14d7ff551239197cab0e6719afe261e6379562",
+    "mesh-colliders.csv": "b43339d213e04e69a3f33eeefab8de90356812722ba0b3ab4c36d6ab48ef79ff",
+    "native-evidence.zip": "59b6a04ceddabb6da654a343a06ff293dca83e665acacac4f9f94d3ee89fc193",
+    "native-train-held.png": "1685edcb17990f82176a8ee70ed5adfbae3faca936d8633969c4314201d12224",
+    "octree-cells.csv": "27cbeb2e2410ab65ad24b4fe014adb344de86376e04a252397da393a854e4cd1",
+    "offline-evaluator.zip": "ffce4e7b4983eb6417d05b7543e6016dd4d6f5bfef6aebfa75b7edaf2e73cd38",
+    "olat-audit.csv": "70b024ff8e0eb5922ad3ed21ffc865c9aa08c1263867489254bbff85fe50a11d",
+    "pair-enumeration.csv": "1e0ff44588b11d81a94795b750e267809660c22451b328ce0d91025628fe4528",
+    "paired-by-GT.csv": "bcbb636c16edcd891e994e33f79cc5ec452ec359a8a7e850474618560af71112",
+    "paired.csv": "9c4e3f07a6578cc251e6b8d41cba54f58745873536139c8b1fe221edf259d74c",
+    "pool-density.csv": "ba32826313b881592085ec20ddbd1d73a1051c2907d63d08c0651216ccccdedd",
+    "proposal-trace.csv": "adbe92f596fa370b3af2c7d8cd3820f198b0a42ed0bb157c102fb271810f3627",
+    "recovery-envelope.csv": "6f91da0f2bf9f5d5f210ef507f8637688d1b448455400940b6c3bc51399ae044",
+    "search-locality-audit.csv": "a30b9901a7289a1377afe62dfca514adc02d2e9b376d2aad2d6a78a42e95b6b9",
+    "selection-audit.csv": "f0c2ec86909ad5631fc24030bbe2eb7d9858cdad48cce768a4c2fc75f251dde9",
+    "selection-branches.csv": "842a28b5a32eec625fa5a6297123cc8dd211f5291bfe9dd6835fff8cb8475f15",
+    "selection-pool-parity.csv": "2addc08ed2057be8272eb0e76b8bf11c6d1fc608919c4a726abef69e30b0d145",
+    "timing.csv": "ce49367c0a855878183b6296f14c7451e260c2314ab1e13df9d337dcc884fa3b",
+    "trials.csv": "9a88f49d79546680f40ed35765e5d25921e9b9d66c8d1169b617f37465250ad8",
+    "view-factorial.csv": "d16a787fcd0ca7727b57fed5162d2f9aebdc07361ebff8039ac523d3e0517907",
+    "view-pair-parity.csv": "16db0c91e8611a15d6f07f7dee78d6de37777cf9bbb9c2bcc5394503a42efacd",
+    "wall-query-checkpoints.csv": "1f633b0dd5f3909c89498690e65c74cdd65574a37da61e0a3a689ddddb89cec8"
+  },
+  "head": "d2b90e282a4d038fd5017dc72b27fdbf1a10d9bd",
+  "historical_baseline_verified": 8,
+  "implementation": {
+    "E32CandidateExperiment.cs": "bdbffeac548c92ecec095af58a4f9fe7a8326ea44972cc166f5d0ec50abfd882",
+    "E32CandidateLm.cs": "7fafcb87759fa1e2d5ab90480167e38bf645d528008568da3113ac3a5a1717ff",
+    "E32CandidatePool.cs": "07a1a8618b7e9457db7726f947b9918f5fac3a11b06b2ab1dab8980e9f7ea960",
+    "E33CandidateExperiment.cs": "7cfa9c54ea4a780a0ba85658e13f0f3baa38a5566a5b128bbc62d100c1dc58ae",
+    "E33CandidateSelection.cs": "7a36221c1f01cf5ad16c6d791ff4ab875736779a70a2c79dd2e1fb1ee9993c8e",
+    "E33CandidateSpace.cs": "7b8c3d11be3ced57c4792115a2c83322610ede7cd197e5a876b216d31522d4e1",
+    "NativeExperimentRendering.cs": "824f81f31ab8d3f275947af9342d49244a8c3ab65030e96614aea5e51ff3854e"
+  },
+  "optimization_reference": "bbb4628e7dc39a8d5bc4296ef892b79d903687a7",
+  "plan": {
+    "B_ablations": {
+      "if_S2_new_pass": [
+        [
+          "room-near2",
+          1109
+        ],
+        [
+          "complex-near3",
+          2903
+        ]
+      ]
+    },
+    "B_exact_pair_enumeration": "room-near2-1109 U64, 2016 Raw pairs, Top8 native Hard",
+    "B_targeted_audits": [
+      "complex-free2-2903",
+      "complex-near3-2903"
+    ],
+    "G2": "L4 centers with 0.5m spacing, 26 fixed lexicographic directions at 0.5m then 0.25m",
+    "G3": "0.25m grid from AABB min; 26 neighbors by distance then lexicographic, two per pop; connect global points to closest legal grid point",
+    "G4": "1.6m root cells from AABB min, clipped at max, fixed four splits, Morton order; center then eight internal octants for an unobserved cell",
+    "S0": "E32 weighted Raw positive correlation / energy fallback + bounded coordinate NNLS",
+    "S1": "Top4 S0 correlation, one path ranked by partial native Hard mapped F",
+    "S2": "4x4 unordered beam, mapped additive ranking, <=4 full native Hard finalists",
+    "adaptive_budget": {
+      "guided": 144,
+      "independent_U": 48,
+      "initial_U": 64,
+      "rounds": "K; global before guided; global reserve disjoint from guided 5cm neighborhoods"
+    },
+    "candidate_head": "e83bb672a385861caf56c6833b4869b512af0f15",
+    "candidate_source": "9523e19efcbe2e566a18919da8a89ff383710052",
+    "collider_radius_m": 0.06,
+    "controls": [
+      "room-near2-1109-C1",
+      "complex-free2-1109-C1"
+    ],
+    "density_control": "3D Halton bases 2,3,5 with seeded additive offsets, same rejection",
+    "duplicate_radius_m": 0.05,
+    "e31_backend_hash": "5be06c9f12bc713a4c49203c8c371a523ca0dfce4929ebede34a2233fb3739a8",
+    "e31_l0": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+    "experiment": "E33-C v2",
+    "factorial": [
+      [
+        "room-free3",
+        1109
+      ],
+      [
+        "complex-near3",
+        2903
+      ]
+    ],
+    "factorial_scale": "freeze original v0 P90 for candidate and LM; report pooled P90 separately",
+    "held": [
+      3,
+      4
+    ],
+    "historical_groups": [
+      [
+        "room-near2",
+        1109
+      ],
+      [
+        "room-near2",
+        2903
+      ],
+      [
+        "complex-free2",
+        1109
+      ],
+      [
+        "complex-free2",
+        2903
+      ],
+      [
+        "room-free3",
+        1109
+      ],
+      [
+        "room-free3",
+        2903
+      ],
+      [
+        "complex-near3",
+        1109
+      ],
+      [
+        "complex-near3",
+        2903
+      ]
+    ],
+    "image_checkpoints": [
+      4725,
+      9450,
+      14175
+    ],
+    "independent_cases": {
+      "e33-complex-free3": [
+        "complex",
+        3,
+        "free",
+        339743
+      ],
+      "e33-complex-near2": [
+        "complex",
+        2,
+        "near",
+        339589
+      ],
+      "e33-room-free2": [
+        "room",
+        2,
+        "free",
+        338921
+      ],
+      "e33-room-near3": [
+        "room",
+        3,
+        "near",
+        339283
+      ]
+    },
+    "independent_gate": "at least two paired new passes across at least two independent GT and zero paired losses; fallback C1 stable if >=6/8 across all four GT",
+    "independent_seeds": [
+      3301,
+      3319
+    ],
+    "input_archives": {
+      "frozen-inputs.zip": "0d84357152d053b5706f7d6c905c672c9a1ef4738009f06252addd72c6145c00",
+      "native-evidence.zip": "7f1eb9e859fe95e6a07410f49dd96b82066ad847438757e4b0cf0ca4ac90ef57"
+    },
+    "intensity": [
+      0.055,
+      9
+    ],
+    "optimization_head": "bbb4628e7dc39a8d5bc4296ef892b79d903687a7",
+    "optional_U1024_native": false,
+    "physical_pass": {
+      "cm": 5,
+      "relative_intensity": 0.05
+    },
+    "pool_sizes": [
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "preflight": [
+      [
+        "room-near2",
+        1109
+      ],
+      [
+        "complex-near3",
+        2903
+      ]
+    ],
+    "query_checkpoints": [
+      64,
+      128,
+      192,
+      256,
+      512
+    ],
+    "radii_cm": [
+      5,
+      10,
+      20,
+      30,
+      60,
+      100,
+      200
+    ],
+    "range": 9,
+    "reference": 2,
+    "requirements_sha256": "dd90c21203701203e36429c1281381b6387dbe04cfc05485c94f079c279babd7",
+    "scene_hashes": {
+      "complex": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "room": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084"
+    },
+    "selection_policy": "choose the measured single arm with most development passes above C1; break ties by fewer original passes lost, then fewer queries and simpler search; choose C1 if no gain",
+    "seven_cases": {
+      "e33-complex-seven": [
+        "complex",
+        7,
+        "near",
+        337707
+      ],
+      "e33-room-seven": [
+        "room",
+        7,
+        "free",
+        337701
+      ]
+    },
+    "time_checkpoints": [
+      60,
+      120,
+      180,
+      240,
+      300
+    ],
+    "units": "m, Unity Light.intensity",
+    "views": [
+      0
+    ],
+    "volume_estimator": "32768 iid AABB points per scene, seed 330879, independent of GT and de-duplication",
+    "wall_seconds": 300
+  },
+  "registered": [
+    {
+      "case": "complex-free2",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "complex-free2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-free2-1109-G0",
+        "k": 2,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G1",
+        "id": "complex-free2-1109-G1",
+        "k": 2,
+        "method": "G1",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G2",
+        "id": "complex-free2-1109-G2",
+        "k": 2,
+        "method": "G2",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G3",
+        "id": "complex-free2-1109-G3",
+        "k": 2,
+        "method": "G3",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G4",
+        "id": "complex-free2-1109-G4",
+        "k": 2,
+        "method": "G4",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G0",
+        "id": "complex-free2-1109-S1",
+        "k": 2,
+        "method": "S1",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S1",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G0",
+        "id": "complex-free2-1109-S2",
+        "k": 2,
+        "method": "S2",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S2",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": false,
+        "case_id": "complex-free2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-free2-1109-U512",
+        "k": 2,
+        "method": "U512",
+        "pool_size": 512,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "complex-free2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-free2-1109-U64",
+        "k": 2,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "complex-free2",
+        "export_dictionary": true,
+        "generator": "G0",
+        "id": "complex-free2-2903-G0",
+        "k": 2,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G1",
+        "id": "complex-free2-2903-G1",
+        "k": 2,
+        "method": "G1",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G2",
+        "id": "complex-free2-2903-G2",
+        "k": 2,
+        "method": "G2",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G3",
+        "id": "complex-free2-2903-G3",
+        "k": 2,
+        "method": "G3",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G4",
+        "id": "complex-free2-2903-G4",
+        "k": 2,
+        "method": "G4",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G0",
+        "id": "complex-free2-2903-S1",
+        "k": 2,
+        "method": "S1",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S1",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "complex-free2",
+        "generator": "G0",
+        "id": "complex-free2-2903-S2",
+        "k": 2,
+        "method": "S2",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S2",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": false,
+        "case_id": "complex-free2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-free2-2903-U512",
+        "k": 2,
+        "method": "U512",
+        "pool_size": 512,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-free2",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "complex-free2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-free2-2903-U64",
+        "k": 2,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "dd472e8376bc92a297ec5a88c6d3e41843942a1ffbb3d3c62c5ecf03246055b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "complex-near3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-near3-1109-G0",
+        "k": 3,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G1",
+        "id": "complex-near3-1109-G1",
+        "k": 3,
+        "method": "G1",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G2",
+        "id": "complex-near3-1109-G2",
+        "k": 3,
+        "method": "G2",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G3",
+        "id": "complex-near3-1109-G3",
+        "k": 3,
+        "method": "G3",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G4",
+        "id": "complex-near3-1109-G4",
+        "k": 3,
+        "method": "G4",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G0",
+        "id": "complex-near3-1109-S1",
+        "k": 3,
+        "method": "S1",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S1",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G0",
+        "id": "complex-near3-1109-S2",
+        "k": 3,
+        "method": "S2",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S2",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": false,
+        "case_id": "complex-near3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-near3-1109-U512",
+        "k": 3,
+        "method": "U512",
+        "pool_size": 512,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "complex-near3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-near3-1109-U64",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "A",
+      "stage": "A-preflight-locked",
+      "task": {
+        "audit": true,
+        "case_id": "complex-near3",
+        "export_dictionary": true,
+        "generator": "G0",
+        "id": "complex-near3-2903-G0",
+        "k": 3,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "C",
+      "stage": "C-preflight",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G1",
+        "id": "complex-near3-2903-G1",
+        "k": 3,
+        "method": "G1",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "C",
+      "stage": "C-preflight",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G2",
+        "id": "complex-near3-2903-G2",
+        "k": 3,
+        "method": "G2",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "C",
+      "stage": "C-preflight",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G3",
+        "id": "complex-near3-2903-G3",
+        "k": 3,
+        "method": "G3",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "C",
+      "stage": "C-preflight",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G4",
+        "id": "complex-near3-2903-G4",
+        "k": 3,
+        "method": "G4",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G0",
+        "id": "complex-near3-2903-S1",
+        "k": 3,
+        "method": "S1",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S1",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "complex-near3",
+        "generator": "G0",
+        "id": "complex-near3-2903-S2",
+        "k": 3,
+        "method": "S2",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S2",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "A",
+      "stage": "A-preflight-locked",
+      "task": {
+        "audit": false,
+        "case_id": "complex-near3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-near3-2903-U512",
+        "k": 3,
+        "method": "U512",
+        "pool_size": 512,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "A",
+      "stage": "A-preflight-locked",
+      "task": {
+        "audit": true,
+        "case_id": "complex-near3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "complex-near3-2903-U64",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "D",
+      "stage": "D-views",
+      "task": {
+        "candidate_target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "candidate_target_id": "complex-near3",
+        "candidate_views": [
+          0
+        ],
+        "case_id": "complex-near3",
+        "fixed_scale": 0.1561361700296402,
+        "generator": "G0",
+        "id": "D-complex-near3-2903-C1-L1",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "D",
+      "stage": "D-views",
+      "task": {
+        "candidate_target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "candidate_target_id": "complex-near3",
+        "candidate_views": [
+          0
+        ],
+        "case_id": "complex-near3-v012",
+        "fixed_scale": 0.1561361700296402,
+        "generator": "G0",
+        "id": "D-complex-near3-2903-C1-L3",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "e8f9b3ad93d4bf4ac1b61c92d8551110009986301958228e2efd50570b70d06c",
+        "views": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "D",
+      "stage": "D-views",
+      "task": {
+        "candidate_target_hash": "e8f9b3ad93d4bf4ac1b61c92d8551110009986301958228e2efd50570b70d06c",
+        "candidate_target_id": "complex-near3-v012",
+        "candidate_views": [
+          0,
+          1,
+          2
+        ],
+        "case_id": "complex-near3",
+        "fixed_scale": 0.1561361700296402,
+        "generator": "G0",
+        "id": "D-complex-near3-2903-C3-L1",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "1758252783b0b0be4fae4a74b1dc849543fc3ba21e1b7d5e9368ff05eeb0598b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "complex-near3",
+      "scope": "D",
+      "stage": "D-views",
+      "task": {
+        "candidate_target_hash": "e8f9b3ad93d4bf4ac1b61c92d8551110009986301958228e2efd50570b70d06c",
+        "candidate_target_id": "complex-near3-v012",
+        "candidate_views": [
+          0,
+          1,
+          2
+        ],
+        "case_id": "complex-near3-v012",
+        "fixed_scale": 0.1561361700296402,
+        "generator": "G0",
+        "id": "D-complex-near3-2903-C3-L3",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "e8f9b3ad93d4bf4ac1b61c92d8551110009986301958228e2efd50570b70d06c",
+        "views": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "D",
+      "stage": "D-views",
+      "task": {
+        "candidate_target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "candidate_target_id": "room-free3",
+        "candidate_views": [
+          0
+        ],
+        "case_id": "room-free3",
+        "fixed_scale": 0.15147265791893005,
+        "generator": "G0",
+        "id": "D-room-free3-1109-C1-L1",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "D",
+      "stage": "D-views",
+      "task": {
+        "candidate_target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "candidate_target_id": "room-free3",
+        "candidate_views": [
+          0
+        ],
+        "case_id": "room-free3-v012",
+        "fixed_scale": 0.15147265791893005,
+        "generator": "G0",
+        "id": "D-room-free3-1109-C1-L3",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "694167a86b52d8dd320b2af2cc56949fec03459ed04017461f8209a22cd7effa",
+        "views": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "D",
+      "stage": "D-views",
+      "task": {
+        "candidate_target_hash": "694167a86b52d8dd320b2af2cc56949fec03459ed04017461f8209a22cd7effa",
+        "candidate_target_id": "room-free3-v012",
+        "candidate_views": [
+          0,
+          1,
+          2
+        ],
+        "case_id": "room-free3",
+        "fixed_scale": 0.15147265791893005,
+        "generator": "G0",
+        "id": "D-room-free3-1109-C3-L1",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "D",
+      "stage": "D-views",
+      "task": {
+        "candidate_target_hash": "694167a86b52d8dd320b2af2cc56949fec03459ed04017461f8209a22cd7effa",
+        "candidate_target_id": "room-free3-v012",
+        "candidate_views": [
+          0,
+          1,
+          2
+        ],
+        "case_id": "room-free3-v012",
+        "fixed_scale": 0.15147265791893005,
+        "generator": "G0",
+        "id": "D-room-free3-1109-C3-L3",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "694167a86b52d8dd320b2af2cc56949fec03459ed04017461f8209a22cd7effa",
+        "views": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-free3",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-complex-free3",
+        "generator": "G0",
+        "id": "e33-complex-free3-3301-G0",
+        "k": 3,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "9a66f4433d183a67a4d733e3624a8347d5a6faad99ea79edf4a1cec9c08df0e7",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-free3",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-complex-free3",
+        "generator": "G0",
+        "id": "e33-complex-free3-3301-U64",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "9a66f4433d183a67a4d733e3624a8347d5a6faad99ea79edf4a1cec9c08df0e7",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-free3",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-complex-free3",
+        "generator": "G0",
+        "id": "e33-complex-free3-3319-G0",
+        "k": 3,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "9a66f4433d183a67a4d733e3624a8347d5a6faad99ea79edf4a1cec9c08df0e7",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-free3",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-complex-free3",
+        "generator": "G0",
+        "id": "e33-complex-free3-3319-U64",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "9a66f4433d183a67a4d733e3624a8347d5a6faad99ea79edf4a1cec9c08df0e7",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-near2",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-complex-near2",
+        "generator": "G0",
+        "id": "e33-complex-near2-3301-G0",
+        "k": 2,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "dbef250c0239e525282e17376c097e4b9db8c276de50b610f7d4c79f4aa0569b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-near2",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-complex-near2",
+        "generator": "G0",
+        "id": "e33-complex-near2-3301-U64",
+        "k": 2,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "dbef250c0239e525282e17376c097e4b9db8c276de50b610f7d4c79f4aa0569b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-near2",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-complex-near2",
+        "generator": "G0",
+        "id": "e33-complex-near2-3319-G0",
+        "k": 2,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "dbef250c0239e525282e17376c097e4b9db8c276de50b610f7d4c79f4aa0569b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-near2",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-complex-near2",
+        "generator": "G0",
+        "id": "e33-complex-near2-3319-U64",
+        "k": 2,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "dbef250c0239e525282e17376c097e4b9db8c276de50b610f7d4c79f4aa0569b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-seven",
+      "scope": "E7",
+      "stage": "E-seven",
+      "task": {
+        "case_id": "e33-complex-seven",
+        "generator": "G0",
+        "id": "e33-complex-seven-3301-G0",
+        "k": 7,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-seven",
+      "scope": "E7",
+      "stage": "E-seven",
+      "task": {
+        "case_id": "e33-complex-seven",
+        "generator": "G0",
+        "id": "e33-complex-seven-3301-U64",
+        "k": 7,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-seven",
+      "scope": "E7",
+      "stage": "E-seven",
+      "task": {
+        "case_id": "e33-complex-seven",
+        "generator": "G0",
+        "id": "e33-complex-seven-3319-G0",
+        "k": 7,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-complex-seven",
+      "scope": "E7",
+      "stage": "E-seven",
+      "task": {
+        "case_id": "e33-complex-seven",
+        "generator": "G0",
+        "id": "e33-complex-seven-3319-U64",
+        "k": 7,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "complex",
+        "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-free2",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-room-free2",
+        "generator": "G0",
+        "id": "e33-room-free2-3301-G0",
+        "k": 2,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "d0b83a4f144d23a7c973e4b8321f46f6eb03f978116d6ed481b31285c68e91b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-free2",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-room-free2",
+        "generator": "G0",
+        "id": "e33-room-free2-3301-U64",
+        "k": 2,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "d0b83a4f144d23a7c973e4b8321f46f6eb03f978116d6ed481b31285c68e91b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-free2",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-room-free2",
+        "generator": "G0",
+        "id": "e33-room-free2-3319-G0",
+        "k": 2,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "d0b83a4f144d23a7c973e4b8321f46f6eb03f978116d6ed481b31285c68e91b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-free2",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-room-free2",
+        "generator": "G0",
+        "id": "e33-room-free2-3319-U64",
+        "k": 2,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "d0b83a4f144d23a7c973e4b8321f46f6eb03f978116d6ed481b31285c68e91b6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-near3",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-room-near3",
+        "generator": "G0",
+        "id": "e33-room-near3-3301-G0",
+        "k": 3,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "c286d8e9d2924acd8bfc0be7e3acf569285277808e224848a80d5fb101b52519",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-near3",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-room-near3",
+        "generator": "G0",
+        "id": "e33-room-near3-3301-U64",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "c286d8e9d2924acd8bfc0be7e3acf569285277808e224848a80d5fb101b52519",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-near3",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-room-near3",
+        "generator": "G0",
+        "id": "e33-room-near3-3319-G0",
+        "k": 3,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "c286d8e9d2924acd8bfc0be7e3acf569285277808e224848a80d5fb101b52519",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-near3",
+      "scope": "E",
+      "stage": "E-confirm",
+      "task": {
+        "case_id": "e33-room-near3",
+        "generator": "G0",
+        "id": "e33-room-near3-3319-U64",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "c286d8e9d2924acd8bfc0be7e3acf569285277808e224848a80d5fb101b52519",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-seven",
+      "scope": "E7",
+      "stage": "E-seven",
+      "task": {
+        "case_id": "e33-room-seven",
+        "generator": "G0",
+        "id": "e33-room-seven-3301-G0",
+        "k": 7,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-seven",
+      "scope": "E7",
+      "stage": "E-seven",
+      "task": {
+        "case_id": "e33-room-seven",
+        "generator": "G0",
+        "id": "e33-room-seven-3301-U64",
+        "k": 7,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3301,
+        "selector": "S0",
+        "target_hash": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-seven",
+      "scope": "E7",
+      "stage": "E-seven",
+      "task": {
+        "case_id": "e33-room-seven",
+        "generator": "G0",
+        "id": "e33-room-seven-3319-G0",
+        "k": 7,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "e33-room-seven",
+      "scope": "E7",
+      "stage": "E-seven",
+      "task": {
+        "case_id": "e33-room-seven",
+        "generator": "G0",
+        "id": "e33-room-seven-3319-U64",
+        "k": 7,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 3319,
+        "selector": "S0",
+        "target_hash": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "room-free3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-free3-1109-G0",
+        "k": 3,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G1",
+        "id": "room-free3-1109-G1",
+        "k": 3,
+        "method": "G1",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G2",
+        "id": "room-free3-1109-G2",
+        "k": 3,
+        "method": "G2",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G3",
+        "id": "room-free3-1109-G3",
+        "k": 3,
+        "method": "G3",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G4",
+        "id": "room-free3-1109-G4",
+        "k": 3,
+        "method": "G4",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G0",
+        "id": "room-free3-1109-S1",
+        "k": 3,
+        "method": "S1",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S1",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G0",
+        "id": "room-free3-1109-S2",
+        "k": 3,
+        "method": "S2",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S2",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": false,
+        "case_id": "room-free3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-free3-1109-U512",
+        "k": 3,
+        "method": "U512",
+        "pool_size": 512,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "room-free3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-free3-1109-U64",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "room-free3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-free3-2903-G0",
+        "k": 3,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G1",
+        "id": "room-free3-2903-G1",
+        "k": 3,
+        "method": "G1",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G2",
+        "id": "room-free3-2903-G2",
+        "k": 3,
+        "method": "G2",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G3",
+        "id": "room-free3-2903-G3",
+        "k": 3,
+        "method": "G3",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G4",
+        "id": "room-free3-2903-G4",
+        "k": 3,
+        "method": "G4",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G0",
+        "id": "room-free3-2903-S1",
+        "k": 3,
+        "method": "S1",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S1",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "room-free3",
+        "generator": "G0",
+        "id": "room-free3-2903-S2",
+        "k": 3,
+        "method": "S2",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S2",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": false,
+        "case_id": "room-free3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-free3-2903-U512",
+        "k": 3,
+        "method": "U512",
+        "pool_size": 512,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-free3",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "room-free3",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-free3-2903-U64",
+        "k": 3,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "e835c23b7b96a7e1ae709e45afe4a51ebf84163a0481c5238213bb8597957d5b",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "A",
+      "stage": "A-preflight-locked",
+      "task": {
+        "audit": true,
+        "case_id": "room-near2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-near2-1109-G0",
+        "k": 2,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "C",
+      "stage": "C-preflight",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G1",
+        "id": "room-near2-1109-G1",
+        "k": 2,
+        "method": "G1",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "C",
+      "stage": "C-preflight",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G2",
+        "id": "room-near2-1109-G2",
+        "k": 2,
+        "method": "G2",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "C",
+      "stage": "C-preflight",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G3",
+        "id": "room-near2-1109-G3",
+        "k": 2,
+        "method": "G3",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "C",
+      "stage": "C-preflight",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G4",
+        "id": "room-near2-1109-G4",
+        "k": 2,
+        "method": "G4",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G0",
+        "id": "room-near2-1109-S1",
+        "k": 2,
+        "method": "S1",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S1",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G0",
+        "id": "room-near2-1109-S2",
+        "k": 2,
+        "method": "S2",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S2",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "A",
+      "stage": "A-preflight-locked",
+      "task": {
+        "audit": false,
+        "case_id": "room-near2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-near2-1109-U512",
+        "k": 2,
+        "method": "U512",
+        "pool_size": 512,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "A",
+      "stage": "A-preflight-locked",
+      "task": {
+        "audit": true,
+        "case_id": "room-near2",
+        "export_dictionary": true,
+        "generator": "G0",
+        "id": "room-near2-1109-U64",
+        "k": 2,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 1109,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "room-near2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-near2-2903-G0",
+        "k": 2,
+        "method": "G0",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G1",
+        "id": "room-near2-2903-G1",
+        "k": 2,
+        "method": "G1",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G2",
+        "id": "room-near2-2903-G2",
+        "k": 2,
+        "method": "G2",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G3",
+        "id": "room-near2-2903-G3",
+        "k": 2,
+        "method": "G3",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "C",
+      "stage": "C-generators",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G4",
+        "id": "room-near2-2903-G4",
+        "k": 2,
+        "method": "G4",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G0",
+        "id": "room-near2-2903-S1",
+        "k": 2,
+        "method": "S1",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S1",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "B",
+      "stage": "B-selectors",
+      "task": {
+        "case_id": "room-near2",
+        "generator": "G0",
+        "id": "room-near2-2903-S2",
+        "k": 2,
+        "method": "S2",
+        "pool_size": 256,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S2",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": false,
+        "case_id": "room-near2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-near2-2903-U512",
+        "k": 2,
+        "method": "U512",
+        "pool_size": 512,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    },
+    {
+      "case": "room-near2",
+      "scope": "A",
+      "stage": "A-density-online",
+      "task": {
+        "audit": true,
+        "case_id": "room-near2",
+        "export_dictionary": false,
+        "generator": "G0",
+        "id": "room-near2-2903-U64",
+        "k": 2,
+        "method": "U64",
+        "pool_size": 64,
+        "scene": "room",
+        "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "seed": 2903,
+        "selector": "S0",
+        "target_hash": "a5b9a8b2294e90a77bf13eb4eeb1026e869e0d76e199291d00afe8e22b0905e6",
+        "views": [
+          0
+        ]
+      }
+    }
+  ]
+}

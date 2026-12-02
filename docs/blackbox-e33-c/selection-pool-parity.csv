@@ -1,0 +1,17 @@
+case,seed,baseline,selector,queries,ordered_positions_equal,native_column_sha256_matches
+room-near2,1109,S0,S1,256,True,256
+room-near2,1109,S0,S2,256,True,256
+room-near2,2903,S0,S1,256,True,256
+room-near2,2903,S0,S2,256,True,256
+complex-free2,1109,S0,S1,256,True,256
+complex-free2,1109,S0,S2,256,True,256
+complex-free2,2903,S0,S1,256,True,256
+complex-free2,2903,S0,S2,256,True,256
+room-free3,1109,S0,S1,256,True,256
+room-free3,1109,S0,S2,256,True,256
+room-free3,2903,S0,S1,256,True,256
+room-free3,2903,S0,S2,256,True,256
+complex-near3,1109,S0,S1,256,True,256
+complex-near3,1109,S0,S2,256,True,256
+complex-near3,2903,S0,S1,256,True,256
+complex-near3,2903,S0,S2,256,True,256

@@ -1,0 +1,26 @@
+[
+  {
+    "count": 128,
+    "ordered_xyz_f32_sha256": "778a0a6387bfba0cc6a49c3ed938cd9dff945a0a170317e2a9e461a2def9360f",
+    "scene": "room",
+    "seed": 1109
+  },
+  {
+    "count": 128,
+    "ordered_xyz_f32_sha256": "e3a5e3f3bfc173403182b7e5be0b04a871830bdb2d6fdc2f1f7b18aaa9fa8480",
+    "scene": "room",
+    "seed": 2903
+  },
+  {
+    "count": 128,
+    "ordered_xyz_f32_sha256": "9e2adae70077420ad03ce30e709bfc22149b5556ed9af64ed404728de0c37a36",
+    "scene": "complex",
+    "seed": 1109
+  },
+  {
+    "count": 128,
+    "ordered_xyz_f32_sha256": "09d96bec2051e11e5b3ad35de3ca62ef2bc45e88d5bf01a2d8aa30b9374c65ed",
+    "scene": "complex",
+    "seed": 2903
+  }
+]
