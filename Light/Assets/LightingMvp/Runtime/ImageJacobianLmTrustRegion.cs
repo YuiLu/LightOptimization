@@ -64,6 +64,10 @@ namespace LightingMvp
             public Func<bool> StopOnRealIncumbent;
             public string IncumbentStopReason = "visual_incumbent";
             public TrustTiming Timing;
+            public TrustActiveSet ActiveSet;
+            // Optional current-state research correction; probes are scored by the same native ledger.
+            public Func<TrustJacobian,float[][],float[],double,double,double,Func<double[],float[]>,
+                (double[,] gram,double[] gradient)> NativeCorrection;
             public bool TraceProposalClipping;
         }
 
@@ -157,6 +161,18 @@ namespace LightingMvp
             if (settings.DampingMode != TrustDampingMode.LampScaled && settings.NormalMode != TrustNormalMode.LampScaledDense)
                 throw new ArgumentException("Transformed damping requires the dense joint model.");
 
+            var activeSet = settings.ActiveSet;
+            if (settings.NativeCorrection != null && (activeSet != null || settings.Fallback != TrustFallback.None ||
+                settings.NormalMode != TrustNormalMode.LampScaledDense || settings.DampingMode != TrustDampingMode.LampScaled ||
+                settings.SecantLimit > 0 || settings.ProposalGradient != null || settings.ResumeBoundary != null ||
+                settings.PauseAtBoundary != null || settings.IndependentLampDamping))
+                throw new ArgumentException("Native correction requires the unmasked current-state dense FD path.");
+            if (activeSet != null && (settings.Fallback != TrustFallback.None || settings.IndependentLampDamping ||
+                settings.NormalMode != TrustNormalMode.LampScaledDense || settings.DampingMode != TrustDampingMode.LampScaled ||
+                settings.NativeAcceptance != null || settings.SecantLimit > 0 || settings.PrepareModel != null ||
+                settings.ResumeBoundary != null || settings.PauseAtBoundary != null || settings.NormalEquations != null ||
+                settings.ProposalGradient != null || settings.ReserveRemainingModels))
+                throw new ArgumentException("Active sets require full native monotone FD, CPU Gram and lamp-scaled dense LM.");
             bool secants = settings.SecantLimit > 0;
             if (secants && (settings.SecantLimit > 2 || settings.Fallback != TrustFallback.None || settings.NativeAcceptance != null ||
                 settings.FinishAfterModel != null || settings.ReserveRemainingModels || settings.NormalMode != TrustNormalMode.LampScaledDense))
@@ -224,12 +240,19 @@ namespace LightingMvp
             var columnOrder = Enumerable.Range(0, n).ToArray();
             if (modelIntensity) columnOrder = columnOrder.OrderBy(j => !layout.Axes[j].IsIntensity).ToArray();
 
-            while (result.Evaluations + (reuse ? 0 : maxProbes) + 1 + checkCost <= settings.Budget && result.Jacobians < settings.Iterations)
+            while (result.Jacobians < settings.Iterations)
             {
+                if (activeSet == null && result.Evaluations + (reuse ? 0 : maxProbes) + 1 + checkCost > settings.Budget) break;
                 if (settings.DeadlineReached?.Invoke() == true) { result.Stop = "wall_clock"; break; }
                 if (settings.StopOnRealIncumbent?.Invoke() == true) { result.Stop = settings.IncumbentStopReason; break; }
                 if (settings.CancelRequested?.Invoke() == true) { result.Stop = "cancelled"; break; }
-                if (f < 1e-12 && !settings.BuildModelAtZero) { result.Stop = "near_zero_residual"; break; }
+                activeSet?.AtBoundary(x,f,damping[0],positionRadius[0],intensityRadius[0]);
+                var mask=activeSet?.Active;
+                var active=activeSet == null || activeSet.Full ? null : columnOrder.Where(j=>mask[j]).ToArray();
+                if (activeSet != null && result.Evaluations + (active == null ? maxProbes : 2*active.Length +
+                    (active.Any(Anchored) ? positionModel?.AnchorCost ?? 0 : 0)) + 1 + checkCost > settings.Budget) break;
+                if (f < 1e-12 && !settings.BuildModelAtZero && (activeSet == null || activeSet.FullModels > 0))
+                { result.Stop = "near_zero_residual"; break; }
                 if (settings.PauseAtBoundary != null && result.Jacobians>0 && settings.PauseAtBoundary(new TrustBoundary
                 {
                     budget=settings.Budget, iterations=settings.Iterations, evaluations=result.Evaluations, objectiveQueries=result.ObjectiveQueries,
@@ -257,12 +280,12 @@ namespace LightingMvp
                 {
                 settings.BeginColumnModel?.Invoke(x);
                 Array.Copy(x, probe, n);
-                if (positionModel != null)
+                if (positionModel != null && (active == null || active.Any(Anchored)))
                 {
                     positionModel.Anchor(result.Evaluations + 1, x);
                     result.Evaluations += positionModel.AnchorCost;
                 }
-                foreach (int j in columnOrder)
+                foreach (int j in active ?? columnOrder)
                 {
                     if (settings.DiagnosticProbeSteps?[j] == 0) continue;
                     var col = columns[j];
@@ -336,23 +359,27 @@ namespace LightingMvp
                 var gradient = new double[n];
                 var gram = new double[n, n];
                 if (settings.NormalEquations != null) settings.NormalEquations(columns, center, gram, gradient);
-                else if (residualSize >= 300000 && n >= 8)
-                    Parallel.For(0, n, new ParallelOptions { MaxDegreeOfParallelism = Math.Min(Environment.ProcessorCount, 8) }, NormalRow);
-                else for (int j = 0; j < n; ++j) NormalRow(j);
+                else if (residualSize >= 300000 && (active?.Length ?? n) >= 8)
+                    Parallel.For(0, active?.Length ?? n, new ParallelOptions { MaxDegreeOfParallelism = Math.Min(Environment.ProcessorCount, 8) }, NormalRow);
+                else for (int j = 0; j < (active?.Length ?? n); ++j) NormalRow(j);
                 if (settings.Timing != null) settings.Timing.normalTicks += System.Diagnostics.Stopwatch.GetTimestamp() - normalStart;
                 int zeros = 0;
-                for (int j = 0; j < n; ++j) if (!(gram[j, j] > 1e-18)) ++zeros;
+                foreach (int j in active ?? columnOrder) if (!(gram[j, j] > 1e-18)) ++zeros;
                 result.ZeroColumns += zeros;
                 TrustJacobian snapshot = null;
-                if (settings.Jacobian != null || settings.FinishAfterModel != null || settings.ProposalGradient != null || settings.SecantModelAudit != null)
+                if (settings.Jacobian != null || settings.FinishAfterModel != null || settings.ProposalGradient != null || settings.SecantModelAudit != null || settings.NativeCorrection != null)
                     snapshot = new TrustJacobian { Iteration = result.Jacobians, Query = result.Evaluations, Theta = x,
                         PhysicalSteps = steps, Stencils = stencils, Gram = gram, Gradient = gradient, Blocked = result.Blocked - blockedBefore, IsSecant = usedSecant };
                 settings.Jacobian?.Invoke(snapshot);
                 if (settings.FinishAfterModel?.Invoke(snapshot) == true) { result.Stop = "audit_model"; break; }
                 if (usedSecant) settings.SecantModelAudit?.Invoke(snapshot, columns, center);
-                if (zeros == n)
+                activeSet?.ModelCompleted();
+                if (f < 1e-12 && activeSet != null) { result.Stop="near_zero_residual"; break; }
+                if (zeros == (active?.Length ?? n))
                 {
                     if (usedSecant) { NoteRefresh("zero_secant_jacobian"); continue; }
+                    activeSet?.EndModel();
+                    if (activeSet?.EarlyStop("zero_jacobian",x,f,damping[0],positionRadius[0],intensityRadius[0]) == true) continue;
                     result.Stop = "zero_jacobian"; break;
                 }
                 var directionGradient = settings.ProposalGradient?.Invoke(snapshot, columns, center) ?? gradient;
@@ -384,6 +411,16 @@ namespace LightingMvp
                     if (damping[group] == 0) damping[group] = dampingScale == null ? Math.Max(1e-10, .002 * maxDiagonal) : .002;
                 }
                 double modelRadius = positionRadius[0], modelIntensityRadius = intensityRadius[0], modelLambda = damping[0];
+                if(settings.NativeCorrection!=null && result.Evaluations+6+1+checkCost<=settings.Budget)
+                {
+                    (gram,gradient)=settings.NativeCorrection(snapshot,columns,center,modelLambda,modelRadius,modelIntensityRadius,local=>
+                    {
+                        var residual=new float[residualSize];
+                        Evaluate(local,"correction_native_endpoint",residual);
+                        return residual;
+                    });
+                    model=gram; directionGradient=gradient;
+                }
                 bool poolUsed = false, refreshSecant = false;
                 var uphill = new List<(double[] theta, double[] delta, double predicted, double next, int shrinks)>();
                 bool acceptedIteration = false;
@@ -399,7 +436,17 @@ namespace LightingMvp
                         delta = transformed.Solve(directionGradient, x, damping[0]);
                         if (settings.Timing != null) settings.Timing.solveTicks += System.Diagnostics.Stopwatch.GetTimestamp() - solveStart;
                     }
+                    else if (active != null)
+                    {
+                        long solveStart=settings.Timing==null?0:System.Diagnostics.Stopwatch.GetTimestamp();
+                        delta=SolveTrustActiveSubset(model,directionGradient,x,damping[0],dampingScale,active);
+                        if (settings.Timing!=null) settings.Timing.solveTicks+=System.Diagnostics.Stopwatch.GetTimestamp()-solveStart;
+                    }
                     else delta = groups == 1 ? TimedSolve(model, directionGradient, x, damping[0], dampingScale) : new double[n];
+                    var newly=activeSet?.NewAxes;
+                    var fresh=newly?.Any(v=>v)==true?delta.Select((v,j)=>newly[j]?v:0).ToArray():null;
+                    bool newAngle = fresh!=null && Enumerable.Range(0,n).Any(j=>newly[j] &&
+                        layout.Axis(j).Coordinate is (TrustCoordinate.SpotTangentU or TrustCoordinate.SpotTangentV));
                     var unclipped = settings.TraceProposalClipping ? new double[n] : null;
                     for (int lamp = 0; lamp < lamps; ++lamp)
                     {
@@ -415,16 +462,23 @@ namespace LightingMvp
                         }
                         if (unclipped != null) Array.Copy(delta, k, unclipped, k, width);
                         LimitLampStep(delta, layout, lamp, positionRadius[group], intensityRadius[group], settings.PhysicalStepAllowed == null);
+                        if (fresh!=null)
+                        {
+                            LimitLampStep(fresh,layout,lamp,settings.PositionRadius,settings.IntensityRadius,settings.PhysicalStepAllowed==null);
+                            for(int j=k;j<k+width;++j) if(newly[j]) delta[j]=fresh[j];
+                        }
                     }
                     var radiusLimited = settings.TraceProposalClipping ? (double[])delta.Clone() : null;
                     int[] lampShrinks = settings.LampPositionAllowed == null ? null : new int[lamps];
                     string constraint = "none";
                     bool TrialAllowed(double[] candidate) => Allowed(candidate, settings.CandidateAllowed) &&
-                        (settings.PhysicalStepAllowed == null || settings.PhysicalStepAllowed(x, candidate, modelIntensityRadius));
+                        (settings.PhysicalStepAllowed == null || settings.PhysicalStepAllowed(x, candidate, newAngle ? settings.IntensityRadius : modelIntensityRadius));
                     Func<double[], bool> trialPredicate = settings.PhysicalStepAllowed == null ? settings.CandidateAllowed : TrialAllowed;
                     int shrinks = BuildCandidate(x, delta, probe, layout, trialPredicate, settings.LampPositionAllowed, lampShrinks, out constraint);
                     bool legal = Allowed(probe, settings.FinalAllowed);
                     bool trialAllowed = Allowed(probe, trialPredicate);
+                    if (active != null && Enumerable.Range(0,n).Any(j=>!mask[j] && probe[j]!=x[j]))
+                        throw new InvalidOperationException("Inactive coordinate changed in a joint candidate.");
                     var predictedByLamp = new double[lamps];
                     var actualByLamp = Enumerable.Repeat(double.NaN, lamps).ToArray();
                     for (int i = 0; i < n; ++i)
@@ -534,13 +588,18 @@ namespace LightingMvp
                     break;
                 }
                 if (settings.StopOnRealIncumbent?.Invoke() == true) { result.Stop = settings.IncumbentStopReason; break; }
+                activeSet?.EndModel();
                 if (refreshSecant) continue;
                 if (result.Stop is "consecutive_candidate_rejects_shrunk" or "wall_clock") break;
                 if (!acceptedIteration && !poolUsed && settings.Fallback != TrustFallback.None &&
                     (!viewPool || settings.FixedProbeScale || probeScale <= .125)) acceptedIteration = TryFallback();
                 if (firstUphillModel > 0 && result.Jacobians - firstUphillModel >= 3)
                 { result.Stop = "nonmonotone_rollback"; f = result.BestLoss; break; }
-                if (settings.StopAfterIteration?.Invoke() == true) { result.Stop = "small_improvements"; break; }
+                if (settings.StopAfterIteration?.Invoke() == true)
+                {
+                    if (activeSet?.EarlyStop("small_improvements",x,f,damping[0],positionRadius[0],intensityRadius[0]) == true) { stalledModels=0; continue; }
+                    result.Stop = "small_improvements"; break;
+                }
                 if (acceptedIteration) stalledModels = 0;
                 if (!acceptedIteration)
                 {
@@ -552,10 +611,18 @@ namespace LightingMvp
                         damping[0] = modelLambda;
                         continue;
                     }
-                    if (settings.StallModelLimit > 0 && ++stalledModels >= settings.StallModelLimit) { result.Stop = "stalled_models"; break; }
+                    if (settings.StallModelLimit > 0 && ++stalledModels >= settings.StallModelLimit)
+                    {
+                        if (activeSet?.EarlyStop("stalled_models",x,f,damping[0],positionRadius[0],intensityRadius[0]) == true) { stalledModels=0; continue; }
+                        result.Stop = "stalled_models"; break;
+                    }
                     if (settings.StallModelLimit > 0 && settings.FixedProbeScale) continue;
                     if (result.Evaluations + maxProbes + 1 + checkCost > settings.Budget) break;
-                    if (settings.FixedProbeScale || probeScale <= .125) { result.Stop = "no_decreasing_step"; break; }
+                    if (settings.FixedProbeScale || probeScale <= .125)
+                    {
+                        if (activeSet?.EarlyStop("no_decreasing_step",x,f,damping[0],positionRadius[0],intensityRadius[0]) == true) { stalledModels=0; continue; }
+                        result.Stop = "no_decreasing_step"; break;
+                    }
                     probeScale *= .5;
                     for (int group = 0; group < groups; ++group)
                     {
@@ -689,11 +756,15 @@ namespace LightingMvp
                     }
                 }
 
-                void NormalRow(int i)
+                void NormalRow(int row)
                 {
+                    int i=active?[row]??row;
                     gradient[i] = Dot(columns[i], center);
-                    for (int j = 0; j <= i; ++j)
+                    for (int col = 0; col <= row; ++col)
+                    {
+                        int j=active?[col]??col;
                         gram[i, j] = gram[j, i] = Dot(columns[i], columns[j]);
+                    }
                 }
             }
             if (result.Jacobians >= settings.Iterations && result.Stop == "budget") result.Stop = "iteration_cap";

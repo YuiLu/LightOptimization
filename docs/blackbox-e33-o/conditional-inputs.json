@@ -1,0 +1,11 @@
+{
+  "E": {
+    "original_starts": ["S-long-complex-mix-C-p2-L0", "S-long-independent-fixed-p1-L0", "S3-complex-L2-20-J-Hard", "S-long-complex-double-C-p2-L0"],
+    "fixed_proposal_state": "C-low-complex",
+    "controls": ["R-OK20-baseline", "R-color-full-911-xyziuv-baseline", "S-long-complex-double-C-p2-L0", "D-confirm-confirm-room-color-p1-L0"],
+    "rank_cap": 3,
+    "matched_endpoint_policy": "Both E1 and E2 put every legal native scored endpoint into the eligible incumbent ledger, without replacing the accepted LM iterate at the probe itself."
+  },
+  "U_confirmation": ["D-confirm-confirm-room-color-p2-L0", "A1-color-A0"],
+  "S3_blocks": "The original full-active S3 input for each fixture, angular displacement and shadow mode."
+}

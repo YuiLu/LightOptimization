@@ -1,0 +1,13 @@
+{
+  "initial_max_models": 3,
+  "second_max_models": 3,
+  "color_delay_max_models": 6,
+  "first_deadline_sec": 37.5,
+  "full_deadline_sec": 75,
+  "lambda_policy": "inherit",
+  "u2_fixed": "alias U0",
+  "confirmation": [
+    "B1-independent-room-original",
+    "second-seed-color-A0"
+  ]
+}

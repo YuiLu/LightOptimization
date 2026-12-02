@@ -54,6 +54,7 @@ namespace LightingMvp.Editor
                             l.color = o.color; l.useColorTemperature = o.useColorTemperature; l.colorTemperature = o.colorTemperature;
                             l.spotAngle = o.spotAngle; l.innerSpotAngle = o.innerSpotAngle;
                         }
+                        using var e33Fixture = E33SimpleScope(c);
                         if (!string.IsNullOrEmpty(c.e28Fixture))
                         {
                             var cdir = Path.Combine(Arg("-bbE28Targets", ""), "fixtures", c.id);

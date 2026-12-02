@@ -27,7 +27,8 @@ namespace LightingMvp.Editor
             public int e28GtSeed, e28InputSeed, e28Overlap;
             public double e28Distance, e28PerturbDegrees, e28IntensityStep, e28ColorStep;
             public string e28Fixture, e28Failure;
-            public bool e32PointOnly;
+            public bool e32PointOnly, e33Simple;
+            public int[] e33Only;
             public double[] e32ReplayFinal;
             public int[] e28Rejected;
             public double[] e28Distances;
@@ -56,13 +57,16 @@ namespace LightingMvp.Editor
             public string e31Stop, e31Damping, e31Chart, e31BranchKind, e31ControllerCheckpoint, e31Cache;
             public bool e31Ledger, e31Warm, e31NormalGpu, e31SharesIncumbent;
             public bool e32InputAudit, e32SingleView, e32SharedScale;
+            public int e33Lamp, e33Unlock, e33Correction;
+            public bool e33Grid, e33Finite;
+            public E33Endpoint[] e33Endpoints;
         }
         [Serializable] private sealed class E27Result
         {
             public string id, stage, @case, method, policy, stop, status, reason, sourceSha256, targetSha256, config;
             public int seed, cap, cameras, models, auditCameras, acceptanceCameras, firstPassCamera = -1, firstPassModel = -1;
             public double firstPassSeconds = -1, seconds, loss, initialLoss, maxCm, maxRelative, maxColor, heldRaw, heldLog, heldDisplay;
-            public bool pass, legal, explored, triggered;
+            public bool pass, legal, explored, triggered, e33FullUnlockIncomplete;
             public int firstIncumbentCamera = -1, firstIncumbentModel = -1, incumbentUpdates, accepted;
             public double firstIncumbentSeconds = -1, optimizationSeconds;
             public double[] directionDegrees, outerDegrees, innerDegrees;
@@ -145,6 +149,7 @@ namespace LightingMvp.Editor
                         if (arm.method == "Off" && sample.target != "Off")
                             sample = new E27Case { id = sample.id, scene = sample.scene, mode = sample.mode, target = "Off", active = sample.active,
                                 axes = sample.axes, initial = sample.initial, truth = sample.truth };
+                        using var e33Fixture = E33SimpleScope(sample);
                         E27Trial trial = null;
                         try
                         {
@@ -198,7 +203,12 @@ namespace LightingMvp.Editor
             private void E27Apply(double[] rig, E27Case sample, LightShadows mode)
             {
                 if (sample.e28Spots != null && sample.e28Spots.Length > 0)
-                { E28ApplyRig(rig, sample, mode); return; }
+                {
+                    E28ApplyRig(rig, sample, mode);
+                    if (sample.e33Only?.Length > 0)
+                        for (int i = 0; i < lights.Length; ++i) lights[i].enabled = sample.e33Only.Contains(i);
+                    return;
+                }
                 Apply(rig, mode != LightShadows.None, mode);
                 if (sample.e32PointOnly)
                     for (int i = 0; i < lights.Length; ++i) lights[i].enabled = sample.active.Contains(i);
@@ -397,7 +407,7 @@ namespace LightingMvp.Editor
                     gc0 = GC.CollectionCount(0); gc1 = GC.CollectionCount(1); gc2 = GC.CollectionCount(2);
                     audit = arm.policy is "audit" or "color-audit" or "temperature-audit" or "gpu-parity" or "mixed-layout" or "e28-spot-audit" or "e28-parity" or "e29-spot-audit" or "e29-replay-target" or "e29-gauge"
                         or "e30-plane-audit" or "e30-view-audit" or "e30-render-replay" or "e30-response" or "e31-damping-audit" or "e31-gram-parity"
-                        or "e31-three-view-audit" or "e32-curvature" or "e32-evidence";
+                        or "e31-three-view-audit" or "e32-curvature" or "e32-evidence" or "e33-spot-scan" or "e33-residual" or "e33-unlock-parity" or "e33-correction-parity" or "e33-spot-gram";
                     if (arm.e30FitViews >= 3 || arm.policy == "e30-view-audit") E30Observations();
                     E29ValidateResume();
                     if (arm.e28 && !arm.e29Resume) E28WarmStart();

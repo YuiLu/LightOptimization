@@ -35,7 +35,7 @@ namespace LightingMvp.Editor
                     {
                         bool spot = sample.e28Spots?.Contains(i) == true;
                         if (lights[i].type != (spot ? LightType.Spot : LightType.Point) ||
-                            lights[i].enabled != (!sample.e32PointOnly || sample.active.Contains(i)))
+                            lights[i].enabled != (sample.e33Only?.Length > 0 ? sample.e33Only.Contains(i) : !sample.e32PointOnly || sample.active.Contains(i)))
                             throw new InvalidDataException("E32 native lamp serialization mismatch: " + i);
                     }
                     var captured = TrainingViews.Select(v => (a:h.low.Capture(v), b:h.low.Capture(v))).ToArray();
@@ -47,13 +47,17 @@ namespace LightingMvp.Editor
                             var pix = captured[i].a.Pixel(j); rgb[k++] = pix.r; rgb[k++] = pix.g; rgb[k++] = pix.b;
                         }
                     double captureScale = E25Scale(arm.e32SharedScale ? rgb.Take(E23ChannelsPerView).ToArray() : rgb);
+                    bool matteTargetMismatch = false;
                     for (int i = 0; i < TrainingViews.Length; ++i)
                     {
                         int v = TrainingViews[i]; var (a,b) = captured[i];
                         var f = target.low[v];
-                        views.WriteLine(string.Join(",", arm.id, v, F(E32Scale), E30FrameHash(f), E30FrameHash(a), E30FrameHash(b),
+                        string frozenHash = E30FrameHash(f), firstHash = E30FrameHash(a), secondHash = E30FrameHash(b);
+                        matteTargetMismatch |= sample.e33Simple && (frozenHash != firstHash || firstHash != secondHash);
+                        views.WriteLine(string.Join(",", arm.id, v, F(E32Scale), frozenHash, firstHash, secondHash,
                             F(NativeRenderBackend.Compare(a, f)), F(NativeRenderBackend.Compare(a, b)), F(captureScale)));
                     }
+                    if (matteTargetMismatch) throw new InvalidDataException("Matte receiver GT capture differs from the frozen target.");
                     using var initial = Open("e32-initial-errors.csv", "arm,lamp,type,position_cm,direction_deg,abs_log_i,chroma,legal,truth_i,initial_i");
                     var e = Errors(sample.initial);
                     var angles = E28Angles(sample.initial);

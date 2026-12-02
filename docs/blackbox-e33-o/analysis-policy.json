@@ -1,0 +1,31 @@
+{
+  "spot_validation": {
+    "selection_start_degrees": 5,
+    "independent_validation_degrees": 20,
+    "channels": "FP64 reconstruction of C3-A from saved mapped residuals and verified HDR captures; native C3-A GPU checked in O-C",
+    "prediction_angles_degrees": [2, 5],
+    "required_adjacent_cosine": 0.9,
+    "required_relative_error_reduction": 0.15,
+    "family_min": 2,
+    "families": ["simple", "complex-isolated", "complex-double", "mixed"],
+    "rule_order": ["alpha:0.025", "alpha:0.05", "alpha:0.1", "alpha:0.2", "w:0.025", "w:0.05", "w:0.1", "w:0.2"],
+    "criterion": "For each family, median candidate C3-A residual prediction error at both frozen angular distances must improve over 1-degree C3-A by at least 15%; reported endpoint signed gain must not invert; scale must pass adjacent-cosine and noise checks. Require the same rule on both radii and at least two distinct families in selection and validation, with overlap of the validated families. No GT/held-out ranking."
+  },
+  "S5": {
+    "selection_order": ["S12-narrow-20-Hard-L2", "S12-complex-L2-20-Hard-L2"],
+    "criterion": "Both tangent axes lack a resolved antisymmetric pair at every legal step up through 5 degrees. Run when this occurs, with 16 angular and 16 attempted joint controls; report blocked proposals without shortening or retrying."
+  },
+  "joint_gate": {
+    "qualifying_scales": [0.5, 1],
+    "comparison_model": "C3",
+    "require_independent_repeat": true,
+    "same_direct_queries": true,
+    "criterion": "At each scale on the same direction require symmetric legal probes, three independent captures for each sign, norm(D-J) >= 0.25*norm(D), norm(D-J)>=1e-8, 2*h*norm(D-J)>5*noise_r, finite-step gain >5*noise_f, and D cross-scale cosine >=0.9. Require two failure states, including one independent GT or new isolated Spot fixture."
+  },
+  "unfreeze_gate": {
+    "criterion": "A single schedule gains one label-locked full recovery on a non-oracle combination-detuned start, and does not lose a baseline success control. Confirmation uses an independent Room mixed start and Complex 2427 color A0, paired at the same budgets.",
+    "schedule_priority_for_confirmation": [1, 2, 3],
+    "parity_tol_step_gram_gradient": 1e-8,
+    "new_axis_trust": "baseline initial physical cap during first newly enlarged model; subsequent models share baseline dynamic radii"
+  }
+}

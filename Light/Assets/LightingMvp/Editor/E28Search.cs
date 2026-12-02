@@ -76,6 +76,13 @@ namespace LightingMvp.Editor
                         case "e31-single-view": E31SingleView(); break;
                         case "e31-three-view-audit": E31ThreeViewAudit(); break;
                         case "e32-curvature": E32Curvature(); break;
+                        case "e33-spot-scan": E33SpotScan(); break;
+                        case "e33-residual": E33ResidualAudit(); break;
+                        case "e33-spot-gram": E33SpotGram(); break;
+                        case "e33-unlock": E33UnlockRun(); break;
+                        case "e33-unlock-parity": E33UnlockParity(); break;
+                        case "e33-correction": E33CorrectionRun(false); break;
+                        case "e33-correction-parity": E33CorrectionRun(true); break;
                         case "e32-evidence": E32Evidence(); break;
                         case "e31-gram-parity": E31GramParity(); break;
                         case "e28-x1": return RunSearch("X1");

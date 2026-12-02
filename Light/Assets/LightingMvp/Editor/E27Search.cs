@@ -80,7 +80,7 @@ namespace LightingMvp.Editor
                     var settings = new Lm.TrustSettings
                     {
                         Budget = queryBudget, Iterations = limit, Layout = arm.policy == "legacy" ? null : layout, Units = units,
-                        PhysicalSteps = steps, Timing = timing, FixedProbeScale = arm.policy is not ("legacy" or "adaptive" or "A1" or "X4") && arm.stage != "0",
+                        PhysicalSteps = steps, Timing = timing, ActiveSet = e33Schedule, FixedProbeScale = arm.policy is not ("legacy" or "adaptive" or "A1" or "X4") && arm.stage != "0",
                         ProbeAllowed = LocalLegal, CandidateAllowed = LocalLegal, FinalAllowed = LocalLegal,
                         Fallback = fallback, TraceProposalClipping = true,
                         StallModelLimit = stopping ? 2 : completeBranchModels ? limit : 0,
@@ -178,14 +178,16 @@ namespace LightingMvp.Editor
                         }
                         if (!modelOnly && arm.stage is "C-ladder" or "B-plane" or "C-ratio" or "A-online" or "C-core")
                             E29LadderGram(label, j, chartOrigin, ExpandSeed(j.Theta), views);
+                        if (e33Trace!=null) E33ModelTrace("model",ExpandSeed(j.Theta),bestLoss,double.NaN,double.NaN,double.NaN,j);
                         if (modelOnly)
                         {
                             var r = new float[obj.Size]; double centerLoss = obj.Evaluate(frameAtCenter, r);
                             fixedModel = new FixedModel { jac = j, views = ViewModels(borrowed, r, true), losses = ViewLoss(r), fullLoss = centerLoss,
-                                auditColumns = arm.policy is "e29-spot-audit" or "e30-response" or "e31-gram-parity" ? borrowed : null,
+                                auditColumns = arm.policy is "e29-spot-audit" or "e30-response" or "e31-gram-parity" or "e33-residual" ? borrowed : null,
                                 auditResidual = arm.policy is "e30-response" or "e31-gram-parity" ? r : null };
                         }
                     };
+                    if(e33Schedule!=null) e33Schedule.Trace=(phase,x,f,lambda,pr,ir)=>E33ModelTrace(phase,ExpandSeed(x),f,lambda,pr,ir);
                     if (modelOnly) { settings.DiagnosticProbeSteps = e29AuditSteps; settings.BuildModelAtZero = true; settings.FinishAfterModel = _ => true; }
                     if (stopping) settings.StopAfterIteration = () => small >= 3;
                     settings.Trial = t =>
@@ -197,6 +199,7 @@ namespace LightingMvp.Editor
                         if (!shared && t.Accepted) { lastBranchState = rig; Full(rig, "branch_accept_full"); }
                         if (arm.e30WorldTrust) E30RecordMotion(label, t.Source, chartOrigin, rig, t.RadiusLimitedStep, t.Step, t.Shrinks, t.Legal, t.Accepted);
                         E31Trial(label, t);
+                        if(e33Trace!=null) E33ModelTrace(t.Status,rig,t.CurrentLoss,t.Damping[0],t.PositionRadius[0],t.IntensityRadius[0],t:t);
                         decisions.WriteLine(string.Join(",", arm.id, result.cameras, label, t.Iteration, t.Source, t.Status, Flag(t.Legal), Flag(t.Accepted),
                             F(t.Predicted), F(t.Actual), F(t.Ratio), t.Shrinks, F(t.CurrentLoss), F(bestLoss), T(t.Step), T(rig), T(t.UnclippedStep),
                             T(t.RadiusLimitedStep), t.LampShrinks == null ? "" : string.Join(";", t.LampShrinks), F(t.UnclippedPrediction), t.Constraint,
@@ -227,6 +230,7 @@ namespace LightingMvp.Editor
                             arm.e28AnchorDirection && E28IsDirection(layout.Axis(j).Coordinate) ||
                             arm.e28AnchorCones && (layout.Axis(j).Coordinate is Lm.TrustCoordinate.InnerAngle or Lm.TrustCoordinate.OuterAngle) : null,
                         layoutAxisInLedger: arm.e28, stableMapping: arm.e30StableNumeric);
+                    E33InstallCorrection(settings,ExpandSeed,count);
                     if (!shared && !modelOnly)
                     {
                         Full(seed,"branch_start_full");

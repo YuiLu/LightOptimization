@@ -1,0 +1,71 @@
+{
+  "S4": {
+    "status": "not_triggered",
+    "passing_rules": [],
+    "families": {
+      "alpha:0.025": {
+        "5": [],
+        "20": []
+      },
+      "alpha:0.05": {
+        "5": [],
+        "20": []
+      },
+      "alpha:0.1": {
+        "5": [],
+        "20": []
+      },
+      "alpha:0.2": {
+        "5": [],
+        "20": []
+      },
+      "w:0.025": {
+        "5": [],
+        "20": []
+      },
+      "w:0.05": {
+        "5": [],
+        "20": []
+      },
+      "w:0.1": {
+        "5": [],
+        "20": []
+      },
+      "w:0.2": {
+        "5": [],
+        "20": []
+      }
+    }
+  },
+  "S5": {
+    "status": "not_triggered",
+    "states": [],
+    "finite_rows": 0
+  },
+  "E": {
+    "status": "not_triggered",
+    "qualifiers": [
+      {
+        "arm": "C-low-complex",
+        "direction": "C3_weak_1",
+        "cross_scale_cos": 0.9833439017478552,
+        "independent_or_isolated": false
+      }
+    ],
+    "states": 8
+  },
+  "U_confirmation": {
+    "status": "triggered",
+    "qualifying_schedules": [
+      1,
+      2
+    ],
+    "selected_schedule": 1,
+    "confirmed_pairs": 2,
+    "independent_new_passes": 0,
+    "independent_lost_passes": 0
+  },
+  "U_soft": {
+    "status": "deferred"
+  }
+}

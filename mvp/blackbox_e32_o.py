@@ -90,10 +90,10 @@ class History:
             raise ValueError(f"Frozen training hash mismatch: {key}")
 
 
-def setup(args, history):
+def setup(args, history, *, project_root=None, extra_sources=()):
     p = args.project
-    if not p.is_relative_to((ROOT / "tmp/e32-o").resolve()) or (p / "Temp/UnityLockfile").exists():
-        raise ValueError("Use an unlocked E32-O project under tmp/e32-o")
+    if not p.is_relative_to((project_root or ROOT / "tmp/e32-o").resolve()) or (p / "Temp/UnityLockfile").exists():
+        raise ValueError(f"Use an unlocked project under {project_root or ROOT / 'tmp/e32-o'}")
     args.output.mkdir(parents=True, exist_ok=True)
     if not (p / ".e32-o").exists():
         for filename, entry in history.e30.index["assets"].items():
@@ -145,6 +145,9 @@ def setup(args, history):
         rel = Path(f"Assets/LightingMvp/Editor/{f}.cs")
         if (SRC / rel).is_file():
             shutil.copyfile(SRC / rel, p / rel)
+    for rel in extra_sources:
+        rel = Path(rel)
+        shutil.copyfile(SRC / rel, p / rel)
     src = project_manifest(p)
     src.update({path: sha(p / path) for path in SCENES.values()})
     expected = read(E31 / "source-r3.json")["source"]
@@ -161,10 +164,10 @@ def setup(args, history):
     use = args.output / f"source-overlay-{args.revision}.zip"
     if not use.is_file():
         with zipfile.ZipFile(use,"w",zipfile.ZIP_DEFLATED) as z:
-            for name in OVERLAY:
-                rel=f"Assets/LightingMvp/Editor/{name}.cs"
-                if rel in spec:
-                    z.write(p / rel,rel)
+            overlay_files = [f"Assets/LightingMvp/Editor/{name}.cs" for name in OVERLAY]
+            for rel in dict.fromkeys([*overlay_files, *extra_sources]):
+                if (p / rel).is_file():
+                    z.write(p / rel, rel)
     return source
 
 

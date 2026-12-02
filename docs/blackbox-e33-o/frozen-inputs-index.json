@@ -1,0 +1,1672 @@
+{
+  "inputs": {
+    "R-OK20": {
+      "target_key": "2712e1231437a92f278f0395e4f6b74814f74d177d418b7dea844a9faf3b6f23",
+      "native_input": "arms/R-OK20/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "e9a48584872d206643f379e57ee930d851cd6a23059f3491e01183660c8f69e0",
+      "scene": "complex",
+      "origin": "R-OK20-baseline"
+    },
+    "R-point-color-42D": {
+      "target_key": "6dc482abf8dfc1df60631f0b150ce071383b6c9e4a877adacc7f252a45a80b07",
+      "native_input": "arms/R-point-color-42D/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "4ed9618835e9677e94e7920bc14b2b77331ae45d78d95358413aa42a315f807d",
+      "scene": "complex",
+      "origin": "R-color-full-911-xyziuv-baseline"
+    },
+    "R-double-spot-color": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/R-double-spot-color/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "31f27416a8eefc1dc78321a52466a7817ac7cd45f70ddbbb66ba198ab711bc5d",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "R-room-color-48D": {
+      "target_key": "aae4273fc4363da5fe46c07344abeb0b8e05584057d8c35610078a30e7c0abc4",
+      "native_input": "arms/R-room-color-48D/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "286cacea62286abc35829dbf42efec3afd38a1aa34a08b489f4ded7b8d4fa618",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "A1-fixed-A0": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A1-fixed-A0/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "17238992c36909c78ccbdb994aff4dd46fa3ac3ded19ca80a1be09bee1326e8d",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2417-10-L0"
+    },
+    "A1-fixed-A1": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A1-fixed-A1/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "f911d7100593862e446712a082694aedfca1f585d2513d75350081e6c7143b51",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2417-10-L0"
+    },
+    "A1-fixed-A2": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A1-fixed-A2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "809137b2dcaf8727efa4fcb0d0586d4b764fc00c0f403e0d8f10bc0d5aec29be",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2417-10-L0"
+    },
+    "A1-fixed-A3": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A1-fixed-A3/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "b16cdbb5a5d5bd54a626337a6368e557c2cb4646b835db27724003f211dee6a2",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2417-10-L0"
+    },
+    "A1-fixed-A5": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A1-fixed-A5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "8fbc53e2f0f412682818891a5b5b6d8359c7578230f63a31d8e146c5af982d3f",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2417-10-L0"
+    },
+    "A1-fixed-A6": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A1-fixed-A6/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "dc89e61bc0b68f1c00870f2317b48c52feedbb375ee9426177b0a06578d78c7d",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2417-10-L0"
+    },
+    "A2-fixed-01cm-01deg": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A2-fixed-01cm-01deg/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "ec04cd65f8988b5a0491d383f4c29f2eab41b17005e90ae32d144fa15532b5cc",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2417-10-L0"
+    },
+    "A2-fixed-02cm-02deg": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A2-fixed-02cm-02deg/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "4fd0bcef4915ce841782acb7f20de3905d2a710713124946e55fd53a46765b89",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2417-10-L0"
+    },
+    "A2-fixed-05cm-02deg": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A2-fixed-05cm-02deg/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "39dabe26b812dbd00af6665ecd536e8d6114674b036bfca8dc5acc36e978ae82",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2417-10-L0"
+    },
+    "A-first-fixed-A2": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/A-first-fixed-A2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "9d66f8a1a3746eac4760410c35dfecefcb70a8b41a43f074f61cc1223b06b6aa",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "A1-color-A0": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A1-color-A0/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "562de9305b0be87a5843573622f3f74b5785d0240ca7c9d98867f1edd4b2e0af",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A1-color-A1": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A1-color-A1/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "9c78161d04deb1fbca0c6df3fee984db0b0612701ad9c9a9ccd25e907c0711cf",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A1-color-A2": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A1-color-A2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "43ccf3645c55b2de581a3949863c3ec1b72d91835ce95d762e1acf43f6020ca1",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A1-color-A3": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A1-color-A3/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "1bb5acad83f96b16be4a86389d2b63d389c0fe1ee7da579e08bd01056c6c488e",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A1-color-A4": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A1-color-A4/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "2a811cd53a126bf7ed036d4f78b06d462b5a043e34d8bb4290ece6edfb0bcaaf",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A1-color-A5": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A1-color-A5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "6f0e3eb71b9c0a7ad27d74450db93a431bbb6a5eb88e0af419389f5a8dc29d64",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A1-color-A6": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A1-color-A6/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "538ef16fca34c742f7252696b4682e15338939090a0cb5d1ce5d3f04d84110d7",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A2-color-01cm-01deg": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A2-color-01cm-01deg/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "0273d6598a097dfbdb63a9b55a5ab0bf1114d303e2def2d36df8c65ef3649cb4",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A2-color-02cm-02deg": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A2-color-02cm-02deg/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "39373aacba57df935b404c6dcb4407ae4b9234b2ddc2fdc73a4d8beafaf9a372",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A2-color-05cm-02deg": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A2-color-05cm-02deg/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "5c336d6de67780d7885c8f0aa6a9059ab95eaf12edd82a6e6294fde14ff5f5b8",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "A-first-color-A2": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/A-first-color-A2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "8fe6f01359dcfb963262829620d87d24b45761fec7752029bb6a2d6244326c64",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S12-narrow-05-Hard-L2": {
+      "target_key": "9abb9c7e3e49a735d99b4d1ab8787c37f94e8c8aef5728d7cc7f37b33f4e34b9",
+      "native_input": "arms/S12-narrow-05-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "80803364454531d4e1082bf4a1a5422d2381115cf42129658e1221e0e0431d0e",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-narrow-05-Off-L2": {
+      "target_key": "8439d5fddfb0a0a5e5c860ff27b11d5a88f027cfdfe5273b49259badf012f9c1",
+      "native_input": "arms/S12-narrow-05-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "a57710e93581677eb35237a8048785b5c395f0bbeb905d9dfcbea44a4e5f4add",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-narrow-20-Hard-L2": {
+      "target_key": "9abb9c7e3e49a735d99b4d1ab8787c37f94e8c8aef5728d7cc7f37b33f4e34b9",
+      "native_input": "arms/S12-narrow-20-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "e7634b6b175f8340605e40e911bdc30a713672bc0a404d961f2ee02fd0e5dec4",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-narrow-20-Off-L2": {
+      "target_key": "8439d5fddfb0a0a5e5c860ff27b11d5a88f027cfdfe5273b49259badf012f9c1",
+      "native_input": "arms/S12-narrow-20-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "149d21a140a959fedc2c1d4be39f3a2892a995b9d47baba4050f055c872e4020",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-05-Hard-L2": {
+      "target_key": "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f",
+      "native_input": "arms/S12-mid-05-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "d699eed58ccf7cda1936f1f4ac660ba20196e323d9378d6df150f5e010be1c2b",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-mid-05-D-Hard": {
+      "target_key": "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f",
+      "native_input": "arms/S3-mid-05-D-Hard/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "c69f88970eec2c1677fb8ed6c3bcd06a61ff7a98ac1a700bafb2868bbfb58a2f",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-mid-05-J-Hard": {
+      "target_key": "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f",
+      "native_input": "arms/S3-mid-05-J-Hard/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "0a3e12030747bb6f985c6c889bb286b2b7f5e50c48da39845e98f95ce2e8f465",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-05-Off-L2": {
+      "target_key": "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef",
+      "native_input": "arms/S12-mid-05-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "caccd6e3798bb34876669d50aea1a5645863980933a305351f0e92ce3cb65aa8",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-mid-05-D-Off": {
+      "target_key": "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef",
+      "native_input": "arms/S3-mid-05-D-Off/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "7f4025e383d82ac237750bbf81ef5c6e9424684859b75ff1fa7657572dce7644",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-mid-05-J-Off": {
+      "target_key": "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef",
+      "native_input": "arms/S3-mid-05-J-Off/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "8ae761e5b20eb725c5783f934080460a0bb18e059dfcf044be19d648b26d194c",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-20-Hard-L2": {
+      "target_key": "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f",
+      "native_input": "arms/S12-mid-20-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "483508d5830804f8c42557a8728b5298d57d8b09332fc50b399bbacb92376c9f",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-mid-20-D-Hard": {
+      "target_key": "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f",
+      "native_input": "arms/S3-mid-20-D-Hard/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "15cfb6a24f143ed95871e39ba8db708d62960e082e011124a905c94b53bc2d00",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-mid-20-J-Hard": {
+      "target_key": "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f",
+      "native_input": "arms/S3-mid-20-J-Hard/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "02eb5445de82a744b389de9b9fbd1ccb21b34347aaa3daf96a5b0345588da38b",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-20-Off-L2": {
+      "target_key": "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef",
+      "native_input": "arms/S12-mid-20-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "1d1232a4a1f60d09a26aa4c68923052fa2e0677a49a3b435ef16c2e4becb623f",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-mid-20-D-Off": {
+      "target_key": "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef",
+      "native_input": "arms/S3-mid-20-D-Off/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "65c7cd6fca70da26c42a6db6f564d63b33b54d203b05c045bfa6f57e112aee31",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-mid-20-J-Off": {
+      "target_key": "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef",
+      "native_input": "arms/S3-mid-20-J-Off/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "6c6e2c77f8c848f76bd645595de996d41ce949ea4b868fc2e9a3eeeacc598bfa",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-wide-05-Hard-L2": {
+      "target_key": "f03b220e1d4ebd24cd186304b8a9147dc37cad0069a07a57f01efa31728851c4",
+      "native_input": "arms/S12-wide-05-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "c2ec102195e362b18f2158374e2e53c88b9b00fe00f46104f839d7d79877cf09",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-wide-05-Off-L2": {
+      "target_key": "0ecd96dbdd2ef4a7640e47e179bb7e7b851ee4b4c2fd07b0e3b7ce454dea779c",
+      "native_input": "arms/S12-wide-05-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "3e3dadff7c00ad7cd95bd6f8cc5f5d5721af31ac03d752075fa5837f91cfd6ae",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-wide-20-Hard-L2": {
+      "target_key": "f03b220e1d4ebd24cd186304b8a9147dc37cad0069a07a57f01efa31728851c4",
+      "native_input": "arms/S12-wide-20-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "548ffe72d5a0d5740509c2ad2131e97304aa2617e6f545b707ef6a669a4e633d",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-wide-20-Off-L2": {
+      "target_key": "0ecd96dbdd2ef4a7640e47e179bb7e7b851ee4b4c2fd07b0e3b7ce454dea779c",
+      "native_input": "arms/S12-wide-20-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "40ea919ef57d59552166db34927cd9d1480174d43a1b4673bb51203e9340d022",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-soft-05-Hard-L2": {
+      "target_key": "7c976da4d7370132881df99b1a3697538c16145352315c2af295680be89e1664",
+      "native_input": "arms/S12-mid-soft-05-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "f88066f15cca2fff7b6547695b3c8cda62efac26b579198a547ce6f05d43bbd9",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-soft-05-Off-L2": {
+      "target_key": "3eb197a46f41e69116be5cbf8fd840e9e0ce919c610f01a8142d8432bc1e73fc",
+      "native_input": "arms/S12-mid-soft-05-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "049760bfb40a008362135236f15347ba0578e8df314e1b2615a9bc846c7cfa7e",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-soft-20-Hard-L2": {
+      "target_key": "7c976da4d7370132881df99b1a3697538c16145352315c2af295680be89e1664",
+      "native_input": "arms/S12-mid-soft-20-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "325a9684704643488fa2e6f322f25921d1d3d904dde28da2630066ac365b839e",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-soft-20-Off-L2": {
+      "target_key": "3eb197a46f41e69116be5cbf8fd840e9e0ce919c610f01a8142d8432bc1e73fc",
+      "native_input": "arms/S12-mid-soft-20-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "dcb7f8d4ec314cbf72dd89ccbaf55540003a8df463a79c0db6457610f5387862",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-sharp-05-Hard-L2": {
+      "target_key": "9ef9ad55861fe14fa4ca42b7033398ea64ed7af0f9d4e75735c49c982490f0e7",
+      "native_input": "arms/S12-mid-sharp-05-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "78e2fc76e04a80d560c41a34c263f913d4a0c6aa47990701ba064c1a819fa3ec",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-sharp-05-Off-L2": {
+      "target_key": "cec5ad618799aa9d9efda5c2cf33fb5eedb81ad85cafe174cac862b34f9981ef",
+      "native_input": "arms/S12-mid-sharp-05-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "5f45f9897b24907bf169c12233f9d9913564827761c94beee6edbc061c1b9531",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-sharp-20-Hard-L2": {
+      "target_key": "9ef9ad55861fe14fa4ca42b7033398ea64ed7af0f9d4e75735c49c982490f0e7",
+      "native_input": "arms/S12-mid-sharp-20-Hard-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "5286e1f6eca0b3eb8ea3c81375def5901a9c260716a4dfd3e125ee2757c4542a",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-mid-sharp-20-Off-L2": {
+      "target_key": "cec5ad618799aa9d9efda5c2cf33fb5eedb81ad85cafe174cac862b34f9981ef",
+      "native_input": "arms/S12-mid-sharp-20-Off-L2/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "323236f3ffe6003031e49ac7c8697469e22dd1bdc71512138179a16461ad7e23",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S12-complex-L2-05-Hard-L2": {
+      "target_key": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "native_input": "arms/S12-complex-L2-05-Hard-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "ec3831a3224af8124b1665ed30eb2eb5fbc247f8f2efb3f9d061db639909b46e",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-complex-L2-05-D-Hard": {
+      "target_key": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "native_input": "arms/S3-complex-L2-05-D-Hard/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "a7d85237987a4d4be61aaf43ee275c52c7b44213577eda0fbbdfbaf7acec23a9",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-complex-L2-05-J-Hard": {
+      "target_key": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "native_input": "arms/S3-complex-L2-05-J-Hard/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "367c5e2d8b7ab5d11daba5ea7b345cd1c8eae49d167bcfc69ecc616d33baf306",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S12-complex-L2-05-Off-L2": {
+      "target_key": "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684",
+      "native_input": "arms/S12-complex-L2-05-Off-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "46c3bdcdfd3fb24e6511686758837f3cb9c2b941d96cebaefa8b0fe80f1f7059",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-complex-L2-05-D-Off": {
+      "target_key": "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684",
+      "native_input": "arms/S3-complex-L2-05-D-Off/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "f23fa1c6b5d0191c6d8f59ad544a00d4e7d2978d5f936c0317ed04d2118ce305",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-complex-L2-05-J-Off": {
+      "target_key": "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684",
+      "native_input": "arms/S3-complex-L2-05-J-Off/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "7f0563e530b6b2fa3aa67c2f5b3d51d3c35253ecd48432901a220ea56a780307",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S12-complex-L2-20-Hard-L2": {
+      "target_key": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "native_input": "arms/S12-complex-L2-20-Hard-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "7f42dde675f0c29af47e657251aa1471f86ea87b5689deef52716171bd09c5d8",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-complex-L2-20-D-Hard": {
+      "target_key": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "native_input": "arms/S3-complex-L2-20-D-Hard/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "89dca4285ef4269c064fdd1a5ee33d6280f84b6acc4a6b2495451260440df05e",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-complex-L2-20-J-Hard": {
+      "target_key": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "native_input": "arms/S3-complex-L2-20-J-Hard/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "6eb9579151e01e2a2ada7104d380e34e29064893f2ae42eaf9be0d36329a39e1",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S12-complex-L2-20-Off-L2": {
+      "target_key": "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684",
+      "native_input": "arms/S12-complex-L2-20-Off-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "7b4aec902b98f4e1139821c23f86b8dc70b7f265d4259f032b36f56ff895b999",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-complex-L2-20-D-Off": {
+      "target_key": "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684",
+      "native_input": "arms/S3-complex-L2-20-D-Off/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "9cc685900d53d8bf25b3c674faf14f7c4d3123f61e3e28e143a11b10a91a24c1",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-complex-L2-20-J-Off": {
+      "target_key": "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684",
+      "native_input": "arms/S3-complex-L2-20-J-Off/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "0cb234fc1339511984f9a9b1e2c146e6cd5e6f839d4dd7f556fdf8c5b7268d94",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S12-double-05-Hard-L2": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S12-double-05-Hard-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "40e28713f27a93de8192336d0850e2e6c3363a6842f0d24ea9d5e723076a96f3",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S12-double-05-Hard-L5": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S12-double-05-Hard-L5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "bf933054d18475e8d37bf177b82aeccb889802662e40d26627727f449778ef6d",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-double-05-D-Hard": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S3-double-05-D-Hard/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "f0d25d2d7551520d9c7ce8e157653fb807597cd692a63801a8a7e35c2bd3a39c",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-double-05-J-Hard": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S3-double-05-J-Hard/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "97ad08c752fbdd2c1ee3c511e895541a2e449d8b573083af52134cfbc35dbd42",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S12-double-05-Off-L2": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S12-double-05-Off-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "e0b27687741766ae607f8616c4f60c36321a72f821978111b40d3577e47b32e2",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S12-double-05-Off-L5": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S12-double-05-Off-L5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "3918583b3a023a88678e3a97bf0700b4b7a7c111e5935a831012095e86853bca",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-double-05-D-Off": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S3-double-05-D-Off/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "5dff9571b77e8bd43257a5c74bc1344806ae2bd22f6ce4a37acc5d54bfa61652",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-double-05-J-Off": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S3-double-05-J-Off/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "b58f8bc36f4b6fad3cba5c78f8bfe101ee0e8c695c27df9fbedf3f274ad0a87c",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S12-double-20-Hard-L2": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S12-double-20-Hard-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "f7c3c037deb75079498787bf89c419128bc56083ff81183846fd491967cc2df4",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S12-double-20-Hard-L5": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S12-double-20-Hard-L5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "50c365bfcab37b84fa42cd4917582cd0b49f55ebce684d06c5014f27141ad8cf",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-double-20-D-Hard": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S3-double-20-D-Hard/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "29a868d3671c30040bebbd829cc22cd9fa4504a0d97e9d41b1f11ceaecf2e0a4",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-double-20-J-Hard": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S3-double-20-J-Hard/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "57e53cdf6e942de5aaebde990dc7fb9a8c68d3d251d1660a540e59a335906d2d",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S12-double-20-Off-L2": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S12-double-20-Off-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "e06b9cd5a4604cb7f4c322079ae5d776ff61e1bc865c1dd03bf188bc53d1f943",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S12-double-20-Off-L5": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S12-double-20-Off-L5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "643fc72323f83a5564fac8049ad8fe865adca43d1606a418c30460e2b682c5ec",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-double-20-D-Off": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S3-double-20-D-Off/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "33b816b5cdcac4b3048715cc5c16234843719e2c5c6b52a439fd07573ee72bcc",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-double-20-J-Off": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S3-double-20-J-Off/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "03de80b3c7c5939df4e26a53878fd7d590d14c5ba28295b48d261a4d97f460cf",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S-initial-fixed-Hard-L2": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/S-initial-fixed-Hard-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "4266aa96c5a8c01d91d21a06cdba7c6efeb3791c674d93ae40ecdb267de38bd2",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-initial-fixed-Hard-L4": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/S-initial-fixed-Hard-L4/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "09c28730399ebc4e58b7e8eec3a6a70a34e221cbe36419ba8144cb4b5fc40adf",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-initial-fixed-Hard-L5": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/S-initial-fixed-Hard-L5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "72c1a768a96716658c5dbe6648fe54f7d766777fb0ae3b2db4df3220edc1b8a3",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-initial-fixed-Off-L2": {
+      "target_key": "66b170c7cb37c656980193554284952fbecd81d2e271cd9d74b6481487f37c4b",
+      "native_input": "arms/S-initial-fixed-Off-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "ff7b75656a9eac8271f57056261b6c254a07f142e4f06e912391973862731c96",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-initial-fixed-Off-L4": {
+      "target_key": "66b170c7cb37c656980193554284952fbecd81d2e271cd9d74b6481487f37c4b",
+      "native_input": "arms/S-initial-fixed-Off-L4/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "15a2155f1e6d105fdeadd2c7530cf83e62473518381381f387476f36e5d9be10",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-initial-fixed-Off-L5": {
+      "target_key": "66b170c7cb37c656980193554284952fbecd81d2e271cd9d74b6481487f37c4b",
+      "native_input": "arms/S-initial-fixed-Off-L5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "0506b4db072e9a05da1ff3f7a2b320efa6bce2a166549001fe9ad2f01e2f4dbc",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-stall-fixed-Hard-L2": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/S-stall-fixed-Hard-L2/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "7b498e26f570a4cd392d3b4fdc4382108551d492db1b4d3e1dd2a5b8da23497b",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-stall-fixed-Hard-L4": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/S-stall-fixed-Hard-L4/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "b56f42dd78fd5d4b0bb78fbb3dc22e75344bb34074312cbf02393de9e7aff2d5",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-stall-fixed-Hard-L5": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/S-stall-fixed-Hard-L5/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "0b63197b51a6e3d2a8e12cd878cf84658d562561cf3d7efa8d5fb97b32fcd854",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-stall-fixed-Off-L2": {
+      "target_key": "66b170c7cb37c656980193554284952fbecd81d2e271cd9d74b6481487f37c4b",
+      "native_input": "arms/S-stall-fixed-Off-L2/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "a5d47c9955b8fe4b77558701a56e1169a1149ae753572a6d77bbfe8f38bc3507",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-stall-fixed-Off-L4": {
+      "target_key": "66b170c7cb37c656980193554284952fbecd81d2e271cd9d74b6481487f37c4b",
+      "native_input": "arms/S-stall-fixed-Off-L4/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "4597c021c15b133778a62196ace98725bf8297180f862752515732a1bf8f161a",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-stall-fixed-Off-L5": {
+      "target_key": "66b170c7cb37c656980193554284952fbecd81d2e271cd9d74b6481487f37c4b",
+      "native_input": "arms/S-stall-fixed-Off-L5/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "ef4d1fd77548c54e7c1158bd566aa438a6f728d0ee413f81921388a0f3079b08",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "S-initial-color-Hard-L2": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/S-initial-color-Hard-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "d3a203233bd921a21d94e38c7476c5b63df346f6835c841b88348cac76751e29",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-initial-color-Hard-L4": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/S-initial-color-Hard-L4/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "807a151a5093365af613af1fa4b2dfa347a24af3d4042a794031a52d4f0ef0a3",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-initial-color-Hard-L5": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/S-initial-color-Hard-L5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "53121b38252d2c2b59ea836dee227587e9073d7951ec3939a419cc35c4e92846",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-initial-color-Off-L2": {
+      "target_key": "cd81bf2fe02daa36499fa893197a88ebc99ec16ba7e168ad5c63c0e9425263a6",
+      "native_input": "arms/S-initial-color-Off-L2/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "935f8a881b6df8499532fc115f2a88fa99a36ad3e5ce49e4f068fe6adc02b55b",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-initial-color-Off-L4": {
+      "target_key": "cd81bf2fe02daa36499fa893197a88ebc99ec16ba7e168ad5c63c0e9425263a6",
+      "native_input": "arms/S-initial-color-Off-L4/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "88ca45fb213789975e455f36863f871afe5ab817e78bbd1fc19084b6b9984885",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-initial-color-Off-L5": {
+      "target_key": "cd81bf2fe02daa36499fa893197a88ebc99ec16ba7e168ad5c63c0e9425263a6",
+      "native_input": "arms/S-initial-color-Off-L5/frozen-render-inputs.json",
+      "source": "619e26fd40dd6dacdcd17f607a158a16adb3a68a513be7f7b19d8b870bd9fd30",
+      "sha256": "ce1b43884e9a02f6ff9586e5cd2cbe5c519b31acefdebddce127b0c30c66dec8",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-stall-color-Hard-L2": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/S-stall-color-Hard-L2/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "54024463062f750d52ed896f0f85883c8ec85eb510b2b7a0c66ff0196ead4902",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-stall-color-Hard-L4": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/S-stall-color-Hard-L4/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "d71d85b39d663a591881730407a5712acae60d1a0e7b1dec3273f1acd76914cb",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-stall-color-Hard-L5": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/S-stall-color-Hard-L5/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "eae3ae7062a7bffd9346cf75a847c9096d10153c845f2c3a40d41ea22135b70c",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-stall-color-Off-L2": {
+      "target_key": "cd81bf2fe02daa36499fa893197a88ebc99ec16ba7e168ad5c63c0e9425263a6",
+      "native_input": "arms/S-stall-color-Off-L2/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "a25006b039962a67ef2973d3cd0f469caa8db17fece7f29dd3d2fdc2e54a94cb",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-stall-color-Off-L4": {
+      "target_key": "cd81bf2fe02daa36499fa893197a88ebc99ec16ba7e168ad5c63c0e9425263a6",
+      "native_input": "arms/S-stall-color-Off-L4/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "6fd76a8104fba7a8636ef58522e02db99ced5549f4ae93316ec085faab39d1b3",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-stall-color-Off-L5": {
+      "target_key": "cd81bf2fe02daa36499fa893197a88ebc99ec16ba7e168ad5c63c0e9425263a6",
+      "native_input": "arms/S-stall-color-Off-L5/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "d2eeb9da38a8fe326ad832b9691af31d4432d246b3d81a0468f46a0abf88842a",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "C-high-complex": {
+      "target_key": "2fb0e304d2b82a5b4715b78444355ee26e05f4a664d69567568c1d80c9645aec",
+      "native_input": "arms/C-high-complex/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "b0b42609ff2b175686c5a76eb2f2cb1bc88321aee9f6a8641c56b5dcc643dadf",
+      "scene": "complex",
+      "origin": "S-long-complex-mix-p1-L0"
+    },
+    "C-low-complex": {
+      "target_key": "dd7e8b4fccee1fd8f6b2493fc91a0957ea289b5461edea3dd8aedc0a67c7b410",
+      "native_input": "arms/C-low-complex/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "b068df310579f1955e7d15433a10bc0915c389d75557fb2f775c42a7f83cd9ed",
+      "scene": "complex",
+      "origin": "S-long-complex-mix-C-p2-L0"
+    },
+    "C-independent-fixed": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/C-independent-fixed/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "a1875574082da834a2d47ba6a42411671f8a107bddb24de62fa320c3e2f79958",
+      "scene": "complex",
+      "origin": "S-long-independent-fixed-p1-L0"
+    },
+    "C-classroom-L6-off": {
+      "target_key": "d972ce1d42846e9f560983d9ddd881a0a65bfec43385f7e74c6d65ae5434d547",
+      "native_input": "arms/C-classroom-L6-off/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "5e03f4a029bdefb4da9275defb60e2c168ce8ff9893e23f13feb69c49438ae2e",
+      "scene": "classroom",
+      "origin": "R-L6-I-baseline"
+    },
+    "C-success-double-spot": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/C-success-double-spot/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "f4623f359053738f0567fab4590519822b5818560f4551878c25174015ed9ae6",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "C-mixed-fixed": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/C-mixed-fixed/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "14e17db3233c5e27c090ff3c0972b1485e2b1b3b2ae0f9e0a22d551bfc082d64",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "C-mixed-color": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/C-mixed-color/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "1a6de0e47d7143def46430a92ae2773bd2f222b196bcbcc07daf004f689c1999",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "C-complex-L2-stall": {
+      "target_key": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "native_input": "arms/C-complex-L2-stall/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "d02bdc4e72a952c91555e4e3d71026dca546e38fa262e486127493f4db101590",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "B1-three-point-V1": {
+      "target_key": "eb0cc095191373a30a32f57983c8e3f4b39e770d2c0a90d1b8ad19171ee6511b",
+      "native_input": "arms/B1-three-point-V1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "38c792c7b00315b30f46fc9cb7d8ab7e55c1f48bbf9398915eb0d08e4092f7fc",
+      "scene": "room",
+      "origin": "OB-point-room-32011-20"
+    },
+    "B1-three-point-V3": {
+      "target_key": "eb0cc095191373a30a32f57983c8e3f4b39e770d2c0a90d1b8ad19171ee6511b",
+      "native_input": "arms/B1-three-point-V3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "9ee982716d34fa78b1f0bbefbc81ffcfea5ff04beb08aadda30e8045dca27092",
+      "scene": "room",
+      "origin": "OB-point-room-32011-20"
+    },
+    "B1-seven-point-V1": {
+      "target_key": "2712e1231437a92f278f0395e4f6b74814f74d177d418b7dea844a9faf3b6f23",
+      "native_input": "arms/B1-seven-point-V1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "f629d355c3f4c7b4f567b5fe334f72d82586c09a54cc5420252f1015b01a5899",
+      "scene": "complex",
+      "origin": "R-OK20-baseline"
+    },
+    "B1-seven-point-V3": {
+      "target_key": "2712e1231437a92f278f0395e4f6b74814f74d177d418b7dea844a9faf3b6f23",
+      "native_input": "arms/B1-seven-point-V3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "fde32475f4746be1c6de3758d0f3997d9d7f9a0b61a354acc2eb4228e13b7573",
+      "scene": "complex",
+      "origin": "R-OK20-baseline"
+    },
+    "B1-double-spot-V1": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/B1-double-spot-V1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "0b5fba5ed2284c7f871e16801e59b3cfa1e6e6457feb7700496801e64bed311f",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "B1-double-spot-V3": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/B1-double-spot-V3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "94577d7c3cbc02390ed9163fe043e9bad180e9041081771d4fc54dee66306455",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "B1-mixed-V1": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/B1-mixed-V1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "d5dbe50bf1a410e76c1ebb54be4c7cd882f58bf302c37555a676ed4b512e289a",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "B1-mixed-V3": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/B1-mixed-V3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "024456e86ce21e55f36e06c44e25315313326f3b14f1bff5e91ac7ed463cffe7",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "B2-room-32011-100": {
+      "target_key": "eb0cc095191373a30a32f57983c8e3f4b39e770d2c0a90d1b8ad19171ee6511b",
+      "native_input": "arms/B2-room-32011-100/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "99402e5903d437ad7a79172e05403d9746f98077a14dae3175073b3149fddbde",
+      "scene": "room",
+      "origin": "OB-point-room-32011-20"
+    },
+    "B2-room-32011-200": {
+      "target_key": "eb0cc095191373a30a32f57983c8e3f4b39e770d2c0a90d1b8ad19171ee6511b",
+      "native_input": "arms/B2-room-32011-200/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "9e61aa5f0e95a6448168e0451a54e9954816ee05e3e638f5c184861cb965cd1e",
+      "scene": "room",
+      "origin": "OB-point-room-32011-20"
+    },
+    "B2-room-32017-100": {
+      "target_key": "eb0cc095191373a30a32f57983c8e3f4b39e770d2c0a90d1b8ad19171ee6511b",
+      "native_input": "arms/B2-room-32017-100/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "66397c8956b2a108501bad8b4b9bacb53e8587585bf2be27876b6ccc3aa2c54e",
+      "scene": "room",
+      "origin": "OB-point-room-32017-20"
+    },
+    "B2-room-32017-200": {
+      "target_key": "eb0cc095191373a30a32f57983c8e3f4b39e770d2c0a90d1b8ad19171ee6511b",
+      "native_input": "arms/B2-room-32017-200/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "14be03ff6703906cc3d4f63bf3ab1d85ff9a0d66fabc833d307d8ae16880aa34",
+      "scene": "room",
+      "origin": "OB-point-room-32017-20"
+    },
+    "B2-complex-32011-100": {
+      "target_key": "d5d04372c0872ed911222f2fa873508a84bcff8343f3185d3e0a7567db229c6d",
+      "native_input": "arms/B2-complex-32011-100/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "ab59b15fb97023bfbe761b679291f5cdd1bd8429854aca35067b5921a31f1418",
+      "scene": "complex",
+      "origin": "OB-point-complex-32011-20"
+    },
+    "B2-complex-32011-200": {
+      "target_key": "d5d04372c0872ed911222f2fa873508a84bcff8343f3185d3e0a7567db229c6d",
+      "native_input": "arms/B2-complex-32011-200/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "c2e5c446efee09ce831d7b71dd629a1d7d204ebe5d958c5c0cd45717715b2bdb",
+      "scene": "complex",
+      "origin": "OB-point-complex-32011-20"
+    },
+    "B2-complex-32017-100": {
+      "target_key": "d5d04372c0872ed911222f2fa873508a84bcff8343f3185d3e0a7567db229c6d",
+      "native_input": "arms/B2-complex-32017-100/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "b79ebe1c77d7565b6436f95ef9ec350f05f91ddcd971553b79da8c077f613d96",
+      "scene": "complex",
+      "origin": "OB-point-complex-32017-20"
+    },
+    "B2-complex-32017-200": {
+      "target_key": "d5d04372c0872ed911222f2fa873508a84bcff8343f3185d3e0a7567db229c6d",
+      "native_input": "arms/B2-complex-32017-200/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "99322d4571c55d55178f3b76946b73fc83a373d00fc200df011e517969803184",
+      "scene": "complex",
+      "origin": "OB-point-complex-32017-20"
+    },
+    "U-ok20-U1": {
+      "target_key": "2712e1231437a92f278f0395e4f6b74814f74d177d418b7dea844a9faf3b6f23",
+      "native_input": "arms/U-ok20-U1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "46d91c321547a4a83512559e84b7149c1706fb4a06274e7a00db965d5dd7a00b",
+      "scene": "complex",
+      "origin": "R-OK20-baseline"
+    },
+    "U-ok20-U3": {
+      "target_key": "2712e1231437a92f278f0395e4f6b74814f74d177d418b7dea844a9faf3b6f23",
+      "native_input": "arms/U-ok20-U3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "1ac7c0a55f77235bbc3ed68a088c9d1972f2de0914c1dd0ab7e3a737c3cbd5b6",
+      "scene": "complex",
+      "origin": "R-OK20-baseline"
+    },
+    "U-point-color-U0": {
+      "target_key": "6dc482abf8dfc1df60631f0b150ce071383b6c9e4a877adacc7f252a45a80b07",
+      "native_input": "arms/U-point-color-U0/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "580db21edf99eb0a978270949c8155db277762c2935ef0300f354a24550eb100",
+      "scene": "complex",
+      "origin": "R-color-full-4211-xyziuv-baseline"
+    },
+    "U-point-color-U1": {
+      "target_key": "6dc482abf8dfc1df60631f0b150ce071383b6c9e4a877adacc7f252a45a80b07",
+      "native_input": "arms/U-point-color-U1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "59f6a27f159757c7e5b135c069b49a4c7008e530af73f32a131a6d3dc6e1036c",
+      "scene": "complex",
+      "origin": "R-color-full-4211-xyziuv-baseline"
+    },
+    "U-point-color-U2": {
+      "target_key": "6dc482abf8dfc1df60631f0b150ce071383b6c9e4a877adacc7f252a45a80b07",
+      "native_input": "arms/U-point-color-U2/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "c7033076c0322a896e6e5260d59d6279c89ac4638f9b7673667de2c774e8d0bb",
+      "scene": "complex",
+      "origin": "R-color-full-4211-xyziuv-baseline"
+    },
+    "U-point-color-U3": {
+      "target_key": "6dc482abf8dfc1df60631f0b150ce071383b6c9e4a877adacc7f252a45a80b07",
+      "native_input": "arms/U-point-color-U3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "5378c005c4b0faf37cb70b78097dd5670e118619eaf1a4458c4c00aeeba1ce7b",
+      "scene": "complex",
+      "origin": "R-color-full-4211-xyziuv-baseline"
+    },
+    "U-double-U1": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/U-double-U1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "21db0a3143c1625a57c6bd68d57c12f1a49992778c5283d1a05021931a11d8d3",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "U-double-U2": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/U-double-U2/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "b0c507322c9f56e91ddb0f20439e792f886c7de398e7a66065c87c5e2e68ff36",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "U-double-U3": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/U-double-U3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "e8d43e414521e6ff0ccf5bd6a8ff0718c87ac8883f0d5facb3dc1ab0e99485e6",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "U-mix-fixed-U0": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/U-mix-fixed-U0/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "f32f6622721f09fc6de0c40dcb7bd4eafd4683ac12db1a0edc1795dffe1e20a0",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "U-mix-fixed-U1": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/U-mix-fixed-U1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "1b426c7d6c40f5b516829988d4134cca68f6055f7d225883e0405f30f9a05a7b",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "U-mix-fixed-U3": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/U-mix-fixed-U3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "16087958d53832d8c84fa64e06dd7568d6e17a0391ae952741b47abd4cc1703c",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "U-mix-color-U0": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U-mix-color-U0/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "b6ccdbbc7d4ca60c0b91e6cda8c75623b2ce43972a3832a26a03aa0fd3ba6a32",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "U-mix-color-U1": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U-mix-color-U1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "e617ef5845138ab0ccc17821f7d4c806a3a7cb1618479721a0322790361da8af",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "U-mix-color-U2": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U-mix-color-U2/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "fc52222238a38ac4dfcff7a7d58e257c4ece2c3a835565f057a7ce7f5d4a7879",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "U-mix-color-U3": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U-mix-color-U3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "6f83e11a87f90ea23d3fc8b87d1dd0fd10b363f5a440167c33fb49c48abe5bf6",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "U-mix-axis-U1": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U-mix-axis-U1/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "e6bbd5e5ec040a0fe44c3c300d816f553872b7ab756503d83bfce5d0f6f34f2f",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "U-mix-axis-U2": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U-mix-axis-U2/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "63f051f62a652102ffdb90d78e77314c9fcc12d283b75fee33710624dd6eef25",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "U-mix-axis-U3": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U-mix-axis-U3/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "97ea3154a66e640aca65962c2ec90d589d336251afa2b1dd1f063cbefe1835b1",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "U-parity-28D": {
+      "target_key": "2712e1231437a92f278f0395e4f6b74814f74d177d418b7dea844a9faf3b6f23",
+      "native_input": "arms/U-parity-28D/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "e13b92f3bfc1e0308785072d1435e66da4dca964f8035c91e93c6bc7bfd6e25f",
+      "scene": "complex",
+      "origin": "R-OK20-baseline"
+    },
+    "U-parity-34D": {
+      "target_key": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "native_input": "arms/U-parity-34D/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "ed844647680e4e0f684fd9873fae59d259d312f79663156bb7159e10f51c3292",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-fixed-2411-10-L0"
+    },
+    "U-parity-48D": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U-parity-48D/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "ca9700a8c6a5d1499b658b819e38a5e725b5cedaf84aadc39fb999adaf7befa1",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2421-10-L0"
+    },
+    "S-saturation-Hard": {
+      "target_key": "9abb9c7e3e49a735d99b4d1ab8787c37f94e8c8aef5728d7cc7f37b33f4e34b9",
+      "native_input": "arms/S-saturation-Hard/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "cb2d69591c94aed87729ff0cb68b11337a5cf3d4c46d6b91689fdd33342a27b3",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S-saturation-Off": {
+      "target_key": "8439d5fddfb0a0a5e5c860ff27b11d5a88f027cfdfe5273b49259badf012f9c1",
+      "native_input": "arms/S-saturation-Off/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "57342e9c4ea25f1b2690e09d7fef5dea4bba4630162ca4a03b84dd120c6c3387",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-block-mid-05-J-Hard": {
+      "target_key": "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f",
+      "native_input": "arms/S3-block-mid-05-J-Hard/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "4aaa2a3a4ff242526a2bddf809b30e902f0e4f6f34fb626fec92c5335e01a345",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-block-mid-05-J-Off": {
+      "target_key": "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef",
+      "native_input": "arms/S3-block-mid-05-J-Off/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "83ef2e34226b8b2a82f8563eecd075860a04bd4c0583661b0d11446e0b399fe6",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-block-mid-20-J-Hard": {
+      "target_key": "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f",
+      "native_input": "arms/S3-block-mid-20-J-Hard/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "29b507c9dbe7f684eccd31ec017e2443a42441f682c10f227801aa32910666c1",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-block-mid-20-J-Off": {
+      "target_key": "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef",
+      "native_input": "arms/S3-block-mid-20-J-Off/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "55f54c49c87ffd8436a59c035670669ac0f51aa79c7bb081b2b06a72a9bc18c2",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p1-L0"
+    },
+    "S3-block-complex-L2-05-J-Hard": {
+      "target_key": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "native_input": "arms/S3-block-complex-L2-05-J-Hard/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "9ad7d8e3d257b92d2ae84d852dcef1fd6bdec1993b0a9aedac4b8bf5d29c6a4e",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-block-complex-L2-05-J-Off": {
+      "target_key": "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684",
+      "native_input": "arms/S3-block-complex-L2-05-J-Off/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "6c079a0ae687961c5540f3a3d5cecbff16f553e3e0a033cf1ac47ef7014a89da",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-block-complex-L2-20-J-Hard": {
+      "target_key": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "native_input": "arms/S3-block-complex-L2-20-J-Hard/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "b9466824577578505febe8b4d180ec92eb8348c31bd0134c38d91254b4370e4d",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-block-complex-L2-20-J-Off": {
+      "target_key": "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684",
+      "native_input": "arms/S3-block-complex-L2-20-J-Off/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "7b9186decd2e15695360bbc32c67a2639a24244f41fe554200ca73cdcf6b206e",
+      "scene": "complex",
+      "origin": "S-long-complex-S3-C-L2-p1-L0"
+    },
+    "S3-block-double-05-J-Hard": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S3-block-double-05-J-Hard/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "6d32919c0883c19d7301debfdf6675d699799e80204452cfe5bffd6e287bd254",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-block-double-05-J-Off": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S3-block-double-05-J-Off/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "d1754ee10eba03ea36b31a00d5d96be8f918eee6759811b0d633f19c1b734634",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-block-double-20-J-Hard": {
+      "target_key": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "native_input": "arms/S3-block-double-20-J-Hard/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "8e1a36cb02a8638ff6dd9391dd0a9eab28b49c7da4c2bba4129f6f6b6c10883f",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "S3-block-double-20-J-Off": {
+      "target_key": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "native_input": "arms/S3-block-double-20-J-Off/frozen-render-inputs.json",
+      "source": "6bc75a31d1d804c7aca3eb71a13045bfbc7a8ddef45562479f0de15d4003aac2",
+      "sha256": "bb2fe04359599467e8489a08c2666df8eeeb626e50d117ccfb04b5dd48a249ab",
+      "scene": "complex",
+      "origin": "S-long-complex-double-C-p2-L0"
+    },
+    "U_confirmation-1-U0": {
+      "target_key": "aae4273fc4363da5fe46c07344abeb0b8e05584057d8c35610078a30e7c0abc4",
+      "native_input": "arms/U_confirmation-1-U0/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "1c6c852b9c173cc5770039c453291be89d79ba7585aa82670aa560a7e0ae2251",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p2-L0"
+    },
+    "U_confirmation-1-U1": {
+      "target_key": "aae4273fc4363da5fe46c07344abeb0b8e05584057d8c35610078a30e7c0abc4",
+      "native_input": "arms/U_confirmation-1-U1/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "2c52be2cb09ed809ec3f2564292ae1525c15875e63bc14e277c5812ec363d9a9",
+      "scene": "room",
+      "origin": "D-confirm-confirm-room-color-p2-L0"
+    },
+    "U_confirmation-2-U0": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U_confirmation-2-U0/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "d8d1a0e5f29907723513900d0621c677367f9d89c9e135122039f65be4875166",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    },
+    "U_confirmation-2-U1": {
+      "target_key": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "native_input": "arms/U_confirmation-2-U1/frozen-render-inputs.json",
+      "source": "c3092e04e2a5791a5f32fd18244832428f1b09cd4b049966db02c2bdeb60bd1f",
+      "sha256": "aefbb400393766d8f677da759d93769e642e50587dfe221200301c2d57696089",
+      "scene": "complex",
+      "origin": "D-envelope-envelope-color-2427-10-L0"
+    }
+  },
+  "targets": {
+    "2712e1231437a92f278f0395e4f6b74814f74d177d418b7dea844a9faf3b6f23": {
+      "id": "2712e1231437a92f278f0395e4f6b74814f74d177d418b7dea844a9faf3b6f23",
+      "hash": "f5863062c938405c456789b3fbe852d3cc71c569025c09b6d70b95bdef8f8186",
+      "framesSha256": "5965473462ea4cc62fc07a21f15e40ec10833bcd6254eaf9d65f589f0afb6d60",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.38417816162109375,
+      "repeat": 0.0
+    },
+    "6dc482abf8dfc1df60631f0b150ce071383b6c9e4a877adacc7f252a45a80b07": {
+      "id": "6dc482abf8dfc1df60631f0b150ce071383b6c9e4a877adacc7f252a45a80b07",
+      "hash": "aa015f784babfdf26dc8539a2ef2b9d33b318c3951cadbcc4db2eb94d40072b4",
+      "framesSha256": "679b20dc93bfbe2cc6c7ed24661ad38a69e365ff8880d1b2ecd3803803134255",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.4450991451740265,
+      "repeat": 0.0
+    },
+    "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac": {
+      "id": "071fc57d3aa87f22facff63c68c0b4f091975d5b612f19736757d98c48b844ac",
+      "hash": "7b4ca4de8f02e1f5fb30a805b56b9e5ba7ed47398838387aed17efa86c30d8d0",
+      "framesSha256": "7e80b62d0286917c3cec624902621bdfba4c103787daceb3cc7d9ce51f7cbacf",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.30251964926719666,
+      "repeat": 0.0
+    },
+    "aae4273fc4363da5fe46c07344abeb0b8e05584057d8c35610078a30e7c0abc4": {
+      "id": "aae4273fc4363da5fe46c07344abeb0b8e05584057d8c35610078a30e7c0abc4",
+      "hash": "66a61096fc1e4cf1d4af7517e958ff530d03ea7c25e277172bcef67ae3178389",
+      "framesSha256": "1c45438619516c126b050f0d374cb499827845b5d2464686bd2ac5d703fec2cc",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.5696483254432678,
+      "repeat": 0.0
+    },
+    "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a": {
+      "id": "be830ea1cb88bf2d55d1041c6af77fd5d652e143f0354ae2126d1694d1088c1a",
+      "hash": "433ed1b7f2c0df765e0420dfd3be968359a710d23cbecb18874252ec7cb53770",
+      "framesSha256": "0a978923f6475505f261ecfa7a63dcd42742d65edb8f080dd01db21154be2fc7",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.2563629150390625,
+      "repeat": 0.0
+    },
+    "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f": {
+      "id": "c38cf10b16ef49dcd3de2535e7e6411cd7467e32233fc93e92c786c1b1c0777f",
+      "hash": "4cc851cb722134b8e493c5c1e8955b32e2c3bd2ca0856def786cab2eb6239c2a",
+      "framesSha256": "78b55ca601fb3a9ea513d5f6f2a9f025cd545ab23bbd65e319293aaeb63bcd77",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.26146215200424194,
+      "repeat": 0.0
+    },
+    "9abb9c7e3e49a735d99b4d1ab8787c37f94e8c8aef5728d7cc7f37b33f4e34b9": {
+      "id": "9abb9c7e3e49a735d99b4d1ab8787c37f94e8c8aef5728d7cc7f37b33f4e34b9",
+      "hash": "2d78708452fb69f384215a183867c09d88085f86edd27a7023062bc4a5d0cd10",
+      "framesSha256": "511d32fcd91093ec0eb8c73f801dbf0f74df9b0eece732868ebab33a2cd2239c",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.0008881479734554887,
+      "repeat": 0.0
+    },
+    "8439d5fddfb0a0a5e5c860ff27b11d5a88f027cfdfe5273b49259badf012f9c1": {
+      "id": "8439d5fddfb0a0a5e5c860ff27b11d5a88f027cfdfe5273b49259badf012f9c1",
+      "hash": "2d78708452fb69f384215a183867c09d88085f86edd27a7023062bc4a5d0cd10",
+      "framesSha256": "511d32fcd91093ec0eb8c73f801dbf0f74df9b0eece732868ebab33a2cd2239c",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.0008881479734554887,
+      "repeat": 0.0
+    },
+    "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f": {
+      "id": "07dbb813e0e504a170e69d2abb08f083f1778baf68e5fc01856ad873d42c649f",
+      "hash": "37cc0137f8c0de7d43af7b29b4cce9b80b39327e4c93e1dff524fcc08092c9e2",
+      "framesSha256": "881541914b7b47e13a276d8c8a3e13e8d61601317c957573bd20661541f6b78c",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.0008881479734554887,
+      "repeat": 0.0
+    },
+    "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef": {
+      "id": "41a5576a71e583ed6389a05f88462eb49cccb11fe9c7641f6dde81352ae9f3ef",
+      "hash": "37cc0137f8c0de7d43af7b29b4cce9b80b39327e4c93e1dff524fcc08092c9e2",
+      "framesSha256": "881541914b7b47e13a276d8c8a3e13e8d61601317c957573bd20661541f6b78c",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.0008881479734554887,
+      "repeat": 0.0
+    },
+    "f03b220e1d4ebd24cd186304b8a9147dc37cad0069a07a57f01efa31728851c4": {
+      "id": "f03b220e1d4ebd24cd186304b8a9147dc37cad0069a07a57f01efa31728851c4",
+      "hash": "6fd77eac9403f9b7b3a5b2bcfde0c8f3ce64310b485bc31a494aa1a1dbb8b17c",
+      "framesSha256": "dceecc7e0a5713d899d5ec9c6889131fbb29c98b262ba3709f268e6fbbed0735",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.038169462233781815,
+      "repeat": 0.0
+    },
+    "0ecd96dbdd2ef4a7640e47e179bb7e7b851ee4b4c2fd07b0e3b7ce454dea779c": {
+      "id": "0ecd96dbdd2ef4a7640e47e179bb7e7b851ee4b4c2fd07b0e3b7ce454dea779c",
+      "hash": "6fd77eac9403f9b7b3a5b2bcfde0c8f3ce64310b485bc31a494aa1a1dbb8b17c",
+      "framesSha256": "dceecc7e0a5713d899d5ec9c6889131fbb29c98b262ba3709f268e6fbbed0735",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.038169462233781815,
+      "repeat": 0.0
+    },
+    "7c976da4d7370132881df99b1a3697538c16145352315c2af295680be89e1664": {
+      "id": "7c976da4d7370132881df99b1a3697538c16145352315c2af295680be89e1664",
+      "hash": "8f1a8c07124a5ea8af4319816d412216671c648776137614f9b120c63d35783f",
+      "framesSha256": "89431dd3d6cac1cad32cb39e2c603208f81e5c2f8887eaae689d0f1fac0c2e51",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.0008881479734554887,
+      "repeat": 0.0
+    },
+    "3eb197a46f41e69116be5cbf8fd840e9e0ce919c610f01a8142d8432bc1e73fc": {
+      "id": "3eb197a46f41e69116be5cbf8fd840e9e0ce919c610f01a8142d8432bc1e73fc",
+      "hash": "8f1a8c07124a5ea8af4319816d412216671c648776137614f9b120c63d35783f",
+      "framesSha256": "89431dd3d6cac1cad32cb39e2c603208f81e5c2f8887eaae689d0f1fac0c2e51",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.0008881479734554887,
+      "repeat": 0.0
+    },
+    "9ef9ad55861fe14fa4ca42b7033398ea64ed7af0f9d4e75735c49c982490f0e7": {
+      "id": "9ef9ad55861fe14fa4ca42b7033398ea64ed7af0f9d4e75735c49c982490f0e7",
+      "hash": "bd2de178776593dfc03ff4b4ad2f4de480359fbb5c56663337e102bc28ce71de",
+      "framesSha256": "d0893908e74baa5ef0cfb249eebadded680a36323a3c00487306dcf1fdc8afbe",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.0008881479734554887,
+      "repeat": 0.0
+    },
+    "cec5ad618799aa9d9efda5c2cf33fb5eedb81ad85cafe174cac862b34f9981ef": {
+      "id": "cec5ad618799aa9d9efda5c2cf33fb5eedb81ad85cafe174cac862b34f9981ef",
+      "hash": "bd2de178776593dfc03ff4b4ad2f4de480359fbb5c56663337e102bc28ce71de",
+      "framesSha256": "d0893908e74baa5ef0cfb249eebadded680a36323a3c00487306dcf1fdc8afbe",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.0008881479734554887,
+      "repeat": 0.0
+    },
+    "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3": {
+      "id": "abcccd7466d31b405a6c87d3164cf70eaba9fe5a6f063306bc09d8a5602addd3",
+      "hash": "31d6cbbec66db3cf8544127e16c73143e22ba0d9fe1ff8c00b24c039ca339f80",
+      "framesSha256": "938fc457b591e6b27358acfd9882d8148b90941f0792961291e4b09cd11f2bb4",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.3591502010822296,
+      "repeat": 0.0
+    },
+    "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684": {
+      "id": "a313bfc6076c00868a78fbb79b1907f7893a2f6979e5a75262bafd4227572684",
+      "hash": "a2a2939494ba05c094f8ce4d1a3979b488829afdb1d42a2048b936689ba030ed",
+      "framesSha256": "82c513128690f0809c69f93e41dceeb3b6782f0559e375fe7718456140bf0794",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.40238887071609497,
+      "repeat": 0.0
+    },
+    "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2": {
+      "id": "d41a07d05517f4cc0c605f9b1bc448f858f6cbb87b1ca167a7418496f5b60cb2",
+      "hash": "ce694d1f5543663e435041529987613a62f38e25d09e2c4297a2829f89a6a55d",
+      "framesSha256": "1d1f0ab7b93bdc4bf57e88de9c9f49fa21020da68d4d0d24a3b497bcf7098730",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.3384425640106201,
+      "repeat": 0.0
+    },
+    "66b170c7cb37c656980193554284952fbecd81d2e271cd9d74b6481487f37c4b": {
+      "id": "66b170c7cb37c656980193554284952fbecd81d2e271cd9d74b6481487f37c4b",
+      "hash": "860a86903026e47919e3b72c21c3d4f000440baa55953a08b345c23b9dc935d2",
+      "framesSha256": "52969f7c516b1fb7479d03965d851e28b0c692de440f43d5bcd0477b3c773db3",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.2704099416732788,
+      "repeat": 0.0
+    },
+    "cd81bf2fe02daa36499fa893197a88ebc99ec16ba7e168ad5c63c0e9425263a6": {
+      "id": "cd81bf2fe02daa36499fa893197a88ebc99ec16ba7e168ad5c63c0e9425263a6",
+      "hash": "d1b810601dcf0cea08e8113f69f3e0e6e2948605f749e5a793126a198395ad2c",
+      "framesSha256": "b2315e5a35a64225f2d037ba49280b6fe80951a505a2e2445081cdd244b8e968",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.3161281645298004,
+      "repeat": 0.0
+    },
+    "2fb0e304d2b82a5b4715b78444355ee26e05f4a664d69567568c1d80c9645aec": {
+      "id": "2fb0e304d2b82a5b4715b78444355ee26e05f4a664d69567568c1d80c9645aec",
+      "hash": "9c48a695b150e062c56642b4ac71eac9d2ca29a2e2db0aa1448d1ecdccaedd8b",
+      "framesSha256": "197aebd0115c826a96e3f12b9b1a9166f35a1c100ad8ff9ab9f4cc3d27ecfa5c",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.22159017622470856,
+      "repeat": 0.0
+    },
+    "dd7e8b4fccee1fd8f6b2493fc91a0957ea289b5461edea3dd8aedc0a67c7b410": {
+      "id": "dd7e8b4fccee1fd8f6b2493fc91a0957ea289b5461edea3dd8aedc0a67c7b410",
+      "hash": "ccaf4b7baa3873e5866087b15850736758e89b3b76597bfaa44a13adb023b638",
+      "framesSha256": "2883d503769d830444fbc189b3ac015677f5dc1e451460e452414ab391da4651",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.24972042441368103,
+      "repeat": 0.0
+    },
+    "d972ce1d42846e9f560983d9ddd881a0a65bfec43385f7e74c6d65ae5434d547": {
+      "id": "d972ce1d42846e9f560983d9ddd881a0a65bfec43385f7e74c6d65ae5434d547",
+      "hash": "4c78be98c6a8dbbb0e4e876384ba49f73776aa2681788609e471ac3b13e573ed",
+      "framesSha256": "bb9c8f49935bce725df8d7b7ab2f88e4abbf69f4202174688116cfb18fca676f",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.27975475788116455,
+      "repeat": 0.0
+    },
+    "eb0cc095191373a30a32f57983c8e3f4b39e770d2c0a90d1b8ad19171ee6511b": {
+      "id": "eb0cc095191373a30a32f57983c8e3f4b39e770d2c0a90d1b8ad19171ee6511b",
+      "hash": "47c8bcf0e9b8e51af98f9c75643b3f4e3c52c2e37cc02307e8afd74335d7d07b",
+      "framesSha256": "814afca33e8e04fcec2095c5470a09ca0134029127065ea1ad41ac641f5044c4",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.48195523023605347,
+      "repeat": 0.0
+    },
+    "d5d04372c0872ed911222f2fa873508a84bcff8343f3185d3e0a7567db229c6d": {
+      "id": "d5d04372c0872ed911222f2fa873508a84bcff8343f3185d3e0a7567db229c6d",
+      "hash": "50632cd2a3d71cd0fb3ff161b36b89069053f94780b9d297d298115b3bb5e531",
+      "framesSha256": "4cb9fce2283da7a2eabd5cd71cc54a7c6a309ae579092cdf2a6732e680104038",
+      "unity": "2022.3.62f3c1",
+      "gpu": "NVIDIA GeForce GTX 1060 6GB",
+      "driver": "Direct3D 11.0 [level 11.1]",
+      "api": "Direct3D11",
+      "targetCameras": 14,
+      "scale": 0.11710941791534424,
+      "repeat": 0.0
+    }
+  },
+  "target_storage": "Native linear HDR generated/installed by runner; target and camera hashes retained per arm.",
+  "reference": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65"
+}
