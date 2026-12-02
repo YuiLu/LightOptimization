@@ -36,8 +36,21 @@
     "criteria": ">=80% whole-rig recovery with adequate independent GT and CI support"
   },
   "O-B-far": {
-    "status": "not_triggered",
-    "reason": "No genuine E32-C input distribution available"
+    "status": "pass",
+    "triggered": true,
+    "counts": {
+      "pass": 4,
+      "fail": 0,
+      "blocked": 0
+    },
+    "ranked_positions_above_cm": {
+      "5": 16,
+      "10": 16,
+      "20": 16,
+      "30": 16,
+      "60": 16
+    },
+    "ranked_candidates": 16
   },
   "O-B-view-pairs": {
     "status": "not_triggered",
@@ -59,9 +72,23 @@
     "reason": "Requires six complete fixed scans and repeat verification in at least two failures with a better equal-cost endpoint"
   },
   "O-D": {
-    "status": "blocked",
+    "status": "pass",
     "expected": 4,
-    "reason": "No verified E32-C handoff with candidate rig, target, cameras, legal-domain and backend receipt"
+    "completed": 4,
+    "counts": {
+      "pass": 2,
+      "fail": 2,
+      "blocked": 0
+    },
+    "matching_inputs": 4,
+    "historical_receipts_reused": false,
+    "new_method_status": "not_triggered",
+    "selection_roles": {
+      "success_control": "pass",
+      "failure_high_residual": "fail",
+      "failure_low_residual": "pass",
+      "displaced_candidate": "fail"
+    }
   },
   "new_recovery_counts": {
     "O-R": {
@@ -88,6 +115,21 @@
       "pass": 0,
       "fail": 0,
       "blocked": 0
+    },
+    "O-D": {
+      "pass": 2,
+      "fail": 2,
+      "blocked": 0
+    },
+    "O-B-C-matched": {
+      "pass": 11,
+      "fail": 1,
+      "blocked": 0
+    },
+    "O-B-far": {
+      "pass": 4,
+      "fail": 0,
+      "blocked": 0
     }
   },
   "O-A-seed-repeat": {
@@ -104,5 +146,96 @@
     ],
     "reason": "The two archived directions at 10cm give the same A0 recovery outcome within each GT; no seed dependence was established."
   },
-  "superseded_zero_optimization_preflights": 12
+  "superseded_zero_optimization_preflights": 12,
+  "O-B-C-matched": {
+    "status": "pass",
+    "expected": 12,
+    "counts": {
+      "pass": 11,
+      "fail": 1,
+      "blocked": 0
+    },
+    "prior_camera_comparison": {
+      "room": {
+        "camera_id": 0,
+        "previous_pose": [
+          -0.7233555316925049,
+          -1.862645149230957e-09,
+          0.6904757022857666,
+          -0.006575822830200195,
+          -0.060309164226055145,
+          0.996178150177002,
+          -0.06318102777004242,
+          -1.1703028678894043,
+          0.6878368854522705,
+          0.08734436333179474,
+          0.7205910682678223,
+          -4.398334980010986,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "c_pose": [
+          -0.7071068286895752,
+          0.0,
+          0.7071067690849304,
+          -0.10606575012207031,
+          -0.08012574166059494,
+          0.9935591220855713,
+          -0.08012574911117554,
+          -1.0552558898925781,
+          0.7025523781776428,
+          0.1133149117231369,
+          0.7025525569915771,
+          -4.426080703735352,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "previous_matches_c_pose": false
+      },
+      "complex": {
+        "camera_id": 0,
+        "previous_pose": [
+          -0.683941125869751,
+          0.0,
+          0.7295371890068054,
+          0.1732652187347412,
+          -0.06625315546989441,
+          0.9958677291870117,
+          -0.06211233139038086,
+          -1.1351028680801392,
+          0.7265225052833557,
+          0.09081532061100006,
+          0.681114912033081,
+          -4.620229721069336,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "c_pose": [
+          -0.683941125869751,
+          3.725290298461914e-09,
+          0.7295372486114502,
+          0.1732649803161621,
+          -0.06625315546989441,
+          0.9958677291870117,
+          -0.062112338840961456,
+          -1.1351028680801392,
+          0.7265225648880005,
+          0.09081532806158066,
+          0.681114912033081,
+          -4.620229721069336,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "previous_matches_c_pose": true
+      }
+    }
+  }
 }
