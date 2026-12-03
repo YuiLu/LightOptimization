@@ -81,6 +81,12 @@ namespace LightingMvp.Editor
                         case "e33-spot-gram": E33SpotGram(); break;
                         case "e34-same-target": E34SameTarget(); break;
                         case "e34-heldout": E34HeldOut(); break;
+                        case "e35-round-trip": E35RoundTrip(); break;
+                        case "e35-unlock-parity": E35UnlockParity(); break;
+                        case "e35-shadow": E35Shadow(); break;
+                        case "e35-stall": E35Stall(); break;
+                        case "e35-stall-rebuild": E35StallRebuild(); break;
+                        case "e35-correction": E35Correction(); break;
                         case "e33-unlock": E33UnlockRun(); break;
                         case "e33-unlock-parity": E33UnlockParity(); break;
                         case "e33-correction": E33CorrectionRun(false); break;

@@ -443,7 +443,7 @@ namespace LightingMvp
                         if (settings.Timing!=null) settings.Timing.solveTicks+=System.Diagnostics.Stopwatch.GetTimestamp()-solveStart;
                     }
                     else delta = groups == 1 ? TimedSolve(model, directionGradient, x, damping[0], dampingScale) : new double[n];
-                    var newly=activeSet?.NewAxes;
+                    var newly=activeSet?.CurrentNewAxisRadius == true ? null : activeSet?.NewAxes;
                     var fresh=newly?.Any(v=>v)==true?delta.Select((v,j)=>newly[j]?v:0).ToArray():null;
                     bool newAngle = fresh!=null && Enumerable.Range(0,n).Any(j=>newly[j] &&
                         layout.Axis(j).Coordinate is (TrustCoordinate.SpotTangentU or TrustCoordinate.SpotTangentV));
@@ -841,6 +841,17 @@ namespace LightingMvp
             for (int lamp = 0; lamp < layout.Lamps; ++lamp) LimitLampStep(step, layout, lamp, .24, .28);
             for (int i = 0; i < step.Length; ++i) step[i] *= fraction;
             shrinks = BuildCandidate(theta, step, new double[theta.Length], layout, legal, lampLegal, lampShrinks, out _);
+            return step;
+        }
+
+        // Compare frozen, full-model proposals using the same chart, radius and candidate retraction as RunTrust.
+        public static double[] FixedTrustProposal(double[,] gram, double[] gradient, double[] theta, TrustLayout layout,
+            double[] dampingScale, Func<double[], bool> allowed, double fraction, out int shrinks, out string constraint)
+        {
+            var step = SolveDamped(gram, gradient, theta, .002, 0, dampingScale);
+            for (int lamp = 0; lamp < layout.Lamps; ++lamp) LimitLampStep(step, layout, lamp, .24, .28, false);
+            for (int j = 0; j < step.Length; ++j) step[j] *= fraction;
+            shrinks = BuildCandidate(theta, step, new double[theta.Length], layout, allowed, null, null, out constraint);
             return step;
         }
 

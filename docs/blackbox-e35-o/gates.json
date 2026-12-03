@@ -1,0 +1,161 @@
+{
+  "S": {
+    "status": "triggered",
+    "selected": "JD",
+    "wins": {
+      "JD": [
+        {
+          "arm": "S1-complex-original",
+          "fixture": "complex",
+          "advantage": 3.38751634360441e-05,
+          "noise": 1.1420992647527635e-12,
+          "queries": 3
+        },
+        {
+          "arm": "S1-double-original",
+          "fixture": "double",
+          "advantage": 1.5300122702760163e-06,
+          "noise": 1e-12,
+          "queries": 3
+        },
+        {
+          "arm": "S1-new-mixed",
+          "fixture": "new",
+          "advantage": 0.012723952989944942,
+          "noise": 5.953771561920306e-11,
+          "queries": 3
+        }
+      ],
+      "JP": [
+        {
+          "arm": "S1-new-mixed",
+          "fixture": "new",
+          "advantage": 0.012364050381583051,
+          "noise": 5.953771561920306e-11,
+          "queries": 3
+        }
+      ],
+      "JPD": [
+        {
+          "arm": "S1-new-mixed",
+          "fixture": "new",
+          "advantage": 0.01275950642213354,
+          "noise": 5.953771561920306e-11,
+          "queries": 3
+        }
+      ],
+      "H1": [
+        {
+          "arm": "S1-new-mixed",
+          "fixture": "new",
+          "advantage": 0.01280514627371267,
+          "noise": 5.953771561920306e-11,
+          "queries": 3
+        }
+      ]
+    }
+  },
+  "C": {
+    "status": "not_triggered",
+    "won": [],
+    "checks": [
+      {
+        "arm": "C1-positive",
+        "mathematical_parity": true,
+        "c2": "no_stable_slope",
+        "passed": false
+      },
+      {
+        "arm": "C1-spot",
+        "mathematical_parity": true,
+        "c2": "no_stable_slope",
+        "passed": false
+      },
+      {
+        "arm": "C1-mixed",
+        "mathematical_parity": true,
+        "c2": "no_stable_slope",
+        "passed": false
+      },
+      {
+        "arm": "C-independent",
+        "mathematical_parity": true,
+        "c2": "no_stable_slope",
+        "passed": false
+      },
+      {
+        "arm": "C-success",
+        "mathematical_parity": true,
+        "c2": "no_stable_slope",
+        "passed": false
+      }
+    ]
+  },
+  "U": {
+    "status": "not_triggered",
+    "B_gained": [],
+    "lost": [],
+    "B_heldout_ratios": {
+      "A": [
+        1.0281070916594899,
+        0.6521647410916824
+      ],
+      "B": [
+        1.0369554035091177,
+        2.506157273638101
+      ]
+    }
+  },
+  "R": {
+    "status": "completed",
+    "hard_round_trip_max_nrmse": 1e-07,
+    "repeat_requires_identical_hash": true,
+    "original_u0_proposal_tolerance": "max(1e-10, 1e-7*F_archived)"
+  },
+  "old_c_gate": {
+    "source": "144e24c8aef7b3b58bfef59ac2d2e4a4043e9b52",
+    "path": "docs/blackbox-e34-o/gates.json",
+    "sha256": "4d3bc848386d7514ceab1e182872c3ec1458fc711d484d59deebf255c064ba26"
+  },
+  "SU4": {
+    "status": "not_triggered",
+    "edges": [
+      {
+        "case": "U4-complex-L2-34001-U0",
+        "baseline": "S3-complex-L2-20-J-Hard",
+        "new": "S2-U4-complex-L2-34001-U0-JD",
+        "base_pass": false,
+        "pass_": false,
+        "base_raw": 0.01638954349876257,
+        "raw": 0.046713757074870826
+      },
+      {
+        "case": "U4-double-34002-U0",
+        "baseline": "S2-double-34002-PDIC",
+        "new": "S2-U4-double-34002-U0-JD",
+        "base_pass": false,
+        "pass_": false,
+        "base_raw": 0.11548028401823943,
+        "raw": 0.04177792989714584
+      },
+      {
+        "case": "GT-A-35001-B",
+        "baseline": "U-A-35001-B-U0",
+        "new": "S2-GT-A-35001-B-JD",
+        "base_pass": false,
+        "pass_": false,
+        "base_raw": 0.6858605116014035,
+        "raw": 0.30709855625746546
+      },
+      {
+        "case": "GT-B-35009-B",
+        "baseline": "U-B-35009-B-U0",
+        "new": "S2-GT-B-35009-B-JD",
+        "base_pass": false,
+        "pass_": false,
+        "base_raw": 0.051271048489264455,
+        "raw": 0.05966832856034362
+      }
+    ]
+  }
+}

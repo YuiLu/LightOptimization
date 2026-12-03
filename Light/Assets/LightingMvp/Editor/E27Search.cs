@@ -183,8 +183,8 @@ namespace LightingMvp.Editor
                         {
                             var r = new float[obj.Size]; double centerLoss = obj.Evaluate(frameAtCenter, r);
                             fixedModel = new FixedModel { jac = j, views = ViewModels(borrowed, r, true), losses = ViewLoss(r), fullLoss = centerLoss,
-                                auditColumns = arm.policy is "e29-spot-audit" or "e30-response" or "e31-gram-parity" or "e33-residual" ? borrowed : null,
-                                auditResidual = arm.policy is "e30-response" or "e31-gram-parity" ? r : null };
+                                auditColumns = arm.policy is "e29-spot-audit" or "e30-response" or "e31-gram-parity" or "e33-residual" or "e35-shadow" or "e35-correction" ? borrowed : null,
+                                auditResidual = arm.policy is "e30-response" or "e31-gram-parity" or "e35-shadow" or "e35-correction" ? r : null };
                         }
                     };
                     if(e33Schedule!=null) e33Schedule.Trace=(phase,x,f,lambda,pr,ir)=>E33ModelTrace(phase,ExpandSeed(x),f,lambda,pr,ir);
@@ -226,7 +226,8 @@ namespace LightingMvp.Editor
                         if (arm.e30WorldTrust && axis >= 0)
                             E30RecordProbe(label, phase, chartOrigin, rig, axis, d);
                     }, arm.id, cachedMapping: method == "C3", metrics: counters, gpu: gpu,
-                        anchoredAxis: arm.e28AnchorDirection || arm.e28AnchorCones ? j => layout.Axis(j).IsPosition ||
+                        anchoredAxis: !string.IsNullOrEmpty(arm.e35Columns) || !string.IsNullOrEmpty(e35AuditColumns) ? (Func<int, bool>)E35AnchoredAxis :
+                        arm.e28AnchorDirection || arm.e28AnchorCones ? j => layout.Axis(j).IsPosition ||
                             arm.e28AnchorDirection && E28IsDirection(layout.Axis(j).Coordinate) ||
                             arm.e28AnchorCones && (layout.Axis(j).Coordinate is Lm.TrustCoordinate.InnerAngle or Lm.TrustCoordinate.OuterAngle) : null,
                         layoutAxisInLedger: arm.e28, stableMapping: arm.e30StableNumeric);

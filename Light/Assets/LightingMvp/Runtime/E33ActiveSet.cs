@@ -17,6 +17,7 @@ namespace LightingMvp
             public bool[] Active { get; private set; }
             public bool[] NewAxes { get; private set; }
             public bool Full => stage == stages.Length - 1;
+            public bool CurrentNewAxisRadius { get; }
             public int FullModels { get; private set; }
             private readonly bool directionFirst;
             public string Groups => (directionFirst
@@ -25,10 +26,11 @@ namespace LightingMvp
                 ((stages[stage]&I)!=0 ? "I" : "") + ((stages[stage]&C)!=0 ? "C" : "");
             public Action<string, double[], double, double, double, double> Trace;
 
-            public TrustActiveSet(TrustLayout layout, int arm, Func<double> seconds)
+            public TrustActiveSet(TrustLayout layout, int arm, Func<double> seconds, bool currentNewAxisRadius = false)
             {
                 if (arm < 0 || arm > 4) throw new ArgumentOutOfRangeException(nameof(arm));
                 this.seconds=seconds;
+                CurrentNewAxisRadius=currentNewAxisRadius;
                 directionFirst=arm==4;
                 group=layout.Axes.Select(a => a.Coordinate switch
                 {
@@ -86,6 +88,37 @@ namespace LightingMvp
                 ++completed;
                 if (Full) ++FullModels;
                 previous=null;
+            }
+
+            // Read-only fixed-state diagnostics exercise the exact production transitions, without a solver clock or GT.
+            public static TrustActiveSet[] AuditDirectionFirst(TrustLayout layout, double[] x)
+            {
+                var phases = new TrustActiveSet[4];
+                for (int k=0; k<phases.Length; ++k)
+                {
+                    var a = phases[k] = new TrustActiveSet(layout,4,()=>0);
+                    for (int j=0; j<k; ++j)
+                    {
+                        var before = a.Active;
+                        a.ModelCompleted(); a.AtBoundary(x,1,.002,.24,.28);
+                        if (a.Active != before) throw new InvalidOperationException("U4 released before model cap.");
+                        a.ModelCompleted(); a.AtBoundary(x,1,.002,.24,.28);
+                        if (before == a.Active || x.Where((_,i)=>before[i] && !a.Active[i]).Any())
+                            throw new InvalidOperationException("U4 did not release monotonically at model cap.");
+                        if (!a.NewAxes.SequenceEqual(before.Select((b,i)=>a.Active[i]&&!b)))
+                            throw new InvalidOperationException("U4 new-axis mask mismatch.");
+                    }
+                }
+                double seconds=74.999;
+                var due=new TrustActiveSet(layout,4,()=>seconds);
+                var early=new TrustActiveSet(layout,4,()=>0);
+                due.AtBoundary(x,1,.002,.24,.28);
+                if (due.Groups!="D" || !early.EarlyStop("stall",x,1,.002,.24,.28) || early.Groups!="DP")
+                    throw new InvalidOperationException("U4 early stop parity failed.");
+                seconds=75;
+                due.AtBoundary(x,1,.002,.24,.28);
+                if (!due.Full || due.Active.Any(b=>!b)) throw new InvalidOperationException("U4 deadline parity failed.");
+                return phases;
             }
 
             internal void EndModel() => Array.Clear(NewAxes,0,NewAxes.Length);

@@ -42,7 +42,7 @@ namespace LightingMvp.Editor
                     e33Trace=log;
                     try
                     {
-                        e33Schedule=arm.e33Unlock>0?new Lm.TrustActiveSet(layout,arm.e33Unlock,()=>E31Seconds):null;
+                        e33Schedule=arm.e33Unlock>0?new Lm.TrustActiveSet(layout,arm.e33Unlock,()=>E31Seconds,arm.e35CurrentNewAxisRadius):null;
                         E33ModelTrace("start",sample.initial,double.NaN,0,.24,.28);
                         E31Refine();
                     }

@@ -1,0 +1,731 @@
+{
+  "preregistration": {
+    "protocol": "E35-O",
+    "baseline": "144e24c8aef7b3b58bfef59ac2d2e4a4043e9b52",
+    "requirements_sha256": "a43beadbe1622b64d1bddf3deff2d9894ccea107a42e588e8e088b42e59987dd",
+    "unity": "2022.3.62f3c1",
+    "urp": "14.0.12",
+    "backend": "E31-L0/C3-C3A/stable-GPU-FD/CPU-Gram/SignedLog/StrictCollider",
+    "gt": {
+      "A": {
+        "scene": "complex",
+        "scene_sha256_actual": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "mode": "colored",
+        "target": "Hard",
+        "axes": "layout",
+        "e28Colors": [
+          "colored",
+          "colored",
+          "colored",
+          "colored",
+          "colored",
+          "colored",
+          "colored"
+        ],
+        "id": "GT-A",
+        "e28Target": "5dd1bcca4586a8612e550baf34493cd7e4e3873aed63af24fcf1992f587067ac",
+        "e28Spots": [
+          1,
+          3
+        ],
+        "active": [
+          1,
+          3
+        ],
+        "e33Only": [
+          1,
+          3
+        ],
+        "e28Transform": "",
+        "e29RenderMap": "",
+        "e28Fixture": "",
+        "e28Axes": [
+          "",
+          "xyziabuv",
+          "",
+          "xyziabuv",
+          "",
+          "",
+          ""
+        ],
+        "truth": [
+          0.5,
+          0.7807692484037417,
+          0.5,
+          0.7407125511968184,
+          0.28,
+          0.74,
+          0.34,
+          0.79,
+          0.7643678164069475,
+          0.7807692484037417,
+          0.2857142857142857,
+          0.7709521172176023,
+          0.29,
+          0.76,
+          0.68,
+          0.73,
+          0.7643678164069475,
+          0.7807692484037417,
+          0.7142857142857143,
+          0.7709521172176023,
+          0.07471262887346616,
+          0.7307692942534701,
+          0.34285713945116314,
+          0.7049467148620797,
+          0.9252873711265338,
+          0.7307692942534701,
+          0.6571428605488369,
+          0.7049467148620797,
+          0.5251187324873725,
+          0.550598537844574,
+          0.56,
+          0.47,
+          0.41840882529585727,
+          0.5129134311633713,
+          0.45,
+          0.57,
+          0.4342376624781503,
+          0.5488845542844157,
+          0.5385877492163583,
+          0.4304064341574316,
+          0.5470219669539274,
+          0.5346426821552727,
+          0.7590139224351744,
+          -0.5492863912359816,
+          0.34954588533198816,
+          0.25,
+          0.22,
+          0.7961085787020429,
+          -0.42790836105234803,
+          -0.42790836105234803,
+          0.4,
+          0.3
+        ],
+        "initial": [
+          0.5,
+          0.7807692484037417,
+          0.5,
+          0.7407125511968184,
+          0.28,
+          0.74,
+          0.34,
+          0.79,
+          0.7643678164069475,
+          0.7807692484037417,
+          0.2857142857142857,
+          0.7709521172176023,
+          0.29,
+          0.76,
+          0.68,
+          0.73,
+          0.7643678164069475,
+          0.7807692484037417,
+          0.7142857142857143,
+          0.7709521172176023,
+          0.07471262887346616,
+          0.7307692942534701,
+          0.34285713945116314,
+          0.7049467148620797,
+          0.9252873711265338,
+          0.7307692942534701,
+          0.6571428605488369,
+          0.7049467148620797,
+          0.5251187324873725,
+          0.550598537844574,
+          0.56,
+          0.47,
+          0.41840882529585727,
+          0.5129134311633713,
+          0.45,
+          0.57,
+          0.4342376624781503,
+          0.5488845542844157,
+          0.5385877492163583,
+          0.4304064341574316,
+          0.5470219669539274,
+          0.5346426821552727,
+          0.7590139224351744,
+          -0.5492863912359816,
+          0.34954588533198816,
+          0.25,
+          0.22,
+          0.7961085787020429,
+          -0.42790836105234803,
+          -0.42790836105234803,
+          0.4,
+          0.3
+        ],
+        "e35GT": "A"
+      },
+      "B": {
+        "scene": "room",
+        "scene_sha256_actual": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "mode": "colored",
+        "target": "Hard",
+        "axes": "layout",
+        "e28Colors": [
+          "colored",
+          "colored",
+          "colored",
+          "colored",
+          "colored",
+          "colored",
+          "colored"
+        ],
+        "id": "GT-B",
+        "e28Target": "aedd109a7d7f2a49ae11ce19692bde16714fa59b80538527e53225a58a26fa1f",
+        "e28Spots": [
+          0,
+          2,
+          5
+        ],
+        "active": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "e33Only": [],
+        "e28Transform": "",
+        "e29RenderMap": "",
+        "e28Fixture": "",
+        "e28Axes": [
+          "xyziabuv",
+          "xyziuv",
+          "xyziabuv",
+          "xyziuv",
+          "xyziuv",
+          "xyziabuv",
+          "xyziuv"
+        ],
+        "truth": [
+          0.51,
+          0.88,
+          0.53,
+          0.89,
+          0.19,
+          0.87,
+          0.7,
+          0.77,
+          0.81,
+          0.88,
+          0.33,
+          0.86,
+          0.44,
+          0.91,
+          0.84,
+          0.79,
+          0.08,
+          0.68,
+          0.52,
+          0.71,
+          0.68,
+          0.42,
+          0.6,
+          0.74,
+          0.24,
+          0.37,
+          0.16,
+          0.72,
+          0.55,
+          0.48,
+          0.5,
+          0.55,
+          0.46,
+          0.56,
+          0.54,
+          0.54,
+          0.47,
+          0.48,
+          0.55,
+          0.47,
+          0.48,
+          0.56,
+          0.2805335210173191,
+          -0.9317720519503814,
+          -0.23043824940708355,
+          0.25,
+          0.22,
+          -0.6897930931034495,
+          -0.589823079610196,
+          0.41987405667166494,
+          0.4,
+          0.3,
+          -0.4396484218375873,
+          -0.7593927286285599,
+          -0.47961646018645887,
+          0.32,
+          0.26
+        ],
+        "initial": [
+          0.51,
+          0.88,
+          0.53,
+          0.89,
+          0.19,
+          0.87,
+          0.7,
+          0.77,
+          0.81,
+          0.88,
+          0.33,
+          0.86,
+          0.44,
+          0.91,
+          0.84,
+          0.79,
+          0.08,
+          0.68,
+          0.52,
+          0.71,
+          0.68,
+          0.42,
+          0.6,
+          0.74,
+          0.24,
+          0.37,
+          0.16,
+          0.72,
+          0.55,
+          0.48,
+          0.5,
+          0.55,
+          0.46,
+          0.56,
+          0.54,
+          0.54,
+          0.47,
+          0.48,
+          0.55,
+          0.47,
+          0.48,
+          0.56,
+          0.2805335210173191,
+          -0.9317720519503814,
+          -0.23043824940708355,
+          0.25,
+          0.22,
+          -0.6897930931034495,
+          -0.589823079610196,
+          0.41987405667166494,
+          0.4,
+          0.3,
+          -0.4396484218375873,
+          -0.7593927286285599,
+          -0.47961646018645887,
+          0.32,
+          0.26
+        ],
+        "e35GT": "B"
+      }
+    },
+    "seeds": [
+      35001,
+      35009
+    ],
+    "backup": [
+      [
+        35031,
+        35041
+      ],
+      [
+        35039,
+        35049
+      ]
+    ],
+    "tiers": [
+      {
+        "cm": 10,
+        "abs_log_i": 0.25,
+        "abs_log_chroma": 0.2
+      },
+      {
+        "cm": 20,
+        "abs_log_i": 0.35,
+        "abs_log_chroma": 0.3
+      }
+    ],
+    "direction_degrees": 20,
+    "training": [
+      0,
+      1,
+      2
+    ],
+    "held_out": [
+      5,
+      6
+    ],
+    "budget": 300,
+    "U": [
+      {
+        "id": "U-A-35001-A-U0",
+        "gt": "A",
+        "seed": 35001,
+        "distribution": "A",
+        "unlock": 0
+      },
+      {
+        "id": "U-A-35001-A-U1",
+        "gt": "A",
+        "seed": 35001,
+        "distribution": "A",
+        "unlock": 1
+      },
+      {
+        "id": "U-A-35001-A-U4",
+        "gt": "A",
+        "seed": 35001,
+        "distribution": "A",
+        "unlock": 4
+      },
+      {
+        "id": "U-A-35001-B-U0",
+        "gt": "A",
+        "seed": 35001,
+        "distribution": "B",
+        "unlock": 0
+      },
+      {
+        "id": "U-A-35001-B-U1",
+        "gt": "A",
+        "seed": 35001,
+        "distribution": "B",
+        "unlock": 1
+      },
+      {
+        "id": "U-A-35001-B-U4",
+        "gt": "A",
+        "seed": 35001,
+        "distribution": "B",
+        "unlock": 4
+      },
+      {
+        "id": "U-A-35009-A-U0",
+        "gt": "A",
+        "seed": 35009,
+        "distribution": "A",
+        "unlock": 0
+      },
+      {
+        "id": "U-A-35009-A-U1",
+        "gt": "A",
+        "seed": 35009,
+        "distribution": "A",
+        "unlock": 1
+      },
+      {
+        "id": "U-A-35009-A-U4",
+        "gt": "A",
+        "seed": 35009,
+        "distribution": "A",
+        "unlock": 4
+      },
+      {
+        "id": "U-A-35009-B-U0",
+        "gt": "A",
+        "seed": 35009,
+        "distribution": "B",
+        "unlock": 0
+      },
+      {
+        "id": "U-A-35009-B-U1",
+        "gt": "A",
+        "seed": 35009,
+        "distribution": "B",
+        "unlock": 1
+      },
+      {
+        "id": "U-A-35009-B-U4",
+        "gt": "A",
+        "seed": 35009,
+        "distribution": "B",
+        "unlock": 4
+      },
+      {
+        "id": "U-B-35001-A-U0",
+        "gt": "B",
+        "seed": 35001,
+        "distribution": "A",
+        "unlock": 0
+      },
+      {
+        "id": "U-B-35001-A-U1",
+        "gt": "B",
+        "seed": 35001,
+        "distribution": "A",
+        "unlock": 1
+      },
+      {
+        "id": "U-B-35001-A-U4",
+        "gt": "B",
+        "seed": 35001,
+        "distribution": "A",
+        "unlock": 4
+      },
+      {
+        "id": "U-B-35001-B-U0",
+        "gt": "B",
+        "seed": 35001,
+        "distribution": "B",
+        "unlock": 0
+      },
+      {
+        "id": "U-B-35001-B-U1",
+        "gt": "B",
+        "seed": 35001,
+        "distribution": "B",
+        "unlock": 1
+      },
+      {
+        "id": "U-B-35001-B-U4",
+        "gt": "B",
+        "seed": 35001,
+        "distribution": "B",
+        "unlock": 4
+      },
+      {
+        "id": "U-B-35009-A-U0",
+        "gt": "B",
+        "seed": 35009,
+        "distribution": "A",
+        "unlock": 0
+      },
+      {
+        "id": "U-B-35009-A-U1",
+        "gt": "B",
+        "seed": 35009,
+        "distribution": "A",
+        "unlock": 1
+      },
+      {
+        "id": "U-B-35009-A-U4",
+        "gt": "B",
+        "seed": 35009,
+        "distribution": "A",
+        "unlock": 4
+      },
+      {
+        "id": "U-B-35009-B-U0",
+        "gt": "B",
+        "seed": 35009,
+        "distribution": "B",
+        "unlock": 0
+      },
+      {
+        "id": "U-B-35009-B-U1",
+        "gt": "B",
+        "seed": 35009,
+        "distribution": "B",
+        "unlock": 1
+      },
+      {
+        "id": "U-B-35009-B-U4",
+        "gt": "B",
+        "seed": 35009,
+        "distribution": "B",
+        "unlock": 4
+      }
+    ],
+    "S": [
+      "U4-complex-L2-34001-U0-initial",
+      "U4-complex-L2-34001-U0-final",
+      "U4-double-34002-U0-initial",
+      "GT-B-35001-B"
+    ],
+    "T": [
+      "U4-complex-L2-34001-U0",
+      "U4-double-34002-U0",
+      "U4-complex-L2-34001-U4",
+      "U1-mix-color-2421-U1",
+      "U4-double-34002-U4",
+      "R-room-color-48D"
+    ],
+    "C": [
+      "C1-positive",
+      "C1-spot",
+      "C1-mixed",
+      "GT-B-35009-B",
+      "R-room-color-48D-final"
+    ],
+    "S2": [
+      "U4-complex-L2-34001-U0",
+      "U4-double-34002-U0",
+      "GT-A-35001-B",
+      "GT-B-35009-B"
+    ],
+    "controls": [
+      "R-OK20",
+      "R-point-color-42D",
+      "R-double-spot-color",
+      "R-room-color-48D"
+    ],
+    "thresholds": {
+      "position_cm": 5,
+      "intensity_relative": 0.05,
+      "spot_direction_deg": 3,
+      "cone_angle_deg": 3,
+      "chromatic_log_ratio": 0.05,
+      "mired": 10
+    },
+    "gates": {
+      "S": {
+        "order": [
+          "JD",
+          "JP",
+          "JPD",
+          "H1"
+        ],
+        "minimum_states": 2,
+        "minimum_fixtures": 2,
+        "replicates": 3,
+        "comparison": "best of equal number of distinct legal endpoints; advantage > max(1e-12, 1e-9*F0, 3*repeat range)",
+        "interaction": "net new physical success and no lost success or >1.25x held-out in a control"
+      },
+      "U": {
+        "B_new_success_min": 1,
+        "lost_success_max": 0,
+        "other_gt_heldout_ratio": 1.25,
+        "trust": "execute two registered controls only if B shows addition without control loss; compare against named U4"
+      },
+      "C": {
+        "minimum_states": 2,
+        "needs_independent_fixture": true,
+        "replicates": 3,
+        "scale": "largest paired legal axis FD-normalized h<=1, with h/2 check; slope cosine >=0.9 and signed correction within 50%",
+        "comparison": "novel legal C2 beats equal-cost direct best by > max(1e-12,1e-9*F0,3*repeat range) with lower on-proposal Jc residual error"
+      },
+      "T": {
+        "selection": "one nonpositive_prediction, then one positive-actual rejection (or first finite rejection), distinct legal nonzero clipped endpoints; no additional search"
+      }
+    }
+  },
+  "source_receipts": {
+    "frozen-protocol-e35-o-r4.json": {
+      "baseline": "144e24c8aef7b3b58bfef59ac2d2e4a4043e9b52",
+      "code": "2ca50948b0476a523ff9f11551ec88848f9d6c210349ddfac431c839e65ea4fb",
+      "settings": {
+        "AudioManager.asset": "282586eacd02fca9b7b803b93641647abee5a9d1a7369381025546f0c9808ccf",
+        "ClusterInputManager.asset": "06a192320121e445dcff1ae8ddad2a948ff671ca134603c043d9f4e920427ea9",
+        "DynamicsManager.asset": "7bf32032957eb76dea137d4521b8f057ffdb55259acbf130d0954c2d201eec68",
+        "EditorBuildSettings.asset": "f6a30776960ebcaef3cb381bc36bd801d80e7c55dcea4fe60a9c9c9c05b31453",
+        "EditorSettings.asset": "2702f317d35952146794d4b795d5a202d5139ee2a5a4540ac5df015ff4d89a86",
+        "GraphicsSettings.asset": "525f7a6b2cf3647807ea4e3db95cd46fc720b87e2eafd71af100315c88aa2ecc",
+        "InputManager.asset": "776c8b6c71e1101973e1f3ab569cf9058b857372a8a19210b50b3c1c6a1a42a6",
+        "MemorySettings.asset": "a660cb9890d880df92f3b80fa40723f183cc5ef2cb3ecc850b366191f05834c7",
+        "NavMeshAreas.asset": "deca65f3094943a1af148cf64fd6c0deb503219d12de0e172b7f948d07a8e6a8",
+        "PackageManagerSettings.asset": "beded17924cc1d79fad75b5a99a3786f5b83b8709ed59cd07a1dfc44098416d4",
+        "Physics2DSettings.asset": "f8853353aac1bc6a33d1999b08ec2661abc374402ed4790a0b82eb64585b731e",
+        "PresetManager.asset": "6ba879310e2be2e5ba18702578cda93b26b030ecd88e883fef22ab456a9f9697",
+        "ProjectSettings.asset": "1532330f38f79a24e8c8bbdb32fbdc7162836db68c67a702869ea4e34e27dc4f",
+        "QualitySettings.asset": "01f26df77dd27248646bf3d35959b18abf38114d96f6eaa02ec31c274575e422",
+        "ShaderGraphSettings.asset": "91b34076dbdb68e7ef980d06b89a53ee5e2afb72d3b60f5bd4041e6206395ed4",
+        "TagManager.asset": "9234e7ac4d5cd6d4d21b26fbbb2530b754e87a147df38e852bf774ccf5179b44",
+        "TimeManager.asset": "6c320ee59ae1e55aa74558f012437f63cb9de59d69fda62fc321c4f1971c52cb",
+        "UnityConnectSettings.asset": "e45d9e165b69e2bf8a3163e8c5c02eca381a1a78874fa9dd819ddb0d6d7e7370",
+        "URPProjectSettings.asset": "c734f086cf686d5bfeee501b13d114f54543da2de89ad1a474e98fea8c988dcd",
+        "VersionControlSettings.asset": "b693342eb84fb0378d21cd2a4557d900777709ad00c2ff5041c2d8451b6da246",
+        "VFXManager.asset": "a8950860670c6fa8f83a43e37deb966beacfd7b535721c4cd9c2a7e5b46305e8",
+        "XRSettings.asset": "71f175773593ba28d42bf1af0543b2a465e0316d3b8f435aebf48ea66b31b621"
+      },
+      "renderer": {
+        "Assets/Settings/ForwardRenderer.asset": "93647155cb275747e4be0bd80eeefb4ae19f30f591ad04cbb624ac275e6fe39f",
+        "Assets/Settings/SampleSceneProfile.asset": "bf1c9f173cdfefef5d9e0489ecf6d2b6404fe1564d335b6e2cfd12a1c2e4b7e9",
+        "Assets/Settings/UniversalRP-HighQuality.asset": "f2a51f884c80ee939ba87b80ad09ba4dad1b3a5e534bad50edad67a979b2cfe7",
+        "Assets/Settings/UniversalRP-LowQuality.asset": "a43da13da083b34911c632a5d18668aaad030766ab79a993c13fb2c3324cef5c",
+        "Assets/Settings/UniversalRP-MediumQuality.asset": "947fbe770fbb559b931303aa1934d7ca5a11ccc33c48e1c7b6d9ac60c7ed0268",
+        "Assets/Settings/URP-HighFidelity-Renderer.asset": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+        "Assets/Settings/URP-HighFidelity.asset": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c"
+      },
+      "scenes": {
+        "complex": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "room": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "classroom": "7bf132a88258927de8a29290f12d6c22201dac96cf60d5ba47c77562d8d3e4eb"
+      },
+      "drift": [
+        "Assets/LightingMvp/Editor/E27Search.cs",
+        "Assets/LightingMvp/Editor/E27Study.cs",
+        "Assets/LightingMvp/Editor/E28Search.cs",
+        "Assets/LightingMvp/Editor/E33Unlock.cs",
+        "Assets/LightingMvp/Runtime/E33ActiveSet.cs",
+        "Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs"
+      ],
+      "budget": 300,
+      "hardware": "GTX 1060 6GB / D3D11; serial batch runs; editor idle live project not modified",
+      "time": "online FD/render/readback/solve/trial; capture of targets, warmup and evaluation separately"
+    },
+    "frozen-protocol-e35-o-r5.json": {
+      "baseline": "144e24c8aef7b3b58bfef59ac2d2e4a4043e9b52",
+      "code": "6a8b1c157e36fc1d84b9fa3d09a8eb38eb354a39eff4e5c323c97b5d82fedee3",
+      "settings": {
+        "AudioManager.asset": "282586eacd02fca9b7b803b93641647abee5a9d1a7369381025546f0c9808ccf",
+        "ClusterInputManager.asset": "06a192320121e445dcff1ae8ddad2a948ff671ca134603c043d9f4e920427ea9",
+        "DynamicsManager.asset": "7bf32032957eb76dea137d4521b8f057ffdb55259acbf130d0954c2d201eec68",
+        "EditorBuildSettings.asset": "f6a30776960ebcaef3cb381bc36bd801d80e7c55dcea4fe60a9c9c9c05b31453",
+        "EditorSettings.asset": "2702f317d35952146794d4b795d5a202d5139ee2a5a4540ac5df015ff4d89a86",
+        "GraphicsSettings.asset": "525f7a6b2cf3647807ea4e3db95cd46fc720b87e2eafd71af100315c88aa2ecc",
+        "InputManager.asset": "776c8b6c71e1101973e1f3ab569cf9058b857372a8a19210b50b3c1c6a1a42a6",
+        "MemorySettings.asset": "a660cb9890d880df92f3b80fa40723f183cc5ef2cb3ecc850b366191f05834c7",
+        "NavMeshAreas.asset": "deca65f3094943a1af148cf64fd6c0deb503219d12de0e172b7f948d07a8e6a8",
+        "PackageManagerSettings.asset": "beded17924cc1d79fad75b5a99a3786f5b83b8709ed59cd07a1dfc44098416d4",
+        "Physics2DSettings.asset": "f8853353aac1bc6a33d1999b08ec2661abc374402ed4790a0b82eb64585b731e",
+        "PresetManager.asset": "6ba879310e2be2e5ba18702578cda93b26b030ecd88e883fef22ab456a9f9697",
+        "ProjectSettings.asset": "1532330f38f79a24e8c8bbdb32fbdc7162836db68c67a702869ea4e34e27dc4f",
+        "QualitySettings.asset": "01f26df77dd27248646bf3d35959b18abf38114d96f6eaa02ec31c274575e422",
+        "ShaderGraphSettings.asset": "91b34076dbdb68e7ef980d06b89a53ee5e2afb72d3b60f5bd4041e6206395ed4",
+        "TagManager.asset": "9234e7ac4d5cd6d4d21b26fbbb2530b754e87a147df38e852bf774ccf5179b44",
+        "TimeManager.asset": "6c320ee59ae1e55aa74558f012437f63cb9de59d69fda62fc321c4f1971c52cb",
+        "UnityConnectSettings.asset": "e45d9e165b69e2bf8a3163e8c5c02eca381a1a78874fa9dd819ddb0d6d7e7370",
+        "URPProjectSettings.asset": "c734f086cf686d5bfeee501b13d114f54543da2de89ad1a474e98fea8c988dcd",
+        "VersionControlSettings.asset": "b693342eb84fb0378d21cd2a4557d900777709ad00c2ff5041c2d8451b6da246",
+        "VFXManager.asset": "a8950860670c6fa8f83a43e37deb966beacfd7b535721c4cd9c2a7e5b46305e8",
+        "XRSettings.asset": "71f175773593ba28d42bf1af0543b2a465e0316d3b8f435aebf48ea66b31b621"
+      },
+      "renderer": {
+        "Assets/Settings/ForwardRenderer.asset": "93647155cb275747e4be0bd80eeefb4ae19f30f591ad04cbb624ac275e6fe39f",
+        "Assets/Settings/SampleSceneProfile.asset": "bf1c9f173cdfefef5d9e0489ecf6d2b6404fe1564d335b6e2cfd12a1c2e4b7e9",
+        "Assets/Settings/UniversalRP-HighQuality.asset": "f2a51f884c80ee939ba87b80ad09ba4dad1b3a5e534bad50edad67a979b2cfe7",
+        "Assets/Settings/UniversalRP-LowQuality.asset": "a43da13da083b34911c632a5d18668aaad030766ab79a993c13fb2c3324cef5c",
+        "Assets/Settings/UniversalRP-MediumQuality.asset": "947fbe770fbb559b931303aa1934d7ca5a11ccc33c48e1c7b6d9ac60c7ed0268",
+        "Assets/Settings/URP-HighFidelity-Renderer.asset": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+        "Assets/Settings/URP-HighFidelity.asset": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c"
+      },
+      "scenes": {
+        "complex": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+        "room": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+        "classroom": "7bf132a88258927de8a29290f12d6c22201dac96cf60d5ba47c77562d8d3e4eb"
+      },
+      "drift": [
+        "Assets/LightingMvp/Editor/E27Search.cs",
+        "Assets/LightingMvp/Editor/E27Study.cs",
+        "Assets/LightingMvp/Editor/E28Search.cs",
+        "Assets/LightingMvp/Editor/E33Unlock.cs",
+        "Assets/LightingMvp/Runtime/E33ActiveSet.cs",
+        "Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs"
+      ],
+      "budget": 300,
+      "hardware": "GTX 1060 6GB / D3D11; serial batch runs; editor idle live project not modified",
+      "time": "online FD/render/readback/solve/trial; capture of targets, warmup and evaluation separately"
+    }
+  },
+  "parent_sha256": "1255763e92c62dc93a849c39eede23367740662633a7d6d1c7e6a8bc69000068",
+  "native_renderer": {
+    "mode": "Forward+",
+    "features": 0,
+    "additional_shadows": "Hard",
+    "additional_atlas": 2048,
+    "medium_tile": 256,
+    "shadow_distance": 22,
+    "render_scale": 1,
+    "msaa": 1,
+    "linear": true,
+    "hdr_color_bits": 64
+  },
+  "round_trip": {
+    "tolerance": 1e-07,
+    "preflight_reason": "Measured cross-process ~1e-8 Raw NRMSE in GT-B before optimization; same-state native repeats exact; original target not replaced."
+  }
+}

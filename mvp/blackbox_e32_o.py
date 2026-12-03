@@ -90,7 +90,7 @@ class History:
             raise ValueError(f"Frozen training hash mismatch: {key}")
 
 
-def setup(args, history, *, project_root=None, extra_sources=()):
+def setup(args, history, *, project_root=None, extra_sources=(), pinned_sources=None):
     p = args.project
     if not p.is_relative_to((project_root or ROOT / "tmp/e32-o").resolve()) or (p / "Temp/UnityLockfile").exists():
         raise ValueError(f"Use an unlocked project under {project_root or ROOT / 'tmp/e32-o'}")
@@ -148,6 +148,8 @@ def setup(args, history, *, project_root=None, extra_sources=()):
     for rel in extra_sources:
         rel = Path(rel)
         shutil.copyfile(SRC / rel, p / rel)
+    for rel, exact in (pinned_sources or {}).items():
+        shutil.copyfile(exact, p / rel)
     src = project_manifest(p)
     src.update({path: sha(p / path) for path in SCENES.values()})
     expected = read(E31 / "source-r3.json")["source"]
