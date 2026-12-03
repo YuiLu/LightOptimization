@@ -1,0 +1,7 @@
+case,seed,status,reason,pool
+e36-independent-alchemist-k3,3613,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.,
+e36-independent-alchemist-k3,3631,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.,
+e36-independent-room-k7,3613,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.,
+e36-independent-room-k7,3631,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.,
+,,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.,control-alchemist-k2-3509
+,,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.,control-museum-k3-3509

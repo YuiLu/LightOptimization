@@ -1,0 +1,205 @@
+phase,id,pool,case,seed,method,status,reason
+A-near-support,complex512-3301-A0,complex512-3301,e33-complex-seven,3301,A0,completed_fail,
+A-near-support,complex512-3301-A1,complex512-3301,e33-complex-seven,3301,A1,completed_fail,
+A-near-support,complex512-3301-A2,complex512-3301,e33-complex-seven,3301,A2,completed_fail,
+A-near-support,complex512-3301-A3,complex512-3301,e33-complex-seven,3301,A3,completed_fail,
+A-near-support,complex512-3337-A0,complex512-3337,e33-complex-seven,3337,A0,completed_fail,
+A-near-support,complex512-3337-A1,complex512-3337,e33-complex-seven,3337,A1,completed_fail,
+A-near-support,complex512-3337-A2,complex512-3337,e33-complex-seven,3337,A2,completed_fail,
+A-near-support,complex512-3337-A3,complex512-3337,e33-complex-seven,3337,A3,completed_fail,
+A-near-support,complex512-3359-A0,complex512-3359,e33-complex-seven,3359,A0,completed_fail,
+A-near-support,complex512-3359-A1,complex512-3359,e33-complex-seven,3359,A1,completed_fail,
+A-near-support,complex512-3359-A2,complex512-3359,e33-complex-seven,3359,A2,completed_fail,
+A-near-support,complex512-3359-A3,complex512-3359,e33-complex-seven,3359,A3,completed_fail,
+A-near-support,room256-3319-A0,room256-3319,e33-room-seven,3319,A0,completed_fail,
+A-near-support,room256-3319-A1,room256-3319,e33-room-seven,3319,A1,completed_fail,
+A-near-support,room256-3319-A2,room256-3319,e33-room-seven,3319,A2,completed_fail,
+A-near-support,room256-3319-A3,room256-3319,e33-room-seven,3319,A3,completed_fail,
+A-near-support,complex1024-3319-A0,complex1024-3319,e33-complex-seven,3319,A0,completed_fail,
+A-near-support,complex1024-3319-A1,complex1024-3319,e33-complex-seven,3319,A1,completed_fail,
+A-near-support,complex1024-3319-A2,complex1024-3319,e33-complex-seven,3319,A2,completed_fail,
+A-near-support,complex1024-3319-A3,complex1024-3319,e33-complex-seven,3319,A3,completed_fail,
+B-development,room-oracle-3301-B0,room-oracle-3301,e33-room-seven,3301,B0,completed_fail,
+B-development,room-oracle-3301-B1,room-oracle-3301,e33-room-seven,3301,B1,completed_fail,
+B-development,room-oracle-3319-B0,room-oracle-3319,e33-room-seven,3319,B0,completed_fail,
+B-development,room-oracle-3319-B1,room-oracle-3319,e33-room-seven,3319,B1,completed_pass,
+B-development,room256-3319-B1,room256-3319,e33-room-seven,3319,B1,completed_fail,
+B-development,complex512-3301-B1,complex512-3301,e33-complex-seven,3301,B1,completed_fail,
+B-development,complex512-3337-B1,complex512-3337,e33-complex-seven,3337,B1,completed_fail,
+B-development,alchemist256-3509-B0,alchemist256-3509,e35-alchemist-k3,3509,B0,completed_fail,
+B-development,alchemist256-3509-B1,alchemist256-3509,e35-alchemist-k3,3509,B1,completed_fail,
+B-development,museum256-3527-B0,museum256-3527,e35-museum-k3,3527,B0,completed_fail,
+B-development,museum256-3527-B1,museum256-3527,e35-museum-k3,3527,B1,completed_fail,
+C-view-factorial,alchemist256-3509-V11,alchemist256-3509,e35-alchemist-k3,3509,V11,completed_fail,
+C-view-factorial,alchemist256-3509-V31,alchemist256-3509,e35-alchemist-k3,3509,V31,completed_fail,
+C-view-factorial,alchemist256-3509-V13,alchemist256-3509,e35-alchemist-k3,3509,V13,completed_fail,
+C-view-factorial,alchemist256-3509-V33,alchemist256-3509,e35-alchemist-k3,3509,V33,completed_fail,
+C-view-factorial,museum256-3541-V11,museum256-3541,e35-museum-k3,3541,V11,completed_fail,
+C-view-factorial,museum256-3541-V31,museum256-3541,e35-museum-k3,3541,V31,completed_fail,
+C-view-factorial,museum256-3541-V13,museum256-3541,e35-museum-k3,3541,V13,completed_pass,
+C-view-factorial,museum256-3541-V33,museum256-3541,e35-museum-k3,3541,V33,completed_pass,
+C-view-factorial,room256-3319-V11,room256-3319,e33-room-seven,3319,V11,completed_fail,
+C-view-factorial,room256-3319-V31,room256-3319,e33-room-seven,3319,V31,completed_fail,
+C-view-factorial,room256-3319-V13,room256-3319,e33-room-seven,3319,V13,completed_fail,
+C-view-factorial,room256-3319-V33,room256-3319,e33-room-seven,3319,V33,completed_fail,
+C-exact-and-near,alchemist256-3509-exact-NNLS-v1,alchemist256-3509,e35-alchemist-k3,3509,exact-NNLS-v1,completed_pass,
+C-exact-and-near,alchemist256-3509-exact-NNLS-v3,alchemist256-3509,e35-alchemist-k3,3509,exact-NNLS-v3,completed_pass,
+C-exact-and-near,alchemist256-3509-perturb-1-v1,alchemist256-3509,e35-alchemist-k3,3509,perturb-1-v1,completed_pass,
+C-exact-and-near,alchemist256-3509-perturb-1-v3,alchemist256-3509,e35-alchemist-k3,3509,perturb-1-v3,completed_pass,
+C-exact-and-near,alchemist256-3509-perturb-2-v1,alchemist256-3509,e35-alchemist-k3,3509,perturb-2-v1,completed_pass,
+C-exact-and-near,alchemist256-3509-perturb-2-v3,alchemist256-3509,e35-alchemist-k3,3509,perturb-2-v3,completed_pass,
+C-exact-and-near,museum256-3541-exact-NNLS-v1,museum256-3541,e35-museum-k3,3541,exact-NNLS-v1,completed_pass,
+C-exact-and-near,museum256-3541-exact-NNLS-v3,museum256-3541,e35-museum-k3,3541,exact-NNLS-v3,completed_pass,
+C-exact-and-near,room256-3319-exact-NNLS-v1,room256-3319,e33-room-seven,3319,exact-NNLS-v1,completed_pass,
+C-exact-and-near,room256-3319-exact-NNLS-v3,room256-3319,e33-room-seven,3319,exact-NNLS-v3,completed_pass,
+D-fixed-dual-start,p1-e35-alchemist-k3-3509-single-G0,p1-e35-alchemist-k3-3509,e35-alchemist-k3,3509,single-G0,completed_fail,
+D-fixed-dual-start,p1-e35-alchemist-k3-3509-dual-G0,p1-e35-alchemist-k3-3509,e35-alchemist-k3,3509,dual-G0,completed_fail,
+D-fixed-dual-start,p1-e35-alchemist-k3-3509-dual-prefix64,p1-e35-alchemist-k3-3509,e35-alchemist-k3,3509,dual-prefix64,completed_fail,
+D-fixed-dual-start,p1-e35-alchemist-k3-3527-single-G0,p1-e35-alchemist-k3-3527,e35-alchemist-k3,3527,single-G0,completed_fail,
+D-fixed-dual-start,p1-e35-alchemist-k3-3527-dual-G0,p1-e35-alchemist-k3-3527,e35-alchemist-k3,3527,dual-G0,completed_fail,
+D-fixed-dual-start,p1-e35-alchemist-k3-3527-dual-prefix64,p1-e35-alchemist-k3-3527,e35-alchemist-k3,3527,dual-prefix64,completed_fail,
+D-fixed-dual-start,p1-e35-museum-k3-3527-single-G0,p1-e35-museum-k3-3527,e35-museum-k3,3527,single-G0,completed_fail,
+D-fixed-dual-start,p1-e35-museum-k3-3527-dual-G0,p1-e35-museum-k3-3527,e35-museum-k3,3527,dual-G0,completed_fail,
+D-fixed-dual-start,p1-e35-museum-k3-3527-dual-prefix64,p1-e35-museum-k3-3527,e35-museum-k3,3527,dual-prefix64,completed_fail,
+D-fixed-dual-start,p1-e35-alchemist-k3-3541-single-G0,p1-e35-alchemist-k3-3541,e35-alchemist-k3,3541,single-G0,completed_fail,
+D-fixed-dual-start,p1-e35-alchemist-k3-3541-dual-G0,p1-e35-alchemist-k3-3541,e35-alchemist-k3,3541,dual-G0,completed_fail,
+D-fixed-dual-start,p1-e35-alchemist-k3-3541-dual-prefix64,p1-e35-alchemist-k3-3541,e35-alchemist-k3,3541,dual-prefix64,completed_fail,
+D-fixed-dual-start,p1-e35-museum-k3-3541-single-G0,p1-e35-museum-k3-3541,e35-museum-k3,3541,single-G0,completed_fail,
+D-fixed-dual-start,p1-e35-museum-k3-3541-dual-G0,p1-e35-museum-k3-3541,e35-museum-k3,3541,dual-G0,completed_fail,
+D-fixed-dual-start,p1-e35-museum-k3-3541-dual-prefix64,p1-e35-museum-k3-3541,e35-museum-k3,3541,dual-prefix64,completed_fail,
+D-fixed-dual-start,p1-e34-stage-two-3407-single-G0,p1-e34-stage-two-3407,e34-stage-two,3407,single-G0,completed_fail,
+D-fixed-dual-start,p1-e34-stage-two-3407-dual-G0,p1-e34-stage-two-3407,e34-stage-two,3407,dual-G0,completed_fail,
+D-fixed-dual-start,p1-e34-stage-two-3407-dual-prefix64,p1-e34-stage-two-3407,e34-stage-two,3407,dual-prefix64,completed_fail,
+D-fixed-dual-start,p1-e34-stage-three-3407-single-G0,p1-e34-stage-three-3407,e34-stage-three,3407,single-G0,completed_pass,
+D-fixed-dual-start,p1-e34-stage-three-3407-dual-G0,p1-e34-stage-three-3407,e34-stage-three,3407,dual-G0,completed_pass,
+D-fixed-dual-start,p1-e34-stage-three-3407-dual-prefix64,p1-e34-stage-three-3407,e34-stage-three,3407,dual-prefix64,completed_fail,
+D-fixed-dual-start,p1-e35-alchemist-k2-3509-single-G0,p1-e35-alchemist-k2-3509,e35-alchemist-k2,3509,single-G0,completed_pass,
+D-fixed-dual-start,p1-e35-alchemist-k2-3509-dual-G0,p1-e35-alchemist-k2-3509,e35-alchemist-k2,3509,dual-G0,completed_pass,
+D-fixed-dual-start,p1-e35-alchemist-k2-3509-dual-prefix64,p1-e35-alchemist-k2-3509,e35-alchemist-k2,3509,dual-prefix64,completed_fail,
+R-native-repeat,alchemist256-3509,alchemist256-3509,,,,completed_pass,
+R-native-repeat,complex512-3301,complex512-3301,,,,completed_pass,
+R-native-repeat,museum256-3509,museum256-3509,,,,completed_pass,
+R-native-repeat,museum256-3541,museum256-3541,,,,completed_pass,
+R-native-repeat,room-oracle-3319,room-oracle-3319,,,,completed_pass,
+R-native-repeat,stage256-3433,stage256-3433,,,,blocked,The Inside Stage seed3433 repeat gate exceeded the registered 1e-10 objective-difference threshold in both panels.
+A-near-support,stage256-3433-A0,stage256-3433,,,A0,blocked,The Inside Stage seed3433 repeat gate exceeded the registered 1e-10 objective-difference threshold in both panels.
+A-near-support,stage256-3433-A1,stage256-3433,,,A1,blocked,The Inside Stage seed3433 repeat gate exceeded the registered 1e-10 objective-difference threshold in both panels.
+A-near-support,stage256-3433-A2,stage256-3433,,,A2,blocked,The Inside Stage seed3433 repeat gate exceeded the registered 1e-10 objective-difference threshold in both panels.
+A-near-support,stage256-3433-A3,stage256-3433,,,A3,blocked,The Inside Stage seed3433 repeat gate exceeded the registered 1e-10 objective-difference threshold in both panels.
+B-offline-sparse,alchemist256-3509-B0-real,alchemist256-3509,e35-alchemist-k3,3509,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,alchemist256-3509-B1-real,alchemist256-3509,e35-alchemist-k3,3509,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,alchemist256-3509-B2-real,alchemist256-3509,e35-alchemist-k3,3509,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,alchemist256-3509-B3-real,alchemist256-3509,e35-alchemist-k3,3509,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3301-B0-real,complex-oracle-3301,e33-complex-seven,3301,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3301-B1-real,complex-oracle-3301,e33-complex-seven,3301,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3301-B2-real,complex-oracle-3301,e33-complex-seven,3301,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3301-B3-real,complex-oracle-3301,e33-complex-seven,3301,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3301-B0-synthetic,complex-oracle-3301,e33-complex-seven,3301,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3301-B1-synthetic,complex-oracle-3301,e33-complex-seven,3301,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3301-B2-synthetic,complex-oracle-3301,e33-complex-seven,3301,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3301-B3-synthetic,complex-oracle-3301,e33-complex-seven,3301,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3319-B0-real,complex-oracle-3319,e33-complex-seven,3319,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3319-B1-real,complex-oracle-3319,e33-complex-seven,3319,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3319-B2-real,complex-oracle-3319,e33-complex-seven,3319,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3319-B3-real,complex-oracle-3319,e33-complex-seven,3319,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3319-B0-synthetic,complex-oracle-3319,e33-complex-seven,3319,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3319-B1-synthetic,complex-oracle-3319,e33-complex-seven,3319,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3319-B2-synthetic,complex-oracle-3319,e33-complex-seven,3319,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex-oracle-3319-B3-synthetic,complex-oracle-3319,e33-complex-seven,3319,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex1024-3319-B0-real,complex1024-3319,e33-complex-seven,3319,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex1024-3319-B1-real,complex1024-3319,e33-complex-seven,3319,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex1024-3319-B2-real,complex1024-3319,e33-complex-seven,3319,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex1024-3319-B3-real,complex1024-3319,e33-complex-seven,3319,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3301-B0-real,complex512-3301,e33-complex-seven,3301,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3301-B1-real,complex512-3301,e33-complex-seven,3301,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3301-B2-real,complex512-3301,e33-complex-seven,3301,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3301-B3-real,complex512-3301,e33-complex-seven,3301,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3337-B0-real,complex512-3337,e33-complex-seven,3337,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3337-B1-real,complex512-3337,e33-complex-seven,3337,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3337-B2-real,complex512-3337,e33-complex-seven,3337,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3337-B3-real,complex512-3337,e33-complex-seven,3337,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3359-B0-real,complex512-3359,e33-complex-seven,3359,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3359-B1-real,complex512-3359,e33-complex-seven,3359,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3359-B2-real,complex512-3359,e33-complex-seven,3359,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,complex512-3359-B3-real,complex512-3359,e33-complex-seven,3359,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,museum256-3527-B0-real,museum256-3527,e35-museum-k3,3527,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,museum256-3527-B1-real,museum256-3527,e35-museum-k3,3527,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,museum256-3527-B2-real,museum256-3527,e35-museum-k3,3527,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,museum256-3527-B3-real,museum256-3527,e35-museum-k3,3527,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,museum256-3541-B0-real,museum256-3541,e35-museum-k3,3541,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,museum256-3541-B1-real,museum256-3541,e35-museum-k3,3541,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,museum256-3541-B2-real,museum256-3541,e35-museum-k3,3541,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,museum256-3541-B3-real,museum256-3541,e35-museum-k3,3541,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3301-B0-real,room-oracle-3301,e33-room-seven,3301,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3301-B1-real,room-oracle-3301,e33-room-seven,3301,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3301-B2-real,room-oracle-3301,e33-room-seven,3301,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3301-B3-real,room-oracle-3301,e33-room-seven,3301,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3301-B0-synthetic,room-oracle-3301,e33-room-seven,3301,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3301-B1-synthetic,room-oracle-3301,e33-room-seven,3301,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3301-B2-synthetic,room-oracle-3301,e33-room-seven,3301,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3301-B3-synthetic,room-oracle-3301,e33-room-seven,3301,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3319-B0-real,room-oracle-3319,e33-room-seven,3319,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3319-B1-real,room-oracle-3319,e33-room-seven,3319,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3319-B2-real,room-oracle-3319,e33-room-seven,3319,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3319-B3-real,room-oracle-3319,e33-room-seven,3319,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3319-B0-synthetic,room-oracle-3319,e33-room-seven,3319,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3319-B1-synthetic,room-oracle-3319,e33-room-seven,3319,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3319-B2-synthetic,room-oracle-3319,e33-room-seven,3319,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3319-B3-synthetic,room-oracle-3319,e33-room-seven,3319,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3337-B0-real,room-oracle-3337,e33-room-seven,3337,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3337-B1-real,room-oracle-3337,e33-room-seven,3337,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3337-B2-real,room-oracle-3337,e33-room-seven,3337,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3337-B3-real,room-oracle-3337,e33-room-seven,3337,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3337-B0-synthetic,room-oracle-3337,e33-room-seven,3337,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3337-B1-synthetic,room-oracle-3337,e33-room-seven,3337,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3337-B2-synthetic,room-oracle-3337,e33-room-seven,3337,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3337-B3-synthetic,room-oracle-3337,e33-room-seven,3337,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3359-B0-real,room-oracle-3359,e33-room-seven,3359,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3359-B1-real,room-oracle-3359,e33-room-seven,3359,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3359-B2-real,room-oracle-3359,e33-room-seven,3359,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3359-B3-real,room-oracle-3359,e33-room-seven,3359,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3359-B0-synthetic,room-oracle-3359,e33-room-seven,3359,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3359-B1-synthetic,room-oracle-3359,e33-room-seven,3359,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3359-B2-synthetic,room-oracle-3359,e33-room-seven,3359,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room-oracle-3359-B3-synthetic,room-oracle-3359,e33-room-seven,3359,B3,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room256-3319-B0-real,room256-3319,e33-room-seven,3319,B0,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room256-3319-B1-real,room256-3319,e33-room-seven,3319,B1,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room256-3319-B2-real,room256-3319,e33-room-seven,3319,B2,completed_pass,complete fixed-K support; offline criterion
+B-offline-sparse,room256-3319-B3-real,room256-3319,e33-room-seven,3319,B3,completed_pass,complete fixed-K support; offline criterion
+B-development,room256-3319-A0,room256-3319,,,B0,reused,Same freshly acquired A0 observation and native handoff
+B-development,complex512-3301-A0,complex512-3301,,,B0,reused,Same freshly acquired A0 observation and native handoff
+B-development,complex512-3337-A0,complex512-3337,,,B0,reused,Same freshly acquired A0 observation and native handoff
+B-development,stage256-3433-B0,stage256-3433,,,B0,blocked,The Inside Stage seed3433 repeat gate exceeded the registered 1e-10 objective-difference threshold in both panels.
+B-development,stage256-3433-B1,stage256-3433,,,B1,blocked,The Inside Stage seed3433 repeat gate exceeded the registered 1e-10 objective-difference threshold in both panels.
+B-independent-and-controls,e36-independent-alchemist-k3-3613-B0,,e36-independent-alchemist-k3,3613,B0,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+B-independent-and-controls,e36-independent-alchemist-k3-3613-B1,,e36-independent-alchemist-k3,3613,B1,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+B-independent-and-controls,e36-independent-alchemist-k3-3631-B0,,e36-independent-alchemist-k3,3631,B0,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+B-independent-and-controls,e36-independent-alchemist-k3-3631-B1,,e36-independent-alchemist-k3,3631,B1,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+B-independent-and-controls,e36-independent-room-k7-3613-B0,,e36-independent-room-k7,3613,B0,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+B-independent-and-controls,e36-independent-room-k7-3613-B1,,e36-independent-room-k7,3613,B1,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+B-independent-and-controls,e36-independent-room-k7-3631-B0,,e36-independent-room-k7,3631,B0,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+B-independent-and-controls,e36-independent-room-k7-3631-B1,,e36-independent-room-k7,3631,B1,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+B-independent-and-controls,control-alchemist-k2-3509,control-alchemist-k2-3509,,,B1,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+B-independent-and-controls,control-museum-k3-3509,control-museum-k3-3509,,,B1,not_triggered,No offline-eligible B* with net new natural L0 recovery and zero development losses.
+C-exact-GT-repeat,alchemist256-3509,alchemist256-3509,,,,completed_pass,fixed three-view GT recapture passed; no L0 was required
+C-exact-GT-repeat,museum256-3541,museum256-3541,,,,completed_pass,fixed three-view GT recapture passed; no L0 was required
+C-exact-GT-repeat,room256-3319,room256-3319,,,,completed_pass,fixed three-view GT recapture passed; no L0 was required
+C-Bstar,alchemist256-3509-V11,,,,,not_triggered,B* did not pass the natural development gate
+C-Bstar,alchemist256-3509-V33,,,,,not_triggered,B* did not pass the natural development gate
+A-native-amplitude,fixed-support-native-intensity,,,,,not_triggered,No A3 failure crossed both registered proxy discrepancy thresholds
+D-dual-start-pairs,p1-e35-alchemist-k3-3509,p1-e35-alchemist-k3-3509,e35-alchemist-k3,3509,,completed_fail,
+D-dual-start-pairs,p1-e35-alchemist-k3-3527,p1-e35-alchemist-k3-3527,e35-alchemist-k3,3527,,completed_fail,
+D-dual-start-pairs,p1-e35-museum-k3-3527,p1-e35-museum-k3-3527,e35-museum-k3,3527,,completed_fail,
+D-dual-start-pairs,p1-e35-alchemist-k3-3541,p1-e35-alchemist-k3-3541,e35-alchemist-k3,3541,,completed_fail,
+D-dual-start-pairs,p1-e35-museum-k3-3541,p1-e35-museum-k3-3541,e35-museum-k3,3541,,completed_fail,
+D-dual-start-pairs,p1-e34-stage-two-3407,p1-e34-stage-two-3407,e34-stage-two,3407,,completed_fail,
+D-dual-start-pairs,p1-e34-stage-three-3433,p1-e34-stage-three-3433,e34-stage-three,3433,,blocked,Inside Stage seed3433 still exceeds the registered repeated Log F threshold
+D-dual-start-pairs,p1-e34-stage-three-3407,p1-e34-stage-three-3407,e34-stage-three,3407,,completed_pass,
+D-dual-start-pairs,p1-e35-alchemist-k2-3509,p1-e35-alchemist-k2-3509,e35-alchemist-k2,3509,,completed_pass,
+B4-E35,A-room-seven-3301-S-HardTop8,,e33-room-seven,3301,B4,reused,Historical E35 strong control on its own dictionary; recorded separately from matched E36 outcomes
+B4-E35,A-room-seven-3319-S-HardTop8,,e33-room-seven,3319,B4,reused,Historical E35 strong control on its own dictionary; recorded separately from matched E36 outcomes
+B4-E35,A-room-seven-3337-S-HardTop8,,e33-room-seven,3337,B4,reused,Historical E35 strong control on its own dictionary; recorded separately from matched E36 outcomes
+B4-E35,A-room-seven-3359-S-HardTop8,,e33-room-seven,3359,B4,reused,Historical E35 strong control on its own dictionary; recorded separately from matched E36 outcomes
+B4-E35,C-e34-stage-three-3433-S-HardTop8-common,,e34-stage-three,3433,B4,reused,Historical E35 strong control on its own dictionary; recorded separately from matched E36 outcomes
+B4-E35,C-e33-room-seven-3319-S-HardTop8,,e33-room-seven,3319,B4,reused,Historical E35 strong control on its own dictionary; recorded separately from matched E36 outcomes
+B4-E35,C-e33-complex-seven-3319-S-HardTop8,,e33-complex-seven,3319,B4,reused,Historical E35 strong control on its own dictionary; recorded separately from matched E36 outcomes

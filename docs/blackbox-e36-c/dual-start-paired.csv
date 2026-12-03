@@ -1,0 +1,10 @@
+any_pass,baseline,baseline_id,baseline_total_s,branch_rank_reversal,branches,candidate_s,case,dual_images,dual_total_s,duplicate_start,outcome,pool,seed,selected,selected_branch,selected_id,status,reason
+0,0,p1-e35-alchemist-k3-3509-single-G0,8.307997699997411,0,2,5.701423899989074,e35-alchemist-k3,663,10.757949499989074,0,tie,p1-e35-alchemist-k3-3509,3509,0,dual-prefix64,p1-e35-alchemist-k3-3509-dual-prefix64,completed_fail,
+0,0,p1-e35-alchemist-k3-3527-single-G0,7.952849299986783,0,2,5.726586499990255,e35-alchemist-k3,835,12.827875699990255,0,tie,p1-e35-alchemist-k3-3527,3527,0,dual-prefix64,p1-e35-alchemist-k3-3527-dual-prefix64,completed_fail,
+0,0,p1-e35-museum-k3-3527-single-G0,9.032582999968147,0,2,5.656422099992262,e35-museum-k3,663,10.99021309999226,0,tie,p1-e35-museum-k3-3527,3527,0,dual-G0,p1-e35-museum-k3-3527-dual-G0,completed_fail,
+0,0,p1-e35-alchemist-k3-3541-single-G0,12.268727099998141,0,2,5.597865799977343,e35-alchemist-k3,1035,14.659818599977342,0,tie,p1-e35-alchemist-k3-3541,3541,0,dual-G0,p1-e35-alchemist-k3-3541-dual-G0,completed_fail,
+0,0,p1-e35-museum-k3-3541-single-G0,8.488414299993108,0,2,5.767415399993828,e35-museum-k3,1695,23.570025999993824,0,tie,p1-e35-museum-k3-3541,3541,0,dual-prefix64,p1-e35-museum-k3-3541-dual-prefix64,completed_fail,
+0,0,p1-e34-stage-two-3407-single-G0,6.959148400017099,0,2,5.41939850001786,e34-stage-two,583,8.59179830001786,0,tie,p1-e34-stage-two-3407,3407,0,dual-prefix64,p1-e34-stage-two-3407-dual-prefix64,completed_fail,
+,,,,,,,e34-stage-three,,,,,p1-e34-stage-three-3433,3433,,,,blocked,Inside Stage seed3433 still exceeds the registered repeated Log F threshold
+1,1,p1-e34-stage-three-3407-single-G0,7.280769600015711,0,2,5.13995590000706,e34-stage-three,715,9.581149100007059,0,tie,p1-e34-stage-three-3407,3407,1,dual-G0,p1-e34-stage-three-3407-dual-G0,completed_pass,
+1,1,p1-e35-alchemist-k2-3509-single-G0,9.094025900016604,0,2,5.237542900008547,e35-alchemist-k2,830,12.166673000008547,0,tie,p1-e35-alchemist-k2-3509,3509,1,dual-G0,p1-e35-alchemist-k2-3509-dual-G0,completed_pass,

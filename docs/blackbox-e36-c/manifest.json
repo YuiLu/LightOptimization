@@ -1,0 +1,1827 @@
+{
+  "E34": "2f4901d5fe9acc691165531ac19463db9d825c8f",
+  "E35": "86e50934d65a7452e3cddc72531cc0074eefe7a8",
+  "L0": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+  "archives": {
+    "dictionary-grams.zip": {
+      "bytes": 50769840,
+      "members": 30,
+      "sha256": "b8da1979d550d1730fc31a5af1409874400e63c92122129715705fc681180610"
+    },
+    "dictionary-native-samples.zip": {
+      "bytes": 11993446,
+      "members": 16,
+      "sha256": "43a9b598c8b94d3fb47b2799a8505f9a1413f7fbcd0174996cfcd1c63f0cebe0"
+    },
+    "independent-evaluator.zip": {
+      "bytes": 17775341,
+      "members": 30,
+      "sha256": "63d8d06829bf044b6fac8309819654b6a3145f0d1ec025b094a02cec205283ea"
+    },
+    "native-receipts.zip": {
+      "bytes": 3587629,
+      "members": 937,
+      "sha256": "3a06d4b9d2e5e61802d4c4e47be4a0b92cb66f2efcdc23b7624bcdfe09a85d37"
+    },
+    "optimizer-blind-handoff.zip": {
+      "bytes": 16110155,
+      "members": 14,
+      "sha256": "8c72766828bf199866f009e1aa52fefea6068288dad38e54c4cdb7fd19cb84d4"
+    }
+  },
+  "artifacts": {
+    "README.md": "a8fbd49150900d68766fea4e5f791ed4c9893748dcd0247c3f592220cd98460b",
+    "actual-lamps.jsonl": "e3111b7625e2f51804db38b18f24f649f040ee2c7f686e0e7d24539373d3e70f",
+    "atom-rank.csv": "1917a9d6775f0ebcc87e1b2651818facba2dde5970b8a0bb4c4b2d217e727422",
+    "dictionary-grams.zip": "b8da1979d550d1730fc31a5af1409874400e63c92122129715705fc681180610",
+    "dictionary-index.json": "90200e1a1aae3f7ebdcc0e6c1a411d9f7b7a7372a1a9864c722bb47a8f422da9",
+    "dictionary-native-samples.zip": "43a9b598c8b94d3fb47b2799a8505f9a1413f7fbcd0174996cfcd1c63f0cebe0",
+    "dictionary-repeat.csv": "abce7cb5a6e652e75a1ece90b48c3b16fe291bedd8243d3bc6b166013b30812f",
+    "dual-start-paired.csv": "211ad800b6afdecfb84c5197a6e6beb1780758800a6c4211f55651c621eff28b",
+    "failure-ledger.csv": "75ac6805655ba26b9e75a8883e0d3d0dc0781e11616a4a5ee3811e0b6c345d48",
+    "gates.json": "2ee811f6ad9098572047599a3e09316b90a310cd56d940952cdf328014ebf8ee",
+    "independent-confirmation.csv": "b27a1903862c1176876f2fdc502470e0e3c3b69cb1a967b579a0faf63c016359",
+    "independent-evaluator.zip": "63d8d06829bf044b6fac8309819654b6a3145f0d1ec025b094a02cec205283ea",
+    "manifest-status.csv": "667290ef66889af3ca8b6eea8416fa9ef7155fecd18ccaec604b45dc8f94c2f6",
+    "native-receipts.zip": "3a06d4b9d2e5e61802d4c4e47be4a0b92cb66f2efcdc23b7624bcdfe09a85d37",
+    "natural-paired.csv": "0de56578750e2acbd006d29f8a7a4f9d9fae2eaba01fadf94615938ffc9c0b75",
+    "near-support-oracle.csv": "8cbff1328e836ffd3355df1cbb01dfe5d3a64518fd22e2fd45433dbad1682c0c",
+    "offline-native-Hard.csv": "39057f30e13337d85587d3e2850fc9be429500d0dda83f280246aedae92dc330",
+    "optimizer-blind-handoff.zip": "8c72766828bf199866f009e1aa52fefea6068288dad38e54c4cdb7fd19cb84d4",
+    "optimizer-starts.jsonl": "902b1730d00eab551270041041bfeccf15567edcd0addca086eb6d8fbba77d54",
+    "sparse-dictionary-audit.csv": "af93a212d98cc1357aac9fc6a6db1fa13a575434a3d74155952e6fd14c5c5cc0",
+    "sparse-iteration-trace.csv": "47fdac220befed1155bd675b34643d3108aaf748e85e09b2e7f1d38bef141976",
+    "sparse-solver-trials.csv": "4a902da274d8ea6b7618b87e54044cf39b6d68c7d13c4e57d043fa7579f8bb31",
+    "support-swap-margin.csv": "9a64e04b4c0c0e0fbf99238d2242a22fd63159400b40fd727e90eccde6c734ea",
+    "trial-budget.csv": "d0945abe5aa7e191904d3ee44e9d712d591c0cfd3f5c36941e6d71cb3cd08161",
+    "view-checkpoints.csv": "c509dcb39871acf7104fae29d92afa19abb6c55bc1f22adb0e61b5c84963c22c",
+    "view-factorial.csv": "b6b35c4554ca04d9c01b460eb65ad74dfa396597d062497bede9285f20787a07",
+    "view-fidelity.csv": "bbeea5235878bd129d88672125766bff499cabb78f9eb3f91b269cf644b56fed",
+    "view-observability.csv": "b725f3648190cf0be6d2c673a7f6d758551d88e901f43425c3d9c0e6edea1943"
+  },
+  "camera_amendment": {
+    "changes_made_before_candidate_or_lm": true,
+    "prior_capture_status": "room view 6 rejected by Collider",
+    "reason": "initial Room pose intersected Cabinet's collider at the 6 cm preflight",
+    "room_T2_after": {
+      "e36_eyes": [
+        {
+          "x": 3.03,
+          "y": 1.82,
+          "z": 2.45
+        },
+        {
+          "x": 2.9,
+          "y": 1.66,
+          "z": -2.75
+        }
+      ],
+      "e36_looks": [
+        {
+          "x": 0.12,
+          "y": 1.05,
+          "z": -0.46
+        },
+        {
+          "x": -0.1,
+          "y": 1.17,
+          "z": 0.82
+        }
+      ]
+    },
+    "room_T2_before": [
+      [
+        -3.05,
+        1.72,
+        1.9
+      ],
+      [
+        0.45,
+        1.2,
+        -0.4
+      ]
+    ]
+  },
+  "code_commit": "a8915bf6747bf0567d194a05c3fc2d7dd6fe62de",
+  "conditional_policy": {
+    "A_native_amplitude_diagnostic_models": 20,
+    "A_native_amplitude_max_pools": 2,
+    "A_native_amplitude_passed_only": false,
+    "A_native_amplitude_score_abs": 0.001,
+    "A_native_amplitude_score_rel": 0.25,
+    "C_optional_rule": "B* offline-eligible, at least one natural L0 gain and no natural paired loss",
+    "P1_per_branch_s": 120,
+    "P1_selector": "lowest native training Hard among legal incumbents, ties to full U256",
+    "P1_standalone_common_budget_s": 300,
+    "trial_deadline_counters_grouped": true
+  },
+  "frozen_renderer": {
+    "adapter": {
+      "E32CandidateAudit.cs": "9d6f0350d8021d24f7b3aee2798e7eb07a48f91d06478fb251367f1c468d58d3",
+      "E32CandidateExperiment.cs": "633d074d8c0508450475b6f37ceb359a19d62ce0b742abab2493cf5fc5cc6458",
+      "E32CandidateLm.cs": "7cac37d2fab935a4023b46da0438c8213f4de68503b7b5503cbd5817678b73a0",
+      "E32CandidatePool.cs": "69f66985238006f49e67b97210eb766cbca9f081e7952d4fde6c966db1d0d205",
+      "NativeExperimentRendering.cs": "824f81f31ab8d3f275947af9342d49244a8c3ab65030e96614aea5e51ff3854e"
+    },
+    "assets": {
+      "Assets/Scenes/UrpNativeComplexRoom.unity": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat": "9951bea52542ede766f3c3b90f5da795ae40c0c09eb8d61f3bf4f2661454c1f7",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexDark.mat.meta": "d7343177c29a458ad4c31490b9650ad900e883e0b9edea8e7103ccafd1ac5c64",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat": "d2e33d469b89a8ff65373542cc449015267fa5598f6867f47b65a3c0d2402fe7",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFabric.mat.meta": "1af171199e90f325d1b2cea1299da068a887a75d86b11732af7d02fb18fee89d",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat": "9575d273bbcd9b2933681b8d5ab70656713b214aaed8ed459b2b1310cb881acf",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexFloor.mat.meta": "5a8766cca30341de357bfadba1612548eb508e2f88fc48bb61645328b6b1a42a",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat": "d66fc8a0da9ab5cafcace190d751d44e84ecc9b3a04cd17fb1f00feef8bcbafc",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexMetal.mat.meta": "fc9c29807ef5221980c77aba2389aa6c2dd6c5e9f7bf4e95c0dfbeeaaec14c56",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat": "a90e0d8f17ecf550f92649bcd6f18232fc39dd0761b6e6b9fa07d5fb5fc46dee",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWall.mat.meta": "903e53ec716a76b8d006e87771117baf22a9e2e86968370c9e4191d43c889b48",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat": "18c3fbad09e1920cfee72b6687437758236bfb7ffa6eacb2e48c88f762141e52",
+      "Assets/Scenes/UrpNativeComplexRoom/ComplexWood.mat.meta": "59f1113c8641933ca1e2c00353bf952480dff48de3991d17f9347c3d98b31408",
+      "Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting": "f1707aa128db32f0e2fa73e6304f0f3b0ed77d6c7472051a1cb0675e2c0696c1",
+      "Assets/Scenes/UrpNativeComplexRoom/UrpNativeComplexRoomLighting.lighting.meta": "b023fd82b73ca5966785195f3b2aaf415424f5b7025de5cd2691342fc81eace0",
+      "Assets/Scenes/UrpNativeRoom.unity": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "Assets/Scenes/UrpNativeRoom/RoomDark.mat": "ab6273f0801bebba8fff483d38b387a72cfaa25c3ebaf54233f8d2e97921a3ef",
+      "Assets/Scenes/UrpNativeRoom/RoomDark.mat.meta": "5eb258b096ca5d77820b23fcd751a28f4bd95ad4e7fa54ba39dc7095d25a9e8b",
+      "Assets/Scenes/UrpNativeRoom/RoomFabric.mat": "9bec616e7c361df7e87abbdfdf89466cf723bf7f8c879b38f4dd9a15d37c9526",
+      "Assets/Scenes/UrpNativeRoom/RoomFabric.mat.meta": "1bd626315126cb8c5e50344a3ac5310d8c982929310705002a3ced50b5897891",
+      "Assets/Scenes/UrpNativeRoom/RoomFloor.mat": "bd06183fffa9b5fe7fb78e03c805898553d46d56a5a32a78bd99bb0eee2ba96c",
+      "Assets/Scenes/UrpNativeRoom/RoomFloor.mat.meta": "3f4495d36b8213e6bceca271e616366c6a5ae28c2d27f90b4d91b1ce52394578",
+      "Assets/Scenes/UrpNativeRoom/RoomWall.mat": "646c523fc8ac798ec9d645a8702e5a8ea8c58879cfa16f6b6db7945437b17b5e",
+      "Assets/Scenes/UrpNativeRoom/RoomWall.mat.meta": "c6a5e68107ea7fdc2f57068a1337e21d41e7757f78a4418e746be9e33cc11d72",
+      "Assets/Scenes/UrpNativeRoom/RoomWood.mat": "c2d9739e15f0b61eabc2402f399d221f5c0a6d4ab4d600f151772f1873a5daa5",
+      "Assets/Scenes/UrpNativeRoom/RoomWood.mat.meta": "3ddaa096f7e54710347a9d9a924ea79199f24b535adfb218cb9905c2c255acaa",
+      "Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting": "919f57cf273febd03e05e2e32063205cd2484e02f04423bb9863d52214edcc16",
+      "Assets/Scenes/UrpNativeRoom/UrpNativeRoomLighting.lighting.meta": "81a5d08d809805bedec11181de82d35fdfba4ba8f7db474d98ae44dc4c0fb379",
+      "Assets/Settings/URP-HighFidelity-Renderer.asset": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+      "Assets/Settings/URP-HighFidelity.asset": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+      "Packages/packages-lock.json": "252ae752c1b072f43566c3a3737a5a3e7e34b7eef50173075059883caee4e00f",
+      "ProjectSettings/GraphicsSettings.asset": "c9ddf065bdc1e16c14121e3335858838f687b5a02023dae3000cf3d0376c4968",
+      "ProjectSettings/ProjectSettings.asset": "1532330f38f79a24e8c8bbdb32fbdc7162836db68c67a702869ea4e34e27dc4f",
+      "ProjectSettings/QualitySettings.asset": "d2d27f571645a402b0434b18cc86e2595d11c68899eb5bdcd51ae74b8612e3e5"
+    },
+    "backend_hash": "0ec0099a02c388308f8766a4186b2f3a7b575b6007f0f68166029e018d29ad3e",
+    "driver": "40889342b0b1c35dc87f713cc77c270c62c9b0d35a78002f0696738e4ac97d6a",
+    "e31_backend_hash": "5be06c9f12bc713a4c49203c8c371a523ca0dfce4929ebede34a2233fb3739a8",
+    "e31_commit": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+    "e31_sources": {
+      "Light/Assets/LightingMvp/Editor/E23AtlasStudy.cs": "c5682147d0898ab2d267f332579de3c9bfe12c35d40d2f24350716f993672f86",
+      "Light/Assets/LightingMvp/Editor/E23Study.cs": "31d7494f43d2c0fae9ac138ab7b715412fde3e280379efe610b8f7a708047b89",
+      "Light/Assets/LightingMvp/Editor/E24Jacobian.cs": "0793bbd589510aa266f4b14aefac75c4540c9eaffd1705b37bd931207681ef3d",
+      "Light/Assets/LightingMvp/Editor/E25Gpu.cs": "662d5b689f25345fb82a27638dbbf184ada5ca68905f00f64b56576563a31ae3",
+      "Light/Assets/LightingMvp/Editor/E25Observations.cs": "964319247fe01302ac38f00820ee73f4a0648b8af3cc988c2fadffe7cbac02f9",
+      "Light/Assets/LightingMvp/Editor/E26Study.cs": "420719a47fc9a2f63ab144489570f37f38e0ac51e222afe38016754d8ff0bc9a",
+      "Light/Assets/LightingMvp/Editor/E27Search.cs": "66308484babd191dd31ffc90dbc20ecea3daac752f38035371887f88397e8621",
+      "Light/Assets/LightingMvp/Editor/E28Spot.cs": "56ad3e6728eeaf2de498cdf19ac066448a86d082a1fbdfeba0c68d48411a29af",
+      "Light/Assets/LightingMvp/Editor/E31Budget.cs": "117ed6d8068d9472b3e83077c524656a56b6fc58b2ad571350511fcebd6a9c8f",
+      "Light/Assets/LightingMvp/Editor/NativeRecoveryExperiment.cs": "39be74e08c3d3e3c08b73a18dd451a3ff48aeb73d0e8a171a7161acf3cd5b3a2",
+      "Light/Assets/LightingMvp/Runtime/E31TrustDamping.cs": "a00bae7eb2b74a9046a049ed42c6c028a42d49fa4178dc0334bcecadb135ba1a",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLm.cs": "012a47f20089b48f240032c1ca185a1431d160f2ce12775ddc1318b196420965",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmLayout.cs": "97b451ddd87daab207e41d0e3b07ba86d30679d5d0f9e205a9f603ca6d0d0cfd",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustBoundary.cs": "fb5fc43bfce37a9efd0f10844cbc34ce197f85bdf19770216867980036912f18",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs": "0bfaa07d212db2702b5be08b1629d477ad7a0af7b18fa4c63e7d8e23be62b940",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustSecant.cs": "44347e14f5ccd7b61789d89d814c8f8e954a5edbd41d92ab1f981df0d9eeb359",
+      "Light/Assets/LightingMvp/Runtime/NativeRenderBackend.cs": "5865b534a9cf6f2b16f116cef93b4ff965108912d107ab85df931f87604ab58d",
+      "Light/Assets/LightingMvp/Shaders/E25AnchoredFd.compute": "dc99c64c86337689b5522ffa0de951974212c519fa53069fd89cc908046e97e0"
+    },
+    "metrics": "d5f16e00a1d0183a2d1ed5d9b8baa5c6e5132bdfdc12292c2b2f3418a6f030de"
+  },
+  "identities": [
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3301",
+      "final": "787e1433e3612c0cd951866fa8577c7462fb5b777e4b859242087fc58250af99",
+      "first_L0": "60e9474a5e490db0f803b6511b823954f535642adf202406680ffab7cb58c7c8",
+      "id": "complex512-3301-A0",
+      "initial": "d9bf444ec163983ea3acce756bcdd6df142223626958f7c68b8e51591d9e8354",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3301",
+      "final": "c5e2958bce47340a319a53e23175292df66b14b29ea308d221dea4cc636ab7cd",
+      "first_L0": "6a8d99effde456d48f47e651785e66e8d220aa4afd5818435c67e31ddf6e4978",
+      "id": "complex512-3301-A1",
+      "initial": "31bcb21bca2983120260bc58786cd88c7d7bd2486f7c848d368603a5b8836cfc",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3301",
+      "final": "e77cbd77f8da176af4828ed3d32831979622bdbba399cd2b19e4ce289424765b",
+      "first_L0": "e980def700176301b340d4c79b910bae19e127066f57357c518319367730dd2c",
+      "id": "complex512-3301-A2",
+      "initial": "956f54939fe023eec987a3f57ec91508b5529621dea3572e356d74d9704abd9f",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3301",
+      "final": "630df9e142509e4c8ddbcc8531e2f495ca9e725b67dd3b214886aef4f9b82cf5",
+      "first_L0": "0cd123496d1da09fae8364d9b1096bf7eef8c8c0a0ec1dac5df3906af74fa7a5",
+      "id": "complex512-3301-A3",
+      "initial": "e70647337e4f4151680a07de51d761577151598e0f519d79d52a0da161882f45",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3337",
+      "final": "f66f7aae96e5a760fa8be754eb800216f8fce31b284ec624930e550fcb046710",
+      "first_L0": "65f5f6926e9f24f9a25c69d91ce87a11f4d0bd56a5e5c4db5d0d2bdc1fe00147",
+      "id": "complex512-3337-A0",
+      "initial": "6da248a339ddeb11fb2ea393af381b19417fbd583a8a1e74e4e96e789a7dddd9",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3337",
+      "final": "d60ee508c819d11f76394b0a7825af627c418252b23cd4c2bf9a076e779867c0",
+      "first_L0": "15ac333b5b8fed0e32005a8d23402692e7c1973021258cefce048067d55c22f9",
+      "id": "complex512-3337-A1",
+      "initial": "053792f243b3aacc6cbe53c69380ae9e5c0c2e917f36e2dc0fa049362dbe9cc9",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3337",
+      "final": "736b9586596ec190e8475b1dc15cd6b72bc2c0fd350e1027328e484905c85733",
+      "first_L0": "25d2d93496b499405daca633471c7e5dc2d23f6f7447a5678049c9dad240abca",
+      "id": "complex512-3337-A2",
+      "initial": "984ce25e69e15582af426d7047084ab63a71b63c6fe3adc9748d7c968c2ac833",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3337",
+      "final": "c88eb99d10304a965060c3f20c54d348339a539d74935bc26900849e1b7bdd0a",
+      "first_L0": "25959d8c6bbe9e77b700d9a0ac8235a9658cf6c0e696c8c008d933130836b2eb",
+      "id": "complex512-3337-A3",
+      "initial": "c595c198bbc188460f2be28b868c9b7de424166c3d07d815f6bb0734953bb470",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3359",
+      "final": "2c437bfd5f00b1350427aa1f1f627a901cd49c6d9497bae099deccc7401249b8",
+      "first_L0": "0d5417f6e5a1d304b68d5518d1f196f1118aaba88f0f991aa86e2c1055ff3aec",
+      "id": "complex512-3359-A0",
+      "initial": "749e129873fa7fcbcc0e0d941d7118ffeebdde44f9a7ebc2b9c28f32af05b50c",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3359",
+      "final": "07716ce7526ed21433ef80807a52c27b1e77bf584247c1a6ec17adb561d9f839",
+      "first_L0": "4560601f894c86263ed72ff3be8c6344d864d556ca6a57a7bb4fbb7e5fa3d656",
+      "id": "complex512-3359-A1",
+      "initial": "b7ce48cf9a274dc00d026fcf0fe9a31d74153985c971fea8673b4925ef42437c",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3359",
+      "final": "08e116218e0e15e64ef0704f3f3608558115b49f3893eccfde7ec738b22c7dea",
+      "first_L0": "06fbaf2ed0c63fdd8e8595003eb04c76e063d8aca2b6ef13e252d35135321dce",
+      "id": "complex512-3359-A2",
+      "initial": "9a0b9d7d8f2b428a0db330e149094a266cbe2634b5891e16c47e6cb535400c8a",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3359",
+      "final": "70506438fe01599f82239b0fa13f13e1289d3715b7b033695ae9117cfcf02680",
+      "first_L0": "954df6efeffc5dd22a768aeaa89f0de2b98a64c3631279e7b52f8af747560d59",
+      "id": "complex512-3359-A3",
+      "initial": "905d4d3ef54a8d5c73c8678490e762af62c8654f72b7cb290ba91e7636e1a247",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\A-dictionaries\\room256-3319",
+      "final": "e8c8b314897a1d5e2e5d7d5d8aad4bc5bb07c6d83c297d68b99e0be8e14c65fd",
+      "first_L0": "a16ae79a180acc229289b93d95e546545342a88cbbe7e129de4c00d779a8ea73",
+      "id": "room256-3319-A0",
+      "initial": "4a67610394e98fc6863abaceb13c45f6c0a3974f85f7867a067ecd6a85cc940a",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\A-dictionaries\\room256-3319",
+      "final": "c6483ded253a4e688871af91aae2b501e6a8decd3479c15e24960907d2fde4d1",
+      "first_L0": "f42fbcb0bac5ad6c21c9bcdfe74acb89e1c2f25ef90f2e333c4ef50d8884387d",
+      "id": "room256-3319-A1",
+      "initial": "5fe91a74e991b80deeb9f7001682d56a00a30acbeeee576553f145435c1ae9f8",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\A-dictionaries\\room256-3319",
+      "final": "74b0be75c89f2501eec04ca929ee2e479d8cf4de1f753e7d17320dd7f4c53503",
+      "first_L0": "aafa5a88edd60fbb95096b8bf4b3b8075dc64f6caa89ca04cb2e01995c5cc1ef",
+      "id": "room256-3319-A2",
+      "initial": "ab2e4af1f1dbba59cdea2a1df63b8ca69b62e99667e0d8e583713e80c6ed6be8",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\A-dictionaries\\room256-3319",
+      "final": "075545f37115d20afd3ddb076075f1d198b6aa93fbea0c1dd95fe8a5ac8142e4",
+      "first_L0": "7f2837901ad41eec08be1b0f08c73f9c4e76c7912494c21d99f9240629b9ee80",
+      "id": "room256-3319-A3",
+      "initial": "21caf231055162561f03655392473f7b48f73d1c3f7578890da708dbc1022c59",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex1024-3319",
+      "final": "e7081b182d5d84bfb26c79af764836b9cd1cdb98ad6221e4980a1afb5dfa25c0",
+      "first_L0": "e01b205593d308b56e3da8af4b0aec5ba886e800dd98b5232375ed6eee230bb9",
+      "id": "complex1024-3319-A0",
+      "initial": "a157576c81da6eb8f4d8a6863d8b1025ca669ae5d7f6700120d1f725303e3559",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex1024-3319",
+      "final": "7a8b96610eefe6ba97ca46e1fa596b9319ab53091e07305a3a923dc35a166a8c",
+      "first_L0": "b80f5ec8ed7dc33a465b1c5ed06a5da5277b5051d324e0e6d74adcda9b0b5594",
+      "id": "complex1024-3319-A1",
+      "initial": "f2d4ba4de8cfbdc0fa9390564f2d010f4beb170ecdade75699ac2b28f473f0d2",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex1024-3319",
+      "final": "218765ddc2d45c71dec2dceb8b130f693e27493d6500bb8e9a3f7b80e747a5fd",
+      "first_L0": "de0d21231d9d936b0946353b0974b75d4fb2c1a9ba7e05094a86a8d429da1dcb",
+      "id": "complex1024-3319-A2",
+      "initial": "5e12d1e4806e64fd94fc65b6a2501642e5e56366b4633f26691f4e423d0e3b3b",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex1024-3319",
+      "final": "2bf22befc4b6fb01b6e2645d64a980f58ead1d3deac214b3bf515c9ff049ef37",
+      "first_L0": "4fa645f1715fab73a4b60285245755d9b1bdd1ea96d1d644b528b55a6d78430a",
+      "id": "complex1024-3319-A3",
+      "initial": "935471467ff984c12099abb73b6a0d326ecb5ed20b1c4f21b0783ae3d8e03887",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\A-dictionaries\\room-oracle-3301",
+      "final": "7cd5ce16171a0c9840bef90a028d45bb073d6f49dbdd46478bd2f7453a59b9a8",
+      "first_L0": "aa6f41490bb47e31c0b5d3afa81ec55a0c76c0f6f58eea3bc39614dede9f5f33",
+      "id": "room-oracle-3301-B0",
+      "initial": "a06842e89ff7714c6106b4356241b7ac6fbac69a1d9e6c7e090c376382ff1ae6",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\A-dictionaries\\room-oracle-3301",
+      "final": "aa11f3f748276983628752c004c2e3d92e4129c12fa0e87c636214e9ec9fca64",
+      "first_L0": "c0e996ab22a62a52cf08191c7864ae81737b2a3ea47aea5bd772a8466e75cd2c",
+      "id": "room-oracle-3301-B1",
+      "initial": "384214f73e3bb36ade940da4f386eb7c021733ebbdf8648ecc1dfb0423c391b8",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\A-dictionaries\\room-oracle-3319",
+      "final": "3e01f3ceb87d7828bccc2309b4e0844e7e130749ec2e86b46dc0063f5730b940",
+      "first_L0": "5ba5b2999ff56fec701855e611541a4fcbb055f4d2f38afbca6320c07821e431",
+      "id": "room-oracle-3319-B0",
+      "initial": "f1c6b6d8ea1ce179beb2c162bbaac6fe86e2c6f9ce98cee6a983bc7bf1b08498",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\A-dictionaries\\room-oracle-3319",
+      "final": "46023bda73170c36cee71b29f5443a0a48b43aa341d871b4d9840d416457dd08",
+      "first_L0": "ed3463073d6e9f72631e09a866c295c3ab3d9d462db9f32af8ac8834c8aa83f6",
+      "id": "room-oracle-3319-B1",
+      "initial": "a76e197115ee9218b80a1c0a7da3f1bb8b8b8fc0e3e09a67864f2c7c99d5271b",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\A-dictionaries\\room256-3319",
+      "final": "ced44ab360e4797fe0ba211f80e8a2dee99d2e2e40e34483aa7d3f42ed37b1c1",
+      "first_L0": "2b39023b189e679f904cf2c1fd5bd21f7cd2cc12803ebd745d490cd310198762",
+      "id": "room256-3319-B1",
+      "initial": "0aac70ee8487d44af4091cd699c85f2a038cdc0cb9f3b3498d02595f14b7a49b",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3301",
+      "final": "c406a097956148b19ea5d0ad9f35f2002c94f3f04aa1c3c47f0e092119eba74a",
+      "first_L0": "a15bc8701a9fc9f02c168962f5bc8e88c1eb2e5156f069cab237ff3b8ca7f765",
+      "id": "complex512-3301-B1",
+      "initial": "fda56290a11620a7086032836ff96b9e8a8819d1c59b22700b70dd7378adf874",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "case": "e33-complex-seven",
+      "dictionary": "blind\\A-dictionaries\\complex512-3337",
+      "final": "e33e014028eaee9c520439f7268d727ce52daae436fc266fa7c4986d876522de",
+      "first_L0": "fb710403cfaf66b6b014afdefa8761009204f42bd6f4a1c86320a4d157e4ba3b",
+      "id": "complex512-3337-B1",
+      "initial": "62a846791140a8de6906e8506d95b5d447af6b5776708f6d391df3a293a21261",
+      "scene": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "target": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\B-development-dictionaries\\alchemist256-3509",
+      "final": "3c9e79f7e24c6b2756e74085645239e8bbaba748a28f6c606a5c5997c4709cc7",
+      "first_L0": "0aa5153865e6ca25d31880cf89362cfee843a65f42b727f09fffd9cea102079d",
+      "id": "alchemist256-3509-B0",
+      "initial": "a115fae25fcafb1c16f7b4e3c531cb858efe69b187af565ce064041b0775d8f0",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\B-development-dictionaries\\alchemist256-3509",
+      "final": "b84fabb80b94dc4ac3f7606812ab1439694a794826fca67956d4373bed673710",
+      "first_L0": "346867549f4b71b6a4766731c96684a658c5371f5014969076367cd873f31dcc",
+      "id": "alchemist256-3509-B1",
+      "initial": "9c9e0095fab44774082312915eed321c3b92d429e991591b7b2b61f1bfd82a28",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\B-development-dictionaries\\museum256-3527",
+      "final": "a200a60f9fbf93d56f19443658283526e92fa56d2397a0d43d47f7fa00621062",
+      "first_L0": "ddced20a3f4f5d3546c9a92f63871acbca8e9f6bc2e7c45c1ad7b44a934f2a2f",
+      "id": "museum256-3527-B0",
+      "initial": "652993242b7e0f531cedd0e30db50a767e33b3834513a12d9b37445377e1f38e",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\B-development-dictionaries\\museum256-3527",
+      "final": "87dd58b4ab831dca2502621d647f3ffd44304f0ea8c30727d13be29f8db266fe",
+      "first_L0": "f902092ee368dd85b02557448a7e5325a5b0e0e12dcb0a1c7c8c11b3e9fe25a8",
+      "id": "museum256-3527-B1",
+      "initial": "62876a72361ec101fce4906180ca807c530c6d17734e91ded5901d34844d0207",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-view-dictionaries\\alchemist256-3509",
+      "final": "5844b7ff5353e50c39595703fb997a0061be46bda3102ef847d96882ce94e478",
+      "first_L0": "0aa5153865e6ca25d31880cf89362cfee843a65f42b727f09fffd9cea102079d",
+      "id": "alchemist256-3509-V11",
+      "initial": "a115fae25fcafb1c16f7b4e3c531cb858efe69b187af565ce064041b0775d8f0",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-view-dictionaries\\alchemist256-3509",
+      "final": "b5a9f8fb35b501ecc9cf92774e6cd7beadc3219a91f6b8eb140b28285e93fec4",
+      "first_L0": "3d4f1d4b7df6d33a38cb2b643f3234d296033da5450d257a2e343c433df82b17",
+      "id": "alchemist256-3509-V31",
+      "initial": "ffed222bf0dd9ed03bbdd3e7e0b277a3d791e8c26cf91d3e8f1f6e61c344dc30",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "1a32c7be05917c49172e35f1ceb022b4afa31c5248c0846e70b8d6fda49e988c",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-view-dictionaries\\alchemist256-3509",
+      "final": "2baeb991a21b33f9d5df52959f149cfd24b87f8d382c727625863421aba23ff0",
+      "first_L0": "0aa5153865e6ca25d31880cf89362cfee843a65f42b727f09fffd9cea102079d",
+      "id": "alchemist256-3509-V13",
+      "initial": "a115fae25fcafb1c16f7b4e3c531cb858efe69b187af565ce064041b0775d8f0",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "493d8c3d942a8af40d54dff279203e05cfa7030546133ecf2992a9b07180805c"
+    },
+    {
+      "camera": "1a32c7be05917c49172e35f1ceb022b4afa31c5248c0846e70b8d6fda49e988c",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-view-dictionaries\\alchemist256-3509",
+      "final": "a5eac2ec82008e12ebb23ce63230262ae54f2a163741060c81b37bfa868dd783",
+      "first_L0": "3d4f1d4b7df6d33a38cb2b643f3234d296033da5450d257a2e343c433df82b17",
+      "id": "alchemist256-3509-V33",
+      "initial": "ffed222bf0dd9ed03bbdd3e7e0b277a3d791e8c26cf91d3e8f1f6e61c344dc30",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "493d8c3d942a8af40d54dff279203e05cfa7030546133ecf2992a9b07180805c"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\C-view-dictionaries\\museum256-3541",
+      "final": "0eb685b2ea4da3f7a0860cde86e6d4f2e7afcc022aafeb1a36c81a66704767fd",
+      "first_L0": "67bde319f4d7bfdc48124f82f7a3c74682a3ff84814da58fdad2de0a2481d4eb",
+      "id": "museum256-3541-V11",
+      "initial": "67bde319f4d7bfdc48124f82f7a3c74682a3ff84814da58fdad2de0a2481d4eb",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\C-view-dictionaries\\museum256-3541",
+      "final": "26c2a704c457d1060799bfe337372cfbc360b4f7ef96fd3d1fc7908f269ff253",
+      "first_L0": "99c3e067d54017fa745aafc17d2a37dcd363096e3b083647faa862c26ec3a076",
+      "id": "museum256-3541-V31",
+      "initial": "7812321d4bac8a6c7720e44a999d5b174589f4f116027dc04a33c1db0329c324",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "2a293ad2a23f42bc9c08d2564b4086a620d588d61b3b2102b71aafe0e151b2e3",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\C-view-dictionaries\\museum256-3541",
+      "final": "89830ab767d5bb33b05e3942525d2f15472153c17fa61cfe0e6aed70fa4db6fa",
+      "first_L0": "67bde319f4d7bfdc48124f82f7a3c74682a3ff84814da58fdad2de0a2481d4eb",
+      "id": "museum256-3541-V13",
+      "initial": "67bde319f4d7bfdc48124f82f7a3c74682a3ff84814da58fdad2de0a2481d4eb",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "9dadbc8d9289e040e068ac391f50629cd3fd61320db766fdfac0266319fd2c48"
+    },
+    {
+      "camera": "2a293ad2a23f42bc9c08d2564b4086a620d588d61b3b2102b71aafe0e151b2e3",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\C-view-dictionaries\\museum256-3541",
+      "final": "103b9cda03966b698b41a3765ccd67634f7e8b1738f163120e8d0c640a8582bd",
+      "first_L0": "99c3e067d54017fa745aafc17d2a37dcd363096e3b083647faa862c26ec3a076",
+      "id": "museum256-3541-V33",
+      "initial": "7812321d4bac8a6c7720e44a999d5b174589f4f116027dc04a33c1db0329c324",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "9dadbc8d9289e040e068ac391f50629cd3fd61320db766fdfac0266319fd2c48"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\C-view-dictionaries\\room256-3319",
+      "final": "5d2227349fc5fa9e38d94f18b0d1a74c27c7b6527155df2e9b6788c1f99c7756",
+      "first_L0": "a16ae79a180acc229289b93d95e546545342a88cbbe7e129de4c00d779a8ea73",
+      "id": "room256-3319-V11",
+      "initial": "4a67610394e98fc6863abaceb13c45f6c0a3974f85f7867a067ecd6a85cc940a",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\C-view-dictionaries\\room256-3319",
+      "final": "e85dea83ce98fb9ecea1a7de243046cb09309129bcd6a9200e6ee0916bc4cdeb",
+      "first_L0": "7d1497c6a5aa3ffedb5da3ce122d7f6724242083e5dc94e5f3e37ccdcbf68e35",
+      "id": "room256-3319-V31",
+      "initial": "0815a3ffb72909750aea93d33f7f0cf267535d8a44a7319c1536c5c471985c4b",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "677058cd049ff260565748df0aab3bba5854ccfbfc2fd617af32e6a8f9150069",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\C-view-dictionaries\\room256-3319",
+      "final": "76802cbd1524c4e61c7d65aff3b705b6ffe7da625735a061fc194cffae073e39",
+      "first_L0": "a16ae79a180acc229289b93d95e546545342a88cbbe7e129de4c00d779a8ea73",
+      "id": "room256-3319-V13",
+      "initial": "4a67610394e98fc6863abaceb13c45f6c0a3974f85f7867a067ecd6a85cc940a",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "4aff517ab0d16075cbaca0d8ced8d86f149febe1f5fb1671d9f45325db987e43"
+    },
+    {
+      "camera": "677058cd049ff260565748df0aab3bba5854ccfbfc2fd617af32e6a8f9150069",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\C-view-dictionaries\\room256-3319",
+      "final": "8676505838f619fac8badbeb3cfbfc3389cc2fc7401e6a24b08c303b4a07239d",
+      "first_L0": "7d1497c6a5aa3ffedb5da3ce122d7f6724242083e5dc94e5f3e37ccdcbf68e35",
+      "id": "room256-3319-V33",
+      "initial": "0815a3ffb72909750aea93d33f7f0cf267535d8a44a7319c1536c5c471985c4b",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "4aff517ab0d16075cbaca0d8ced8d86f149febe1f5fb1671d9f45325db987e43"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-exact-position-dictionaries\\alchemist256-3509",
+      "final": "0e583f3251195cc47e0550cdaa2bbdd7ba546d4e3f059a7cd7593dff2dd754ae",
+      "first_L0": "c9b851f5e9adcf2b406cc1091177e023561ee10005f9ec1234b4bdf9e4ade68d",
+      "id": "alchemist256-3509-exact-NNLS-v1",
+      "initial": "c9b851f5e9adcf2b406cc1091177e023561ee10005f9ec1234b4bdf9e4ade68d",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "1a32c7be05917c49172e35f1ceb022b4afa31c5248c0846e70b8d6fda49e988c",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-exact-position-dictionaries\\alchemist256-3509",
+      "final": "6e2ad7b645d9dee2736be19e11c111e7899d0b82b6a5fdd99480466bb41d0eab",
+      "first_L0": "6e2ad7b645d9dee2736be19e11c111e7899d0b82b6a5fdd99480466bb41d0eab",
+      "id": "alchemist256-3509-exact-NNLS-v3",
+      "initial": "6e2ad7b645d9dee2736be19e11c111e7899d0b82b6a5fdd99480466bb41d0eab",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "493d8c3d942a8af40d54dff279203e05cfa7030546133ecf2992a9b07180805c"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-exact-position-dictionaries\\alchemist256-3509",
+      "final": "92ca3aecbf5e665c7364dd1be6efb526333556359a94884e9ea18b28a73abcf8",
+      "first_L0": "9b64a5fa960b9574194426b9127108dfee40200c469261315812d962bf68fea7",
+      "id": "alchemist256-3509-perturb-1-v1",
+      "initial": "9b64a5fa960b9574194426b9127108dfee40200c469261315812d962bf68fea7",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "1a32c7be05917c49172e35f1ceb022b4afa31c5248c0846e70b8d6fda49e988c",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-exact-position-dictionaries\\alchemist256-3509",
+      "final": "49e4b77793f51b6148e86fcdfac3f85c6b22ac8e44bdcc6d3406fe7b566f43ad",
+      "first_L0": "9b64a5fa960b9574194426b9127108dfee40200c469261315812d962bf68fea7",
+      "id": "alchemist256-3509-perturb-1-v3",
+      "initial": "9b64a5fa960b9574194426b9127108dfee40200c469261315812d962bf68fea7",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "493d8c3d942a8af40d54dff279203e05cfa7030546133ecf2992a9b07180805c"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-exact-position-dictionaries\\alchemist256-3509",
+      "final": "5be7782d5f8b2411d18c51c7195cb166b3fc10f1b43b4d0b7fceaae621a0210c",
+      "first_L0": "de4745e1cba795fb37d2e018a1f6d2dc8f02ac0f1d0de92a4409dbc377067640",
+      "id": "alchemist256-3509-perturb-2-v1",
+      "initial": "de4745e1cba795fb37d2e018a1f6d2dc8f02ac0f1d0de92a4409dbc377067640",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "1a32c7be05917c49172e35f1ceb022b4afa31c5248c0846e70b8d6fda49e988c",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\C-exact-position-dictionaries\\alchemist256-3509",
+      "final": "1f445dcd76c5df1ea511b96a56893af42d14d28233fdac87bd44b6d12df17826",
+      "first_L0": "de4745e1cba795fb37d2e018a1f6d2dc8f02ac0f1d0de92a4409dbc377067640",
+      "id": "alchemist256-3509-perturb-2-v3",
+      "initial": "de4745e1cba795fb37d2e018a1f6d2dc8f02ac0f1d0de92a4409dbc377067640",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "493d8c3d942a8af40d54dff279203e05cfa7030546133ecf2992a9b07180805c"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\C-exact-position-dictionaries\\museum256-3541",
+      "final": "5ef1d24dad85e61c7d4bb52f69f832202254284e61ac50c5abb8b4deccb2b64c",
+      "first_L0": "79d51588e29ffbaa579afb44c3864b25fae825da065de27e26efb70087ebf45f",
+      "id": "museum256-3541-exact-NNLS-v1",
+      "initial": "79d51588e29ffbaa579afb44c3864b25fae825da065de27e26efb70087ebf45f",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "2a293ad2a23f42bc9c08d2564b4086a620d588d61b3b2102b71aafe0e151b2e3",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\C-exact-position-dictionaries\\museum256-3541",
+      "final": "1ff5e1123f68d43fc6f4c176abbf396ed44389205bc042e1aac4781a40bdc765",
+      "first_L0": "67f87c595d1ebac5f42f2702c04204a015c1d1e302c27da218e8d131b25c9cba",
+      "id": "museum256-3541-exact-NNLS-v3",
+      "initial": "67f87c595d1ebac5f42f2702c04204a015c1d1e302c27da218e8d131b25c9cba",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "9dadbc8d9289e040e068ac391f50629cd3fd61320db766fdfac0266319fd2c48"
+    },
+    {
+      "camera": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\C-exact-position-dictionaries\\room256-3319",
+      "final": "17d1da77b61879bedaff468658a41f654b0d54c8603fdb0a98eb9b62151b94d0",
+      "first_L0": "5cb116a1706f5d1195e37a36298bcae4e78f4a14e161ad500f689dab52717954",
+      "id": "room256-3319-exact-NNLS-v1",
+      "initial": "e57138d989f7327f116af260a7fbf644737363ce8e9b03fac068edd7266cd87c",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+    },
+    {
+      "camera": "677058cd049ff260565748df0aab3bba5854ccfbfc2fd617af32e6a8f9150069",
+      "case": "e33-room-seven",
+      "dictionary": "blind\\C-exact-position-dictionaries\\room256-3319",
+      "final": "2f202741aecf7a851be09e479a379fbfd8e6be80e6ff39c214c2ca81ff0fc81b",
+      "first_L0": "e37497c3ea825d59b2814d1872069c322d72dd415d7e7fc166788814df104e7a",
+      "id": "room256-3319-exact-NNLS-v3",
+      "initial": "1a499df85727d8c13102646a37371ef925287d6f94ce10cf24d249cbf00de815",
+      "scene": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "target": "4aff517ab0d16075cbaca0d8ced8d86f149febe1f5fb1671d9f45325db987e43"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k3-3509",
+      "final": "40366cfdf0c1488a427158dbe64f0e24c4da6b089c6665d31fcf7000f29b35ba",
+      "first_L0": "0aa5153865e6ca25d31880cf89362cfee843a65f42b727f09fffd9cea102079d",
+      "id": "p1-e35-alchemist-k3-3509-single-G0",
+      "initial": "a115fae25fcafb1c16f7b4e3c531cb858efe69b187af565ce064041b0775d8f0",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k3-3509",
+      "final": "3c9e79f7e24c6b2756e74085645239e8bbaba748a28f6c606a5c5997c4709cc7",
+      "first_L0": "0aa5153865e6ca25d31880cf89362cfee843a65f42b727f09fffd9cea102079d",
+      "id": "p1-e35-alchemist-k3-3509-dual-G0",
+      "initial": "a115fae25fcafb1c16f7b4e3c531cb858efe69b187af565ce064041b0775d8f0",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k3-3509",
+      "final": "aebaace6cc6bfa32d168f5c6fccc5d05aebf18c786a3a605a6e51334a97f8a89",
+      "first_L0": "2ba0e71ea51f261027a153949754ef85d08237a3b1f91bb2f1a9d046e37e3344",
+      "id": "p1-e35-alchemist-k3-3509-dual-prefix64",
+      "initial": "1e79a8bac50298e6d44866d7485513e7f8371ed0411f3429ee76b7c88f7006e0",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k3-3527",
+      "final": "10f2fa7f589eddaaa68455067d058ece67794f04227ba4849f3f2d626ae785ed",
+      "first_L0": "e1cd052e588433d386bc4cff96b384daceaa160bae8a931c8a518e935556469f",
+      "id": "p1-e35-alchemist-k3-3527-single-G0",
+      "initial": "e1cd052e588433d386bc4cff96b384daceaa160bae8a931c8a518e935556469f",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k3-3527",
+      "final": "bb2568d9943b8c432840367e7154720b371a7679f202104665f14dadfff81a55",
+      "first_L0": "e1cd052e588433d386bc4cff96b384daceaa160bae8a931c8a518e935556469f",
+      "id": "p1-e35-alchemist-k3-3527-dual-G0",
+      "initial": "e1cd052e588433d386bc4cff96b384daceaa160bae8a931c8a518e935556469f",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k3-3527",
+      "final": "c767d06b0a189ae8fcfc911067e72124be093ef5993b31bcd98d910e90de8656",
+      "first_L0": "471bd9030a9af0c773d7a2946a218a4e083411c27fd04dee59102e69aa6d46f6",
+      "id": "p1-e35-alchemist-k3-3527-dual-prefix64",
+      "initial": "471bd9030a9af0c773d7a2946a218a4e083411c27fd04dee59102e69aa6d46f6",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-museum-k3-3527",
+      "final": "48230fef88687330883c43021567ade4dc4ad71a6ef7a57e585f1ab1611b97d8",
+      "first_L0": "ddced20a3f4f5d3546c9a92f63871acbca8e9f6bc2e7c45c1ad7b44a934f2a2f",
+      "id": "p1-e35-museum-k3-3527-single-G0",
+      "initial": "652993242b7e0f531cedd0e30db50a767e33b3834513a12d9b37445377e1f38e",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-museum-k3-3527",
+      "final": "76215d1817d82b46c2505586cf0ab20127d6017a4cb6f7ba2ce3851ec5d9ffec",
+      "first_L0": "ddced20a3f4f5d3546c9a92f63871acbca8e9f6bc2e7c45c1ad7b44a934f2a2f",
+      "id": "p1-e35-museum-k3-3527-dual-G0",
+      "initial": "652993242b7e0f531cedd0e30db50a767e33b3834513a12d9b37445377e1f38e",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-museum-k3-3527",
+      "final": "b4a005ec61600d3d5a8a11e3a5a612953b0f09705fd349f90426276d259d4aba",
+      "first_L0": "d896742281d2fb662a6cf9c413016cb8dd15bd5fef3b334fa32487dbd3bcbc91",
+      "id": "p1-e35-museum-k3-3527-dual-prefix64",
+      "initial": "b3768eae00383ca2c68765972a672ed803f95a28b2c76cd7e008df169dcf9ae7",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k3-3541",
+      "final": "fcca8da58acf12047f7505b491d43b7ba6efe128d276d1e8722ef08d3c463642",
+      "first_L0": "12685254128bc5870dd6ff634e763e70f381bf47d8bcef9838e436c40020bdc7",
+      "id": "p1-e35-alchemist-k3-3541-single-G0",
+      "initial": "12685254128bc5870dd6ff634e763e70f381bf47d8bcef9838e436c40020bdc7",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k3-3541",
+      "final": "fcca8da58acf12047f7505b491d43b7ba6efe128d276d1e8722ef08d3c463642",
+      "first_L0": "12685254128bc5870dd6ff634e763e70f381bf47d8bcef9838e436c40020bdc7",
+      "id": "p1-e35-alchemist-k3-3541-dual-G0",
+      "initial": "12685254128bc5870dd6ff634e763e70f381bf47d8bcef9838e436c40020bdc7",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k3-3541",
+      "final": "1146595a49f73c016244e0bc0dd1942fdfe6873b3d87b933621dfbefa2adfff5",
+      "first_L0": "2307a7b8ab86219ea55aa97d02b6b47a8d2bc6ca382f185509249f4e16a91f8c",
+      "id": "p1-e35-alchemist-k3-3541-dual-prefix64",
+      "initial": "2307a7b8ab86219ea55aa97d02b6b47a8d2bc6ca382f185509249f4e16a91f8c",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-museum-k3-3541",
+      "final": "364429b41c42efd9fd84a056d25ae8556b02e2339cba9892c4e5079b578aefde",
+      "first_L0": "67bde319f4d7bfdc48124f82f7a3c74682a3ff84814da58fdad2de0a2481d4eb",
+      "id": "p1-e35-museum-k3-3541-single-G0",
+      "initial": "67bde319f4d7bfdc48124f82f7a3c74682a3ff84814da58fdad2de0a2481d4eb",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-museum-k3-3541",
+      "final": "c8da50d7135be6e3252492fb66444faae984410aabc6f00064ef86e25e71e9d7",
+      "first_L0": "67bde319f4d7bfdc48124f82f7a3c74682a3ff84814da58fdad2de0a2481d4eb",
+      "id": "p1-e35-museum-k3-3541-dual-G0",
+      "initial": "67bde319f4d7bfdc48124f82f7a3c74682a3ff84814da58fdad2de0a2481d4eb",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "1a3ca4bc57083de47b0102d812501ca809a68a544b7d1a9dc8e82d503b663d0a",
+      "case": "e35-museum-k3",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-museum-k3-3541",
+      "final": "008b993e7539e8ac0ebd264a8a24d5ec1f0d955d42ee8eddb0d7747c7ad253b8",
+      "first_L0": "4bac1ed97d341bce5965a2a5858b984b80e4f6a2e26d6387a1f873714a6e0d12",
+      "id": "p1-e35-museum-k3-3541-dual-prefix64",
+      "initial": "41f753945275810a982633fd6cb655e13983a3cea04fe9fefc37ac3795ab8537",
+      "scene": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+      "target": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4"
+    },
+    {
+      "camera": "2030eda769c08a721b68fdc750f219f145f479f054ac91849d6ce488929c6051",
+      "case": "e34-stage-two",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e34-stage-two-3407",
+      "final": "bee4604f878f2e66ef47fe49f771aaed0d1549558b76be8ebda3b9179f27e614",
+      "first_L0": "fd4cd7c04f779541618290da424e1f7310755b0204fae34c07fbf7fa85aab0bd",
+      "id": "p1-e34-stage-two-3407-single-G0",
+      "initial": "33d6bd0ba4f4050e03c0f3f36d68374f7ad43e10f7a27fb57754e8e53e7c7126",
+      "scene": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+      "target": "cfbe6cdfcc6e6c56d693e6d035e36bc8b53b72afb57934996c2c41360f6ce5da"
+    },
+    {
+      "camera": "2030eda769c08a721b68fdc750f219f145f479f054ac91849d6ce488929c6051",
+      "case": "e34-stage-two",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e34-stage-two-3407",
+      "final": "e57c9edf61541e0e7309f85c5193cf582e0ff1b0180bd6f67a17fdc107d30bae",
+      "first_L0": "fd4cd7c04f779541618290da424e1f7310755b0204fae34c07fbf7fa85aab0bd",
+      "id": "p1-e34-stage-two-3407-dual-G0",
+      "initial": "33d6bd0ba4f4050e03c0f3f36d68374f7ad43e10f7a27fb57754e8e53e7c7126",
+      "scene": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+      "target": "cfbe6cdfcc6e6c56d693e6d035e36bc8b53b72afb57934996c2c41360f6ce5da"
+    },
+    {
+      "camera": "2030eda769c08a721b68fdc750f219f145f479f054ac91849d6ce488929c6051",
+      "case": "e34-stage-two",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e34-stage-two-3407",
+      "final": "39753db6a3192ed9bfb5fd9b41d29047ed1656eeae7e0b177f969324655d965a",
+      "first_L0": "72b4eb1a08dc80aba956ebdf0477ee0750407a05340fa0bc788a3a4038f5c8be",
+      "id": "p1-e34-stage-two-3407-dual-prefix64",
+      "initial": "44a4b4a42dbf693973125203d4ce4f885d2ce0734cb811976be59f83d7f6b85c",
+      "scene": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+      "target": "cfbe6cdfcc6e6c56d693e6d035e36bc8b53b72afb57934996c2c41360f6ce5da"
+    },
+    {
+      "camera": "2030eda769c08a721b68fdc750f219f145f479f054ac91849d6ce488929c6051",
+      "case": "e34-stage-three",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e34-stage-three-3407",
+      "final": "006dbb9458f6656c000b3f85427c2cf730f1db717c7c4baea38371b52f774240",
+      "first_L0": "f7fdc2d213c7c026e7259895abe4722d248162fe9942d804421b917ed9e63281",
+      "id": "p1-e34-stage-three-3407-single-G0",
+      "initial": "9a303d23ca96785e6652dce09f0d52003550e773aa0fc9a0bdb9da6e88f47099",
+      "scene": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+      "target": "94dbc016e524ed9d6d3ccd41670435e3bcf6ab87c7099c1962575e638229d2aa"
+    },
+    {
+      "camera": "2030eda769c08a721b68fdc750f219f145f479f054ac91849d6ce488929c6051",
+      "case": "e34-stage-three",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e34-stage-three-3407",
+      "final": "0d722bcd3c143b6bd80fbd3722284d197edb4b23b9c062442363570f9e1b8689",
+      "first_L0": "f7fdc2d213c7c026e7259895abe4722d248162fe9942d804421b917ed9e63281",
+      "id": "p1-e34-stage-three-3407-dual-G0",
+      "initial": "9a303d23ca96785e6652dce09f0d52003550e773aa0fc9a0bdb9da6e88f47099",
+      "scene": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+      "target": "94dbc016e524ed9d6d3ccd41670435e3bcf6ab87c7099c1962575e638229d2aa"
+    },
+    {
+      "camera": "2030eda769c08a721b68fdc750f219f145f479f054ac91849d6ce488929c6051",
+      "case": "e34-stage-three",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e34-stage-three-3407",
+      "final": "b9aa2379c3a02b131b7253249c8d8d98adba91db4cee9450acb19aec3f0c902d",
+      "first_L0": "ee0350ac37c19fad7ae14d1f2a5a71978fefcfad5519eec51d7b379ec573a68a",
+      "id": "p1-e34-stage-three-3407-dual-prefix64",
+      "initial": "f3317784da90cd183baad6704e87700f17bb863e2c3e780ba0607c862cbf4f10",
+      "scene": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+      "target": "94dbc016e524ed9d6d3ccd41670435e3bcf6ab87c7099c1962575e638229d2aa"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k2",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k2-3509",
+      "final": "f8d79658245b536c7be564cb723525820227a6137bc0b7de3ebe00d9c1feaa1d",
+      "first_L0": "b83d0cfb4f3ccd59c5261a9d5b98164a9323dc48d9de332859e388d6d5465658",
+      "id": "p1-e35-alchemist-k2-3509-single-G0",
+      "initial": "2dd080d0aec2bcdaf9d4a146dc45e4c6fbb80c2e5f33bb5cd1923d71133978f9",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "2a25397e9d77aff48a999d2d504daf482e767aa69ad20f14691dd4f8685682f1"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k2",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k2-3509",
+      "final": "e0a5f7c3ad42207398bbe0afcd1e89a5827c5e96658c4a19a68d18e4c3bf9cb4",
+      "first_L0": "b83d0cfb4f3ccd59c5261a9d5b98164a9323dc48d9de332859e388d6d5465658",
+      "id": "p1-e35-alchemist-k2-3509-dual-G0",
+      "initial": "2dd080d0aec2bcdaf9d4a146dc45e4c6fbb80c2e5f33bb5cd1923d71133978f9",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "2a25397e9d77aff48a999d2d504daf482e767aa69ad20f14691dd4f8685682f1"
+    },
+    {
+      "camera": "124caa235d9fb66130c85d34627cbdadb3ed9c9979e7d3d5866ceff815220e66",
+      "case": "e35-alchemist-k2",
+      "dictionary": "blind\\D-two-start-dictionaries\\p1-e35-alchemist-k2-3509",
+      "final": "553a78c033bebbfc53d328208671a56258b27d4f850809f8039e449ef663e9f7",
+      "first_L0": "b49f6b7761138515d801f03a5254b1ee4736e80df197e084b52e91285f12917d",
+      "id": "p1-e35-alchemist-k2-3509-dual-prefix64",
+      "initial": "b49f6b7761138515d801f03a5254b1ee4736e80df197e084b52e91285f12917d",
+      "scene": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+      "target": "2a25397e9d77aff48a999d2d504daf482e767aa69ad20f14691dd4f8685682f1"
+    }
+  ],
+  "multiview_observations": {
+    "e33-room-seven": {
+      "archived_T0_difference": {
+        "log_F_delta": 1.748482296101693e-15,
+        "log_relative_l2": 4.181485736077181e-08,
+        "raw_absolute_l2": 1.4664344687637042e-05,
+        "raw_max_abs": 4.76837158203125e-07,
+        "raw_relative_l2": 5.708973250948494e-08,
+        "response_relative_l2": 5.708973250948494e-08
+      },
+      "camera": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.7071068286895752,
+            -0.08012574166059494,
+            0.7025523781776428,
+            0.0,
+            0.0,
+            0.9935591220855713,
+            0.1133149117231369,
+            0.0,
+            0.7071067690849304,
+            -0.08012574911117554,
+            0.7025525569915771,
+            0.0,
+            -0.10606575012207031,
+            -1.0552558898925781,
+            -4.426080703735352,
+            1.0
+          ]
+        },
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 5,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.7071068286895752,
+            -0.13004568219184875,
+            0.6950453519821167,
+            0.0,
+            -7.450580596923828e-09,
+            0.9829426407814026,
+            0.18391236662864685,
+            0.0,
+            0.7071067094802856,
+            -0.13004568219184875,
+            0.6950454711914062,
+            0.0,
+            0.410122275352478,
+            -1.0763053894042969,
+            -4.143568992614746,
+            1.0
+          ]
+        },
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 6,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            0.765578031539917,
+            -0.0672319084405899,
+            0.639820396900177,
+            0.0,
+            -3.725290298461914e-09,
+            0.9945244789123535,
+            0.10450400412082672,
+            0.0,
+            0.6433430314064026,
+            0.08000597357749939,
+            -0.7613860964775085,
+            0.0,
+            -0.4509831666946411,
+            -1.2359216213226318,
+            -4.122767448425293,
+            1.0
+          ]
+        }
+      ],
+      "capture_repeat": [
+        {
+          "log_F_delta": 0.0,
+          "log_relative_l2": 0.0,
+          "raw_absolute_l2": 0.0,
+          "raw_max_abs": 0.0,
+          "raw_relative_l2": 0.0,
+          "response_relative_l2": 0.0
+        },
+        {
+          "log_F_delta": 0.0,
+          "log_relative_l2": 0.0,
+          "raw_absolute_l2": 0.0,
+          "raw_max_abs": 0.0,
+          "raw_relative_l2": 0.0,
+          "response_relative_l2": 0.0
+        },
+        {
+          "log_F_delta": 0.0,
+          "log_relative_l2": 0.0,
+          "raw_absolute_l2": 0.0,
+          "raw_max_abs": 0.0,
+          "raw_relative_l2": 0.0,
+          "response_relative_l2": 0.0
+        }
+      ],
+      "hash": "4aff517ab0d16075cbaca0d8ced8d86f149febe1f5fb1671d9f45325db987e43",
+      "original_T0_sha256": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e",
+      "scales": [
+        0.6881257891654968,
+        0.7103630900382996,
+        0.7960063815116882
+      ],
+      "views": [
+        0,
+        5,
+        6
+      ]
+    },
+    "e35-alchemist-k3": {
+      "archived_T0_difference": {
+        "log_F_delta": 4.947306545937333e-16,
+        "log_relative_l2": 2.2242541549780977e-08,
+        "raw_absolute_l2": 3.5482319088116806e-05,
+        "raw_max_abs": 3.0517578125e-05,
+        "raw_relative_l2": 5.674064940441329e-08,
+        "response_relative_l2": 5.674064940441329e-08
+      },
+      "camera": [
+        {
+          "far": 100.0,
+          "fov": 58.0,
+          "id": 0,
+          "near": 0.04500000178813934,
+          "projection": [
+            1.0308842658996582,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.8040474653244019,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.000900387763977,
+            -1.0,
+            0.0,
+            0.0,
+            -0.09004051983356476,
+            0.0
+          ],
+          "view": [
+            0.644870936870575,
+            -0.05462323874235153,
+            0.7623370885848999,
+            0.0,
+            -1.862645149230957e-09,
+            0.9974428415298462,
+            0.07146912068128586,
+            0.0,
+            0.764291524887085,
+            0.046088360249996185,
+            -0.6432218551635742,
+            0.0,
+            -6.699492454528809,
+            -1.3609148263931274,
+            -4.793194770812988,
+            1.0
+          ]
+        },
+        {
+          "far": 100.0,
+          "fov": 58.0,
+          "id": 5,
+          "near": 0.04500000178813934,
+          "projection": [
+            1.0308842658996582,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.8040474653244019,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.000900387763977,
+            -1.0,
+            0.0,
+            0.0,
+            -0.09004051983356476,
+            0.0
+          ],
+          "view": [
+            -0.8944271802902222,
+            -0.1519307792186737,
+            0.4206151068210602,
+            0.0,
+            -1.4901161193847656e-08,
+            0.9405239224433899,
+            0.339727520942688,
+            0.0,
+            0.44721361994743347,
+            -0.30386149883270264,
+            0.8412301540374756,
+            0.0,
+            3.0410523414611816,
+            0.3212246894836426,
+            -8.395315170288086,
+            1.0
+          ]
+        },
+        {
+          "far": 100.0,
+          "fov": 58.0,
+          "id": 6,
+          "near": 0.04500000178813934,
+          "projection": [
+            1.0308842658996582,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.8040474653244019,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.000900387763977,
+            -1.0,
+            0.0,
+            0.0,
+            -0.09004051983356476,
+            0.0
+          ],
+          "view": [
+            0.9987523555755615,
+            0.00819973275065422,
+            -0.04925985634326935,
+            0.0,
+            -4.656612873077393e-10,
+            0.9864271879196167,
+            0.16419941186904907,
+            0.0,
+            -0.0499376505613327,
+            0.16399455070495605,
+            -0.9851964116096497,
+            0.0,
+            -4.234709739685059,
+            -2.2706685066223145,
+            2.0697336196899414,
+            1.0
+          ]
+        }
+      ],
+      "capture_repeat": [
+        {
+          "log_F_delta": 0.0,
+          "log_relative_l2": 0.0,
+          "raw_absolute_l2": 0.0,
+          "raw_max_abs": 0.0,
+          "raw_relative_l2": 0.0,
+          "response_relative_l2": 0.0
+        },
+        {
+          "log_F_delta": 0.0,
+          "log_relative_l2": 0.0,
+          "raw_absolute_l2": 0.0,
+          "raw_max_abs": 0.0,
+          "raw_relative_l2": 0.0,
+          "response_relative_l2": 0.0
+        },
+        {
+          "log_F_delta": 0.0,
+          "log_relative_l2": 0.0,
+          "raw_absolute_l2": 0.0,
+          "raw_max_abs": 0.0,
+          "raw_relative_l2": 0.0,
+          "response_relative_l2": 0.0
+        }
+      ],
+      "hash": "493d8c3d942a8af40d54dff279203e05cfa7030546133ecf2992a9b07180805c",
+      "original_T0_sha256": "04fe12c993442be67edddc7c51ce0a0580f34d7d19c9242c941a9e2df00c10a9",
+      "scales": [
+        0.38716766238212585,
+        0.12426774948835373,
+        0.4045240879058838
+      ],
+      "views": [
+        0,
+        5,
+        6
+      ]
+    },
+    "e35-museum-k3": {
+      "archived_T0_difference": {
+        "log_F_delta": 1.6515047110215943e-16,
+        "log_relative_l2": 1.2851088323646346e-08,
+        "raw_absolute_l2": 3.727412998854437e-05,
+        "raw_max_abs": 3.814697265625e-06,
+        "raw_relative_l2": 2.892373491975232e-08,
+        "response_relative_l2": 2.892373491975232e-08
+      },
+      "camera": [
+        {
+          "far": 100.0,
+          "fov": 58.0,
+          "id": 0,
+          "near": 0.04500000178813934,
+          "projection": [
+            1.0308842658996582,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.8040474653244019,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.000900387763977,
+            -1.0,
+            0.0,
+            0.0,
+            -0.09004051983356476,
+            0.0
+          ],
+          "view": [
+            0.9399965405464172,
+            -0.026055753231048584,
+            0.34018757939338684,
+            0.0,
+            -9.313225746154785e-10,
+            0.9970796704292297,
+            0.07636864483356476,
+            0.0,
+            0.34118393063545227,
+            0.07178626954555511,
+            -0.9372514486312866,
+            0.0,
+            -7.653312683105469,
+            -1.8676923513412476,
+            -4.422785758972168,
+            1.0
+          ]
+        },
+        {
+          "far": 100.0,
+          "fov": 58.0,
+          "id": 5,
+          "near": 0.04500000178813934,
+          "projection": [
+            1.0308842658996582,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.8040474653244019,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.000900387763977,
+            -1.0,
+            0.0,
+            0.0,
+            -0.09004051983356476,
+            0.0
+          ],
+          "view": [
+            0.9921397566795349,
+            0.007814068347215652,
+            -0.12489049881696701,
+            0.0,
+            0.0,
+            0.9980483651161194,
+            0.062445253133773804,
+            0.0,
+            -0.12513470649719238,
+            0.06195441633462906,
+            -0.9902034997940063,
+            0.0,
+            -5.327165126800537,
+            -2.0533385276794434,
+            -0.010705053806304932,
+            1.0
+          ]
+        },
+        {
+          "far": 100.0,
+          "fov": 58.0,
+          "id": 6,
+          "near": 0.04500000178813934,
+          "projection": [
+            1.0308842658996582,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.8040474653244019,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.000900387763977,
+            -1.0,
+            0.0,
+            0.0,
+            -0.09004051983356476,
+            0.0
+          ],
+          "view": [
+            -0.6956734657287598,
+            -0.03255842253565788,
+            0.7176201343536377,
+            0.0,
+            0.0,
+            0.9989723563194275,
+            0.04532337188720703,
+            0.0,
+            0.7183583974838257,
+            -0.03153026103973389,
+            0.6949585676193237,
+            0.0,
+            1.3232927322387695,
+            -1.7405617237091064,
+            -12.38272476196289,
+            1.0
+          ]
+        }
+      ],
+      "capture_repeat": [
+        {
+          "log_F_delta": 0.0,
+          "log_relative_l2": 0.0,
+          "raw_absolute_l2": 0.0,
+          "raw_max_abs": 0.0,
+          "raw_relative_l2": 0.0,
+          "response_relative_l2": 0.0
+        },
+        {
+          "log_F_delta": 0.0,
+          "log_relative_l2": 0.0,
+          "raw_absolute_l2": 0.0,
+          "raw_max_abs": 0.0,
+          "raw_relative_l2": 0.0,
+          "response_relative_l2": 0.0
+        },
+        {
+          "log_F_delta": 0.0,
+          "log_relative_l2": 0.0,
+          "raw_absolute_l2": 0.0,
+          "raw_max_abs": 0.0,
+          "raw_relative_l2": 0.0,
+          "response_relative_l2": 0.0
+        }
+      ],
+      "hash": "9dadbc8d9289e040e068ac391f50629cd3fd61320db766fdfac0266319fd2c48",
+      "original_T0_sha256": "e6e9ab7dbfc5ed5482faae2c9fce8114f3c1ec8f4b62ebea2296471abe36b6f4",
+      "scales": [
+        1.7676808834075928,
+        1.493781328201294,
+        0.40138280391693115
+      ],
+      "views": [
+        0,
+        5,
+        6
+      ]
+    }
+  },
+  "native_arms": 77,
+  "preregistration": {
+    "B_selection": "at least two natural development cases with improved joint 60cm coverage or >=10cm and >=10% smaller bottleneck, zero serious regression; rank eligible then gains then Hard wins then B1,B2,B3",
+    "D_pairs": "all five common failures, two U64-only, two G0-only ordered by seed then case",
+    "E34": "2f4901d5fe9acc691165531ac19463db9d825c8f",
+    "E35": "86e50934d65a7452e3cddc72531cc0074eefe7a8",
+    "E35_code": "98783f1caa94c6cd517143d4f7fe5c721475a3f3",
+    "L0": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+    "P1_branch_lm_s": 120,
+    "a_pools": [
+      "complex512-3301",
+      "complex512-3337",
+      "complex512-3359",
+      "room256-3319",
+      "stage256-3433",
+      "complex1024-3319"
+    ],
+    "budget_300_s": 300,
+    "c_pools": [
+      "alchemist256-3509",
+      "museum256-3541",
+      "room256-3319"
+    ],
+    "candidate_cap_90_s": 90,
+    "candidate_soft_60_s": 60,
+    "collider_sphere_m": 0.06,
+    "column_floor": 1e-06,
+    "comparative_history": "old E35 columns only as check, each primary comparison uses recaptured native bytes",
+    "confirm_rule": "offline eligibility and at least one new natural development physical success, positive net and no loss of a successful development arm",
+    "confirmation_seeds": [
+      3613,
+      3631
+    ],
+    "controls": [
+      "control-alchemist-k2-3509",
+      "control-museum-k3-3509"
+    ],
+    "development_pools": [
+      "room-oracle-3301",
+      "room-oracle-3319",
+      "stage256-3433",
+      "room256-3319",
+      "complex512-3301",
+      "complex512-3337",
+      "alchemist256-3509",
+      "museum256-3527"
+    ],
+    "eta_backtracks": 8,
+    "experiment": "E36-C",
+    "htp_relative_change": 1e-06,
+    "intensity_bounds": [
+      0.055,
+      9
+    ],
+    "log_refit_models": 20,
+    "log_refit_s": 5,
+    "max_accepted_updates": 30,
+    "max_frames": 1000000,
+    "min_serious_hard_regression_factor": 2,
+    "min_serious_match_regression_cm": 30,
+    "offline_pools": [
+      "complex512-3301",
+      "complex512-3337",
+      "complex512-3359",
+      "room256-3319",
+      "stage256-3433",
+      "complex1024-3319",
+      "room-oracle-3301",
+      "room-oracle-3319",
+      "room-oracle-3337",
+      "room-oracle-3359",
+      "complex-oracle-3301",
+      "complex-oracle-3319"
+    ],
+    "optional_D_rule": "B1/B2/B3 has no stable natural recovery gain or failed independent/control confirmation",
+    "perturbation": [
+      [
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          1
+        ]
+      ],
+      [
+        [
+          [
+            0,
+            0,
+            -1
+          ],
+          -1
+        ],
+        [
+          [
+            -1,
+            0,
+            0
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          -1
+        ]
+      ]
+    ],
+    "point_range_m": 9,
+    "recovery_reserve_s": 210,
+    "reference": 2,
+    "repeat_ids": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      63
+    ],
+    "repeat_log_delta": 1e-10,
+    "repeat_order": "three draws per sample in one process plus two new editor invocations; preserve three startup dark frames",
+    "repeat_pools": [
+      "museum256-3509",
+      "museum256-3541",
+      "stage256-3433",
+      "alchemist256-3509",
+      "room-oracle-3319"
+    ],
+    "repeat_rel_l2": 1e-05,
+    "scales": "positive P90 per original camera; L0 radio normalization to common units before frozen kernel",
+    "serious_hard_delta": 0.001,
+    "spec_sha256": "66d1df0501130def7b7102e78f462132fd933348c0d818906f7677b2bb22b75a",
+    "training_cameras": {
+      "e35-alchemist": [
+        [
+          [
+            6.3,
+            2.55,
+            5.8
+          ],
+          [
+            5,
+            1.5,
+            3.2
+          ]
+        ],
+        [
+          [
+            4.35,
+            1.9,
+            2.2
+          ],
+          [
+            4.5,
+            1.4,
+            5.2
+          ]
+        ]
+      ],
+      "e35-museum": [
+        [
+          [
+            5.3,
+            2.05,
+            -0.55
+          ],
+          [
+            6,
+            1.7,
+            5
+          ]
+        ],
+        [
+          [
+            9.75,
+            2.3,
+            7.6
+          ],
+          [
+            5,
+            2,
+            3
+          ]
+        ]
+      ],
+      "room": [
+        [
+          [
+            3.03,
+            1.82,
+            2.45
+          ],
+          [
+            0.12,
+            1.05,
+            -0.46
+          ]
+        ],
+        [
+          [
+            -3.05,
+            1.72,
+            1.9
+          ],
+          [
+            0.45,
+            1.2,
+            -0.4
+          ]
+        ]
+      ]
+    }
+  },
+  "schema": "lightoptimization.e36c.v1",
+  "sources": {
+    "Light/Assets/LightingMvp/Editor/E32CandidateExperiment.cs": "633d074d8c0508450475b6f37ceb359a19d62ce0b742abab2493cf5fc5cc6458",
+    "Light/Assets/LightingMvp/Editor/E32CandidateLm.cs": "7cac37d2fab935a4023b46da0438c8213f4de68503b7b5503cbd5817678b73a0",
+    "Light/Assets/LightingMvp/Editor/E36CandidateCapture.cs": "3d8da0ac8868e2a6ddf922d6aac9907005417e46795dd71160d37dc80bc1fab2",
+    "mvp/blackbox_e36c.py": "15efe03b666d7ffa5e4c4b9aaa258877798bfebf9e9b86778c0e56a60d7eaebd",
+    "mvp/blackbox_e36c_analysis.py": "edc7d3d6e7c8a4b182d92cc57c4e146c5836e3065851429f7d1935bbc5ff45d3",
+    "mvp/blackbox_e36c_archive.py": "f7ce0d4ae4b8016197d8bafa86accec63441783830480a0033781ee1bd2a6654",
+    "mvp/blackbox_e36c_dual.py": "1821e42e62cadebf02d24552b21202286ea033f19e83bc55a00cb5fa6e5f952a",
+    "mvp/blackbox_e36c_eval.py": "b34a983578e26928b5ef37863e4ecb45bb225a3de209dc3108377383fd191c21",
+    "mvp/blackbox_e36c_inputs.py": "0950431ceea3574d426ea6c6105f2567f0b67d75282b7bb4115dff3a46ff7e00",
+    "mvp/blackbox_e36c_native.py": "2a3cac54fb617139571143288a8bfecd1b90b7452ebd29ff4a47a0b0318722ac",
+    "mvp/blackbox_e36c_report.py": "ec3f3926efe2999e1e7bc07af797f31588da581ee5b7d96800273eb19be8a171",
+    "mvp/blackbox_e36c_sparse.py": "a3b9da9038defbc4dc81cc1759784182046742e30f87e30be6bdf4c7d93f1962",
+    "mvp/blackbox_e36c_trials.py": "a8087c5e175314b00fb90bae8f6e53f5998f959d5cbb16272d9287089c9ceb83",
+    "mvp/blackbox_e36c_views.py": "67bf67fa88d3011f4e5be34bc903f7ad8854a1f23a6b4929e8d41e40de485e15"
+  },
+  "statuses": {
+    "blocked": 8,
+    "completed_fail": 66,
+    "completed_pass": 107,
+    "not_triggered": 13,
+    "reused": 10
+  }
+}
