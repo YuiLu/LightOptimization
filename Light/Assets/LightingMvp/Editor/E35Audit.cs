@@ -67,8 +67,10 @@ namespace LightingMvp.Editor
                     RunLm(rig,"C3",10000,"baseline_parity",limit:1,modelOnly:true);
                     var baseline=fixedModel.jac;
                     var damping=Lm.TrustLampDampingScales(baseline.Gram,layout);
-                    using var log=Open("e35-unlock-parity.csv","arm,groups,dim,new_axes,gram_error,gradient_error,native_frozen,legal,baseline_proposal_F,active_proposal_F,cross_gram_norm");
-                    foreach(var phase in Lm.TrustActiveSet.AuditDirectionFirst(layout,x))
+                    int variant=arm.e33Unlock;
+                    bool e36=arm.stage=="R36";
+                    using var log=Open("e35-unlock-parity.csv","arm,groups,dim,new_axes,gram_error,gradient_error,native_frozen,legal,baseline_proposal_F,active_proposal_F,cross_gram_norm,principal_step_error,packed_f64_frozen");
+                    foreach(var phase in e36?Lm.TrustActiveSet.AuditSchedule(layout,x,variant):Lm.TrustActiveSet.AuditDirectionFirst(layout,x))
                     {
                         e33Schedule=phase;
                         try { RunLm(rig,"C3",10000,"parity_"+phase.Groups,limit:1,modelOnly:true); }
@@ -103,13 +105,28 @@ namespace LightingMvp.Editor
                             if(Frozen(k,Lm.TrustCoordinate.LogRedGreen)) frozen &= aNative[lamp].color.Equals(bNative[lamp].color);
                             if(Frozen(k,Lm.TrustCoordinate.X)) frozen &= aNative[lamp].position.Equals(bNative[lamp].position);
                         }
+                        bool packedFrozen=Enumerable.Range(0,indices.Length).Where(j=>!phase.Active[j] && indices[j]>=0)
+                            .All(j=>SameBits(rig[indices[j]],move[indices[j]]));
+                        foreach(int k in Enumerable.Range(0,sample.active.Length).Where(k=>Frozen(k,Lm.TrustCoordinate.SpotTangentU)))
+                        {
+                            int spot=E28SpotIndex(sample,sample.active[k]);
+                            if(sample.e28Spots.Contains(sample.active[k])) for(int j=spot;j<spot+3;++j) packedFrozen &= SameBits(rig[j],move[j]);
+                        }
+                        var principal=new double[ids.Length,ids.Length];
+                        for(int j=0;j<ids.Length;++j) for(int k=0;k<ids.Length;++k) principal[j,k]=h0[ids[j],ids[k]];
+                        const double lambda=.002;
+                        var reduced=Lm.SolveTrustActiveSubset(principal,ids.Select(j=>g0[j]).ToArray(),ids.Select(j=>x[j]).ToArray(),
+                             lambda,ids.Select(j=>ds[j]).ToArray(),null);
+                        var embedded=Lm.SolveTrustActiveSubset(b.Gram,b.Gradient,x,lambda,ds,ids);
+                        double ep=ids.Select((j,k)=>Math.Abs(embedded[j]-reduced[k])).Max();
                         double fa=E35Measure(Expand(E35Offset(x,p,1),rig),"parity_baseline_proposal").f;
                         double fb=E35Measure(move,"parity_active_proposal").f;
-                        log.WriteLine(string.Join(",",arm.id,phase.Groups,ids.Length,phase.NewAxes.Count(y=>y),F(eh),F(eg),Flag(frozen),Flag(legal),F(fa),F(fb),F(Math.Sqrt(cross))));
-                        if(eh>1e-8 || eg>1e-8 || !frozen || !legal || Math.Abs(fa-fb)>1e-12 || p.Zip(q,(a,b0)=>Math.Abs(a-b0)).Max()>1e-8)
+                        log.WriteLine(string.Join(",",arm.id,phase.Groups,ids.Length,phase.NewAxes.Count(y=>y),F(eh),F(eg),Flag(frozen),Flag(legal),F(fa),F(fb),F(Math.Sqrt(cross)),F(ep),Flag(packedFrozen)));
+                        if(eh>1e-8 || eg>1e-8 || ep>1e-8 || !packedFrozen || !frozen || !legal || Math.Abs(fa-fb)>1e-12 || p.Zip(q,(a,b0)=>Math.Abs(a-b0)).Max()>1e-8)
                             throw new InvalidDataException("E35 U4 active-set parity failed: "+phase.Groups);
                     }
-                    result.stop="u4_fixed_state_parity";
+                    result.stop=e36?"e36_fixed_state_parity":"u4_fixed_state_parity";
+                    static bool SameBits(double a,double b)=>BitConverter.DoubleToInt64Bits(a)==BitConverter.DoubleToInt64Bits(b);
                     (Vector3 forward, float power, Color color, Vector3 position)[] Native(double[] pose)
                     {
                         h.E27Apply(pose,sample,E27Mode(sample));

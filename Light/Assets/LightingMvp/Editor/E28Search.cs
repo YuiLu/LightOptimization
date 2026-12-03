@@ -83,6 +83,10 @@ namespace LightingMvp.Editor
                         case "e34-heldout": E34HeldOut(); break;
                         case "e35-round-trip": E35RoundTrip(); break;
                         case "e35-unlock-parity": E35UnlockParity(); break;
+                        case "e36-checkpoints": E36CheckpointViews(); break;
+                        case "e36-shadow": E36Shadow(); break;
+                        case "e36-scale": E36ScaleSweep(); break;
+                        case "e36-stall": E36OrthogonalStall(); break;
                         case "e35-shadow": E35Shadow(); break;
                         case "e35-stall": E35Stall(); break;
                         case "e35-stall-rebuild": E35StallRebuild(); break;

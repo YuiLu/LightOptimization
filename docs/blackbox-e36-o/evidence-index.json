@@ -1,0 +1,3978 @@
+{
+  "members": {
+    "arms/C-mixed/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/C-mixed/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/C-mixed/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b79832d95b65e7106f9f3bd21773bf2f960a155f1be65397316d85a36e9464a1",
+      "bytes": 951
+    },
+    "arms/C-mixed/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3cf34fb934cc67d59d37e14095a6041f43054401dd1433f63b058d73a53c3f96",
+      "bytes": 900
+    },
+    "arms/C-mixed/e36-correction-parity.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3f0d603350b75c5d4d52e63c04e68a4838cc47ff365511da99ea5a4ba2d16558",
+      "bytes": 107
+    },
+    "arms/C-mixed/e36-scale-sweep.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "8fba8b279dfbf62a351eab28df8fd20b98fcfbb9ab9868d9415ccd7a68a74b97",
+      "bytes": 49316
+    },
+    "arms/C-mixed/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "ab30466dd7ab119da2f929299b5d6728dfcd72176d49be3501bf2ab0976bb5ec",
+      "bytes": 2764
+    },
+    "arms/C-mixed/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7f656e557c5efcb84732b604fb73f9fe2c69992b0429860bc6482fe61f136891",
+      "bytes": 3725
+    },
+    "arms/C-mixed/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "9df96adeb21b0976d2b5850847f0c84447cb623d6e8dba9d5b0b88649cc962ae",
+      "bytes": 4213
+    },
+    "arms/C-mixed/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "dbca52f2d1da9d5b182762a73bd61dec02684c643da52bb2954b79ec0d7e20fc",
+      "bytes": 430
+    },
+    "arms/C-mixed/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "12ad754ee3139874dbd8f2a01398ac8e0e1fda714e59817d7fbcaa5d201ad134",
+      "bytes": 206413
+    },
+    "arms/C-mixed/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "22d2c5c56a2fe31b444843af66a60080269e9a3d7f50f8b28ed500b8553138ca",
+      "bytes": 86
+    },
+    "arms/C-mixed/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "8903028eb13f8f166db09a104a5b3549d36603ebce128ce5c00e70907d4a61be",
+      "bytes": 6865
+    },
+    "arms/C-mixed/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "6bc18ac1e532d248df16421ec235d55bd8ab3ad1e2170ac3da049bba1804bf5e",
+      "bytes": 6938
+    },
+    "arms/C-mixed/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/C-mixed/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/C-spot/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/C-spot/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/C-spot/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "4d4b4ca87c6a1bb95b19b7c6f1ab0822dd30c7c958d25017a803940bcbb95c81",
+      "bytes": 349
+    },
+    "arms/C-spot/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2a375afd9fea872c2d7d3e0cc82992121f4e08b44cb6c6db01f4a87094fd0753",
+      "bytes": 852
+    },
+    "arms/C-spot/e36-correction-parity.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "d4846e350180b76840262625edcfc13fee96602162abace75c93968f719910ed",
+      "bytes": 106
+    },
+    "arms/C-spot/e36-scale-sweep.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c16f91968372a2e6a8fbd6f06f7720ab6b856433e61edfb2dee81f4e0a1d538a",
+      "bytes": 37103
+    },
+    "arms/C-spot/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "4134a0021d9d71c702f614b7009fd6ea94559e60b22ae983a897169e471fc785",
+      "bytes": 2969
+    },
+    "arms/C-spot/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "aa8e3e8db394024339dea86a3876b71ba65574ec9a4536fb6d0c5045950b9208",
+      "bytes": 1257
+    },
+    "arms/C-spot/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3b44535533efe495a0affe5ffcecaf6b711f896adcc34910d442cb34dd3a31ef",
+      "bytes": 4161
+    },
+    "arms/C-spot/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3144c85e851fe853ab294041ffe007429f9a06a8e9d129e1eea3a51740c9fdc3",
+      "bytes": 432
+    },
+    "arms/C-spot/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c53dbb28951430ced23b278fc5238ae02c13cff938c7302bf79287c19d48902d",
+      "bytes": 117958
+    },
+    "arms/C-spot/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7dc13b1169720429ec87305df09a0596209eae654f46d0085feb72184f783773",
+      "bytes": 83
+    },
+    "arms/C-spot/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "69180e20a2f2965514d3e1c38246f13a7890dcf0a275ad5355e6bb31e776dde6",
+      "bytes": 6196
+    },
+    "arms/C-spot/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "980bccf6bbd9757207ae8c4f7406f26d7a96578a3fcc5216184ffc1c6156f2e2",
+      "bytes": 6986
+    },
+    "arms/C-spot/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "8b2ff11794876c93a40dbcf4919774a1c9f3b8950a84e67baeabe45f6834a28b",
+      "bytes": 202
+    },
+    "arms/C-spot/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/R36-U0/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/R36-U0/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/R36-U0/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "1161883d1e15443af16618f31c13e638a007622799e8445416a0c1c47dbb3b2f",
+      "bytes": 916
+    },
+    "arms/R36-U0/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "902a206a72d808b4b2e934fc7f8b0c2e330e37f39ebfc539e4ab58064c9293c4",
+      "bytes": 897
+    },
+    "arms/R36-U0/e35-unlock-parity.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "695a144eb3d1b6ffd0491fc4708ccc097ee09199ed44458761152360ddffcf67",
+      "bytes": 237
+    },
+    "arms/R36-U0/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "9cfef20ab319238ca670cb708650b3c93f3356e781c4afd6473856e4fca3c5bb",
+      "bytes": 2892
+    },
+    "arms/R36-U0/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "997c031d594985709dbface69f27796a1a1ac4f388b8468285e0faa582b4195f",
+      "bytes": 3677
+    },
+    "arms/R36-U0/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "72003f994b0100c7557cc476c6e914bd37e37c8ef8cad6a465cd2607128a9e9c",
+      "bytes": 4206
+    },
+    "arms/R36-U0/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c36b3f86e7192a991804e27b5392fecb6da86111f9fbb6b0e145108d20990e55",
+      "bytes": 417
+    },
+    "arms/R36-U0/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "db8b60580e9e8d241da7b1bd99887d00dc5fd43f8d053f0f0a1836bb7bd737b3",
+      "bytes": 243047
+    },
+    "arms/R36-U0/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7707a76472090d86cbaff81dfe6379340d819e7b29c496bba91637550f744589",
+      "bytes": 83
+    },
+    "arms/R36-U0/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "84efd83d9640c3264372f909849254b3d936a01d4505de102f8eacc04a0bd148",
+      "bytes": 7133
+    },
+    "arms/R36-U0/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/R36-U0/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/R36-U0/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/R36-U1/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/R36-U1/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c3c2331df880fa263fd2c8dd8cbc7c8384d536814261e873e6bf652fbab6d88f",
+      "bytes": 1300
+    },
+    "arms/R36-U1/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "87618eaf1154471ec836d65763f4730d5091db82621c44190a99f184df93e958",
+      "bytes": 916
+    },
+    "arms/R36-U1/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "71c921e38a3574ada39cea22f02729b738ee2a8856fe07e76eb44c6c8bc841d0",
+      "bytes": 897
+    },
+    "arms/R36-U1/e35-unlock-parity.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "68fb1c25e4f372a790a270260b6bd31638117dd943e001b3ed130df176e465a8",
+      "bytes": 414
+    },
+    "arms/R36-U1/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3dedfa0180e8b1c837c36a6549a963216bdc6b18a01ed20549c35796060c2949",
+      "bytes": 2892
+    },
+    "arms/R36-U1/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "fb65da605b6295846b2d549384cee5a09ec5eb0c2e4e1a402751296b90bcbb0d",
+      "bytes": 3677
+    },
+    "arms/R36-U1/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "820725fe0ed578c6439ff6da126a44202ce38b4a81d63782ffc0d43258ec9e67",
+      "bytes": 4206
+    },
+    "arms/R36-U1/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "24b6d8a48c6592dd002fe2a21b2ee07d6d17cbeae1264d622b71559765b29e5c",
+      "bytes": 428
+    },
+    "arms/R36-U1/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "00a1e46cde538ef2ed8ca5f06f230f2b2653bd2bf7b8ee8788f9f7281ea45e05",
+      "bytes": 401502
+    },
+    "arms/R36-U1/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "93797f850aee7816377719baf04c421bbf3159b6ae28c735d865594eff8667fe",
+      "bytes": 83
+    },
+    "arms/R36-U1/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "21e7f1f0e67481fb67b07700da4582ce429326c2a1e8e2704e359ec06cd95cd0",
+      "bytes": 7134
+    },
+    "arms/R36-U1/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/R36-U1/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/R36-U1/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/R36-U4/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/R36-U4/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "fa0c325056adb30e136cc9f25219a82d8dec44a823e23f81357bcb576159173b",
+      "bytes": 1300
+    },
+    "arms/R36-U4/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "cfed1d2e1e84c198aa433d117e0672fae8a892b0774d1ca08bbc1ec0cae344f4",
+      "bytes": 916
+    },
+    "arms/R36-U4/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "16366f4d570d144394ea67093d2077a285273a83fb10f0d791e70727082b1052",
+      "bytes": 897
+    },
+    "arms/R36-U4/e35-unlock-parity.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3f1a7e73412985c898eb157ac9c8682479843536226512e7113deaeb9797fe39",
+      "bytes": 505
+    },
+    "arms/R36-U4/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "af26826c5e3b0c533224f1a0c69ce0268e943682249bc8588ad9ec89f6348f88",
+      "bytes": 2892
+    },
+    "arms/R36-U4/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bc1c41b805e4e833885b650698e1f7cb320939b3397cb0c656e32acd070bae88",
+      "bytes": 3677
+    },
+    "arms/R36-U4/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3dce1e6c297d86210a18732a07277e4f051ff7f8caba6ed995236d4afbe6fb99",
+      "bytes": 4206
+    },
+    "arms/R36-U4/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "de78543ccb1e5252c3fda237f4934d9ca1fca40485133233bdd4a41798ed8f3a",
+      "bytes": 401
+    },
+    "arms/R36-U4/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "37925cda9f08b5c2ba4c955cc6b249e5facc147963c84bb7f190bdc5b469a0f3",
+      "bytes": 422216
+    },
+    "arms/R36-U4/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "f2d07765cde5e6018f9879f433154be5ed013618fd9193107c51071c617b83d0",
+      "bytes": 83
+    },
+    "arms/R36-U4/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c5c4007f6968ab696b3ddfa1b25af136577373e18145d9415a113040faa649d9",
+      "bytes": 7126
+    },
+    "arms/R36-U4/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/R36-U4/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/R36-U4/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/R36-U5/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/R36-U5/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a929d88e86ccd9a250b931cb38d8d2e747f29d7b7eaa967990e55c24b78bed8a",
+      "bytes": 1300
+    },
+    "arms/R36-U5/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "f9c5ac06b7a3718b6abb228fa8130e8289c1e1e45612ce2e380ef3e4d2317db7",
+      "bytes": 916
+    },
+    "arms/R36-U5/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a67ccfd98756657f32a16e93c2d5593244accf3eb1f75ee6d6d2f2ae237708a0",
+      "bytes": 897
+    },
+    "arms/R36-U5/e35-unlock-parity.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "473d00d6b260c0799a12b5881a0664820b237cd34cb39675a7db8b99ccb1c4ef",
+      "bytes": 505
+    },
+    "arms/R36-U5/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "be8ed7ef98a31baaddb23c3208f977108fcd8a3f29e3e77f8c3dfed7b1f068b1",
+      "bytes": 2892
+    },
+    "arms/R36-U5/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b04e012fa45cea257047dd270abdd3be7aa47f9e9196b9965f0005e6701ffde9",
+      "bytes": 3677
+    },
+    "arms/R36-U5/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "1f70764b4c9234996f3e8e90260ee096d5501c5c69c938e2de2424f104059198",
+      "bytes": 4206
+    },
+    "arms/R36-U5/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a0b24bbee07755e67a33f0d9d2c77215ee31198dfea89d77d429eb4959f535ab",
+      "bytes": 418
+    },
+    "arms/R36-U5/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "82bcfc8c454e060110318680faa51fe296b1aa0a7cb793828359e357ed880d64",
+      "bytes": 457952
+    },
+    "arms/R36-U5/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "83973f7a01053b0660bf65aee76a973f88a79a29bc412b13de56b8c8cffd3015",
+      "bytes": 83
+    },
+    "arms/R36-U5/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "13d8b24debf35dc78bf686f34ed766c61bbbf4a5af983fa0811e9fc9abe061b2",
+      "bytes": 7125
+    },
+    "arms/R36-U5/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/R36-U5/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/R36-U5/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/R36-roundtrip/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/R36-roundtrip/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/R36-roundtrip/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7d0b0a5e771c04b7ed092204c307ddf9d60831a6b6d65859cf587284b05eb0df",
+      "bytes": 965
+    },
+    "arms/R36-roundtrip/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b897f167b72fe354bbba665b25c6fd6edb57d974249e5f8aa3513778cdc2c2c3",
+      "bytes": 918
+    },
+    "arms/R36-roundtrip/e35-round-trip.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2943dc780756283947fc919e24f77a4ddd4b81d7d15dab36b1f7911f34d8a69e",
+      "bytes": 2929
+    },
+    "arms/R36-roundtrip/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "14e4eb4b830953c4925f84a4f17f82ff0539c38070bcaf56aa5c4356d2a25ceb",
+      "bytes": 2899
+    },
+    "arms/R36-roundtrip/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "d0b411e19a08c9d1ad5e28079b2d2346b603097b9b3d2db2e452d0e98021bd1a",
+      "bytes": 4013
+    },
+    "arms/R36-roundtrip/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2dd56beab5449eaf75eb8d83631112f54ec6df42b9e4e72c4bf251c2c8915320",
+      "bytes": 4255
+    },
+    "arms/R36-roundtrip/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "920a9fede207e286b69d13866c18c6461f45f02f64f2fbb2b9bd06d8cbb20820",
+      "bytes": 345
+    },
+    "arms/R36-roundtrip/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "5fc2721d88ea8654d7854914699d1dacb3a41eec37b78d20893f979da32670df",
+      "bytes": 8656
+    },
+    "arms/R36-roundtrip/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "68d634939400babcfa3acc93b86a484b100cd58bcb705b03b48a97cf724bdf66",
+      "bytes": 104
+    },
+    "arms/R36-roundtrip/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "e5b9eb174bcc784297a9943aec50f461776d6ee4725d341119b81193e7108abc",
+      "bytes": 4211
+    },
+    "arms/R36-roundtrip/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/R36-roundtrip/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/R36-roundtrip/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/S3-35017-A/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/S3-35017-A/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/S3-35017-A/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "9368c0971e0371e4d9706022f7e331ade629e0e9ff06f7272a5bafee190ff227",
+      "bytes": 606
+    },
+    "arms/S3-35017-A/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "1bd417e64b718031399044f223295432b664dbaa17706851eeefe106619ae1a3",
+      "bytes": 908
+    },
+    "arms/S3-35017-A/e36-jd-fixed.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "5d57939cfff89a75d0ae1c82409a9bfe99d0dfa77dabffdbdc34cd80a1393988",
+      "bytes": 4681
+    },
+    "arms/S3-35017-A/e36-jd-proposals.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b3778759508e49205973fcf911cf9166bedfd334cb02bedca6ddf164cb1ccee0",
+      "bytes": 15701
+    },
+    "arms/S3-35017-A/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3dcace0f79ef01d8f766fde1f7bbec11a7715bdeccc4cfe6ba30e55fa58c9c5d",
+      "bytes": 2304
+    },
+    "arms/S3-35017-A/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "50c494caa5e11713b0e3cdabd579b0fae4c630c290352a6dfe9c828d71095349",
+      "bytes": 3869
+    },
+    "arms/S3-35017-A/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "19858aaf1d970d43964bf210ec8f9fade13f0232dc6fc5fcc3a65e6f981b6b23",
+      "bytes": 4234
+    },
+    "arms/S3-35017-A/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "e963ae89247da406988bf7cd650b0349fd6e488de578aa11a0ecfa3e304ed4b8",
+      "bytes": 422
+    },
+    "arms/S3-35017-A/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b0ac0116b479c26590e5cdf21be89c3584b8e133db3679b753d9446babd3c861",
+      "bytes": 349275
+    },
+    "arms/S3-35017-A/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "aa398b1e8c342f69ee78be64e2281c98b233fd15c2a122563bb7c64af62f73e3",
+      "bytes": 95
+    },
+    "arms/S3-35017-A/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "fe38142021ace18f2c729b447c27284dee18671efd0b666e7ad7ae9ae39dcd80",
+      "bytes": 5372
+    },
+    "arms/S3-35017-A/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3c683cf314fb0e918d9a59b45ca84af62f59f628ea2782ef46a45ea5edf22878",
+      "bytes": 6918
+    },
+    "arms/S3-35017-A/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/S3-35017-A/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/S3-35017-B/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/S3-35017-B/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/S3-35017-B/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "e3f1f983643361df784efb6dd236373dd21b224e962cf5cd65e9c88fa04bb92d",
+      "bytes": 944
+    },
+    "arms/S3-35017-B/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "87d461f778fcecaa7e29786d8e1559a99a58796d270a5943a57cb91680aaa0f6",
+      "bytes": 908
+    },
+    "arms/S3-35017-B/e36-jd-fixed.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "d51fa819bbc84f802de61140d3486350d077ec5124d466403cccecec59244327",
+      "bytes": 4675
+    },
+    "arms/S3-35017-B/e36-jd-proposals.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "f62fcc31d37d4d7993ccda65422f4f24b80c4892e5625abbf119e26a1978f3b2",
+      "bytes": 15469
+    },
+    "arms/S3-35017-B/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3f6d9d4650f7a4d2bebf1ddf0e5a9541d5ea922190d1c929d3cb87ee0844905d",
+      "bytes": 2896
+    },
+    "arms/S3-35017-B/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "85ee63d5228c928d51de6726a0b9d0b285cd7bbafc570dd65ffdd7f7d7a4c6dc",
+      "bytes": 3869
+    },
+    "arms/S3-35017-B/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "cbc9c5e81c3bd24dd601168ed749e5e74d6af340cef72b4f07fa6867d109820f",
+      "bytes": 4234
+    },
+    "arms/S3-35017-B/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c38450701ed3aa65b0a2f5e792231cb3ffeb164429472feaa1b2fc60a50d12a3",
+      "bytes": 411
+    },
+    "arms/S3-35017-B/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "fce76cffd31e2548e8a767e53f29839fef37c989a21b546bf3f18cc05105419b",
+      "bytes": 384092
+    },
+    "arms/S3-35017-B/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "dd3aaaf5af56e7a35ae9454f2997f1b690ea954c38534f10aaffd1d22b5b6177",
+      "bytes": 95
+    },
+    "arms/S3-35017-B/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0a01992abbf5a2646edc875069949fe57766857ad38ee7f66b80951de40c9584",
+      "bytes": 7114
+    },
+    "arms/S3-35017-B/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/S3-35017-B/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/S3-35017-B/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/S3-35023-A/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/S3-35023-A/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/S3-35023-A/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "e16331977bc41d7f33bf83f7498f4d09aa28f410869dfc7bfe2ee3e9ea8a94b7",
+      "bytes": 606
+    },
+    "arms/S3-35023-A/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2ca2fe2ac3ee6cb5b9f92f24eb4f3e757a3592c50426c9e7ee729ae188e4b27c",
+      "bytes": 908
+    },
+    "arms/S3-35023-A/e36-jd-fixed.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a863b42b4c49d595ac2fb7750ddbd613c994ccac32e50a90e088034a00bdf701",
+      "bytes": 4681
+    },
+    "arms/S3-35023-A/e36-jd-proposals.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "23cac665ae71ff674b2a004d5481f3806c8e664d327e3215dc01e6a469519222",
+      "bytes": 15759
+    },
+    "arms/S3-35023-A/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c2a6b847595794b38b703784c424d0cac9b6dcf078262e6680191d023d76c3cc",
+      "bytes": 2303
+    },
+    "arms/S3-35023-A/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "638a3e4c6249d955c961491365a1b2102460b48154275ff5efd7498b025b40a9",
+      "bytes": 3869
+    },
+    "arms/S3-35023-A/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "06dc8f291b1673d02b329fee09d48d401a549262f0329f79edb11ac40c203676",
+      "bytes": 4234
+    },
+    "arms/S3-35023-A/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0e6181c2c1bf94475c3482a38624f354a9035f633e1db63faff79eb2265ebc01",
+      "bytes": 431
+    },
+    "arms/S3-35023-A/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "d15d6cd584a171ecbd6ebea37c93bf03d1ca4607111d7b65cb89a38b2f775127",
+      "bytes": 348035
+    },
+    "arms/S3-35023-A/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "db14dd06d4c365820cd049edfd1b1ae5e4cfd86fc12006a6920b789c704be287",
+      "bytes": 95
+    },
+    "arms/S3-35023-A/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "82319b6520f386267cd651c9c43f9780028ff4e0af3524502ed391501f26f492",
+      "bytes": 5370
+    },
+    "arms/S3-35023-A/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "f7f6f47385521c8f386eb70b04e8a39ec3ce10cf49ac554504b179395fc86726",
+      "bytes": 6918
+    },
+    "arms/S3-35023-A/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/S3-35023-A/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/S4-check-35017-A/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/S4-check-35017-A/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/S4-check-35017-A/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a77c91f59af68e2130e6fe4963df9c4fce119ed1fe34d455dbeab3649a8eef07",
+      "bytes": 648
+    },
+    "arms/S4-check-35017-A/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "cbd2168c156bac69d082d467d7c1d1f51b41d251b4341579c4d11dce213434b6",
+      "bytes": 927
+    },
+    "arms/S4-check-35017-A/e36-checkpoint-views.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "316204640f99ebff25027ea605cf98603596637101bc3c63af31a0e6bdd930c9",
+      "bytes": 35924
+    },
+    "arms/S4-check-35017-A/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "e02da8c48acbe6357ebc1f545f51cd89667e48f859c4a1391507236aa1b9b382",
+      "bytes": 2310
+    },
+    "arms/S4-check-35017-A/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bf658aafebc07f1a9b3fe532019121093066c2d1d4dc1c4c7479fdf31e2432a3",
+      "bytes": 4157
+    },
+    "arms/S4-check-35017-A/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "e5ad8ec5a897822aa4e309c26cfbe5d69424dbfa3b8053374fbb0eaebabb72ad",
+      "bytes": 4276
+    },
+    "arms/S4-check-35017-A/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7d061e6a96ac7cbfbed1d15939135de1c0b0430cc9e3ad6af1a45397a04b12da",
+      "bytes": 350
+    },
+    "arms/S4-check-35017-A/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b11927b24be1a600b200a5c99db1cb91bffb943c493d73b3599ba0e8f7933bb0",
+      "bytes": 108
+    },
+    "arms/S4-check-35017-A/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b7b7222a149aacc5c031fb7ca558c8a5b3816ceb8cae7b53bdcc09b1a4514096",
+      "bytes": 113
+    },
+    "arms/S4-check-35017-A/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "f5c5297b81328e527b4925934fd64d1884b701b8605b11cf3c7ea62c9851b800",
+      "bytes": 3626
+    },
+    "arms/S4-check-35017-A/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3c683cf314fb0e918d9a59b45ca84af62f59f628ea2782ef46a45ea5edf22878",
+      "bytes": 6918
+    },
+    "arms/S4-check-35017-A/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/S4-check-35017-A/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/S4-check-35023-A/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/S4-check-35023-A/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/S4-check-35023-A/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "5b95eb8ca18257dced8a12a2f67d8ebc7c7b058f39baf0186a21797021a0152e",
+      "bytes": 648
+    },
+    "arms/S4-check-35023-A/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7fc0eaba4edff9303007b89a812e1c49ececfcf471633bfeab192388d7b021e7",
+      "bytes": 927
+    },
+    "arms/S4-check-35023-A/e36-checkpoint-views.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a4b708912673a152015a2d692453fc25b16317f187d1e24b8739714c688d9c46",
+      "bytes": 28973
+    },
+    "arms/S4-check-35023-A/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "d51f70ae2afdd661f34be255246e445d2f6cd23dbd67b677ad93bac6e0188961",
+      "bytes": 2309
+    },
+    "arms/S4-check-35023-A/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7f4b2ebd80d25fca656c896ba87bdf522704d5e8c643e0a0bb0e1bc7875a2003",
+      "bytes": 4157
+    },
+    "arms/S4-check-35023-A/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "9c1e9b511823538dfc103baa7ee0216b268e5e4abdee677d70d40e904ba65884",
+      "bytes": 4276
+    },
+    "arms/S4-check-35023-A/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7cd6caa5222e0f27f730152a3e4a0616313e90317ce4714bc9858c839814c9d3",
+      "bytes": 342
+    },
+    "arms/S4-check-35023-A/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b11927b24be1a600b200a5c99db1cb91bffb943c493d73b3599ba0e8f7933bb0",
+      "bytes": 108
+    },
+    "arms/S4-check-35023-A/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a47cdcee7bbfa3300c7d1105a1297443aea2063a02c11b045179e6be9b8f90ce",
+      "bytes": 113
+    },
+    "arms/S4-check-35023-A/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bce59621b39d0d59847eacc48cd0b61d286ed1c85f681305a26ab703b2dd7d40",
+      "bytes": 3624
+    },
+    "arms/S4-check-35023-A/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "f7f6f47385521c8f386eb70b04e8a39ec3ce10cf49ac554504b179395fc86726",
+      "bytes": 6918
+    },
+    "arms/S4-check-35023-A/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/S4-check-35023-A/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/T-mixed/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/T-mixed/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/T-mixed/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "e6f763cf9cbebfd4cae63d69f2e8c70d0613e9d8f107a385bdf2671618d988cb",
+      "bytes": 983
+    },
+    "arms/T-mixed/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "45f5ffc20c5cc3e97a6f2964281444245e2cc41da5d792f4e558505a915f4947",
+      "bytes": 900
+    },
+    "arms/T-mixed/e36-stall-model.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "73e548a128c403a8e31bd5110e8f406b05b45da470b85ef3f14168bd4b00c7f8",
+      "bytes": 54279
+    },
+    "arms/T-mixed/e36-stall-probes.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0d7a32de66b380ffc41aac7bedc9ef1a3f99618171c70f4cf3e22a1bcaf35ac2",
+      "bytes": 50237
+    },
+    "arms/T-mixed/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7de9c74402cc04c9f4aaba2228325d83692579ed4dcf5d9ba9a1d5fc6a076048",
+      "bytes": 2899
+    },
+    "arms/T-mixed/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "ec4ce04eee5ebb7c5e9909cbccef5b4c4c25e3d006572771487578fc3c94d569",
+      "bytes": 3725
+    },
+    "arms/T-mixed/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "caf927008581cfe40410af2cf961d98744ea78545ac1e759b9c05c95cead5262",
+      "bytes": 4213
+    },
+    "arms/T-mixed/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "d972805a8995f5a11a871f10c823db2661d267d1aa6e848bb51e43a50c1a9c04",
+      "bytes": 420
+    },
+    "arms/T-mixed/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "fde41044061fc9b6d070a580dc720445e96f70b1d0e21b55c52f4c82e1ca4667",
+      "bytes": 154465
+    },
+    "arms/T-mixed/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "71e9c1fc32e4a9d5b1058afaef8241ed74f9853432e241e2b20280f222042b68",
+      "bytes": 86
+    },
+    "arms/T-mixed/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "ba6c3ae4423a60f6b9f0d9c20f25acc2ec59e239f1aee99d1e2474ea8651f4e4",
+      "bytes": 7155
+    },
+    "arms/T-mixed/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "d570bc0464b7c2e96bbfab5e00e149771a0148b52ea21780a32e2eec6b688f86",
+      "bytes": 6936
+    },
+    "arms/T-mixed/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/T-mixed/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/T-spot/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/T-spot/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/T-spot/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bf8755935393c7f3a3b8c831a63a6afd2869d7dc2651b86b7b3729bdc60892d0",
+      "bytes": 349
+    },
+    "arms/T-spot/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "733716750f04e788695427af4cc8dfb5bfd77cf3f11ff13722a27a681a6f979d",
+      "bytes": 915
+    },
+    "arms/T-spot/e36-stall-model.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "027428d4132c43ba271b3bfa98a5d004d1eaf618283e8a4b7f4a80a5a95fa616",
+      "bytes": 7693
+    },
+    "arms/T-spot/e36-stall-probes.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0209f46af787d843d250240b31dc9f59231e1d3b656a0aaf3d7aa2e07b6aabbf",
+      "bytes": 37141
+    },
+    "arms/T-spot/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "37f405b2ad601d8ae750816b16db6e21fa41ca706b05946fd204163b039e7e5d",
+      "bytes": 2969
+    },
+    "arms/T-spot/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "729190771a8b024a8254e42d74b61bdf6ab4dd14c2cd727ff2d4d5000c6991d8",
+      "bytes": 1257
+    },
+    "arms/T-spot/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "f66a2917e4f27184d7165202cd6392d6375cb8bcd9b629418cc9b145a76cb8ec",
+      "bytes": 4161
+    },
+    "arms/T-spot/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "44d1ac9188793bd6af9b4a38bd40756898b0300ec83c2181f126aa9f8b8e6193",
+      "bytes": 431
+    },
+    "arms/T-spot/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "9343d2b443845ec4db8145d2dd5144e3785a7bdc438ece34e1544f38d5cbfb88",
+      "bytes": 68257
+    },
+    "arms/T-spot/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "27a89830008247bbf9d997e84b92d9f9e9d1210485445ee49db5adb1bcd1a2a4",
+      "bytes": 83
+    },
+    "arms/T-spot/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "6f7fb71a9d8d0351d0765ada25c03e2610e7481f208576996e45b3bf14e11b39",
+      "bytes": 6197
+    },
+    "arms/T-spot/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "980bccf6bbd9757207ae8c4f7406f26d7a96578a3fcc5216184ffc1c6156f2e2",
+      "bytes": 6986
+    },
+    "arms/T-spot/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "8b2ff11794876c93a40dbcf4919774a1c9f3b8950a84e67baeabe45f6834a28b",
+      "bytes": 202
+    },
+    "arms/T-spot/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/U-check-35017-A/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/U-check-35017-A/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/U-check-35017-A/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "42beb342e0e6285f2774ba3e20f0aea38dc96f259243e9da811d194431ffc5f5",
+      "bytes": 641
+    },
+    "arms/U-check-35017-A/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "21bab8ce8ce478b8436bb657798c7caaec9220fa318d23b57120de765b75c434",
+      "bytes": 924
+    },
+    "arms/U-check-35017-A/e36-checkpoint-views.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "fb3cde8aa12a340b0691eac72080de1ff592b5eb1abc47406dc3cb760af5ddd5",
+      "bytes": 24839
+    },
+    "arms/U-check-35017-A/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c183c12d44e7be24a2f1e6accff5bf273156d94d286da0cba979997fe35297e3",
+      "bytes": 2309
+    },
+    "arms/U-check-35017-A/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "ec04ffcc836ce28525e23638a8b7941e67dffabd21e7feee94661281a3bb3384",
+      "bytes": 4109
+    },
+    "arms/U-check-35017-A/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "40873ed88970cf4712a641562ae36a61e15c982637568acf39ffe6d5a86b8fb3",
+      "bytes": 4269
+    },
+    "arms/U-check-35017-A/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3929b37457e446fd5cd5730188b4d2de9f67f25a0a2d9caae4e7b8fa9f5a1c1c",
+      "bytes": 349
+    },
+    "arms/U-check-35017-A/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b11927b24be1a600b200a5c99db1cb91bffb943c493d73b3599ba0e8f7933bb0",
+      "bytes": 108
+    },
+    "arms/U-check-35017-A/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "e4640129576fe79d586bf7e7e9b0cf9704fd8522470250bb34e89fd5ffb7c16a",
+      "bytes": 110
+    },
+    "arms/U-check-35017-A/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "06a072d16d3d93003aa7f5810fadd676e5ff3a17d1f6c218e29c4092870fc269",
+      "bytes": 3631
+    },
+    "arms/U-check-35017-A/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "3c683cf314fb0e918d9a59b45ca84af62f59f628ea2782ef46a45ea5edf22878",
+      "bytes": 6918
+    },
+    "arms/U-check-35017-A/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-check-35017-A/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/U-check-35017-B/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/U-check-35017-B/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/U-check-35017-B/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a2f6c850a576bfb0d36cfb0ffef550bfa65aed26d3eadbc11ae8c79b88261f5a",
+      "bytes": 979
+    },
+    "arms/U-check-35017-B/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c84991cb27b67d1f7acf5bf284eaadf2d5567b4a9107b6fa6873e529d67e99c1",
+      "bytes": 924
+    },
+    "arms/U-check-35017-B/e36-checkpoint-views.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c17f60e27730a503814e83847bd5df50c84c4d9198a4753c7653b41dadcdaa1a",
+      "bytes": 22387
+    },
+    "arms/U-check-35017-B/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "aef711b5482398e3268bebc84a714941f73ba2b4421b17f73f4bb941f20e98a8",
+      "bytes": 2901
+    },
+    "arms/U-check-35017-B/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "d1eb307893a9938dbf351fbb1c5156a0ed55e5d690f8a0f361fe2aaa1e1bbaac",
+      "bytes": 4109
+    },
+    "arms/U-check-35017-B/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "fc17f4e7c6625ec8c1b7a95f08a7d545ee25340dc0592f61399dc296a3ce70f9",
+      "bytes": 4269
+    },
+    "arms/U-check-35017-B/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "8e0df5ddc4258c1428ba53af8cdb608719ba33bfee656638ad2fe40963d923d2",
+      "bytes": 346
+    },
+    "arms/U-check-35017-B/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b11927b24be1a600b200a5c99db1cb91bffb943c493d73b3599ba0e8f7933bb0",
+      "bytes": 108
+    },
+    "arms/U-check-35017-B/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "ea46844d76883d975e99a1010afb2ee43d5f9d3031b2f4aeea5c5e462fa52d9d",
+      "bytes": 110
+    },
+    "arms/U-check-35017-B/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2a98e69940d6869f007ec877c80ae5076df0b0c0700b1431a80a862a239addf1",
+      "bytes": 4215
+    },
+    "arms/U-check-35017-B/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/U-check-35017-B/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-check-35017-B/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/U-check-35023-A/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/U-check-35023-A/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/U-check-35023-A/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bed8ab61ca68412abebacf3c8c217d311c9f47d1f8ef9c5cbab9141a9f310971",
+      "bytes": 641
+    },
+    "arms/U-check-35023-A/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "75222ff8c1f5a2ac899848ddadd72cf374e8d25928a1df5e1650cac6e78efe81",
+      "bytes": 924
+    },
+    "arms/U-check-35023-A/e36-checkpoint-views.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "58c21513e4165116003dca67d22aaaf17f39c4cde1d734fd4096d8b9d1bced11",
+      "bytes": 35730
+    },
+    "arms/U-check-35023-A/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "17f661642d8b7379e4d18a70d384649a8a803e28aedd677358cd13de8abb5b87",
+      "bytes": 2308
+    },
+    "arms/U-check-35023-A/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "fe9d49a952a8ce3c3faaa76b8363dd55462f58478917e85b41cc56320536ac63",
+      "bytes": 4109
+    },
+    "arms/U-check-35023-A/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "5a4c8147ac849cd7538a54e10c2cce8b97f474b3d2a22b799597232049c20b5e",
+      "bytes": 4269
+    },
+    "arms/U-check-35023-A/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "7b08b534fcca75895982b1f8e2b98b24c9b7e999ec6a9e8bf2ebd75678b606d6",
+      "bytes": 349
+    },
+    "arms/U-check-35023-A/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b11927b24be1a600b200a5c99db1cb91bffb943c493d73b3599ba0e8f7933bb0",
+      "bytes": 108
+    },
+    "arms/U-check-35023-A/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "ac517a1b038417315e74b732ca06c73dcb91c8917f2b6e504008837536e16d41",
+      "bytes": 110
+    },
+    "arms/U-check-35023-A/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b0dfaad6cb9cf5586d5f57f5d95965b684f6acf205ea46f78bbc077e4ff9c851",
+      "bytes": 3629
+    },
+    "arms/U-check-35023-A/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "f7f6f47385521c8f386eb70b04e8a39ec3ce10cf49ac554504b179395fc86726",
+      "bytes": 6918
+    },
+    "arms/U-check-35023-A/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-check-35023-A/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "arms/U-check-35023-B/branch-trace.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bccf7ea6697481c52a8e7cd07746f876c9679e27fdcdc8713114bfbd220e07d4",
+      "bytes": 241
+    },
+    "arms/U-check-35023-B/checkpoints.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "43614ed5251db8be3fbb1d25be40124a554f96c3422fec8942ac8586abe782d5",
+      "bytes": 78
+    },
+    "arms/U-check-35023-B/e32-initial-errors.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "92df88d8599966aae76c9278b87e2e07606de6db3adb7549974885ff389fc164",
+      "bytes": 1007
+    },
+    "arms/U-check-35023-B/e32-target-repeat.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "9cb9006f8952f3877387d10d0a90d85b05bbd3cb8878f05d4a037c9f984ef96d",
+      "bytes": 924
+    },
+    "arms/U-check-35023-B/e36-checkpoint-views.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b642d5adf138e648b164ffd07cc55dfe5d1b33767dc9ed51f8b0664c684d7ef6",
+      "bytes": 22452
+    },
+    "arms/U-check-35023-B/frozen-render-inputs.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c7c930bd672edd317c29a2a3093f0e19757164661713716f072ad1460a7cb4f4",
+      "bytes": 2772
+    },
+    "arms/U-check-35023-B/layout-audit.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "416a7068e6cef924a85de4e53c318dde2319265688a4ff1961030ff8bdb05841",
+      "bytes": 4109
+    },
+    "arms/U-check-35023-B/observation-cameras.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "83ad1b75ccd2a707791b8fb213241b17731bea73093adbfbfe3751a4fea1493b",
+      "bytes": 4269
+    },
+    "arms/U-check-35023-B/profiling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a3bd6f99593b0a25c547b1748aceb6251cf4602bde6d0563e69f2e8d47ecb1e3",
+      "bytes": 346
+    },
+    "arms/U-check-35023-B/query-log.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b11927b24be1a600b200a5c99db1cb91bffb943c493d73b3599ba0e8f7933bb0",
+      "bytes": 108
+    },
+    "arms/U-check-35023-B/render-warmup.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "85a8b741451b5867e1b9d9366858f4d14c6a97a5f9f2fb2c0d87bc75f012319a",
+      "bytes": 110
+    },
+    "arms/U-check-35023-B/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "94c88773018b4e456c7712e1fd61ae9bfcd021ab6297c8bb119b1584fbe929c7",
+      "bytes": 4094
+    },
+    "arms/U-check-35023-B/scene.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "6bc18ac1e532d248df16421ec235d55bd8ab3ad1e2170ac3da049bba1804bf5e",
+      "bytes": 6938
+    },
+    "arms/U-check-35023-B/target.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-check-35023-B/view-metrics.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "2d0944fdd214df18bdb8f98199a55d2b30efd8e9cc1a6200a5cc54fd139a5bd0",
+      "bytes": 61
+    },
+    "process-C-e36-d2.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "24d1f4c37b36b622fa1bb535bf8c7f9d045f59ec9dc3a5dd0ca0d6aead1676c7",
+      "bytes": 64
+    },
+    "process-R36-e36-u1.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "b1f2bf925da465d492c3eace93ff966fddcf397f9e06e98a70c534085c8e9dcc",
+      "bytes": 65
+    },
+    "process-S3-e36-d1.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a9681920d3857bff9bc6a76c059896e9b9bbee4d2e9e54d8a2f2ad3ba4aa5e33",
+      "bytes": 65
+    },
+    "process-S4-check-e36-d2.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "32889a61cad1a0350143257b6a2a835224b55f72c5fbc7729df4c97e8324c4a6",
+      "bytes": 65
+    },
+    "process-S4-e36-d1.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "01397f24147ce0a508d063033417f5c876b2db57af1ecfa8589c213638de9132",
+      "bytes": 64
+    },
+    "process-T-e36-d1.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "21c44593e4458bd3eb1393fcfff61b8d8d8f8f5b9bfe9830034754a38efba0c6",
+      "bytes": 64
+    },
+    "process-T-e36-d2-e36-d2.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "fde4bb25335d797999b76007952b741e2ff94f8e5fb31d9a9e7c476f852c6156",
+      "bytes": 65
+    },
+    "process-T-online-e36-d2.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "188fc6d58ce38a7780dc20073bccdd1b654123530db6a65ffeb50340f71ad6ec",
+      "bytes": 64
+    },
+    "process-U-check-e36-d2.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "c9ca597628f47923b016a7ad1f871ed5dd2fa4267f3edf7204a5584ac1c9f9b0",
+      "bytes": 64
+    },
+    "process-U-e36-u1.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "1a0f774a5d99746b78754ce91172f6339839942d626e137c5fa0c3bb9485c779",
+      "bytes": 55
+    },
+    "process-U-radius-e36-d2.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a87af1aebccab7ccabfcaf47030ebd88209e80477dbc873ed5a253609d727096",
+      "bytes": 65
+    },
+    "process-starts-e36-u1.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "a8a4217693a251c4f7bbe792807fe5e96c242b13131306338a5ce704572fb335",
+      "bytes": 65
+    },
+    "rejected/T-mixed-e36-d1/e36-stall-model.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "721183673de973f41b57fe30cb6477c42dfd0b68848776cadd5d5dd2b3ecdda8",
+      "bytes": 54242
+    },
+    "rejected/T-mixed-e36-d1/result.json": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "76319d2a1afb334388e0839835ffe7ea5f5f542812a665dc978f7c4495b9b4b1",
+      "bytes": 5817
+    },
+    "targets/fixtures/GT-B-35017-sampling/pose-sampling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "eaa27387155a6dc1d9399c836e2d40f5c4757495cb1e83eb90d7e7ef08000ba3",
+      "bytes": 14036
+    },
+    "targets/fixtures/GT-B-35023-sampling/pose-sampling.csv": {
+      "archive": "native-diagnostics.zip",
+      "sha256": "bf23cc83497f592ea651952eadc8bd9ebeb18890006a0796a6dda7f882dde59c",
+      "bytes": 12247
+    },
+    "arms/S4-35017-A-U0-JD/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "fc2fd72fde0d20a71aa903e4a1e7530d8224e152673d9a02b3a1306334a21485",
+      "bytes": 113687
+    },
+    "arms/S4-35017-A-U0-JD/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7f8961ab3ef224a23aae6efb0112ca987ef3c0459b4b1683bb4c6ce66ae5d87d",
+      "bytes": 14049
+    },
+    "arms/S4-35017-A-U0-JD/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3635d6a65b00a23deeacc89d1103afd142a3af22e9ff78c0d870c2781139d3a7",
+      "bytes": 87353
+    },
+    "arms/S4-35017-A-U0-JD/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "27a2df4429cfa12372b79cadf2a1641db53da532473cd28aa0baef6ce83e33fe",
+      "bytes": 42482
+    },
+    "arms/S4-35017-A-U0-JD/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ebf48bd8bd0801a13156df50982299b54a7b500f6dc853c607f288ed582f5d22",
+      "bytes": 19678
+    },
+    "arms/S4-35017-A-U0-JD/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b1ca44239635f877037c9e724a6d08429ea2266fd30e9dd1be2e9c2b92d8974c",
+      "bytes": 648
+    },
+    "arms/S4-35017-A-U0-JD/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b677423e4b54d47afed6c2db7be17a105bd504616e9265ef89fcbdca19116583",
+      "bytes": 927
+    },
+    "arms/S4-35017-A-U0-JD/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8c87d5569880e32c1d012362da719a11ceb7a48f8aad4740e14c1dc3353e1c59",
+      "bytes": 619501
+    },
+    "arms/S4-35017-A-U0-JD/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "29171eb1f9c839c712f6197986cdc4203f5521ce1b80d0bfcefad81e3cbca57b",
+      "bytes": 2310
+    },
+    "arms/S4-35017-A-U0-JD/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6e6c37ac77be4c08b5e5821247ed9e1d96322a8270c72f29e2d6c410ff00ccd5",
+      "bytes": 4157
+    },
+    "arms/S4-35017-A-U0-JD/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c6a8c5d051a5b1fea214a1a51cd18940362bce214a91514f7d4b8baa3f004e80",
+      "bytes": 4276
+    },
+    "arms/S4-35017-A-U0-JD/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "cccd3414f6e7d8f3528404d1a68ce88d069258c858c995daed43efe629dee29b",
+      "bytes": 7897
+    },
+    "arms/S4-35017-A-U0-JD/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d7a9c1d133fc7f1b50927613d709b34d1c22f8b8fde0da43ac75589d862edc36",
+      "bytes": 462
+    },
+    "arms/S4-35017-A-U0-JD/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c20679ec7fd986e292eeb81a9decf4b2ce0eea62fdc7500c4b67d64724480330",
+      "bytes": 1313963
+    },
+    "arms/S4-35017-A-U0-JD/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2b548e01f9559a03f90bb23afd0760e67c1b8f97bec2ced9b003c277dc7a19c1",
+      "bytes": 113
+    },
+    "arms/S4-35017-A-U0-JD/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "864507a4f88f6dc5a454fa2359fd61498d0308eef596971259edbbeaa3fe1719",
+      "bytes": 6659
+    },
+    "arms/S4-35017-A-U0-JD/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "3c683cf314fb0e918d9a59b45ca84af62f59f628ea2782ef46a45ea5edf22878",
+      "bytes": 6918
+    },
+    "arms/S4-35017-A-U0-JD/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/S4-35017-A-U0-JD/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "63bf263adf5017b7da07c3ec848c94a541eb9c71bd4a82a080a1e32b6f262cb4",
+      "bytes": 3576
+    },
+    "arms/S4-35017-A-U0-JD/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6688d228ec3633e6272e80df46fb4f4692cadc147631a401b273928263200368",
+      "bytes": 2132
+    },
+    "arms/S4-35017-A-U4-JD/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "37ad73e51ad504a1e8792f0cd1b4f15d611752a9e3a77e35df1ac7d94817bcc1",
+      "bytes": 426930
+    },
+    "arms/S4-35017-A-U4-JD/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f3688ab8f6c66216b0fc4b5fb8cab330d9f4c35b482b49829aab7329bf764207",
+      "bytes": 91842
+    },
+    "arms/S4-35017-A-U4-JD/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3a7d8ede269a2f5e95759ee5cd08472622a5f10253f080a379c71ac4ae7882e8",
+      "bytes": 294635
+    },
+    "arms/S4-35017-A-U4-JD/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1a3fbd436b0875d5c35c0564c3909872cd47d45eee091944b7fb40c00f0b8825",
+      "bytes": 164456
+    },
+    "arms/S4-35017-A-U4-JD/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7e01aca5decb526064214960c6bc431a0076918fa2627c52af60f6a4856a7870",
+      "bytes": 56321
+    },
+    "arms/S4-35017-A-U4-JD/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ebdf62f1c28c88732ce25257409ba2680bf34c0b510098944aa2a68f44162fcf",
+      "bytes": 648
+    },
+    "arms/S4-35017-A-U4-JD/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "92ab51c17abd1b813e1eef09b71837b1d9656a296e66bc3e4b46267cc06934dd",
+      "bytes": 927
+    },
+    "arms/S4-35017-A-U4-JD/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "436c2eb0f7125bf8f167a87406a70d7da3608bad5da335ef46b7d26ebce358be",
+      "bytes": 2119281
+    },
+    "arms/S4-35017-A-U4-JD/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "24e6a8a7351134d8ddc7678083f81d03e67900926440e6cc734e832d29ff572c",
+      "bytes": 2310
+    },
+    "arms/S4-35017-A-U4-JD/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "298114f6c0ced2b484ba13648751a0131893d69ab471cd0bc6bfdb497caecca4",
+      "bytes": 4157
+    },
+    "arms/S4-35017-A-U4-JD/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9988cf1dd1da06719127f690a4deabcc9f0ec1f21d7c06bcb4d6c91d6da73455",
+      "bytes": 4276
+    },
+    "arms/S4-35017-A-U4-JD/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6d8d1e593563f332824dfd136825ba72b19a4c1ef4cb163ebc8c33dd4f9a8f15",
+      "bytes": 29637
+    },
+    "arms/S4-35017-A-U4-JD/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "0da7b32ca294c5c9cc3b47b5a28d59b032aa746f3f699b1f63cbff6ec2eb404a",
+      "bytes": 462
+    },
+    "arms/S4-35017-A-U4-JD/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "0555d40601ba332e0b0101ce426a11580fc321b6ccc8d7447fba14a1f0afb650",
+      "bytes": 4462112
+    },
+    "arms/S4-35017-A-U4-JD/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "baf2309c0dccd08f5a84f9050f5fd084f2f3244a570f0bb798be15bab41847f4",
+      "bytes": 113
+    },
+    "arms/S4-35017-A-U4-JD/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "cd702532157f48d92056b88ffb03a273444e9261d1bf515cf6084de99c31fa19",
+      "bytes": 6692
+    },
+    "arms/S4-35017-A-U4-JD/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "3c683cf314fb0e918d9a59b45ca84af62f59f628ea2782ef46a45ea5edf22878",
+      "bytes": 6918
+    },
+    "arms/S4-35017-A-U4-JD/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/S4-35017-A-U4-JD/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "642b7a6c725cba4765574e92d28cc0d27e66351586b546b9939adba55f270a3a",
+      "bytes": 14737
+    },
+    "arms/S4-35017-A-U4-JD/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "be86da621dd6f446146e1217c15c4905b36ec24c1352c50d74b96eeb2676d78f",
+      "bytes": 2183
+    },
+    "arms/S4-35023-A-U0-JD/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c8647646ef0caa7b1a0655491fbcfaf45a39bcc774cdece63f2f1e6c1cd4688d",
+      "bytes": 97187
+    },
+    "arms/S4-35023-A-U0-JD/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "94c3e6cffe0fc6500359cb11d154b14fcf15e042893e603ad5d51bec7090ba89",
+      "bytes": 22988
+    },
+    "arms/S4-35023-A-U0-JD/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "afea783adaecdd3ae3d647612dd565552e37b0c64014694f37e85b3fe68d7232",
+      "bytes": 89380
+    },
+    "arms/S4-35023-A-U0-JD/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "fb0d5564b9bc2baeecaff35be9f0222085f0bc71d93e9ec9084336bcbf8dfa85",
+      "bytes": 42353
+    },
+    "arms/S4-35023-A-U0-JD/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6c877838e6b487e0b45216649ce60592a7b1bca0d54d438c0f0ac1be9ebbf27d",
+      "bytes": 19622
+    },
+    "arms/S4-35023-A-U0-JD/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2b07dd4a58ec1efd57ce6ba6a1873690f02c8a7fa0e7a1d42a9aa629c13d2cc9",
+      "bytes": 648
+    },
+    "arms/S4-35023-A-U0-JD/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "41e797abd0c4c0c1e82a5eb1f9da1c47a432be63eb0e4b088126f8b21c344893",
+      "bytes": 927
+    },
+    "arms/S4-35023-A-U0-JD/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "061697cf8884264f39aa9c724b22329260b17175cb0dd65b07c159ba1b1d9301",
+      "bytes": 623666
+    },
+    "arms/S4-35023-A-U0-JD/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "418d528671d7a39db95b7b4a04d499c5540dec0ae833de0d169cac2a72576bc0",
+      "bytes": 2309
+    },
+    "arms/S4-35023-A-U0-JD/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "13830be3d44b0e513d9025fad3bd38b5ab78bece1fdf8100e4516ea441222bff",
+      "bytes": 4157
+    },
+    "arms/S4-35023-A-U0-JD/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "00680e964f5d5d964d5e7d866dd5c0890105ff66a915af9f635db907c914c259",
+      "bytes": 4276
+    },
+    "arms/S4-35023-A-U0-JD/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d99efd344f533b7ff12f9c8c3d41221e6543e7f78b017e4df7ae5cf4310723fd",
+      "bytes": 6721
+    },
+    "arms/S4-35023-A-U0-JD/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "555e0906978093b566eb0fcdb1f07ba44b3f1363296f7cfdaa17dcb335a30af4",
+      "bytes": 462
+    },
+    "arms/S4-35023-A-U0-JD/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2a7aca33e32c527d00e9b15c04aa620a48e251eda0d7bac514084ac24e0e7900",
+      "bytes": 1319188
+    },
+    "arms/S4-35023-A-U0-JD/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3df67b2104c11f290b7b4947918dd1e8cf3e06385edb33bef2d244c7c78e1b7a",
+      "bytes": 113
+    },
+    "arms/S4-35023-A-U0-JD/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "b4a9086731018d3b0ee4bfc8e874cfb8f09b4e7fd6196aaa4f39750f40133212",
+      "bytes": 6668
+    },
+    "arms/S4-35023-A-U0-JD/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "f7f6f47385521c8f386eb70b04e8a39ec3ce10cf49ac554504b179395fc86726",
+      "bytes": 6918
+    },
+    "arms/S4-35023-A-U0-JD/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/S4-35023-A-U0-JD/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e15580c910cf671444fafd98e45f7422cf2750f0095f91ff3d8406ee2da2e6ea",
+      "bytes": 3342
+    },
+    "arms/S4-35023-A-U0-JD/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "63f90ad369261e480daf94c24e830b48351943a26f62012198f0b4dbae6d89ab",
+      "bytes": 2133
+    },
+    "arms/S4-35023-A-U4-JD/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "84df8c5e4d98ba4cfa70737b39bb176f404abbb289e1ba7c435c92c07068c11b",
+      "bytes": 72917
+    },
+    "arms/S4-35023-A-U4-JD/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c67d1bb97632b2282fb7945ecdc0e6f060b20abd53375b3156587b2fa8aad38c",
+      "bytes": 19963
+    },
+    "arms/S4-35023-A-U4-JD/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "386d9bb7086a2417328ba1470cd63d41b049048aaf8f4953a1cf5906c9d58b65",
+      "bytes": 46608
+    },
+    "arms/S4-35023-A-U4-JD/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8d79254590c7581ccfa89bed9410bcd9cff529c8d532229a2222d40856511333",
+      "bytes": 33018
+    },
+    "arms/S4-35023-A-U4-JD/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "84da3e6469f1d5a31396c042dd03944a7a009c353954bda6cd0ab56cae19bc21",
+      "bytes": 16638
+    },
+    "arms/S4-35023-A-U4-JD/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c5f24c707d4820670121530a6eac7278a401af3c3a8df82c9256506621c2a292",
+      "bytes": 648
+    },
+    "arms/S4-35023-A-U4-JD/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "54ea9e6419caa5843f9ead83bd9090eaeec1a5e31b14a6bbb4d550229656963e",
+      "bytes": 927
+    },
+    "arms/S4-35023-A-U4-JD/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1c685e241228d8a8a49641ccfadf870b303750489f007e51aeada3a36e512f68",
+      "bytes": 325634
+    },
+    "arms/S4-35023-A-U4-JD/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "d78bb1fe8dd5bd6132137da1aa682de9ff08a72e766733eba00dc4eb211a8ed8",
+      "bytes": 2309
+    },
+    "arms/S4-35023-A-U4-JD/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d67cc07988311b6bed3a683ece99107c8c090b2457210c418205c201b14af187",
+      "bytes": 4157
+    },
+    "arms/S4-35023-A-U4-JD/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a7ad85b602019c893eb8b590555abd98b4d121e3b79cc822b45a506f010b40c8",
+      "bytes": 4276
+    },
+    "arms/S4-35023-A-U4-JD/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b4be7f204c1409ab1b818ec18ca44ef8b41c5bc637f06fcd07bcf99f4ea66bd7",
+      "bytes": 5763
+    },
+    "arms/S4-35023-A-U4-JD/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "782e4259dae5679580531ed6baaa3ab66d18453078e3f5c67a4f6b5ad8a8a2e3",
+      "bytes": 447
+    },
+    "arms/S4-35023-A-U4-JD/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7464844ce993db979e5571e90e6faa8b48691292e4ea2184a9c39c07343d97ae",
+      "bytes": 696035
+    },
+    "arms/S4-35023-A-U4-JD/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "16c2a3c5703dc1f53b8a5d2aca278f184ce682fd6362dfcd5da19a215404f06e",
+      "bytes": 113
+    },
+    "arms/S4-35023-A-U4-JD/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "06a1054ae581aa0edaab9dec22c125dee521b04158e31294ad3c2878ab75a7ce",
+      "bytes": 6687
+    },
+    "arms/S4-35023-A-U4-JD/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "f7f6f47385521c8f386eb70b04e8a39ec3ce10cf49ac554504b179395fc86726",
+      "bytes": 6918
+    },
+    "arms/S4-35023-A-U4-JD/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/S4-35023-A-U4-JD/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5a600c0c4a4d5990ce39f1a112013d2679393074cea29639affda10d06bf9ced",
+      "bytes": 2944
+    },
+    "arms/S4-35023-A-U4-JD/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "dc096371b4965220c05c55d8f72a130a151f34f3a5384256070ac938f7bd5fcb",
+      "bytes": 2183
+    },
+    "arms/T-rescue-mixed/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7aaf7b75b8e65ab74fca573d007dc1863c06205f4931502d40afebf87c98d84d",
+      "bytes": 42947
+    },
+    "arms/T-rescue-mixed/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bf77dadc4755fc6d02855fef0ddc87418b519423090a590fbf967bbb2a79b103",
+      "bytes": 11625
+    },
+    "arms/T-rescue-mixed/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f5cd322bb434201bd82f5187c432ae28350f9b15c1007d8360152be4b5d08e98",
+      "bytes": 16216
+    },
+    "arms/T-rescue-mixed/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "30e76a141f89cbe8ac485b948bc1d75a9b0ccb0a418b666b452827b9225592a6",
+      "bytes": 4332
+    },
+    "arms/T-rescue-mixed/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "31f1765ec1f51d522d1e7fa5a39e6389ff5e128b1022bdd32e216eef6ba68a2b",
+      "bytes": 6242
+    },
+    "arms/T-rescue-mixed/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "fd91b0ec8e29a11c6dd3ceec562d1e1ee42395e24aab10ce80287a54be6839e3",
+      "bytes": 1032
+    },
+    "arms/T-rescue-mixed/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a90553b66b4b552eec52c9e25f03992b5b43fb5543188ab391ffade140a9438e",
+      "bytes": 921
+    },
+    "arms/T-rescue-mixed/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "63d4de8e2a9f732c4ac5c70368d273cfd740a9573e26d4de2eb04d20b67c9412",
+      "bytes": 124055
+    },
+    "arms/T-rescue-mixed/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "d9cc02a9801dc519d62cbed639b3a9cc1e0c05bfe017c9255f07b0a7e589fed7",
+      "bytes": 2906
+    },
+    "arms/T-rescue-mixed/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "043133eb5827726f2057fe5e36735dd27a0bd0508c24353cd5e4ccb0e7e3442b",
+      "bytes": 4061
+    },
+    "arms/T-rescue-mixed/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1778b0fa61c4b0a91928b2c18f2efbcb0b77008f5d3efd532e9c3ecc245c29e0",
+      "bytes": 4262
+    },
+    "arms/T-rescue-mixed/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "85368eba7e5b5d929c9105c74abb890e85a5bdb5033982149a788462ca4d42e8",
+      "bytes": 2589
+    },
+    "arms/T-rescue-mixed/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f7e9deda7467e606beee1d813bcf547de736a296ca26a55bc695d3b672586068",
+      "bytes": 451
+    },
+    "arms/T-rescue-mixed/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ed67b2066acfb11600fb115afb8b80a78e900752bdfbf69fbe337ce4ed304090",
+      "bytes": 248776
+    },
+    "arms/T-rescue-mixed/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5bdc7df64362fdbb93636599fac5b072924ff9975fb256933a85198f2e13d0a4",
+      "bytes": 107
+    },
+    "arms/T-rescue-mixed/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "3160209dc118e102e954f3e0dc6cef019d0c32f1c33b38153f5d8ce7fed2d9ef",
+      "bytes": 7262
+    },
+    "arms/T-rescue-mixed/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "d570bc0464b7c2e96bbfab5e00e149771a0148b52ea21780a32e2eec6b688f86",
+      "bytes": 6936
+    },
+    "arms/T-rescue-mixed/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/T-rescue-mixed/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "76dab1b34a3782a39ae8e516cf6dbe568917f01ffb7b51e254084754010ac001",
+      "bytes": 1562
+    },
+    "arms/T-rescue-mixed/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9dbf758a4b9bbeaebc71eb52d34b57224d9533b8bc9a5098da381035c971c2e1",
+      "bytes": 2110
+    },
+    "arms/T-rescue-spot/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1edb08edf9f65cf6bf97738231d80cf5c4ae23b371abb2cbb0a3ef62e0445754",
+      "bytes": 34904
+    },
+    "arms/T-rescue-spot/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ab65f45293c674a034ffe864dd59e93fbb89d460598638b3fd804f500a6a9ae3",
+      "bytes": 16069
+    },
+    "arms/T-rescue-spot/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "61424dd591c2d584a36fc20fe823c06fb17f37f51a1c52998128d6daf5cb4cb1",
+      "bytes": 11839
+    },
+    "arms/T-rescue-spot/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9dabe70063b114e44f1b7c847b2adff3a5d1f41f894d35b0052316e76d3cedb8",
+      "bytes": 7725
+    },
+    "arms/T-rescue-spot/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "610f7f11e1159027cdd27a2c5010b510b31dbb4806dd2508de381e6a6ab7c7aa",
+      "bytes": 8817
+    },
+    "arms/T-rescue-spot/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e8e869c0531a3f46edd80ffff9d0b3e72c2ac1f84f74e1b9d9a2af6c827e6c49",
+      "bytes": 363
+    },
+    "arms/T-rescue-spot/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "16dceb30b7ea9b4fe6b0caeb05fbc5f1c418a60ad2d62e1b09a8a0ca1c23e141",
+      "bytes": 936
+    },
+    "arms/T-rescue-spot/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bff29c3660a5eb07ec885332b6c117c1f76ec65344b65a7e52d8120c680a3e87",
+      "bytes": 50563
+    },
+    "arms/T-rescue-spot/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "4cb129a56513718297ba2da94435266e65d0592664be12ab32a9faa3e77f4fdf",
+      "bytes": 2976
+    },
+    "arms/T-rescue-spot/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "12dfa710d61de6ffeead5f8e6f9900a97a5246ab3e3cb36f15d52da7c3fef624",
+      "bytes": 1369
+    },
+    "arms/T-rescue-spot/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "06af18a6493b8fbb2cda898b31daf2f1c96bb5badaf8c93efae506b529b3ff6b",
+      "bytes": 4210
+    },
+    "arms/T-rescue-spot/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d23ed805d1d24fe9c45d1fd9dc33187c4005613dc3ef4229b0bc0bbdd52609bf",
+      "bytes": 3302
+    },
+    "arms/T-rescue-spot/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b6eacdd92b7ce199b16ec4221f55ce528ec0465ff0c5a91964e9f5f10a74d9ac",
+      "bytes": 452
+    },
+    "arms/T-rescue-spot/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9c14986200cc97c643f2241d07335df4a7d1e7895422af04fc4825a91376a847",
+      "bytes": 160762
+    },
+    "arms/T-rescue-spot/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "0d9aa6f16e8fdc34967d57ddc94e881284dd64dca2b966cb98e22f4f43b2d37e",
+      "bytes": 104
+    },
+    "arms/T-rescue-spot/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "f160a8eab00670fb179f713ded5b5b9edb8ea474b4bc1733e915764619b5e6ca",
+      "bytes": 6294
+    },
+    "arms/T-rescue-spot/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "980bccf6bbd9757207ae8c4f7406f26d7a96578a3fcc5216184ffc1c6156f2e2",
+      "bytes": 6986
+    },
+    "arms/T-rescue-spot/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8b2ff11794876c93a40dbcf4919774a1c9f3b8950a84e67baeabe45f6834a28b",
+      "bytes": 202
+    },
+    "arms/T-rescue-spot/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "0f62d1438041153f084b9a3c125da4b6a958f6eaa274eec7013d63e088195160",
+      "bytes": 2586
+    },
+    "arms/T-rescue-spot/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c692d1242c538b1786c477af39c6cd50f3a0bad897882c1ffa6b6aa938eaca12",
+      "bytes": 2029
+    },
+    "arms/U-35017-A-U0/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "472c65f0b29987ded6015d7d22f6ce8163514fe0f8d01e22fa2de0cc6bd3f24c",
+      "bytes": 229048
+    },
+    "arms/U-35017-A-U0/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9b9cccb9b114574b448eaa65330ea32526fb0b2aa4a740b803efea119f91719c",
+      "bytes": 24191
+    },
+    "arms/U-35017-A-U0/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "516b03a30a746b2c6f90e70da91922394cb2e3d12b9b1cac27bf7b829dfcaa69",
+      "bytes": 123635
+    },
+    "arms/U-35017-A-U0/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9b305937fbc420a853918bbaa6ab1dc1437bb8b192c1a3bddf112cf7a492212c",
+      "bytes": 63522
+    },
+    "arms/U-35017-A-U0/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ac364892faddf44e6b7fcd0471ccaa86e4e82b81680b7804426958574024cafa",
+      "bytes": 26983
+    },
+    "arms/U-35017-A-U0/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "0c17dceee492b9c7572dcb997a54b6f3e373c41f1b26d082f63c4cd296998196",
+      "bytes": 620
+    },
+    "arms/U-35017-A-U0/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "4d3226478062a7d89952e68762e1ae21a254bf35154d12cd9f366322e34d323d",
+      "bytes": 915
+    },
+    "arms/U-35017-A-U0/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d90acbf51198b570ef83fcee8557a7bbfe8e50e39e8bf2152c71a255ed9dfad0",
+      "bytes": 929680
+    },
+    "arms/U-35017-A-U0/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "a00e34f5f43c7817547a2d6e7e1ecac89903f5e6f918809b4975ffee1226f372",
+      "bytes": 2306
+    },
+    "arms/U-35017-A-U0/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c73e19fb8abc49366f0698865e1f2e7fbcc9dd20420b725ed22338adf11e8956",
+      "bytes": 3965
+    },
+    "arms/U-35017-A-U0/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "daa80de7811656e770c6cef118b86cb86bb2afbe8ee8d6e52133325786911a21",
+      "bytes": 4248
+    },
+    "arms/U-35017-A-U0/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "db3faa0a21dd5c28ee9dc273a3b923c4913171216a533bbb535d2a39f72d1ec9",
+      "bytes": 14807
+    },
+    "arms/U-35017-A-U0/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "07bbbff14772a04fdbf55353ff23ba2302a037a12697062740e3e32cb640fdb4",
+      "bytes": 448
+    },
+    "arms/U-35017-A-U0/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b823db788e6f9a96b845ec239a6f91b37814a28ee75dfeaca65e2252b7d9aaae",
+      "bytes": 1909869
+    },
+    "arms/U-35017-A-U0/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "19032497ee8a265e7ffcd095a3a58c5bc8353a7df60161e9880e5bb9a08ff0b6",
+      "bytes": 101
+    },
+    "arms/U-35017-A-U0/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "bb9cca27b5fd46d109724cac3be5c22ac607c4dd06a333541585e468f95cdef1",
+      "bytes": 6640
+    },
+    "arms/U-35017-A-U0/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "3c683cf314fb0e918d9a59b45ca84af62f59f628ea2782ef46a45ea5edf22878",
+      "bytes": 6918
+    },
+    "arms/U-35017-A-U0/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-A-U0/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "675282f31a3cf718e8d531228890ddd8c1aa39fe74b6da8514c21d630620e18d",
+      "bytes": 6801
+    },
+    "arms/U-35017-A-U0/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1da8ca27555ef8cb8b545fb14f5e14761910770d2391090b65e1870062af41eb",
+      "bytes": 2055
+    },
+    "arms/U-35017-A-U1/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "44f2bce89a7db68f5aa089d4b019b2f788353ff4beea07c6159b75398ff105b4",
+      "bytes": 126449
+    },
+    "arms/U-35017-A-U1/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "083d62c11e93c418864499d1cd18b0f7a0fa95f0b7ec4589adaba5144c56045a",
+      "bytes": 18886
+    },
+    "arms/U-35017-A-U1/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8464858305379de087d5dd8efdeab6cc87a71dce85a2a3cc3913da358e1bc95b",
+      "bytes": 99626
+    },
+    "arms/U-35017-A-U1/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "377df383d5c840505eaa190f352ad018a5b7ace6e203495155ef0ed1b1e912db",
+      "bytes": 59066
+    },
+    "arms/U-35017-A-U1/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f9c1730c42a54699aeb0d2f30cebf176931fe5c78d7c85e0bdfa75c5bf815fd8",
+      "bytes": 24249
+    },
+    "arms/U-35017-A-U1/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5d4f8b3269780fd2ff29977776a4ad57d6435ee822795657b233af2dcebdde17",
+      "bytes": 620
+    },
+    "arms/U-35017-A-U1/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6b341635c8a284d6014a28e6ff54aeeb1e13202f8dcd0ee3cf218888a9b5e3b4",
+      "bytes": 915
+    },
+    "arms/U-35017-A-U1/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "11c8a55ce5a8a70755db4513887b316c783621c9ec46e5cd4c3c09bef34f819b",
+      "bytes": 696019
+    },
+    "arms/U-35017-A-U1/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "8dfc74c91954cbbeab0da7e5af1a6bf4f2d1450dbc2b8b69c95ea5d871cafdc9",
+      "bytes": 2306
+    },
+    "arms/U-35017-A-U1/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "eba503d657574a9fcbbedca108421d16430d21538258b44a0d2041c93a2dd7ac",
+      "bytes": 3965
+    },
+    "arms/U-35017-A-U1/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7b596f6e36b3e8a3c3ec5d9237ac70524a5cb7aee4b81a16bcbdb65d62151f5a",
+      "bytes": 4248
+    },
+    "arms/U-35017-A-U1/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "86e1866e643dd3061721a3b1b6b834576122570efc8c8cfcca4472b234c43683",
+      "bytes": 9482
+    },
+    "arms/U-35017-A-U1/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a001980c54bb5d6b6ffa678d16033ce1dcad01aff42c1081429e2a9101ab526f",
+      "bytes": 456
+    },
+    "arms/U-35017-A-U1/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "69e2771d8297a410846e5834363705ddb6a8b1dcd6f9745d9b39de3a922489ac",
+      "bytes": 1528033
+    },
+    "arms/U-35017-A-U1/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b3e8c5508ed1c498f7f8cf2722475c7e5dc700cf921f617c9f16bf5d012344b2",
+      "bytes": 101
+    },
+    "arms/U-35017-A-U1/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "c043fd1a97b0671e9333aa5f3f7f70daa1b16e8e24712a22a156a7baff3ce9b5",
+      "bytes": 6664
+    },
+    "arms/U-35017-A-U1/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "3c683cf314fb0e918d9a59b45ca84af62f59f628ea2782ef46a45ea5edf22878",
+      "bytes": 6918
+    },
+    "arms/U-35017-A-U1/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-A-U1/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "43f7945281d851375333738edb1a9fcf8bf24a663a9c4711cf434b7a7f0bf26d",
+      "bytes": 4354
+    },
+    "arms/U-35017-A-U1/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e9ebcebefed4e5eab817064b6717a00790e4c9a35eb598c644c6b8ca72fc8508",
+      "bytes": 2053
+    },
+    "arms/U-35017-A-U4/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "00d356fbaeee4d12c92e210c0fb88a1c7ca90e5d40f72c47e8b8ba42a352b1a3",
+      "bytes": 229948
+    },
+    "arms/U-35017-A-U4/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9dc49854d4c0d7ca246959ba7b94bb3e420e25b6a194aa6e88090aaec7e34eff",
+      "bytes": 47370
+    },
+    "arms/U-35017-A-U4/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "668e2dc6eec54f9bc6668d962ae479588d48b56a0963d2429ddd7a856c6c10c6",
+      "bytes": 206560
+    },
+    "arms/U-35017-A-U4/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "20737c48472f22e5b7b6a2042aeef6613d9d3672e544bdcb3bd4dd887d5ed2b5",
+      "bytes": 120642
+    },
+    "arms/U-35017-A-U4/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b8b8d88a20d2b52394cbe08325e3fd6813f0a3340fa434c2e0c36a06403e8847",
+      "bytes": 43239
+    },
+    "arms/U-35017-A-U4/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1d5586e94e66ba66d8f02134baa57217e6aaa4ebbd1b567a2869f27caee8030f",
+      "bytes": 620
+    },
+    "arms/U-35017-A-U4/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9df6db476065f3eadf84473aa45865c2026cb439590b7bd788b432707c46daf9",
+      "bytes": 915
+    },
+    "arms/U-35017-A-U4/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6bc34dd4b678533fd263186195cde29e83e5613e71da89c4a64ecec6692a597f",
+      "bytes": 1513085
+    },
+    "arms/U-35017-A-U4/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "8ecf411c4886f7ec455b2b0f3c360753506ab324ac2fab62a25b4e402375e3f8",
+      "bytes": 2306
+    },
+    "arms/U-35017-A-U4/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "99273895f4183d4ccf15b8449c04ea44e73e7c264ad732fe1bc735d3413fd1a0",
+      "bytes": 3965
+    },
+    "arms/U-35017-A-U4/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "59e08c1065850075e6cc38938c3ea9a8c6113374850487bb1ce7eccd82438465",
+      "bytes": 4248
+    },
+    "arms/U-35017-A-U4/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "39d5cad4e9671f85676a7b48c50637f8f62dd5d734c09681782c9a6a04b1b70c",
+      "bytes": 16415
+    },
+    "arms/U-35017-A-U4/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f078ca7da9c1f12638d0b8edba3206819de2f98d79a932775b08abe0fb0f9285",
+      "bytes": 448
+    },
+    "arms/U-35017-A-U4/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1aa2c70a4e10fe342075a5f5d8c8153193376996db645746c972767d588e61d7",
+      "bytes": 3180060
+    },
+    "arms/U-35017-A-U4/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2c294998616980f3bcb93c3b6e7c91ea5028012c2e25eaea73325d1c82dbb4ab",
+      "bytes": 101
+    },
+    "arms/U-35017-A-U4/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "b388e219321fe31dba0d46b5a5a8af8886f265f251b41fa5f448047e70552f94",
+      "bytes": 6626
+    },
+    "arms/U-35017-A-U4/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "3c683cf314fb0e918d9a59b45ca84af62f59f628ea2782ef46a45ea5edf22878",
+      "bytes": 6918
+    },
+    "arms/U-35017-A-U4/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-A-U4/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "60226f0c3da03e4e69dcc1caf0a0ee6b94a8a6019d0a5374cb5af966ba97a2c3",
+      "bytes": 7876
+    },
+    "arms/U-35017-A-U4/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2beda92733c1ef429d0d21f29841e84751cdd972ef099b21b10eab9dbb93e3e7",
+      "bytes": 2063
+    },
+    "arms/U-35017-A-U5/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b1a71b4fb508274df1a4cac3cd2b11f4c93f3abf79da60f271760c23084e1451",
+      "bytes": 206736
+    },
+    "arms/U-35017-A-U5/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "95e0b9292d147b4cc1ea900639b027bba9b26e57e7fbee05e153113f431529e3",
+      "bytes": 26542
+    },
+    "arms/U-35017-A-U5/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "764905ec4e9fa7b5a2c0b55576c46d5d7759a3770246d670cec0523ca769f5b0",
+      "bytes": 105103
+    },
+    "arms/U-35017-A-U5/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "34dec6edde9fda69e4fcd595d4fed62128fbe48e8e401dcc5420ffe541f81dfd",
+      "bytes": 63288
+    },
+    "arms/U-35017-A-U5/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "25d0960c1cfc605e94fc4971af1a7db1aacd581b716cae887f97d49960f9628e",
+      "bytes": 26711
+    },
+    "arms/U-35017-A-U5/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "0854f0dd7b330d1bb89d50b2766015c767c7a1a832f3c8a19bd280bfcc2fe56c",
+      "bytes": 620
+    },
+    "arms/U-35017-A-U5/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "cc030688781a8a4ad3bb18dc2c1296236aed6f5a1ca85854665899e1022cab46",
+      "bytes": 915
+    },
+    "arms/U-35017-A-U5/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "73698134c50060e7a24745a610f40ea88d0ee43a341e33142555cf277f88201f",
+      "bytes": 759588
+    },
+    "arms/U-35017-A-U5/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "84e31acfdf12373e4d18657b69b1517c0262ad8f392cd6574edd630e98cdb3fb",
+      "bytes": 2306
+    },
+    "arms/U-35017-A-U5/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8d817f2ccdebcd024c424c169c080bd60ef33234d2afb9f90d51ce19bd3bd5a4",
+      "bytes": 3965
+    },
+    "arms/U-35017-A-U5/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a388b4b6369ca85a8a498e77aa852b4e94cbaa2bc8095c281945e746fe090e6d",
+      "bytes": 4248
+    },
+    "arms/U-35017-A-U5/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8f1106d29759c9c4cdd3dce93024113ba5ce2ad23560a81406e3f0377caaaaaf",
+      "bytes": 14048
+    },
+    "arms/U-35017-A-U5/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3a8093a07521ff9a9239013f98f782bb18271fea7e94abc4a813f2eab3e319d4",
+      "bytes": 457
+    },
+    "arms/U-35017-A-U5/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "36aac273225e0723e9d6d251f3d0d3a486c40356939783f5b75245ee58dac29b",
+      "bytes": 1609980
+    },
+    "arms/U-35017-A-U5/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3d1b45a606fa3d576d6283b1c78fa0e0ec3ad619d81d85387718541496efd7e6",
+      "bytes": 101
+    },
+    "arms/U-35017-A-U5/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "aff5fe1bde837f02b47528ed55b027b7dd3b03a68d8147eed6d8c17b555ba009",
+      "bytes": 6644
+    },
+    "arms/U-35017-A-U5/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "3c683cf314fb0e918d9a59b45ca84af62f59f628ea2782ef46a45ea5edf22878",
+      "bytes": 6918
+    },
+    "arms/U-35017-A-U5/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-A-U5/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "4944900a77e09b612ab3cbdcfe98f63c6211045596a5ce07f4b40641d5bf732f",
+      "bytes": 6738
+    },
+    "arms/U-35017-A-U5/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f93f9edf5b281043dac8c6d88a8e548cf1947768d2dee721c7837cad3b28f654",
+      "bytes": 2050
+    },
+    "arms/U-35017-B-U0/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "53379a709864d657d9a51c4d642f643ada70130cdc8a17dbae86a01971207c46",
+      "bytes": 314363
+    },
+    "arms/U-35017-B-U0/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c977d51502e1effe51e5c112f930927e664b538dbcee37618db4a03dcb07f94e",
+      "bytes": 40936
+    },
+    "arms/U-35017-B-U0/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f6457d44e5805ec61691cb8976f91062df988390e1c42d921b429fe1d9990c61",
+      "bytes": 215126
+    },
+    "arms/U-35017-B-U0/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8b0d79422916dbfcefedbf57294d45a06eda2a037227f2aac60990b8bb6d2018",
+      "bytes": 114277
+    },
+    "arms/U-35017-B-U0/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5a71f104b1ab1c7d9b72f78ada1aef0d0c628af1ebee4464448a6935e2497037",
+      "bytes": 43178
+    },
+    "arms/U-35017-B-U0/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7082120a5289f5db1cc33fc1cba1600298b08f84efc59848741befbd0c522005",
+      "bytes": 958
+    },
+    "arms/U-35017-B-U0/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "92ec48989eedd8b9906e5a5c59cd43c645e2aec98fb593434017aaf10ff7bd1e",
+      "bytes": 915
+    },
+    "arms/U-35017-B-U0/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "86379d98332c4430a2653b10e5e1d047031a7526d90a651982d309ea4262f6ec",
+      "bytes": 1601515
+    },
+    "arms/U-35017-B-U0/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "08d85966495102a2c0197dac86305a334948b754dc03309f79052da54d2925b3",
+      "bytes": 2898
+    },
+    "arms/U-35017-B-U0/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "95e1acdbfe5b50157307b203d829f7e589ea8923463ca3c8581b10386574acac",
+      "bytes": 3965
+    },
+    "arms/U-35017-B-U0/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "004230704b925b1459fabbf65b710a488ae7b0d0802d45282b0b30044b4a92b1",
+      "bytes": 4248
+    },
+    "arms/U-35017-B-U0/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "326a7283c3e344d3a3508152b096041778aca473ad70f36a22beb2a7be97e381",
+      "bytes": 20404
+    },
+    "arms/U-35017-B-U0/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6dde01af0c6e5124e2064ce86ae88c65e822e2acdf1272f88b4252a93bbdad28",
+      "bytes": 449
+    },
+    "arms/U-35017-B-U0/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f4424d55be05091c6b90aa5d666154dabc23111455e34ae4fb6aea22cc944ff9",
+      "bytes": 3361184
+    },
+    "arms/U-35017-B-U0/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "478d713e9f4b644c47e978a6a1d1df71890d9788058bc5591ff39fd61c252a86",
+      "bytes": 101
+    },
+    "arms/U-35017-B-U0/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "b29c60310968cc203488e80b340969e3f288b600c5d0deec3933d05f8ea4e356",
+      "bytes": 7236
+    },
+    "arms/U-35017-B-U0/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/U-35017-B-U0/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-B-U0/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ed88910fc9ce66be4688f58a6b4248a6fe6816bc21b2f38ae3668658d56597f5",
+      "bytes": 9642
+    },
+    "arms/U-35017-B-U0/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "fd7666e3a203e4f1e2a52b39f110437226d58579c1292859427e91659c3677ab",
+      "bytes": 2040
+    },
+    "arms/U-35017-B-U1/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a61339b1fc003ad48c6fe710a665616bb3438a2cd7e0ea0e9cb5e022b95ba521",
+      "bytes": 313811
+    },
+    "arms/U-35017-B-U1/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e8b8f39930ec4b08f92f076fb124cf8f3412431245f2da710a0424d1fa6487df",
+      "bytes": 46036
+    },
+    "arms/U-35017-B-U1/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "746da6c34887b3a0db65ce3576dc1008fdf6acfd2310fbe3f13380c3500c9b8c",
+      "bytes": 203405
+    },
+    "arms/U-35017-B-U1/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "68da1d87effd79bb8cac270c4208d7071e698a8c0f79412ac189269f5fcf114f",
+      "bytes": 114397
+    },
+    "arms/U-35017-B-U1/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "de81ec2349f95129f3ae9bc7f7aeebeb8d5bfb0dada299eb5b50d26c6bc0dd0e",
+      "bytes": 41947
+    },
+    "arms/U-35017-B-U1/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "08a8c21767de59aaa04097a8b3f014592460668b80a835d4439c408c997ca49b",
+      "bytes": 958
+    },
+    "arms/U-35017-B-U1/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ed44cb3b7d21414b22bf6d8edb42f3d55b2a0b36c52dec3240979316a73b68ac",
+      "bytes": 915
+    },
+    "arms/U-35017-B-U1/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "fd58f293950ea1a682723630ac3cb79fa73a0dce8f44bb06b204430ada8c8207",
+      "bytes": 1420201
+    },
+    "arms/U-35017-B-U1/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "ecb9aa5447b911679e20a6366f03d5bd87b77a23d4766dc6da58c413885cb4a3",
+      "bytes": 2898
+    },
+    "arms/U-35017-B-U1/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8b266f9ba5dc33bc9825a58239f70533e380f79babe2efe3c156af88682d5f74",
+      "bytes": 3965
+    },
+    "arms/U-35017-B-U1/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "99086840bf446ea84658b457e944a7c5892bd22056d19d3511b1ae7c9d77a333",
+      "bytes": 4248
+    },
+    "arms/U-35017-B-U1/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "38d484d4baa223652f8c2bb44e554e8debd90f96b4749f4d2eed70bea1a2f684",
+      "bytes": 21145
+    },
+    "arms/U-35017-B-U1/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d802a47f093255cb2680ff5c4c68fc2889a92f38f08ad40e027b25cb788421c4",
+      "bytes": 438
+    },
+    "arms/U-35017-B-U1/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c6653765f8a3e87d0f99eb64816925bd87425b20795477b48edc82c6e0324144",
+      "bytes": 3108212
+    },
+    "arms/U-35017-B-U1/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "61fa36b61bcb1dc3a2b1255cb8b25c17fbb6c573e27e07868d8ae9aeef168c96",
+      "bytes": 101
+    },
+    "arms/U-35017-B-U1/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "cb25da6d0e8deef9d35ec7436fd30e30eb6d451d7a825b31571e60c6e1d9942f",
+      "bytes": 7229
+    },
+    "arms/U-35017-B-U1/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/U-35017-B-U1/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-B-U1/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1ba33be2939bc1ae07a433324de54c80a85aec0790d21556f8e718ed72737634",
+      "bytes": 10205
+    },
+    "arms/U-35017-B-U1/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "47e9b52d10e4b1655d5ce4a7086a6f5c5d630d5260e1eb0586d0922bfd4c5405",
+      "bytes": 2039
+    },
+    "arms/U-35017-B-U4-current/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c46983a9a35a36555d54716924dd2105bd160489cff776c1b06ee00b7369bab6",
+      "bytes": 88781
+    },
+    "arms/U-35017-B-U4-current/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9239a8c98b6e1d86ce3f845eb4adbab087c39ddfec1fc18ac683d119050269c7",
+      "bytes": 15527
+    },
+    "arms/U-35017-B-U4-current/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "0e618e3f92a9850055d13578eb3f4fb589c4ff2614bb49c53ebf1c2fe5667983",
+      "bytes": 75154
+    },
+    "arms/U-35017-B-U4-current/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7c1355e13ce96e40cef14d4f01f666ea49be40978f32c0d934fa8119042c954f",
+      "bytes": 46874
+    },
+    "arms/U-35017-B-U4-current/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "76b8d957df84dc4533c84cc3aa58876b6ec2a6d1e0477b223ed5d56e6924e6e2",
+      "bytes": 21136
+    },
+    "arms/U-35017-B-U4-current/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "4323b13879f33e618ffb5f5a71966b1038c62d555525c7d041c81f4033ae48fd",
+      "bytes": 1014
+    },
+    "arms/U-35017-B-U4-current/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3120f56cd22683cdd69fade7bb757ddb17c379382a37e71bf18e68b4edc55fa0",
+      "bytes": 939
+    },
+    "arms/U-35017-B-U4-current/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7b357795b048149a73a31796a3d46fb16193e27c541fa2146ca4d288b957e437",
+      "bytes": 499949
+    },
+    "arms/U-35017-B-U4-current/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "6db867cb02fea6a22b50a6c655453201dceeca20862abffae269b27bcb49a518",
+      "bytes": 2906
+    },
+    "arms/U-35017-B-U4-current/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "59f9b113f9df9194804a1a6f976de7b0b7b372c4d9d37c778b211bb43e856cfb",
+      "bytes": 4349
+    },
+    "arms/U-35017-B-U4-current/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ead941536373b942c58b3471fc080ba03c5ccf91735a42ee80dff2ea6a8b00e9",
+      "bytes": 4304
+    },
+    "arms/U-35017-B-U4-current/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "fa1b95ef1da7705476830e09f992b7e4f538acfd42e4da486387e484c4a04af3",
+      "bytes": 7017
+    },
+    "arms/U-35017-B-U4-current/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a7d102f536e7b11497dadf8b12a115ed5201a129be0cb3c02f6d45737f139813",
+      "bytes": 464
+    },
+    "arms/U-35017-B-U4-current/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "81cab60c1d0b9f073472adbb849f7e1ebd91035aa111978c352c8fe85f4098eb",
+      "bytes": 1070108
+    },
+    "arms/U-35017-B-U4-current/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "04ee8a45fa2b49a5a05ef0959c30785f40c89c7a1f07a287cfaaa2906791bdca",
+      "bytes": 125
+    },
+    "arms/U-35017-B-U4-current/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "2529ed8e152d0c61f1953db7c8f51fa3a3257daa2a7bb3f3c446a4ade2df51fd",
+      "bytes": 7276
+    },
+    "arms/U-35017-B-U4-current/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/U-35017-B-U4-current/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-B-U4-current/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d4499fda079265e0310e20b2d4ae82b389f2ea1e54750242d38a9a5138146086",
+      "bytes": 3356
+    },
+    "arms/U-35017-B-U4-current/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ab6913d85ab5bcb172668fd68b2eaafe324aaffe41935d71cce94cbcf00f71da",
+      "bytes": 2202
+    },
+    "arms/U-35017-B-U4/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c7b6ff30302e1acda0ca2e1fdf560280687defa06f0b774160078a8dee144b21",
+      "bytes": 87036
+    },
+    "arms/U-35017-B-U4/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6bd33b1bab9db38f43967710a749a61ac195313d1c379a283d3b65f54674d3e4",
+      "bytes": 21835
+    },
+    "arms/U-35017-B-U4/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9abd5d8d543c7603228e78dd5d6ed20f541b7c848e61d5786e425d8909d1f412",
+      "bytes": 61259
+    },
+    "arms/U-35017-B-U4/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d88b511bb668e86b6c31dfd7e1efa04fb2e0883b3f0e115fe0fd7090edaac83c",
+      "bytes": 42396
+    },
+    "arms/U-35017-B-U4/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "196e054032b35a37aa2238c440db8b492b415ed31af96ffa3f01934aaef82dcf",
+      "bytes": 19783
+    },
+    "arms/U-35017-B-U4/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "857269a22bee9c35f0d059b03efbcbce23fd5f36dadfb17360455459a945f09a",
+      "bytes": 958
+    },
+    "arms/U-35017-B-U4/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5f4a438a074c9c5b93aef107af14bf10a8b2527204d6c7968361c2b2b2ab0ced",
+      "bytes": 915
+    },
+    "arms/U-35017-B-U4/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "eb4a10eaf316aba8daa95d6b6bfb7c6a9bc25b5ec17803ccd9461c5811b61499",
+      "bytes": 441920
+    },
+    "arms/U-35017-B-U4/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "29d54fb9613a914fd37c00ca7b8dc5be5ce30325873c62aab2d739ede975053b",
+      "bytes": 2898
+    },
+    "arms/U-35017-B-U4/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "35847de092d1c1da60f74bd3a574109a6e2eae3d22b7c4f01bd4a36438a58ca1",
+      "bytes": 3965
+    },
+    "arms/U-35017-B-U4/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3963a3bdd6ed52fb943e05773942a62b4d81f9027aef99346bbc73d4c8dd2d09",
+      "bytes": 4248
+    },
+    "arms/U-35017-B-U4/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "baac3848ba8d94d7735c5e1ad4c8066612103968f2d6f7c284dbadc19799fea2",
+      "bytes": 6542
+    },
+    "arms/U-35017-B-U4/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c7510d754827e8b117aa91c59801412f89ae3dc797dab62432d99e43f0afe7e2",
+      "bytes": 449
+    },
+    "arms/U-35017-B-U4/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a1a79589e6c08a624da522bf859a6b7b110cf325f1e805c18651afc01d29ede6",
+      "bytes": 950669
+    },
+    "arms/U-35017-B-U4/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e910d2b7eaa5bebf19d28c21095f78a8dbcc88a7effaaf9ebc5e7fa67e85c8b2",
+      "bytes": 101
+    },
+    "arms/U-35017-B-U4/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "4ffb4068c934a970b89b0421f1c1c49163c11af968c1403015c7edf370bb9265",
+      "bytes": 7252
+    },
+    "arms/U-35017-B-U4/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/U-35017-B-U4/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-B-U4/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7ae3b91f4d9039fc354763584e162fff818b860d482e1ff8f78f144da03bb199",
+      "bytes": 3380
+    },
+    "arms/U-35017-B-U4/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "4e9ade739aadc97b3e62fa31e2dfbf6b5623c23cd44fc647894c50bb6de3681f",
+      "bytes": 2042
+    },
+    "arms/U-35017-B-U5-current/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "df377542316aad200480fe234b39e0759b01ed07dfc7199167e98c371b8525b2",
+      "bytes": 223850
+    },
+    "arms/U-35017-B-U5-current/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9c9face3fb6c97f3524349cc76c4b9fd8898f72455b94069fb925ef2a110e2f6",
+      "bytes": 27107
+    },
+    "arms/U-35017-B-U5-current/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f50d50a5e6bbd79f73ede4086abd7c5693ec83996ae8d9315273e19ba5c87b88",
+      "bytes": 114779
+    },
+    "arms/U-35017-B-U5-current/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "cc49c2bbc0b35ef905e7950382580db55e9d0516177d20c10ca18febc18ff7de",
+      "bytes": 63936
+    },
+    "arms/U-35017-B-U5-current/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2c94628aa369fb21d69c7dd231903801247c9e811904264cc13bdd01e20eeacf",
+      "bytes": 27358
+    },
+    "arms/U-35017-B-U5-current/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "513f27dabb1d2e3e166ca2a409c57bb5ee21125b2486642f678494182f8d930f",
+      "bytes": 1014
+    },
+    "arms/U-35017-B-U5-current/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "cf71e7b14e5db3d0ec4550c465ff420851ca4f70f5fd3eb1eafb9162c30918ad",
+      "bytes": 939
+    },
+    "arms/U-35017-B-U5-current/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "69c006d648565643f16cfa56b05c59b748d367d550543e4a194b5ac75f29cd27",
+      "bytes": 760396
+    },
+    "arms/U-35017-B-U5-current/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "01d305b9eb33571f76ab44ef41f06de90f1c0bd5921e30dc683de652fd8f2270",
+      "bytes": 2906
+    },
+    "arms/U-35017-B-U5-current/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7eff536374421ab3d6f268f4fd80135c37d788529ef091005cbdc4a4c385a3d2",
+      "bytes": 4349
+    },
+    "arms/U-35017-B-U5-current/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "89e8c0b37c44ec34f7252c56037e3b4fa2535361f909c6a855cf8121ad75aa87",
+      "bytes": 4304
+    },
+    "arms/U-35017-B-U5-current/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "952707e2296bb3d9362ba3db40bb9f7a6f9b9829b65ec9b248b65ba98b0e49be",
+      "bytes": 16050
+    },
+    "arms/U-35017-B-U5-current/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bc9a718fd59a428b9b61bfc27b0bedf6a714669612e4ab15037c6473701add43",
+      "bytes": 449
+    },
+    "arms/U-35017-B-U5-current/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "04ac5c5742ca76e42f6f0c3ec70095f1540d3c9a180f3b28cd47333d3c9f7a67",
+      "bytes": 1630603
+    },
+    "arms/U-35017-B-U5-current/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bd15551614191e7f90dc0e30aa21e7a8a2a4cf3d33fa37fb0a033d0e14f599d1",
+      "bytes": 125
+    },
+    "arms/U-35017-B-U5-current/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "cebffee8802b749ea1c0b96a77742ca6e63d982690806af6b8a9e402a8a6d269",
+      "bytes": 7238
+    },
+    "arms/U-35017-B-U5-current/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/U-35017-B-U5-current/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-B-U5-current/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "782fdaf7a43653378fbe61318163471dd7316e719a3505d7e35f9012a8653b4e",
+      "bytes": 7454
+    },
+    "arms/U-35017-B-U5-current/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b17b9a68999ffdfdb4e4f25ff9e4563ad1f32e0f979aefe30209cd034b3b0508",
+      "bytes": 2172
+    },
+    "arms/U-35017-B-U5/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "838d4c2eda0f4fc74956ec501ad165535609db0b5746b50c77545f4a713b2d07",
+      "bytes": 200309
+    },
+    "arms/U-35017-B-U5/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "dbd4aaeb8baa1dcb15f6a15f59c130418c9865a49d79a589311958acbeaa0191",
+      "bytes": 24408
+    },
+    "arms/U-35017-B-U5/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6baa99eb44d84f69ddc7f6e42c85248f72856a79b4ae32ca2144adc2c999335f",
+      "bytes": 88298
+    },
+    "arms/U-35017-B-U5/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d01e2d4fbe1833b0375b8133b97c0d19f21893bab6ed7448f51e51700a86db02",
+      "bytes": 55060
+    },
+    "arms/U-35017-B-U5/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "49c4286b9b9deec334cdffb6fcffa5c432775fa69e259112a4f15c429900d10a",
+      "bytes": 23491
+    },
+    "arms/U-35017-B-U5/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "885045bf439843b15e800fbc1d469a76819099c04cbd744acb07e9b091a11526",
+      "bytes": 958
+    },
+    "arms/U-35017-B-U5/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e6efe85160e4d3dfc87e5264ceee32fa7301226bd11d199439779a66e10ada41",
+      "bytes": 915
+    },
+    "arms/U-35017-B-U5/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "85add6dc3cd654c28c4249a9934ebd00c7fd73b536a4362bb67c9b896b649964",
+      "bytes": 646244
+    },
+    "arms/U-35017-B-U5/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "f58795bbec44be3d3e5a945f47359bb98353853f61b041ba60bfa46c0fbdc649",
+      "bytes": 2898
+    },
+    "arms/U-35017-B-U5/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8706468ef6af355d4e47570ed02b6a44887d7ff3e28aca04db630fc1fea80b78",
+      "bytes": 3965
+    },
+    "arms/U-35017-B-U5/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "16c604d2066f0be79bb93d7638fd53501bebc5f69d11e91d0eeafb3a64fd7e27",
+      "bytes": 4248
+    },
+    "arms/U-35017-B-U5/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "18fe9cf3db96a19cda7bce99a46231ba78994f48498ab0e1b29c5cd8fd351b3e",
+      "bytes": 13716
+    },
+    "arms/U-35017-B-U5/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e57599ef2ee1e7a26b08dca3e06d37e9a2075b3185c5152a0b773cc051644616",
+      "bytes": 447
+    },
+    "arms/U-35017-B-U5/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "36e5aa6e3e17ad6aaca326e305e356b20f83fac7dd582cdc0c997f04b33359fe",
+      "bytes": 1380148
+    },
+    "arms/U-35017-B-U5/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "cc3bce88a2c0e6a47e8f61552299036618c4efca75b1730b6d39f35c5ae08119",
+      "bytes": 101
+    },
+    "arms/U-35017-B-U5/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "741752ee82c923f76c2880b22684c1eb6fd1095293e018f136f8870e10676368",
+      "bytes": 7220
+    },
+    "arms/U-35017-B-U5/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "0edddbc999f4fb166558e068ba0fc25d83f2a98cd0e0c3be4a41bd9eb6f537d3",
+      "bytes": 6945
+    },
+    "arms/U-35017-B-U5/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35017-B-U5/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5a2655daa5133e4ecf2fa727f64e816ae20766a244eafcbfcb9622d7b112d206",
+      "bytes": 6421
+    },
+    "arms/U-35017-B-U5/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5dfb33426cd44d493903d8dd698e1c2081ca08d4b34ec04016685614dd5e279a",
+      "bytes": 2009
+    },
+    "arms/U-35023-A-U0/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "72f605f4ecf667e17a845fdb74a6a8094b23827b5bf605a46074cd8232083ed2",
+      "bytes": 216572
+    },
+    "arms/U-35023-A-U0/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "82d9c78cc5ae0bbf2cc2017e1f90a2b045461fbf153c9bb5a771fc0ccb75e677",
+      "bytes": 48469
+    },
+    "arms/U-35023-A-U0/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2ad2d07d1c2de3accd166cb928f6df2b98a7bce19a4ce77645009a13958d266a",
+      "bytes": 203844
+    },
+    "arms/U-35023-A-U0/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "842dfd61bd0dd3d48ee1ae684f286fd2c846d226ec09cd12e0e01f0d6b80d215",
+      "bytes": 105589
+    },
+    "arms/U-35023-A-U0/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2f7d9e8475dd5ad1908d6df871a39365e770334597d7c880487a5d74684c4fb5",
+      "bytes": 39340
+    },
+    "arms/U-35023-A-U0/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "edeb5806b76116ada758c12a951fee0aea579d810e31c71683f53d1b6d48a501",
+      "bytes": 620
+    },
+    "arms/U-35023-A-U0/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3c378da162a8b8cd8f46121938b580eea89426132503c703bc93c17ee22a128d",
+      "bytes": 915
+    },
+    "arms/U-35023-A-U0/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "39a4767c1242217f798964a3116998eee67614c77f54858cf7e274060cbe89a8",
+      "bytes": 1463741
+    },
+    "arms/U-35023-A-U0/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "79ab8d41a080f25973c4ce8f517724c1922031cab059577815a296576a29d982",
+      "bytes": 2305
+    },
+    "arms/U-35023-A-U0/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ba6766f630c3ccece9cb0f071ea9f4b033792de89c1a97a568715eabc37c4166",
+      "bytes": 3965
+    },
+    "arms/U-35023-A-U0/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9000523c483baa31d06b55820530ae2a2f31c4f71602773a6b0dc95f310ecdbc",
+      "bytes": 4248
+    },
+    "arms/U-35023-A-U0/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "04c023511d602dae55b225dcee78e72c76198bbf3a656176f961589706147394",
+      "bytes": 14373
+    },
+    "arms/U-35023-A-U0/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d2d8afbc0b556bdb0458944d5f14c5c9a23345d5193cf2e4693674e821718873",
+      "bytes": 438
+    },
+    "arms/U-35023-A-U0/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7a8e2a8b653582a74b1f75cd6a4f43472d01a6c4d509b66024963b2d8987fc27",
+      "bytes": 3119723
+    },
+    "arms/U-35023-A-U0/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c8afaf6a5e7c60acae470386cadac0300e3de587a18d6a906fb0f420511946be",
+      "bytes": 101
+    },
+    "arms/U-35023-A-U0/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "21d34469dd3a07963417eb78204c6e82378489a304b211e05eed00dcb8d7be1b",
+      "bytes": 6661
+    },
+    "arms/U-35023-A-U0/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "f7f6f47385521c8f386eb70b04e8a39ec3ce10cf49ac554504b179395fc86726",
+      "bytes": 6918
+    },
+    "arms/U-35023-A-U0/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35023-A-U0/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e46c4e2533c4f36aa7474c6eccb0a1e93e20541acca188c908f283a68848c319",
+      "bytes": 7085
+    },
+    "arms/U-35023-A-U0/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2c0c19f9cc6e340dee821c418091d24298faecb55a4bb99ff786d1657219ec5c",
+      "bytes": 2095
+    },
+    "arms/U-35023-A-U1/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f16b90a039398329a3e376ceec575efeb806c4911000219371ed963d696620d5",
+      "bytes": 588476
+    },
+    "arms/U-35023-A-U1/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "0ee773faf8fc8abfa3b58ecd6b340489e3eb2e18742c22a4ff004c5ae2e7d893",
+      "bytes": 91061
+    },
+    "arms/U-35023-A-U1/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "9cab8fa8574a31683e27a946e52ad30f4825fce640293cd2e2ddb30cb53db886",
+      "bytes": 518192
+    },
+    "arms/U-35023-A-U1/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6f6b34c09e3fd48bb411247a09fd905e52b1967006ec3574e2a28c744d4d8cd6",
+      "bytes": 286186
+    },
+    "arms/U-35023-A-U1/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "121bb25fcdeed2f243ac8e7655c8068ef6dcd39f7fe2320254147ab6d87629de",
+      "bytes": 91677
+    },
+    "arms/U-35023-A-U1/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d63eb0ecab68d5c53494f7058e7d7af734e05ff4af2e27c5318ecf3b31e298f0",
+      "bytes": 620
+    },
+    "arms/U-35023-A-U1/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "0423b8cd71969616077ca59668871cd1f5e19177becdf2f74f6c88009ac494d0",
+      "bytes": 915
+    },
+    "arms/U-35023-A-U1/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d422e6cfa8bb68a0a01da7b59b8b2a0ae48be0a046387ff498ce689e31ec7d0c",
+      "bytes": 3391741
+    },
+    "arms/U-35023-A-U1/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "031bdb52b49b987323e30126ba9044f0777a3b1d504398341409b11ce1362da8",
+      "bytes": 2305
+    },
+    "arms/U-35023-A-U1/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f54cfa929c1986211cb7ceeca783ff5f09367c198c72226acef9fedabee046e8",
+      "bytes": 3965
+    },
+    "arms/U-35023-A-U1/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3a47b6938135bd02b245ff17d6de670dc6f4576c8e7985cdfa64f104201c6f58",
+      "bytes": 4248
+    },
+    "arms/U-35023-A-U1/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "15af510463bd1e489c4021966670884e1d032ed2d5be65317e1580d0660ee9f3",
+      "bytes": 39929
+    },
+    "arms/U-35023-A-U1/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1e166079a56a882d1d8357410d78b6646caf0c5e7db2011ec2cd15fbf4f1ef0e",
+      "bytes": 462
+    },
+    "arms/U-35023-A-U1/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2a46f14a4803ea8ecc2c19d242e8f17199f6fa7baf1cf5a65c07a3b40d185295",
+      "bytes": 7934866
+    },
+    "arms/U-35023-A-U1/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c24303feaa1bb6429596bfc85302b4c2551ed689f0902d35baf65c5dd08c02ca",
+      "bytes": 101
+    },
+    "arms/U-35023-A-U1/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "6bb84d9a9bac2fe40a089f3f9cd19154d1485f4b21755105fa6fe9f877224b48",
+      "bytes": 6650
+    },
+    "arms/U-35023-A-U1/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "f7f6f47385521c8f386eb70b04e8a39ec3ce10cf49ac554504b179395fc86726",
+      "bytes": 6918
+    },
+    "arms/U-35023-A-U1/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35023-A-U1/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "fff2dba5b089fb5239ee35dc54e8ba7fa48dd79890e0f64b1fc7d051e0c8a439",
+      "bytes": 19026
+    },
+    "arms/U-35023-A-U1/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "acfb7d76f434088cf3a811c3f0315c136838cb7273fdd2940ef4afaf9710a4f0",
+      "bytes": 2053
+    },
+    "arms/U-35023-A-U4/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "185938e1d590aed605c612e2e274829b890e74ea5325bc8fee62dbe9f746dab4",
+      "bytes": 193228
+    },
+    "arms/U-35023-A-U4/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c5cb2f974a37b2c5556ccef062f6c8ac24405c0c8ac9349159ba029621003b0f",
+      "bytes": 46716
+    },
+    "arms/U-35023-A-U4/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d2cb03b08aeeb2efa8b4e84417507960514338cde3b31e47b6c04a6fc66c211c",
+      "bytes": 207206
+    },
+    "arms/U-35023-A-U4/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "29d83dd3baebf4e8f84d869210613af2ba1203ed03767a0b6cbc2c92aa62bc5b",
+      "bytes": 121535
+    },
+    "arms/U-35023-A-U4/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "4ede91cfddbd2995ac96967cf5d763050039468eb1b830ff96cfbe0c14138515",
+      "bytes": 43720
+    },
+    "arms/U-35023-A-U4/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d59e6ba46e329319c680225eb18917b1adcb0760919366f9e78e51a28c1b17dc",
+      "bytes": 620
+    },
+    "arms/U-35023-A-U4/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "03dd9d7152145ce22c842d0e75ce1e89cd0c0f992fd8b82fe21cf796caee6702",
+      "bytes": 915
+    },
+    "arms/U-35023-A-U4/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "44706cc8b6fd2b82a5324ddc4103369450e43a1956bbab3b7b551aa60a9ee08c",
+      "bytes": 1498557
+    },
+    "arms/U-35023-A-U4/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "894b17203d4e041f16e8d6f93a0e9ccc886a4167996ef709fcb1fbec77ffc99a",
+      "bytes": 2305
+    },
+    "arms/U-35023-A-U4/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "792e85cf136adc5b90cda2361d66dc3a6324febcd39c695f704cce506062eba9",
+      "bytes": 3965
+    },
+    "arms/U-35023-A-U4/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "aefc9b4bf84c42848fbd4651c7169e00874197e7c96c7d5c7ace64f1b952317c",
+      "bytes": 4248
+    },
+    "arms/U-35023-A-U4/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e1679e2be3bb474b7a1c746157865b3d3e90b51c4d327b4c365418b8165501bc",
+      "bytes": 13607
+    },
+    "arms/U-35023-A-U4/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d3136721f5bd778ca9db02cae8f29b4cd262ac288cbaa6b1dc96caac0c03d191",
+      "bytes": 429
+    },
+    "arms/U-35023-A-U4/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "091b24bb31fc9c8081a4bb43a6336c365ff58fc0880ee6ca8731325d50a9520a",
+      "bytes": 3211913
+    },
+    "arms/U-35023-A-U4/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ee51f5b39ccce6cd7ef5f0875bed38aa9ec61c0c1912b3d27133d8a6c4171768",
+      "bytes": 101
+    },
+    "arms/U-35023-A-U4/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "f98629d530d8d306a53cea36546b52b8925f144d160b4aade144ec8195ef732a",
+      "bytes": 6663
+    },
+    "arms/U-35023-A-U4/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "f7f6f47385521c8f386eb70b04e8a39ec3ce10cf49ac554504b179395fc86726",
+      "bytes": 6918
+    },
+    "arms/U-35023-A-U4/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35023-A-U4/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "960a7bbf58f775a8731a8d39aa97a786a85b800c8c11db239ebf4d1944824818",
+      "bytes": 6503
+    },
+    "arms/U-35023-A-U4/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2dfc89729d24c5b9f47194e708396be031637713dd17aa0e043b8d007d04e255",
+      "bytes": 2098
+    },
+    "arms/U-35023-A-U5/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6aee16214025d51b18e3263a94d4c65aefb4c2163bdb929b3e881b1da39f2455",
+      "bytes": 144708
+    },
+    "arms/U-35023-A-U5/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2492aa4166ded8fc6c013204a890bbe7b4414f2b6e46292237ba80a0983b0eac",
+      "bytes": 35563
+    },
+    "arms/U-35023-A-U5/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "66cdda365db2cd03b1ed6be1265bc23dd2240351c8a1512534c96a52fbaf454d",
+      "bytes": 144976
+    },
+    "arms/U-35023-A-U5/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "aadd89da580e7cca940aa38948b7c8a0698119273c2b18208f009407a2f93dee",
+      "bytes": 84088
+    },
+    "arms/U-35023-A-U5/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "35587c62521a28676297424e9f1b828f4d7a984aa6cd4fd1e1b24f1bc590c33f",
+      "bytes": 32927
+    },
+    "arms/U-35023-A-U5/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "66a4a17e349d09b5edf48104a312ab3bcb07ca90144cfc931649594a99236143",
+      "bytes": 620
+    },
+    "arms/U-35023-A-U5/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "cad5e064dca5a7abfca8573f2658d69d3c17dcb3e8d20003230d2bd36f2eba93",
+      "bytes": 915
+    },
+    "arms/U-35023-A-U5/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5de62e174feb73f9d817f2dff49cbb6d3d476117f45b569386c203d17fcadd93",
+      "bytes": 1016576
+    },
+    "arms/U-35023-A-U5/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "1a29dc2d669ced3148830ca0ae1dd244ebb449abb9e82711c9882292e4226f36",
+      "bytes": 2305
+    },
+    "arms/U-35023-A-U5/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2b83f31dd1d4ba292887afe7ad04e29627d99ee0bccb568da1f7aa1848da7166",
+      "bytes": 3965
+    },
+    "arms/U-35023-A-U5/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "86ca8e3427787602f617fd2c1a5a306a6f36a4fb90bf290a7957badac1da78c4",
+      "bytes": 4248
+    },
+    "arms/U-35023-A-U5/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "3c6c100165732b94c760a55618d69f3b7569e447fc882e2a99f40bc565984793",
+      "bytes": 10284
+    },
+    "arms/U-35023-A-U5/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7bfd445ecf5953f47ed96c3aa8000201e8324a14181e86c7de5668327c1ffa45",
+      "bytes": 437
+    },
+    "arms/U-35023-A-U5/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "be633f338b214680202a607866816eddf735a15bcdfe585441270f839266c9d2",
+      "bytes": 2211107
+    },
+    "arms/U-35023-A-U5/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "071c5511894f4c98a420ee638826510f032ecbfea85793aa4cc04cf47b66271a",
+      "bytes": 101
+    },
+    "arms/U-35023-A-U5/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "e8ffd622a1fec5f07a511405409c7025882b52e638461eb9b3ec40b67144eef8",
+      "bytes": 6657
+    },
+    "arms/U-35023-A-U5/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "f7f6f47385521c8f386eb70b04e8a39ec3ce10cf49ac554504b179395fc86726",
+      "bytes": 6918
+    },
+    "arms/U-35023-A-U5/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35023-A-U5/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5135be2137242fbecab2abee8c4947ca732a47c7fdac9c79c0e569a6a78496af",
+      "bytes": 5029
+    },
+    "arms/U-35023-A-U5/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "408bfe0785bdd097a78d622ff86f22004687b5f7339380c9368b6d8bdf96c95d",
+      "bytes": 2100
+    },
+    "arms/U-35023-B-U0/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "1c083c41b4072974043e8f67a75c3f33ad711c4d99a11c0316082baff9494bfb",
+      "bytes": 357680
+    },
+    "arms/U-35023-B-U0/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "52ec6a7c98fc0066a8a5c3a27b52ddd862361a771154e2e5f745ccf9760c84d4",
+      "bytes": 67694
+    },
+    "arms/U-35023-B-U0/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f1c8bf54a081ee3405d5f6c85280a180915be542487cc1202e2d36f929615a16",
+      "bytes": 322637
+    },
+    "arms/U-35023-B-U0/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e981ca7902136faf16b25c1b78c02d1ac4cbe0aeecaff0a0950fa6dee64920a5",
+      "bytes": 173360
+    },
+    "arms/U-35023-B-U0/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "72bc1399d5ed1b75cb9c7d41e7b37aea8a940834820b713bbef3c4206ab166bf",
+      "bytes": 59216
+    },
+    "arms/U-35023-B-U0/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e45b549bc6a71d53d70d02f488efd28587dc66e8c13d102754b54c5a55427ba9",
+      "bytes": 986
+    },
+    "arms/U-35023-B-U0/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "b1b347e0519254725b79245cc7351191932e761df89fa5bdd51778df4ea484b7",
+      "bytes": 915
+    },
+    "arms/U-35023-B-U0/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "05180a167990e3fcc148c106c6871c5b3c95fca34a51e56c1c7412814d22cb21",
+      "bytes": 2336317
+    },
+    "arms/U-35023-B-U0/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "8dc23f1ea804769d08631cd336747b1cc2c43149b617a170b41a0a9bf1fcaf85",
+      "bytes": 2769
+    },
+    "arms/U-35023-B-U0/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "fcd432705535e3b0f987bb951f97b487ed6116c737102e0c2582a65fda2a6f2b",
+      "bytes": 3965
+    },
+    "arms/U-35023-B-U0/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "16ba7a2606663fc0b5100fad623131906d06642fbdd76e68a84a7537c2502afb",
+      "bytes": 4248
+    },
+    "arms/U-35023-B-U0/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5c27b9b685736210da89080fe86315d6c1e3a77ae8f8faabff24e605e37f79a0",
+      "bytes": 23625
+    },
+    "arms/U-35023-B-U0/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e8b9f0b3f4ee92e08c8daf74fe0fdf8d644c1d75639b054a7ee3f552fe22c680",
+      "bytes": 458
+    },
+    "arms/U-35023-B-U0/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "fa7c8df2666717a7dc9a2e23b951cb09e36ab2822dfc0ad01ab2e3445cd65b3b",
+      "bytes": 5045408
+    },
+    "arms/U-35023-B-U0/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "018757ce46e028f7d22b08f7f6fd7980a3a1b900d411391d78f012d0195d1323",
+      "bytes": 101
+    },
+    "arms/U-35023-B-U0/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "af236a95d64fa11c9d8a904861ab6f02aabb716521e3919e0cab5b7d625c7bd2",
+      "bytes": 7132
+    },
+    "arms/U-35023-B-U0/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "6bc18ac1e532d248df16421ec235d55bd8ab3ad1e2170ac3da049bba1804bf5e",
+      "bytes": 6938
+    },
+    "arms/U-35023-B-U0/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35023-B-U0/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "632e01d82ae08a54b6808eb148a871dbb77d6721a8e41ca183bdc73a981f02a1",
+      "bytes": 11538
+    },
+    "arms/U-35023-B-U0/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bc059600181a9b6c123e1ff91be0abd3b754f060e3281cc9e0b3290295ec3214",
+      "bytes": 2038
+    },
+    "arms/U-35023-B-U1/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8efa049f30b0427d1d1f257dcc1ee5a03b0519df7c56e00eba91275e50a10c0d",
+      "bytes": 293335
+    },
+    "arms/U-35023-B-U1/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6247f02fa70292c971ccd5deca24daee6d8becd4a0b0789c33f51e935ddd07b6",
+      "bytes": 58306
+    },
+    "arms/U-35023-B-U1/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c40b23616dd1133e01de22776118e36a16278e9c41123b5b92944815d60b8eed",
+      "bytes": 221785
+    },
+    "arms/U-35023-B-U1/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "057edeed99686928f017f897b2444c8abc56dc7e7d6ae926efc661449fd63149",
+      "bytes": 126327
+    },
+    "arms/U-35023-B-U1/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a6a3a12514281629cedd59b3f99a5973c3fa892cedddd22909550f78434eeda0",
+      "bytes": 45328
+    },
+    "arms/U-35023-B-U1/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "80b09c6828b1cbac6baf19fc44b13d833c649dab3d3e2ff096268b391e70dfc8",
+      "bytes": 986
+    },
+    "arms/U-35023-B-U1/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "2fc6e51ec2cf7e540534afa692512c6f2c2b386ea2ea4ecb7a9616a294e7cf0e",
+      "bytes": 915
+    },
+    "arms/U-35023-B-U1/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "49b790dce74d9a097593f0dba4fc5969107d4833c25f2af2df8527b4983ad8d6",
+      "bytes": 1589731
+    },
+    "arms/U-35023-B-U1/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "7fa709bfa59cb47d70ed242c0eb9be203e64ec1ca786ac6e4efd47aab73a17f7",
+      "bytes": 2769
+    },
+    "arms/U-35023-B-U1/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "58df07df3067b288cca8e9a7c70d25e4fd43b465efb5c5ad3cbc6382139c6c8b",
+      "bytes": 3965
+    },
+    "arms/U-35023-B-U1/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c018057f87062cf1a4741285b8b3ffcca99659d4eef645f768f34dc0423fa0c7",
+      "bytes": 4248
+    },
+    "arms/U-35023-B-U1/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a49344f21d37fffffd59c1428f566f0d2365850bd7582a79da5506841c631191",
+      "bytes": 19671
+    },
+    "arms/U-35023-B-U1/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "199ec75441a3b5a4db88e402fcf42f1c7966a17ccb51e0c4634559c0f3b302cb",
+      "bytes": 452
+    },
+    "arms/U-35023-B-U1/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7b36d315079c20847e3afb6bba64dc623eca1de0e1c3ddeff98a82d8ddaaa3ac",
+      "bytes": 3453629
+    },
+    "arms/U-35023-B-U1/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "218b58888313733342e40cedfcccb5ff1ac1e5281e910be6e66528d44fd628b6",
+      "bytes": 101
+    },
+    "arms/U-35023-B-U1/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "b5256612d85c9e8667068b26a084484124106d3473ec8542fb64a477fe5f95c3",
+      "bytes": 7127
+    },
+    "arms/U-35023-B-U1/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "6bc18ac1e532d248df16421ec235d55bd8ab3ad1e2170ac3da049bba1804bf5e",
+      "bytes": 6938
+    },
+    "arms/U-35023-B-U1/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35023-B-U1/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a9172d860787fae9be7018a8e0cdc16750b210ab23e70b17d5a6fd973541d08a",
+      "bytes": 9804
+    },
+    "arms/U-35023-B-U1/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a1b5916b7e03477437fc815c503582d1686302ea130d23e7515f60ad32b7c85d",
+      "bytes": 2030
+    },
+    "arms/U-35023-B-U4/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "24e92d6785a2c306865c8cc2869d3ab4b2aa4ab5b576afb084cee3f0ad4b3ae1",
+      "bytes": 77007
+    },
+    "arms/U-35023-B-U4/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "d63734284dd99a71d56c376b48cdff635300ff7cbd430a507d8cfc5b5fac1ff0",
+      "bytes": 21560
+    },
+    "arms/U-35023-B-U4/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "003a3615f1f3170a29bcf2f228a33140cee4cf7f492b8398aee937b9c18af3bd",
+      "bytes": 52633
+    },
+    "arms/U-35023-B-U4/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "83ab52fb29c2716c4548f0f39d8246e5575e2bfc9a79027aa429310ba7f683e8",
+      "bytes": 37431
+    },
+    "arms/U-35023-B-U4/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "701715eb85dc0683809b4b7386cbd3ed55c10bd5fb87b0c6d14199506759eb83",
+      "bytes": 18252
+    },
+    "arms/U-35023-B-U4/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "ad3923c545d84215634bf7d1470885c367fdbec0dad419b6717bf863750f0c84",
+      "bytes": 986
+    },
+    "arms/U-35023-B-U4/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "66c111c3a6f289efbcb68c0994865a7e9297ea3f4d3da31e03aea0638e6cac0f",
+      "bytes": 915
+    },
+    "arms/U-35023-B-U4/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "971f4656bb8d211695b5b705083d5566e47d5a5f4f33ce9d71026bbb26d8a07c",
+      "bytes": 378373
+    },
+    "arms/U-35023-B-U4/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "1cb9b52a8616dcc386a0bd50cd234b176f6db6a00e9b0ee9db60351ce57caefd",
+      "bytes": 2769
+    },
+    "arms/U-35023-B-U4/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "97738ac174bf8eb3c8ff849282dbffa21be1cf02f315602733f5d0c590bae8d0",
+      "bytes": 3965
+    },
+    "arms/U-35023-B-U4/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "27fe5b2ec1c61554f065718aabd07a749191f6e4c8684d73d0a00789545301b3",
+      "bytes": 4248
+    },
+    "arms/U-35023-B-U4/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "dba0766f56bfd118327f2c29c3242c804689acbbc6ad7018259f892dd7766013",
+      "bytes": 5819
+    },
+    "arms/U-35023-B-U4/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "221a7144ce1aba01f5b850c9785b23bfb8c3b2c2513be22c09bee90e19a2bc40",
+      "bytes": 456
+    },
+    "arms/U-35023-B-U4/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a54139cb3c860697ca380e4c0e82c71a64a55ed43ff818c248a1f8e7b9ec981e",
+      "bytes": 817135
+    },
+    "arms/U-35023-B-U4/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "a7757e271dd972c826e4c09c155d0195a548c05a4d20c294373680d15646d5ed",
+      "bytes": 101
+    },
+    "arms/U-35023-B-U4/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "5d346a1e3db354df47bbf604fdb79fa9a2a80238d5a8b3c1bec12520eea9884c",
+      "bytes": 7116
+    },
+    "arms/U-35023-B-U4/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "6bc18ac1e532d248df16421ec235d55bd8ab3ad1e2170ac3da049bba1804bf5e",
+      "bytes": 6938
+    },
+    "arms/U-35023-B-U4/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35023-B-U4/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "dc8bcc21a70b4c4dda7c18db6d8032c4a882f26321205b7f38d766f5a47f2f50",
+      "bytes": 3070
+    },
+    "arms/U-35023-B-U4/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "efbee0f9c694356b1d685e202ae06df44d5cab57242dd5bac9814188e9db6ca3",
+      "bytes": 2037
+    },
+    "arms/U-35023-B-U5/branch-trace.csv": {
+      "archive": "native-online.zip",
+      "sha256": "6713879307c678eb9b0a5046d2501f588a6ebdd3f2adf194c1c03e6bc9abf607",
+      "bytes": 170292
+    },
+    "arms/U-35023-B-U5/budget-candidates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "133b315afe8c63099f8b21232b66c04214ef37043ecfdd45937212d5770f18de",
+      "bytes": 42041
+    },
+    "arms/U-35023-B-U5/budget-queries.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5b6a3582567318bec5ac0a0cdd903b277331506d03e5631cb2fad2ac1fb998e2",
+      "bytes": 175931
+    },
+    "arms/U-35023-B-U5/chart-updates.csv": {
+      "archive": "native-online.zip",
+      "sha256": "5662a0d64bb77d34d4e0f7483b69c0384d2bdb97910965761176d49b48dda40a",
+      "bytes": 100723
+    },
+    "arms/U-35023-B-U5/checkpoints.csv": {
+      "archive": "native-online.zip",
+      "sha256": "71effcdafa71e9a980a992dcb0b24e728b6c492eef40754a0fe1e5dda6236606",
+      "bytes": 38077
+    },
+    "arms/U-35023-B-U5/e32-initial-errors.csv": {
+      "archive": "native-online.zip",
+      "sha256": "007d115aa3c055a69e62a38b61572e5318c3add332b804bdf6fde350c1ddcf61",
+      "bytes": 986
+    },
+    "arms/U-35023-B-U5/e32-target-repeat.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f8ca4415240a40561d190bff152abae5f3a980e3fb894e98ce61247093b5f9f7",
+      "bytes": 915
+    },
+    "arms/U-35023-B-U5/e33-unfreeze.csv": {
+      "archive": "native-online.zip",
+      "sha256": "8e0301afe442dc3f6e1d80bab1a99c8d945be72212b95d42945656494a180c01",
+      "bytes": 1243940
+    },
+    "arms/U-35023-B-U5/frozen-render-inputs.json": {
+      "archive": "native-online.zip",
+      "sha256": "99a080b9dcffc70375d307ced9ea91412a0e908830d0c1c3d227b7443069aea4",
+      "bytes": 2769
+    },
+    "arms/U-35023-B-U5/layout-audit.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f7994a70d54f186ed011e515532534d2dd334a891001ebdfddc09f6564421c08",
+      "bytes": 3965
+    },
+    "arms/U-35023-B-U5/observation-cameras.csv": {
+      "archive": "native-online.zip",
+      "sha256": "84601f8ca31ce8ad57fb9b36cba4fa67b8ef4c0400689d83705029b45dac4ecd",
+      "bytes": 4248
+    },
+    "arms/U-35023-B-U5/physical-motion.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f1f426a4c804e71714b265a5d405f21f59bc440fe285b38a9333bf353c76e9b7",
+      "bytes": 12138
+    },
+    "arms/U-35023-B-U5/profiling.csv": {
+      "archive": "native-online.zip",
+      "sha256": "f9b38ef255f403107f08465fca2f894146a2c7acb223486ffa2b8402926ecc7c",
+      "bytes": 442
+    },
+    "arms/U-35023-B-U5/query-log.csv": {
+      "archive": "native-online.zip",
+      "sha256": "e8df52c39c8c7a94dbac79fb863114aff577d228acdef8b70c1baa1bc9c0bd20",
+      "bytes": 2688044
+    },
+    "arms/U-35023-B-U5/render-warmup.csv": {
+      "archive": "native-online.zip",
+      "sha256": "7e471851e813b4f3d4a0f2dd2d74f1ef33a3533b6a75fc1d7681c15f958aac73",
+      "bytes": 101
+    },
+    "arms/U-35023-B-U5/result.json": {
+      "archive": "native-online.zip",
+      "sha256": "c81220c2f94b5beae5d226ce7dcc84acae6ff9c11be3ea6ddd3823443f1a54cd",
+      "bytes": 7123
+    },
+    "arms/U-35023-B-U5/scene.json": {
+      "archive": "native-online.zip",
+      "sha256": "6bc18ac1e532d248df16421ec235d55bd8ab3ad1e2170ac3da049bba1804bf5e",
+      "bytes": 6938
+    },
+    "arms/U-35023-B-U5/target.csv": {
+      "archive": "native-online.zip",
+      "sha256": "bcd18f7cf4ff83de899bb849738a1c3746c27712b3c99270d6bcef20b6a0dfce",
+      "bytes": 199
+    },
+    "arms/U-35023-B-U5/termination-trials.csv": {
+      "archive": "native-online.zip",
+      "sha256": "c5a66db401b5e3911b139433fe3d1d8fbee5ba0dd81f7352bd0d274a4d75f568",
+      "bytes": 5834
+    },
+    "arms/U-35023-B-U5/view-metrics.csv": {
+      "archive": "native-online.zip",
+      "sha256": "05f03ac6d54d1e8beb250f5b6e8358e23e920e706d32d71a5892dc998133dc08",
+      "bytes": 2077
+    },
+    "source-e36-d1.json": {
+      "archive": "native-source.zip",
+      "sha256": "8297e6bb9a46a6843efe24d4368ad64ef399d87a7c711114d1ae0eab1a816ed4",
+      "bytes": 20351
+    },
+    "source-e36-d2.json": {
+      "archive": "native-source.zip",
+      "sha256": "3c772d00a82df3da2c0385c245fcd0c3f697386d1421da833b7e471b5030ff16",
+      "bytes": 20351
+    },
+    "source-e36-u1.json": {
+      "archive": "native-source.zip",
+      "sha256": "394fd6ef3f6764b1aea8c3ded58a252075b0dfb1eaeb2124fec2ed6f1881df78",
+      "bytes": 19814
+    },
+    "source-overlay-e36-d1.zip": {
+      "archive": "native-source.zip",
+      "sha256": "35a4ea2b7fdfa1ebd9ac9ced43284555c4a32c2e5cd7837de25aec4bf06b75fd",
+      "bytes": 58061
+    },
+    "source-overlay-e36-d2.zip": {
+      "archive": "native-source.zip",
+      "sha256": "34fe70cd0f1a533bf4c925c44a65b333d88948b30d03014a64068bab39b31b7a",
+      "bytes": 58227
+    },
+    "source-overlay-e36-u1.zip": {
+      "archive": "native-source.zip",
+      "sha256": "347023f235a86a2642da28efa1daf16573106bb6fdbb06e81e16b71c8549f849",
+      "bytes": 8263
+    }
+  },
+  "archives": {
+    "native-diagnostics.zip": {
+      "bytes": 471713,
+      "sha256": "135267fa1160f83388bc75b09a7f66ac5b311e03afc5a9690b950deef7176e59"
+    },
+    "native-online.zip": {
+      "bytes": 13930599,
+      "sha256": "e34011580cb147c73048b2d792b165484d3fc1245ac009a8109626c50d4685c5"
+    },
+    "native-source.zip": {
+      "bytes": 149183,
+      "sha256": "d2495bd5df1849fad7137d439d05806ad46d360e437128e289b60764ec10ca98"
+    }
+  },
+  "inherited_targets": {
+    "5dd1bcca4586a8612e550baf34493cd7e4e3873aed63af24fcf1992f587067ac": {
+      "base": "57760b90e332f1b87331143db0989730e947258c",
+      "archive_ref": "docs/blackbox-e35-o/evidence-index.json",
+      "target_sha256": "e06a151a67a995d2b137d5dbafdbc507b8ada2dc16ce3ebd6069d975cce74236",
+      "files": {
+        "targets/5dd1bcca4586a8612e550baf34493cd7e4e3873aed63af24fcf1992f587067ac.json": "546584849c7c7026678aa565347dde829e4a247e5a9a955774fc2364c5fef283",
+        "targets/5dd1bcca4586a8612e550baf34493cd7e4e3873aed63af24fcf1992f587067ac.rgb": "6b9d3942a65e0d8f1b7e75b0a124aaca76060bf5cf80ccd3eded328d656c0a2e",
+        "observations/5dd1bcca4586a8612e550baf34493cd7e4e3873aed63af24fcf1992f587067ac.rgb": "930c9cadc31e9523b0ca5ab25416a2c0a5644f847b38288f616ce33fbf631638",
+        "observations/5dd1bcca4586a8612e550baf34493cd7e4e3873aed63af24fcf1992f587067ac.sha256": "b69a5e46fbe564fe43280b44938d7484d35979cef1439164f8f0af311f333103"
+      },
+      "camera_targets": {
+        "0": "723c050914dca92824868c26b0fa45590219f4296f1cee4c67cdfa6df3612a8b",
+        "1": "be04703305f9bf27c7dbb08e19d15ca37a79b473b2d4646cfa5e4f6ec0a994b6",
+        "2": "b5db19554229eed7f02c87e2ced1987b247a21618e23b2fc922f8a536728a414",
+        "3": "9fa2d5c7488b38616e4fe5f47f8c3817c622b22b18577dddd761911cc7c11a06",
+        "4": "b8fb8d33360c2e6da32a9d4f13851a78da780a7bae2399c8f8ee00395dfc3494",
+        "5": "79335ea1fa5dab2776c3d383f22d682329c9f9098ba4f03434e8778c85fc1f99",
+        "6": "0cd79a22933a5ece7c2e38873fb52cd246586e11c3951a1daf279cb94ebe353d"
+      }
+    },
+    "aedd109a7d7f2a49ae11ce19692bde16714fa59b80538527e53225a58a26fa1f": {
+      "base": "57760b90e332f1b87331143db0989730e947258c",
+      "archive_ref": "docs/blackbox-e35-o/evidence-index.json",
+      "target_sha256": "743ecad0866bf05d48c4d6079ddecb279005fb2eeaff1958d9e1b315eca630a6",
+      "files": {
+        "targets/aedd109a7d7f2a49ae11ce19692bde16714fa59b80538527e53225a58a26fa1f.json": "9b9ff1013d0a47ed163f889586147d06b1c0ccba3a992acec994dda67503d50f",
+        "targets/aedd109a7d7f2a49ae11ce19692bde16714fa59b80538527e53225a58a26fa1f.rgb": "9b5f8a948a731a97516c6bf1b12d2d5fa2c8c0dc5b0cb85f8d553b094f2be709",
+        "observations/aedd109a7d7f2a49ae11ce19692bde16714fa59b80538527e53225a58a26fa1f.rgb": "402e60739d1f97bdd331dd81891258b739911003c67266cfa12d55b7febf5cb9",
+        "observations/aedd109a7d7f2a49ae11ce19692bde16714fa59b80538527e53225a58a26fa1f.sha256": "1289a309d0eb75a9db98be62f5ba96cfcb7c04e349d24f71ffdc296a3474db01"
+      },
+      "camera_targets": {
+        "0": "47e63fa52e6a39135d1d45df1b1839d5d6cafeaa6a3f7719ad68c7b02d605050",
+        "1": "4c6690fb6b46bf68746ca7bbd6e89e9edec653da9e30881e0b5ec2e167bfddd6",
+        "2": "045b3cb29701812d77300f346744e5d160cdba05063f7e5ec9c050b0084b83a7",
+        "3": "24eef6adf30b47e3bcfe59e83cf803ab56fd3a971059dce963150de52a3fec2b",
+        "4": "19303dc77f094f6d5d7082f85c85ae9fed8921ed4a86c7c01dfd9cae1da58cac",
+        "5": "471e5df61d599213ae0ef95ef270fd67f1267cdd49ad90438f92975cff615f35",
+        "6": "b60b30b305c3ce1d98ecbdf78cf0bf106cdb61070b1cfd3bcd856905bdbf5c7b"
+      }
+    }
+  },
+  "files": {
+    "checkpoints.csv": "d13b1fcb54efe3c6e1e94e32d335aa7e2c134d4391b5e604f21f464eabf45f21",
+    "correction-parity.csv": "976d20263e75aa7f7c2cf0457147ebd6cb6f0af0e51f25c645a157cdf822897f",
+    "correction-scale-sweep.csv": "55fe4bc768b7fd92551b4f0c4506796bacf63e504c7b154fa11777882c17563e",
+    "frozen-protocol.json": "59e501342693089f55909d52cc6cbe0e4ef1980f6311c3ce4a9b8377339d1498",
+    "gates.json": "65fb4af7043b344a7d50b08b9580086304f5db60af6afc89d27a196485121a9b",
+    "jd-fixed-state.csv": "490fc851a30756165fb3fc65c171094c46958dcf5a048e03a209923be12aba94",
+    "jd-proposals.csv": "a3c90c00c0e79bcc4f02a233789516137bdb3fbb94ae10fa768df3bb894f3e99",
+    "jd-u4-interaction.csv": "66c29bd57027e9eb5ec8dc20f01dba27f2bbd43e04beef86cbe048715e00c87b",
+    "manifest-status.csv": "10ab0e664d6af3534e9d68b658d3d22a12697d5b67ea83047acf7901e01f9794",
+    "manifest.json": "108c9c47ce9b58b8c13e848821af0823b958b139632ae8789c87959cb5322a5c",
+    "physical-errors.csv": "0f5965acc0505b16f8d8242585ae24ccadc6c5f9e4a8c4b0d2c7638ec211159c",
+    "radius-ablation.csv": "441216818734a53b40069bd3bd572453a46269aa5b90c39a82518739ed2525ad",
+    "README.md": "3ab1bc83a408edeb9e16af25733c78c00a93ced87bb26cd5b12515602a3d67a0",
+    "round-trip.csv": "2943dc780756283947fc919e24f77a4ddd4b81d7d15dab36b1f7911f34d8a69e",
+    "stall-orthogonal-probes.csv": "f741aa68d243c4069cdf170c1ba340f0e100dfaafc09ef43b1fca91f8d44dc23",
+    "stall-rescue-trials.csv": "44886184891b014e14ac8887e3762260dcf0022b74ff866ee51f58227e72d7bb",
+    "timing.csv": "64983e08efb812fcb70808bff34a7e89694ff4ca36947ba6689cf6d68f7d205a",
+    "u5-generalization.csv": "0ffac278ea9d4911093dca74a72778e00a7a4efe578519c294a9b1d23c63732b",
+    "unlock-parity.csv": "58695574ee60333623ef785e5f04461b549b22ae9256ea1985f2fe1d20704128",
+    "unlock-trace.csv": "51c240873c25ea21d5e7e511c365125705f8f60731770bb5d3cfc1dd52c2a936",
+    "unlock-trial-clip.csv": "9cca2f9201934b9d734e059b85763fb2c5eb9523c748720eddb6a57a4a6c1667"
+  }
+}

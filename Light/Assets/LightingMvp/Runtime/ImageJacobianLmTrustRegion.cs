@@ -25,6 +25,9 @@ namespace LightingMvp
             public bool IndependentLampDamping;
             public TrustNormalMode NormalMode;
             public double PositionRadius = .24, IntensityRadius = .28;
+            // Research-only rescue: one candidate on the first trial, under ordinary legality, prediction and acceptance.
+            public double[] InitialResearchStep;
+            public double InitialDamping = .002;
             public Func<double[], bool> ProbeAllowed, CandidateAllowed, FinalAllowed;
             public Func<double[], double[], double, bool> PhysicalStepAllowed;
             public Func<double[], double> NativeAcceptance;
@@ -408,7 +411,7 @@ namespace LightingMvp
                     double maxDiagonal = 0;
                     for (int j = groups == 1 ? 0 : layout.Starts[group]; j < (groups == 1 ? n : layout.Starts[group] + layout.Widths[group]); ++j)
                         maxDiagonal = Math.Max(maxDiagonal, gram[j, j]);
-                    if (damping[group] == 0) damping[group] = dampingScale == null ? Math.Max(1e-10, .002 * maxDiagonal) : .002;
+                    if (damping[group] == 0) damping[group] = dampingScale == null ? Math.Max(1e-10, settings.InitialDamping * maxDiagonal) : settings.InitialDamping;
                 }
                 double modelRadius = positionRadius[0], modelIntensityRadius = intensityRadius[0], modelLambda = damping[0];
                 if(settings.NativeCorrection!=null && result.Evaluations+6+1+checkCost<=settings.Budget)
@@ -443,6 +446,14 @@ namespace LightingMvp
                         if (settings.Timing!=null) settings.Timing.solveTicks+=System.Diagnostics.Stopwatch.GetTimestamp()-solveStart;
                     }
                     else delta = groups == 1 ? TimedSolve(model, directionGradient, x, damping[0], dampingScale) : new double[n];
+                    bool researchTrial=settings.InitialResearchStep!=null && result.Jacobians==1 && result.Rejected==0 && result.Accepted==0;
+                    if(researchTrial)
+                    {
+                        if(settings.InitialResearchStep.Length!=n || groups!=1 || activeSet!=null || settings.Fallback!=TrustFallback.None ||
+                            !settings.InitialResearchStep.All(v=>!double.IsNaN(v)&&!double.IsInfinity(v)))
+                            throw new ArgumentException("Research rescue requires the full monotone trust path.");
+                        delta=(double[])settings.InitialResearchStep.Clone();
+                    }
                     var newly=activeSet?.CurrentNewAxisRadius == true ? null : activeSet?.NewAxes;
                     var fresh=newly?.Any(v=>v)==true?delta.Select((v,j)=>newly[j]?v:0).ToArray():null;
                     bool newAngle = fresh!=null && Enumerable.Range(0,n).Any(j=>newly[j] &&
@@ -512,7 +523,7 @@ namespace LightingMvp
                     if (settings.Fallback == TrustFallback.Nonmonotone && legal && !accepted && actual <= 0 && predicted > 0)
                         uphill.Add(((double[])probe.Clone(), delta, predicted, next, shrinks));
                     settings.Trial?.Invoke(new TrustTrial { Iteration = result.Jacobians, Query = result.Evaluations, Shrinks = shrinks, Status = status,
-                        Accepted = accepted, Legal = legal, Source = "full", Constraint = constraint, LampShrinks = lampShrinks, CurrentLoss = f, BestLoss = result.BestLoss, Predicted = predicted, Actual = actual, Ratio = ratio, NativeActual = nativeActual,
+                        Accepted = accepted, Legal = legal, Source = researchTrial?"rescue":"full", Constraint = constraint, LampShrinks = lampShrinks, CurrentLoss = f, BestLoss = result.BestLoss, Predicted = predicted, Actual = actual, Ratio = ratio, NativeActual = nativeActual,
                         PositionRadius = positionRadius, IntensityRadius = intensityRadius, Damping = damping, Step = delta,
                         DampingScale = dampingScale, Theta = probe, UnclippedStep = unclipped, RadiusLimitedStep = radiusLimited,
                         UnclippedPrediction = unclipped == null ? double.NaN : TrustPredicted(gram, gradient, unclipped),
@@ -893,6 +904,13 @@ namespace LightingMvp
             for (int i = 0; i < layout.Count; ++i) scale[layout.Owners[i]] = Math.Max(scale[layout.Owners[i]], gram[i, i]);
             double floor = Math.Max(1e-10, 1e-6 * scale.Max());
             return Enumerable.Range(0, layout.Count).Select(i => Math.Max(floor, scale[layout.Owners[i]])).ToArray();
+        }
+
+        public static bool TrustAuditInsideRadius(double[] step, TrustLayout layout, double pr, double ir)
+        {
+            var copy=(double[])step.Clone();
+            for(int owner=0;owner<layout.Lamps;++owner) LimitLampStep(copy,layout,owner,pr,ir,false);
+            return copy.Zip(step,(a,b)=>Math.Abs(a-b)<=1e-14).All(v=>v);
         }
 
         private static void LimitLampStep(double[] delta, TrustLayout layout, int lamp, double positionRadius, double intensityRadius,

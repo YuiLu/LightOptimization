@@ -33,12 +33,14 @@ namespace LightingMvp.Editor
                         F(f),F(lambda),F(pr),F(ir),F(t?.Predicted??double.NaN),F(t?.Actual??double.NaN),F(t?.Ratio??double.NaN),
                         j==null?"":string.Join(";",j.Stencils),j==null?"":T(j.PhysicalSteps),
                         j==null?"":T(Lm.TrustLampDampingScales(j.Gram,layout)),j==null?"":T(j.Gram.Cast<double>().ToArray()),
-                        hash,fs,T(rig)));
+                        hash,fs,T(rig),e33Schedule?.StageModels??result.models,
+                        string.Join(";",(e33Schedule?.NewAxes??new bool[layout.Count]).Select(Flag)),
+                        j==null?"":T(j.Gradient),T(t?.Damping),T(t?.PositionRadius),T(t?.IntensityRadius)));
                 }
 
                 private void E33UnlockRun()
                 {
-                    using var log=Open("e33-unfreeze.csv","arm,event,models,images,seconds,remaining_s,groups,dim,mask,full_models,F,lambda,position_radius,intensity_radius,prediction,actual,rho,stencils,steps,damping_scale,gram,frozen_hash,frozen_values,theta");
+                    using var log=Open("e33-unfreeze.csv","arm,event,models,images,seconds,remaining_s,groups,dim,mask,full_models,F,lambda,position_radius,intensity_radius,prediction,actual,rho,stencils,steps,damping_scale,gram,frozen_hash,frozen_values,theta,stage_models,new_axis_mask,gradient,trial_damping,trial_position_radius,trial_intensity_radius");
                     e33Trace=log;
                     try
                     {

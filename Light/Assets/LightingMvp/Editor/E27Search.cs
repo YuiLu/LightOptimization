@@ -96,6 +96,15 @@ namespace LightingMvp.Editor
                             }
                         }
                     };
+                    if(!modelOnly && arm.e36RescueStep!=null && arm.e36RescueStep.Length>0)
+                    {
+                        var terminal=sample.e36Stall??throw new InvalidDataException("Missing rescue terminal state");
+                        if(terminal.mask.Any(v=>!v)) throw new InvalidDataException("E36 rescue requires a full terminal active set");
+                        settings.InitialResearchStep=arm.e36RescueStep;
+                        settings.InitialDamping=terminal.lambda;
+                        settings.PositionRadius=terminal.positionRadius;
+                        settings.IntensityRadius=terminal.intensityRadius;
+                    }
                     if (arm.e30WorldTrust && sample.e28Spots?.Length > 0)
                         settings.PhysicalStepAllowed = (from, to, intensityRadius) =>
                             E30WorldAngleAllowed(ExpandSeed(from), ExpandSeed(to), intensityRadius);
@@ -183,8 +192,8 @@ namespace LightingMvp.Editor
                         {
                             var r = new float[obj.Size]; double centerLoss = obj.Evaluate(frameAtCenter, r);
                             fixedModel = new FixedModel { jac = j, views = ViewModels(borrowed, r, true), losses = ViewLoss(r), fullLoss = centerLoss,
-                                auditColumns = arm.policy is "e29-spot-audit" or "e30-response" or "e31-gram-parity" or "e33-residual" or "e35-shadow" or "e35-correction" ? borrowed : null,
-                                auditResidual = arm.policy is "e30-response" or "e31-gram-parity" or "e35-shadow" or "e35-correction" ? r : null };
+                                auditColumns = arm.policy is "e29-spot-audit" or "e30-response" or "e31-gram-parity" or "e33-residual" or "e36-shadow" or "e36-scale" or "e36-stall" or "e35-shadow" or "e35-correction" ? borrowed : null,
+                                auditResidual = arm.policy is "e30-response" or "e31-gram-parity" or "e36-shadow" or "e36-scale" or "e36-stall" or "e35-shadow" or "e35-correction" ? r : null };
                         }
                     };
                     if(e33Schedule!=null) e33Schedule.Trace=(phase,x,f,lambda,pr,ir)=>E33ModelTrace(phase,ExpandSeed(x),f,lambda,pr,ir);

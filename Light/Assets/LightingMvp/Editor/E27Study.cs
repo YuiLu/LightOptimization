@@ -30,6 +30,7 @@ namespace LightingMvp.Editor
             public bool e32PointOnly, e33Simple;
             public int[] e33Only;
             public double[] e32ReplayFinal;
+            public E36StallState e36Stall;
             public string[] e35RetakeLabels;
             public string[] e35RetakeRigs;
             public int[] e28Rejected;
@@ -43,6 +44,8 @@ namespace LightingMvp.Editor
             public bool e28, e28Save, e28AnchorDirection, e28AnchorCones;
             public string e35Columns;
             public bool e35CurrentNewAxisRadius;
+            public bool e36CompareCorrections;
+            public double[] e36RescueStep;
             public int e28AngleStep, e28Window, e28Bins, e28Fraction;
             public int e29Prefix, e29CmaCap, e29Secant;
             public string e29Visual, e29State, e29Checkpoint;
@@ -413,7 +416,7 @@ namespace LightingMvp.Editor
                     audit = arm.policy is "audit" or "color-audit" or "temperature-audit" or "gpu-parity" or "mixed-layout" or "e28-spot-audit" or "e28-parity" or "e29-spot-audit" or "e29-replay-target" or "e29-gauge"
                         or "e30-plane-audit" or "e30-view-audit" or "e30-render-replay" or "e30-response" or "e31-damping-audit" or "e31-gram-parity"
                         or "e31-three-view-audit" or "e32-curvature" or "e32-evidence" or "e33-spot-scan" or "e33-residual" or "e33-unlock-parity" or "e33-correction-parity" or "e33-spot-gram" or "e34-same-target" or "e34-heldout" or "e35-round-trip" or "e35-unlock-parity"
-                        or "e35-shadow" or "e35-stall" or "e35-stall-rebuild" or "e35-correction";
+                        or "e36-checkpoints" or "e36-shadow" or "e36-scale" or "e36-stall" or "e35-shadow" or "e35-stall" or "e35-stall-rebuild" or "e35-correction";
                     if (arm.e30FitViews >= 3 || arm.policy == "e30-view-audit") E30Observations();
                     E29ValidateResume();
                     if (arm.e28 && !arm.e29Resume) E28WarmStart();
