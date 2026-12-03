@@ -4,3 +4,5 @@
 /mvp/blackbox_e34c*.py text eol=lf
 /docs/blackbox-e35-c/** -text
 /mvp/blackbox_e35c*.py text eol=lf
+/docs/blackbox-e36-c/** -text
+/mvp/blackbox_e36c*.py text eol=lf

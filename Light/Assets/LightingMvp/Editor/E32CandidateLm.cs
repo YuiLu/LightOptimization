@@ -38,21 +38,34 @@ namespace LightingMvp.Editor
                 internal readonly double Scale;
                 internal readonly FrameObjective Log;
                 private readonly int[] lmViews;
+                private readonly double[] observationScales;
                 private readonly StreamWriter draws, scores;
                 internal Lamp[] Best;
                 internal double BestF = double.PositiveInfinity, ProxyLoss = -1, BudgetStart;
                 internal double Guard = .25;
+                internal double LmDeadline = double.PositiveInfinity;
                 internal string BestPhase;
                 internal int Hard, Off;
                 internal Action<string> Observer;
                 internal float[] CandidateInitialRgb;
-                internal bool Expiring => Watch.Elapsed.TotalSeconds - BudgetStart + Guard >= Budget;
+                internal bool Expiring => Watch.Elapsed.TotalSeconds - BudgetStart + Guard >= Budget ||
+                    Watch.Elapsed.TotalSeconds + Guard >= LmDeadline;
 
                 internal Arm(Snapshot scene, E32Task task, string root, string dir, Stopwatch watch)
                 {
                     Scene = scene; Task = task; Watch = watch;
                     Target = LoadTarget(root, task.case_id, task.target_hash, scene.Channels);
-                    Scale = task.fixed_scale > 0 ? task.fixed_scale : PositiveP90(Target);
+                    observationScales = task.e36_scales;
+                    if (observationScales?.Length > 0)
+                    {
+                        if (observationScales.Length != task.views.Length || observationScales.Any(s => !(s > 0) || double.IsInfinity(s)) ||
+                            task.e36_pre_spent < 0 || task.e36_pre_spent >= Budget)
+                            throw new InvalidDataException("Invalid E36 per-view scale or pre-spent budget.");
+                        Scale = observationScales[0];
+                        NormalizeViews(Target);
+                        BudgetStart = Watch.Elapsed.TotalSeconds - task.e36_pre_spent;
+                    }
+                    else Scale = task.fixed_scale > 0 ? task.fixed_scale : PositiveP90(Target);
                     Log = new FrameObjective(Target, Mapping.SignedLog, Scale);
                     lmViews = CaptureIndices(scene, task.views);
                     draws = new StreamWriter(Path.Combine(dir, "draws.csv"));
@@ -77,6 +90,18 @@ namespace LightingMvp.Editor
 
                 internal void Check() { if (Expiring) throw new TimeLimit(); }
 
+                private void NormalizeViews(float[] rgb)
+                {
+                    if (observationScales == null || observationScales.Length <= 1) return;
+                    // The original scalar-scale kernel consumes radiance in units of the first camera.
+                    for (int view = 1; view < observationScales.Length; ++view)
+                    {
+                        double factor = Scale / observationScales[view];
+                        int end = (view + 1) * ChannelsPerView;
+                        for (int p = view * ChannelsPerView; p < end; ++p) rgb[p] = (float)(rgb[p] * factor);
+                    }
+                }
+
                 internal float[] Capture(Lamp[] rig, LightShadows shadows, string stage, float[] rgb = null, int[] views = null)
                 {
                     Check();
@@ -84,6 +109,7 @@ namespace LightingMvp.Editor
                     int n = views.Length;
                     double start = Watch.Elapsed.TotalSeconds;
                     rgb = Scene.Capture(rig, shadows, rgb, indices: views);
+                    NormalizeViews(rgb);
                     double end = Watch.Elapsed.TotalSeconds;
                     // Keep a conservative reserve for in-flight draws without extending the clock.
                     Guard = Math.Max(.25, Math.Max((end - start) * 1.5, Guard * .99));
@@ -169,6 +195,7 @@ namespace LightingMvp.Editor
                 int candidateCameras = scene.Backend.RenderCount - setupCameras;
                 double lmStart = watch.Elapsed.TotalSeconds;
                 if (task.method == "lm-only") arm.BudgetStart = lmStart;
+                if (task.e36_lm_limit > 0) arm.LmDeadline = lmStart + task.e36_lm_limit;
                 var timing = new Lm.TrustTiming();
                 int beforeLm = scene.Backend.RenderCount;
                 Lm.TrustResult solver = null;

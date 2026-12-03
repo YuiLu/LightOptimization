@@ -64,6 +64,11 @@ namespace LightingMvp.Editor
                 public int shared_prefix;
                 public int[] candidate_views;
                 public double fixed_scale;
+                public double[] e36_scales;
+                public double e36_pre_spent, e36_lm_limit;
+                public int e36_repeats;
+                public Vector3[] e36_eyes, e36_looks;
+                public string e36_dictionary_batch, e36_dictionary_key;
                 public bool audit, export_dictionary, mesh_free;
                 public E34SceneProfile external_scene;
                 public Lamp[] rig;
@@ -160,6 +165,12 @@ namespace LightingMvp.Editor
                                 case "e35-run": RunE35(scene, root, task, dir, watch); break;
                                 case "e35-oracle-pool": RunE35(scene, root, task, dir, watch, oracle: true); break;
                                 case "e35-inspect": E35Inspect(dir); break;
+                                case "e36-repeat": E36Frames(scene, task, dir, watch, repeat: true); break;
+                                case "e36-dictionary": E36Frames(scene, task, dir, watch, repeat: false); break;
+                                case "e36-frame": E36RigFrame(scene, task, dir, watch); break;
+                                case "e36-l0": RunArm(scene, root, task, dir, watch, (_, _) => task.rig); break;
+                                case "e36-amplitude": E36Amplitude(scene, root, task, dir, watch); break;
+                                case "e36-s0-regression": E36S0Regression(scene, root, task, dir, watch); break;
                                 default: throw new InvalidDataException("Unknown E32 role " + job.role);
                             }
                             Save(dir, "scene.json", scene.Receipt);
@@ -247,6 +258,18 @@ namespace LightingMvp.Editor
                     {
                         eye = new[] { camera.transform.position }.Concat(external.hold_eyes).ToArray();
                         look = new[] { camera.transform.position + camera.transform.forward }.Concat(external.hold_looks).ToArray();
+                    }
+                    if (task.e36_eyes?.Length > 0)
+                    {
+                        if (task.e36_eyes.Length != 2 || task.e36_looks?.Length != 2)
+                            throw new InvalidDataException("E36 requires two preregistered training poses.");
+                        Physics.SyncTransforms();
+                        for (int v = 0; v < 2; ++v)
+                            if (Physics.CheckSphere(task.e36_eyes[v], .06f, ~0, QueryTriggerInteraction.Ignore) ||
+                                (task.e36_looks[v] - task.e36_eyes[v]).sqrMagnitude < 1e-4f)
+                                throw new InvalidDataException($"E36 training camera {v + 5} intersects a collider.");
+                        eye = eye.Concat(Enumerable.Repeat(eye[0], 5 - eye.Length)).Concat(task.e36_eyes).ToArray();
+                        look = look.Concat(Enumerable.Repeat(look[0], 5 - look.Length)).Concat(task.e36_looks).ToArray();
                     }
                     var rotation = eye.Select((p, i) => (room || external != null) && i == 0 ? camera.transform.rotation : Quaternion.LookRotation(look[i] - p, Vector3.up)).ToArray();
                     Min = external?.min ?? (room ? new Vector3(-3.6f, .30f, -3.6f) : new Vector3(-4.2f, .35f, -3.35f));
