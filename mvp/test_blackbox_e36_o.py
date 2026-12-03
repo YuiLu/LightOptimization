@@ -1,3 +1,4 @@
+import hashlib
 import shutil
 import tempfile
 import unittest
@@ -8,7 +9,7 @@ import numpy as np
 from blackbox_e26 import read
 from blackbox_e36_o import E35, HOME, SPOT_STALL, design, historical_arm, pinned_file
 from blackbox_e36_o_diagnostics import margin, terminal_state
-from blackbox_e36_o_report import f64, verify_pairing
+from blackbox_e36_o_report import f64, text_sha, verify_pairing
 
 
 class E36ProtocolTests(unittest.TestCase):
@@ -48,6 +49,15 @@ class E36ProtocolTests(unittest.TestCase):
         self.assertNotEqual(f64(center),f64(probe['endpoint']))
         self.assertLess(selection['actual'],0)
         self.assertGreater(probe['lambda'],0)
+
+    def test_evidence_text_verifies_on_windows_and_linux(self):
+        with tempfile.TemporaryDirectory(dir=HOME) as folder:
+            p=Path(folder)/'sample.csv'
+            p.write_bytes(b'arm,F\r\nA,1\r\n')
+            expected=hashlib.sha256(b'arm,F\nA,1\n').hexdigest()
+            self.assertEqual(expected,text_sha(p))
+            p.write_bytes(b'arm,F\nA,1\n')
+            self.assertEqual(expected,text_sha(p))
 
     def test_binary64_pairing_is_not_just_within_a_tolerance(self):
         a=[.5]*57

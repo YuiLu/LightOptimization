@@ -16,7 +16,7 @@ from blackbox_e32_o_report import verify_native
 from blackbox_e33_o_report import rig_stats
 from blackbox_e34_o_report import frozen_mask
 from blackbox_e35_o_diagnostics import vector
-from blackbox_e35_o_report import clipping, f64, metrics, physical_matching, table, verify
+from blackbox_e35_o_report import clipping, f64, metrics, physical_matching, table
 from blackbox_e36_o import BASE, E35, HOME, ROOT, STAGES, evidence_index, historical_arm, pinned_file
 from blackbox_e36_o_diagnostics import margin
 
@@ -26,6 +26,11 @@ RAW={'result.json','frozen-render-inputs.json','scene.json','target.csv','branch
      'budget-candidates.csv','query-log.csv','checkpoints.csv','termination-trials.csv','layout-audit.csv','profiling.csv',
      'e33-unfreeze.csv','e32-target-repeat.csv','e32-initial-errors.csv','observation-cameras.csv','view-metrics.csv',
      'physical-motion.csv','chart-updates.csv','render-warmup.csv'}
+
+
+def text_sha(path):
+    # Git can check out the report with CRLF or LF; native payloads and archived bytes remain exact.
+    return hashlib.sha256(path.read_bytes().replace(b"\r\n",b"\n")).hexdigest()
 
 
 def archive(dest,groups):
@@ -298,7 +303,7 @@ def build(out,dest):
         files['native-diagnostics.zip'][p.relative_to(out).as_posix()]=p
     write_report(dest,d,main,all_metrics,hist,timing,g,rescue,interaction,cp,radius,(out/'rejected').is_dir())
     idx=archive(dest,files); idx['inherited_targets']=target_map
-    idx['files']={p.name:sha(p) for p in sorted(dest.iterdir()) if p.suffix in ('.csv','.json','.md') and p.name!='evidence-index.json'}
+    idx['files']={p.name:text_sha(p) for p in sorted(dest.iterdir()) if p.suffix in ('.csv','.json','.md') and p.name!='evidence-index.json'}
     freeze(dest/'evidence-index.json',idx)
     verify_public(dest)
 
@@ -381,8 +386,20 @@ def write_report(dest,d,main,m,hist,timing,g,rescue,interaction,cp,radius,has_re
 
 
 def verify_public(dest):
-    verify(dest)
     idx=read(dest/'evidence-index.json')
+    for name,rec in idx['archives'].items():
+        p=dest/name
+        if p.stat().st_size!=rec['bytes'] or sha(p)!=rec['sha256']: raise ValueError(f"Evidence archive hash: {name}")
+        expected={k:v for k,v in idx['members'].items() if v['archive']==name}
+        with zipfile.ZipFile(p) as z:
+            if sorted(z.namelist())!=sorted(expected): raise ValueError(f"Evidence archive membership: {name}")
+            for key,v in expected.items():
+                data=z.read(key)
+                if len(data)!=v['bytes'] or hashlib.sha256(data).hexdigest()!=v['sha256']:
+                    raise ValueError(f"Evidence archive member hash: {key}")
+    for key,value in idx['files'].items():
+        if text_sha(dest/key)!=value: raise ValueError(f"Evidence text hash: {key}")
+    print(f"Verified {len(idx['archives'])} archives and {len(idx['members'])} members.")
     base=evidence_index(E35)
     seen=set()
     for target in idx['inherited_targets'].values():
