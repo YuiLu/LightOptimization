@@ -1,0 +1,590 @@
+{
+  "acceptance_policy": {
+    "base": "0b04f0d2e565dde982a57d5bfba652fe8a9f099b",
+    "budget_s": 300,
+    "checkpoints_s": [
+      60,
+      120,
+      300
+    ],
+    "default_backend": "L0-E31",
+    "experimental_backend": "L0-E36-Experimental",
+    "held_NRMSE_abs": 1e-05,
+    "log_F_drift": 1e-10,
+    "merge_base": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+    "numeric_position_m": 2e-06,
+    "numeric_power_abs": 2e-06,
+    "point_research_modes": [
+      "U0",
+      "U1",
+      "U4",
+      "U5"
+    ],
+    "raw_relative_l2": 1e-05,
+    "source": "157f026cc7e1e31a0022bc033cefb64ff16417a7",
+    "spec_sha256": "b0931e818042ea2b148a0b0640a49fbe54e69d31d7784923a37964d20c6457bb",
+    "stage_3433": "repeatability gate, separate from the six primary controls",
+    "timing_policy": "Report exact queries and wall clock separately. No timing tolerance may excuse a changed model, proposal, stop or incumbent.",
+    "trajectory_F_abs": 1e-10
+  },
+  "artifacts": {
+    "README.md": "21460ee0d1f9621849163c7fc6b14cca57fc5d9e859c4484da7f1662cbfbbcc5",
+    "baseline-parity.csv": "a82c4545a7f142c0d6a6df939eaa4b808e88c50081e2e26490fc039efb1cbb34",
+    "experimental-parity.csv": "ec4f447086d80b04cb5edc20cc5fa6ad6bf2bb43edd1857846ca0b64dbb0bb0b",
+    "independent-evaluator.zip": "ccc31d141131b18aab6fc1280bf53deda56241fb585035adbf2f1a2e645db398",
+    "manifest-status.csv": "2e3b97fece4a8e56d0a2263dca24b1f496b494f2e3aaeecb0027f972e6e21780",
+    "merge-file-audit.csv": "85504b8d50b1afe5905237794dd733e110751262e92c62816e154fc1f6115d19",
+    "native-receipts.zip": "67226607ecc22ba1d3532bbda1f82dd6f5bb9cafd63c1f8ee881f0285a0c616d",
+    "optimizer-blind-handoff.zip": "85631a76e9cf99b16e84ec3bd29296196526f3673b407a188681f4c7e42c09b0",
+    "optimizer-handoff-manifest.json": "96b3b4cd4bc4e7de02f2b2cd92c265d5dc8d1ba91dbd91776d63ec1eb62874cf",
+    "regression-trials.csv": "0a949a853f10e34d0202a69d9c0525708af90adb8b15245b2083bd99e91799bb",
+    "repeat-audit.csv": "a8c20b4ac328b8654a34774286b8f1b3fe76aa73ae25287f84a8e67638626991",
+    "timing.csv": "9afcfbcf5f6bcc3db884276a47776302d19c6bf592db6369773dfabcb4fbaff7"
+  },
+  "base": "0b04f0d2e565dde982a57d5bfba652fe8a9f099b",
+  "code_commit": "7e65ad1ab30f6c9e4dbdb621623a12bb740dd727",
+  "code_sha256_lf": {
+    ".gitattributes": "05b76cbdcd6fe128f7434bbce2dd26410c24e9ec637ffb7114dd20f42635e828",
+    "Light/Assets/LightingMvp/Editor/E32CandidateExperiment.cs": "be18afba7e6af9ef2966785b708eb1702f1cfa3bb1e5a7e8c08a40b119900f17",
+    "Light/Assets/LightingMvp/Editor/E32CandidateLm.cs": "00bd78864d99abca1966d7a4f590b32d18ad9bed9218964293b18c9051d05191",
+    "Light/Assets/LightingMvp/Editor/E37CandidateBackend.cs": "f565773636632e067b34dad3f497e6a3c8f7172054bc2a6f7096f1f9662bb0d8",
+    "Light/Assets/LightingMvp/Editor/E37CandidateBackend.cs.meta": "a0269cf626d6aac0eb373653bc43c5c7726f57311171da5400a337cc7c53d3be",
+    "Light/Assets/LightingMvp/Editor/E37TypedEvaluator.cs": "8c999a0a957da6defae74484dc0e40f3ec4bde7cccb752c59c9a26f01dd61595",
+    "Light/Assets/LightingMvp/Editor/E37TypedEvaluator.cs.meta": "8717ef2029d930cfa103cbdc3c722bf537786d03ec6306abdd0d34589f1f453f",
+    "Light/Assets/LightingMvp/Editor/E37TypedReplay.cs": "7c042aa1f9b4dbc824ba488f41696bf281f33273bf2a15e1feacfdba21c70e88",
+    "Light/Assets/LightingMvp/Editor/E37TypedReplay.cs.meta": "d4a275060c276cc664d29267f6cdb92a41dd8a1fb4c2216c13a3461425f7b8db",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedE31TrustDamping.cs": "531bd7f9cd665a08c206732e26ae418ccb808d69e8ed661a14b3f5d3d4dac744",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedE31TrustDamping.cs.meta": "f4a28deca8f2c4e8778955e087f32049cfb744cb77900d741a07832afcfedf61",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedE33ActiveSet.cs": "bc57dfd834fd6b766f15757a832d052f525211ed7584c5cf28d973eea5698a69",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedE33ActiveSet.cs.meta": "2aeba1a2ccef5dc521f8e753b29a03a5e292587618106bd381e0458653ce8fec",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLm.cs": "7cad7bbc8a316cf100917718b42821572733213f298f8d8f193ed905085e5614",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLm.cs.meta": "13c43135f35b0f78a7efd68940cf597d41135531c53753a08e30bf3ff113427e",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmLayout.cs": "1f1efe79a3a7643bc560ac7e74fb1a5f77020039c07b8cef3b6b9f87b7e79c97",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmLayout.cs.meta": "668b75150009d710f63fa0b8f10c417fbd2398e97e8e23468e64d6bf6772b441",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmTrustBoundary.cs": "05cf899040cb16a27ca1d25d467fcd557cbefd5c080b05218feab948cc38acca",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmTrustBoundary.cs.meta": "ae043e8f15f115c8d721491a6172279dee37d7bdd40e3c053bdec8fed132934e",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmTrustRegion.cs": "ce3d8cdf11688a13db332521e2f2ec24812a3a39b018f6c5fc2cdda5e25c4580",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmTrustRegion.cs.meta": "4a8dd76b5f62bbc7f2d63799511f568b22a893b25d4e00e2368f17382c5fedde",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmTrustSecant.cs": "f790015a1ec0c845236a694eeeb53003cfe8a83575f72eb3c2a0b0d6d6916acc",
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmTrustSecant.cs.meta": "608e58e08646d2d1df84d76ad6dd31e387ba21486df2c9375c76e3acba11c0bd",
+    "Light/Assets/LightingMvp/Runtime/E37Optimizer.cs": "0c6ce0bd65cd027e2ed6988d98804cf3dc8c01068265b345b9d9bcbdd57ea7f1",
+    "Light/Assets/LightingMvp/Runtime/E37Optimizer.cs.meta": "062afbb3502de791c108270b17177ac47a97be31bf235ee5ffdb2aa3ae628e7b",
+    "mvp/blackbox_e37_handoff.py": "020c9b1ae80fedd6ff436b05266ada68f45c72f0ef4660e15e220127000308c5",
+    "mvp/blackbox_e37_inputs.py": "4613b31ea784a75485e23a79551f72de5b4e713baf80c94198750501d739b568",
+    "mvp/blackbox_e37_report.py": "212f8ef1f82af47f690ae78615375dcc0f08671d5e341e3905ed878256727f75",
+    "mvp/blackbox_e37_typed.py": "4a1c35199adfee0c8bd22939fceec0e917cb39088d4e90162bfef12c370e705b",
+    "mvp/blackbox_e37_validate.py": "cb5334a811ba7d0a0e151ced818848897411a5f0c171976343f284f8ecaaf7c7"
+  },
+  "compile": {
+    "Assembly-CSharp": {
+      "compiler_exit_code": 0,
+      "sources": 19
+    },
+    "Assembly-CSharp-Editor": {
+      "compiler_exit_code": 0,
+      "sources": 115
+    }
+  },
+  "default": {
+    "backend": "L0-E31",
+    "configuration": "Existing per-case defaults",
+    "frozen_engine_unchanged": true,
+    "layout": "typed Dense LM / C3 as recorded",
+    "solver_commit": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+    "source": "Frozen Refine"
+  },
+  "experimental": {
+    "backend": "L0-E36-Experimental",
+    "excluded": [
+      "Native Correction",
+      "low-rank correction",
+      "Rescue",
+      "historical E33–E36 research pipelines"
+    ],
+    "mixed_initial_active_mask": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "mixed_receipt": {
+      "JD": false,
+      "axis": [
+        "X",
+        "Y",
+        "Z",
+        "LogIntensity",
+        "SpotTangentU",
+        "SpotTangentV",
+        "LogRedGreen",
+        "LogBlueGreen",
+        "X",
+        "Y",
+        "Z",
+        "LogIntensity",
+        "LogRedGreen",
+        "LogBlueGreen",
+        "X",
+        "Y",
+        "Z",
+        "LogIntensity",
+        "SpotTangentU",
+        "SpotTangentV",
+        "LogRedGreen",
+        "LogBlueGreen",
+        "X",
+        "Y",
+        "Z",
+        "LogIntensity",
+        "LogRedGreen",
+        "LogBlueGreen",
+        "X",
+        "Y",
+        "Z",
+        "LogIntensity",
+        "LogRedGreen",
+        "LogBlueGreen",
+        "X",
+        "Y",
+        "Z",
+        "LogIntensity",
+        "SpotTangentU",
+        "SpotTangentV",
+        "LogRedGreen",
+        "LogBlueGreen",
+        "X",
+        "Y",
+        "Z",
+        "LogIntensity",
+        "LogRedGreen",
+        "LogBlueGreen"
+      ],
+      "backend": "L0-E36-Experimental",
+      "damping": 0.002,
+      "derivative": "C3",
+      "diagnostics": true,
+      "initial_active_mask": [],
+      "intensity_probes": "native Hard",
+      "intensity_radius": 0.28,
+      "jacobian_device": "GPU anchored columns; CPU FP64 Gram",
+      "log_weights": [
+        0.0019185955171335237,
+        0.0029040436791349356,
+        0.002032277079978294
+      ],
+      "low_rank": false,
+      "native_correction": false,
+      "normal": "LampScaledDense",
+      "physical_fd": [
+        0.02,
+        0.02,
+        0.02,
+        0.04,
+        1.0,
+        1.0,
+        0.03,
+        0.03,
+        0.02,
+        0.02,
+        0.02,
+        0.04,
+        0.03,
+        0.03,
+        0.02,
+        0.02,
+        0.02,
+        0.04,
+        1.0,
+        1.0,
+        0.03,
+        0.03,
+        0.02,
+        0.02,
+        0.02,
+        0.04,
+        0.03,
+        0.03,
+        0.02,
+        0.02,
+        0.02,
+        0.04,
+        0.03,
+        0.03,
+        0.02,
+        0.02,
+        0.02,
+        0.04,
+        1.0,
+        1.0,
+        0.03,
+        0.03,
+        0.02,
+        0.02,
+        0.02,
+        0.04,
+        0.03,
+        0.03
+      ],
+      "position_probes": "native Off, anchored to Hard",
+      "position_radius": 0.24,
+      "preset": "U0",
+      "query_images_per_frame": 3,
+      "rescue": false,
+      "schema": 1,
+      "solver_commit": "157f026cc7e1e31a0022bc033cefb64ff16417a7",
+      "stencil": "central / bounded one-sided",
+      "stopping": "native legal monotone trust; 300 s, frozen image ceiling",
+      "views_scales": [
+        0.294227659702301,
+        0.294227659702301,
+        0.294227659702301
+      ]
+    },
+    "optional_preset_smoke": [
+      "default=L0-E31",
+      "experimental_default=U0",
+      "invalid_rejections=9",
+      "U0:GIC=11111111",
+      "U1:G=11101100>GI=11111100>GIC=11111111",
+      "U4:D=00001100>DP=11101100>DPI=11111100>DPIC=11111111",
+      "U5:P=11100000>PD=11101100>PDI=11111100>PDIC=11111111"
+    ],
+    "point_receipt": {
+      "JD": false,
+      "axis": [
+        "X",
+        "Y",
+        "Z",
+        "LogIntensity",
+        "X",
+        "Y",
+        "Z",
+        "LogIntensity"
+      ],
+      "backend": "L0-E36-Experimental",
+      "damping": 0.002,
+      "derivative": "C3",
+      "diagnostics": true,
+      "initial_active_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "intensity_probes": "native Hard",
+      "intensity_radius": 0.28,
+      "jacobian_device": "GPU anchored columns; CPU FP64 Gram",
+      "log_weights": [
+        0.0037673458051584985
+      ],
+      "low_rank": false,
+      "native_correction": false,
+      "normal": "LampScaledDense",
+      "physical_fd": [
+        0.02,
+        0.02,
+        0.02,
+        0.04,
+        0.02,
+        0.02,
+        0.02,
+        0.04
+      ],
+      "position_probes": "native Off, anchored to Hard",
+      "position_radius": 0.24,
+      "preset": "U0",
+      "query_images_per_frame": 1,
+      "rescue": false,
+      "schema": 1,
+      "solver_commit": "157f026cc7e1e31a0022bc033cefb64ff16417a7",
+      "stencil": "central / bounded one-sided",
+      "stopping": "native legal monotone trust; 300 s, frozen image ceiling",
+      "views_scales": [
+        0.17023135721683502
+      ]
+    },
+    "preset": "U0",
+    "separate_namespaced_runtime": true,
+    "solver_commit": "157f026cc7e1e31a0022bc033cefb64ff16417a7"
+  },
+  "installed_unity": {
+    "color_space": "Linear",
+    "device": "Direct3D11",
+    "driver": "Direct3D 11.0 [level 11.1]",
+    "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "height": 256,
+    "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+    "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+    "shadow_atlas": 2048,
+    "target_format": "R32G32B32A32_SFloat",
+    "unity": "2022.3.62f3c1",
+    "urp": "14.0.12",
+    "width": 448
+  },
+  "integration_branch": "integration/e37-c-optimizer",
+  "local_environment_file_sha256": {
+    "Assets/Settings/URP-HighFidelity-Renderer.asset": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+    "Assets/Settings/URP-HighFidelity.asset": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+    "Packages/packages-lock.json": "252ae752c1b072f43566c3a3737a5a3e7e34b7eef50173075059883caee4e00f",
+    "ProjectSettings/GraphicsSettings.asset": "e776e619751a9f77a46aa0100ef62664ecc95395557f16455c896f27c21a0e68",
+    "ProjectSettings/QualitySettings.asset": "d2d27f571645a402b0434b18cc86e2595d11c68899eb5bdcd51ae74b8612e3e5"
+  },
+  "local_environment_note": "Both Point routes force the same verified Candidate Forward+ profile. Local desktop Graphics/Quality defaults predate the experiment and differ from tracked defaults. No project setting is included in the integration.",
+  "merge_base": "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+  "publication": "draft",
+  "remote_main_changed": false,
+  "requirements_sha256": "b0931e818042ea2b148a0b0640a49fbe54e69d31d7784923a37964d20c6457bb",
+  "research_line_reference": {
+    "historical_mixed_id": "U-35023-A-U0",
+    "source_fingerprint": "abb55419037d870aa363caffda7c3b6f63c30ed92379d1318a9c70264a77dc87"
+  },
+  "result_summary": {
+    "baseline_pass": {
+      "base-repeat": 2,
+      "default": 1,
+      "explicit": 2
+    },
+    "budget_arm_count": 40,
+    "budget_arm_pass": 40,
+    "fixed_start_repeat_failures": {},
+    "mixed_parity": false,
+    "point_e31_alias": 3,
+    "point_versioned_parity": 2,
+    "repeat_failures": {
+      "stage256-3433": 3
+    },
+    "scope": {
+      "natural_handoff": 6,
+      "point_controls": 6
+    }
+  },
+  "runtime_version_copies": {
+    "Light/Assets/LightingMvp/Runtime/E36VersionedE31TrustDamping.cs": {
+      "adapted_sha256_lf": "531bd7f9cd665a08c206732e26ae418ccb808d69e8ed661a14b3f5d3d4dac744",
+      "guid": "c7317749e596c76ada078ccce9ae5f76",
+      "original": "Light/Assets/LightingMvp/Runtime/E31TrustDamping.cs",
+      "original_sha256_lf": "a00bae7eb2b74a9046a049ed42c6c028a42d49fa4178dc0334bcecadb135ba1a"
+    },
+    "Light/Assets/LightingMvp/Runtime/E36VersionedE33ActiveSet.cs": {
+      "adapted_sha256_lf": "bc57dfd834fd6b766f15757a832d052f525211ed7584c5cf28d973eea5698a69",
+      "guid": "11fb8dbd3534bae146163520b9b70f68",
+      "original": "Light/Assets/LightingMvp/Runtime/E33ActiveSet.cs",
+      "original_sha256_lf": "57f308d0053da3f333f4c3051d687278d08ad66d7a8ab58d317e9183ec1827aa"
+    },
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLm.cs": {
+      "adapted_sha256_lf": "7cad7bbc8a316cf100917718b42821572733213f298f8d8f193ed905085e5614",
+      "guid": "5694cf9722c6f34f150542fa2df4934f",
+      "original": "Light/Assets/LightingMvp/Runtime/ImageJacobianLm.cs",
+      "original_sha256_lf": "012a47f20089b48f240032c1ca185a1431d160f2ce12775ddc1318b196420965"
+    },
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmLayout.cs": {
+      "adapted_sha256_lf": "1f1efe79a3a7643bc560ac7e74fb1a5f77020039c07b8cef3b6b9f87b7e79c97",
+      "guid": "45d07e5d205687eb4faa88d9e4f50df4",
+      "original": "Light/Assets/LightingMvp/Runtime/ImageJacobianLmLayout.cs",
+      "original_sha256_lf": "97b451ddd87daab207e41d0e3b07ba86d30679d5d0f9e205a9f603ca6d0d0cfd"
+    },
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmTrustBoundary.cs": {
+      "adapted_sha256_lf": "05cf899040cb16a27ca1d25d467fcd557cbefd5c080b05218feab948cc38acca",
+      "guid": "0e283a63a44cb81ee570b578cc0f3ffa",
+      "original": "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustBoundary.cs",
+      "original_sha256_lf": "fb5fc43bfce37a9efd0f10844cbc34ce197f85bdf19770216867980036912f18"
+    },
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmTrustRegion.cs": {
+      "adapted_sha256_lf": "ce3d8cdf11688a13db332521e2f2ec24812a3a39b018f6c5fc2cdda5e25c4580",
+      "guid": "a7bd8df1676e8cbd54f4ed802f50fe37",
+      "original": "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs",
+      "original_sha256_lf": "ce5018948f87e62796e39e38317e78111a81ce5923f39cd4286534db0abd8ae0"
+    },
+    "Light/Assets/LightingMvp/Runtime/E36VersionedImageJacobianLmTrustSecant.cs": {
+      "adapted_sha256_lf": "f790015a1ec0c845236a694eeeb53003cfe8a83575f72eb3c2a0b0d6d6916acc",
+      "guid": "bf658441e86ac273fcc6b45d64971d29",
+      "original": "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustSecant.cs",
+      "original_sha256_lf": "44347e14f5ccd7b61789d89d814c8f8e954a5edbd41d92ab1f981df0d9eeb359"
+    }
+  },
+  "schema": 1,
+  "selected_evidence": {
+    "fixed_repeat_counts": {
+      "stage": 50,
+      "stage_failures": 3
+    },
+    "mixed_rows": 3,
+    "native_handoff_replays": [
+      {
+        "backend": "L0-E31",
+        "first_native_sha256": "60e9474a5e490db0f803b6511b823954f535642adf202406680ffab7cb58c7c8",
+        "id": "complex-3301",
+        "receipt": "handoff-replay/E31-e04b12c4744c/complex-3301",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E36-Experimental",
+        "first_native_sha256": "60e9474a5e490db0f803b6511b823954f535642adf202406680ffab7cb58c7c8",
+        "id": "complex-3301",
+        "receipt": "handoff-replay/E36-Experimental-a2f7a298a9ad/complex-3301",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E31",
+        "first_native_sha256": "e01b205593d308b56e3da8af4b0aec5ba886e800dd98b5232375ed6eee230bb9",
+        "id": "complex-3319",
+        "receipt": "handoff-replay/E31-e04b12c4744c/complex-3319",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E36-Experimental",
+        "first_native_sha256": "e01b205593d308b56e3da8af4b0aec5ba886e800dd98b5232375ed6eee230bb9",
+        "id": "complex-3319",
+        "receipt": "handoff-replay/E36-Experimental-a2f7a298a9ad/complex-3319",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E31",
+        "first_native_sha256": "65f5f6926e9f24f9a25c69d91ce87a11f4d0bd56a5e5c4db5d0d2bdc1fe00147",
+        "id": "complex-3337",
+        "receipt": "handoff-replay/E31-e04b12c4744c/complex-3337",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E36-Experimental",
+        "first_native_sha256": "65f5f6926e9f24f9a25c69d91ce87a11f4d0bd56a5e5c4db5d0d2bdc1fe00147",
+        "id": "complex-3337",
+        "receipt": "handoff-replay/E36-Experimental-a2f7a298a9ad/complex-3337",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E31",
+        "first_native_sha256": "8cf8da760071e6ccec4b962533d01e1cc444b1f131b241b148b0a6c852aea78a",
+        "id": "room-3301",
+        "receipt": "handoff-replay/E31-e04b12c4744c/room-3301",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E36-Experimental",
+        "first_native_sha256": "8cf8da760071e6ccec4b962533d01e1cc444b1f131b241b148b0a6c852aea78a",
+        "id": "room-3301",
+        "receipt": "handoff-replay/E36-Experimental-a2f7a298a9ad/room-3301",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E31",
+        "first_native_sha256": "a16ae79a180acc229289b93d95e546545342a88cbbe7e129de4c00d779a8ea73",
+        "id": "room-3319",
+        "receipt": "handoff-replay/E31-e04b12c4744c/room-3319",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E36-Experimental",
+        "first_native_sha256": "a16ae79a180acc229289b93d95e546545342a88cbbe7e129de4c00d779a8ea73",
+        "id": "room-3319",
+        "receipt": "handoff-replay/E36-Experimental-a2f7a298a9ad/room-3319",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E31",
+        "first_native_sha256": "948e0f32d0df1bc85991cd609a59c472d08324103e880d3d2ef615bad5349469",
+        "id": "room-3337",
+        "receipt": "handoff-replay/E31-e04b12c4744c/room-3337",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E36-Experimental",
+        "first_native_sha256": "948e0f32d0df1bc85991cd609a59c472d08324103e880d3d2ef615bad5349469",
+        "id": "room-3337",
+        "receipt": "handoff-replay/E36-Experimental-a2f7a298a9ad/room-3337",
+        "scope": "natural"
+      },
+      {
+        "backend": "L0-E31",
+        "first_native_sha256": "7c941dc27c42f4fe203bdc3eba8ff12951e2feecd7f36b027665ade8f1612b6f",
+        "id": "room-3337-N5",
+        "receipt": "handoff-replay/E31-622c50fc41fb/room-3337-N5",
+        "scope": "N5"
+      },
+      {
+        "backend": "L0-E36-Experimental",
+        "first_native_sha256": "7c941dc27c42f4fe203bdc3eba8ff12951e2feecd7f36b027665ade8f1612b6f",
+        "id": "room-3337-N5",
+        "receipt": "handoff-replay/E36-Experimental-b84acdf6126c/room-3337-N5",
+        "scope": "N5"
+      }
+    ],
+    "point_rows": 36
+  },
+  "source": "157f026cc7e1e31a0022bc033cefb64ff16417a7",
+  "source_diff_provenance": {
+    "commit": "157f026cc7e1e31a0022bc033cefb64ff16417a7",
+    "files": {
+      "Light/Assets/LightingMvp/Editor/E27Search.cs": "79124481c3dd1eebf95c7ebf9cb0aee7039754cb0688aa545f9729147d05d2f7",
+      "Light/Assets/LightingMvp/Editor/E27Study.cs": "a3b23eec57e3ea4461bc452ef5508af02d7988abf61ee4d1857bfe323e9490a2",
+      "Light/Assets/LightingMvp/Editor/E28Fixtures.cs": "16e0738840ed7d5ee3451070b28473201cdacd19e79e0349f35985080fc6db47",
+      "Light/Assets/LightingMvp/Editor/E28Search.cs": "af3cabd28a43aef1df06db590054ce31e0e163455e82fbec927347b079f9aa94",
+      "Light/Assets/LightingMvp/Editor/E28Targets.cs": "eb30ec69c6fe658bedfb526a4d4057d6582c49eeff42a035d2b7cc69f7940627",
+      "Light/Assets/LightingMvp/Editor/E31Fixtures.cs": "132917c0eddb7ac18c3023ef1e9e02f90f71e536720a48bb3f8fa42e607d3021",
+      "Light/Assets/LightingMvp/Editor/E32Curvature.cs": "0929171ca80e6900638c455079684d360bdeff38a96e11ddba596b48c13fb6c0",
+      "Light/Assets/LightingMvp/Editor/E32Input.cs": "22d9a50489d23137cf14bf7a544da5cb98232ad1c4e4c57fe69a65c38eb6d94f",
+      "Light/Assets/LightingMvp/Editor/E33Correction.cs": "f34160fc434128af63a0bded3f2de1ac3e0364415143d32e4bcd4dacac75e4e5",
+      "Light/Assets/LightingMvp/Editor/E33ResidualAudit.cs": "8af63390e3875e16e09d737e9f1780ed1d19a00ce75b1d0bd7db738a5d249889",
+      "Light/Assets/LightingMvp/Editor/E33SpotAudit.cs": "b3f65bd6b5d37226fbd3f9d41e650f651ee7873c40a7b8752f597af60753d66f",
+      "Light/Assets/LightingMvp/Editor/E33Unlock.cs": "9c04a2aeec60ff0244b8f20a8e07cd620aa6719a5e5559369a49048347bdbe86",
+      "Light/Assets/LightingMvp/Editor/E34Audit.cs": "22c4d2c5d5c76267af0b8f8f7c5297da496e9ee70eb00571eb17e6ebbc635046",
+      "Light/Assets/LightingMvp/Editor/E34Audit.cs.meta": "a05d063ca9eb15410a492187888de11d1f9d3f39baa1ca27cf07a165c87f3241",
+      "Light/Assets/LightingMvp/Editor/E35Audit.cs": "885617fd540bb45fc88155200fe56ab73689ff396a8503604cd617801a29bb34",
+      "Light/Assets/LightingMvp/Editor/E35Correction.cs": "3ea21f88f15a246b8011047a06214c4a370b187f8229a2f61cca2d1c30178975",
+      "Light/Assets/LightingMvp/Editor/E35Proposals.cs": "11d8612a606e1840c964b8a30e0402a0d37d4431a49db6562655e1e398e451d2",
+      "Light/Assets/LightingMvp/Editor/E36Diagnostics.cs": "52bae36582db9c3a4dcb0df3208148102ee6a965af8396b0f39457f4f478acce",
+      "Light/Assets/LightingMvp/Editor/E36Stall.cs": "10a42cecd24090d07e0b9d1da9ba9ed7bb3180b5058e3cff1c484cccf95663b3",
+      "Light/Assets/LightingMvp/Runtime/E33ActiveSet.cs": "57f308d0053da3f333f4c3051d687278d08ad66d7a8ab58d317e9183ec1827aa",
+      "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs": "ce5018948f87e62796e39e38317e78111a81ce5923f39cd4286534db0abd8ae0"
+    }
+  },
+  "unmerged_scope_reason": "Classifications hold, but strict default and O solver native trajectories fail. The unintegrated E31 replay reproduces several divergences."
+}

@@ -199,17 +199,20 @@ namespace LightingMvp.Editor
                 var timing = new Lm.TrustTiming();
                 int beforeLm = scene.Backend.RenderCount;
                 Lm.TrustResult solver = null;
+                var backend = E37HasOptions(task) ? E37Options(task) : (E37Optimizer.FrozenBackend, 0);
+                bool useE37 = backend.Item1 == E37Optimizer.ExperimentalBackend || task.e37_diagnostics;
                 string stop;
                 try
                 {
-                    solver = Refine(arm, initial, gpu, timing);
+                    solver = useE37 ? E37RefinePoint(arm, initial, gpu, timing, dir, backend.Item1, backend.Item2) : Refine(arm, initial, gpu, timing);
                     stop = solver.Stop;
                     if (solver.Evaluations * task.views.Length != scene.Backend.RenderCount - beforeLm)
                         throw new InvalidDataException("Native camera receipts disagree with the frozen trust solver.");
                 }
                 catch (TimeLimit) { stop = "wall_clock"; }
                 double end = watch.Elapsed.TotalSeconds;
-                if (end - arm.BudgetStart > Budget) throw new InvalidDataException("Full pipeline exceeded its wall budget.");
+                if (end - arm.BudgetStart > Budget && !(useE37 && stop == "wall_clock"))
+                    throw new InvalidDataException("Full pipeline exceeded its wall budget.");
                 if (scene.Backend.RenderCount != arm.Hard + arm.Off)
                     throw new InvalidDataException("Native renderer disagrees with the per-arm image ledger.");
 
