@@ -69,6 +69,8 @@ namespace LightingMvp.Editor
                 public int e36_repeats;
                 public Vector3[] e36_eyes, e36_looks;
                 public string e36_dictionary_batch, e36_dictionary_key;
+                public string e37_backend, e37_preset;
+                public bool e37_diagnostics, e37_jd, e37_native_correction, e37_low_rank, e37_rescue;
                 public bool audit, export_dictionary, mesh_free;
                 public E34SceneProfile external_scene;
                 public Lamp[] rig;
@@ -144,6 +146,7 @@ namespace LightingMvp.Editor
                     var watch = Stopwatch.StartNew();
                     try
                     {
+                        if (E37HasOptions(task)) E37Options(task);
                         if (job.role == "run" && IsBlind(task.method) &&
                             (task.rig?.Length > 0 || task.pool_override?.Length > 0 || task.rig_options?.Length > 0))
                             throw new InvalidDataException("Blind runner received a rig or a pool override.");
@@ -171,6 +174,8 @@ namespace LightingMvp.Editor
                                 case "e36-l0": RunArm(scene, root, task, dir, watch, (_, _) => task.rig); break;
                                 case "e36-amplitude": E36Amplitude(scene, root, task, dir, watch); break;
                                 case "e36-s0-regression": E36S0Regression(scene, root, task, dir, watch); break;
+                                case "e37-s0": E37S0Timed(scene, root, task, dir, watch); break;
+                                case "e37-switch-smoke": E37Smoke(dir); break;
                                 default: throw new InvalidDataException("Unknown E32 role " + job.role);
                             }
                             Save(dir, "scene.json", scene.Receipt);

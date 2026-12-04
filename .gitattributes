@@ -6,3 +6,5 @@
 /mvp/blackbox_e35c*.py text eol=lf
 /docs/blackbox-e36-c/** -text
 /mvp/blackbox_e36c*.py text eol=lf
+/docs/blackbox-e37-c-integration/** -text
+/mvp/blackbox_e37_*.py text eol=lf
