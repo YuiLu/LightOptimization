@@ -1,0 +1,13 @@
+check,status,evidence
+Unity / scoped compile,passed,Unity executed both backends and the separate offline evaluator. Committed runtime and editor sources compiled independently.
+Existing tests,partial,16 portable historical tests passed. E29 needs Python 3.12 syntax and legacy integration fixtures. Occlusion and radiosity require Mitsuba.
+Candidate S0 and E32 selection,passed,"Two exact S0 dictionary replays match in ordered support and float32 amplitude. E32 rank, shortlist, tie rule and initial rig replay checked."
+E31 default trajectory,blocked,Default 1/6; explicit 2/6; unintegrated repeats 2/6.
+Historical physical outcomes,passed,Independent GT and held evaluator retained the four original successes and two natural failures.
+Point U0 vs original O,blocked,Strict parity 2/6. No Point alias claimed.
+Mixed U0 vs original O,blocked,U-35023-A-U0 passed physical recovery. Native query/proposal sequence and independent held metrics differ.
+Preset isolation and switch-back,partial,Nine illegal configurations rejected; U0/U1/U4/U5 masks traced. Switch-back exercised in process; frozen native trajectory gate remains open.
+Inside Stage 3433,blocked,3/50 fixed observations exceed the frozen gate; separate from Point recovery.
+Online camera and budget ledger,passed,40/40 arms reconcile with the 300 s incumbent and recorded wall time. No sampled overrun.
+O blind and offline handoff,passed,"12/12 natural and 2/2 N5 native replays verified; 30 independently prepared, legal diagnostic starts."
+Merge readiness,draft,Strict default and experimental trajectory acceptance remains blocked.

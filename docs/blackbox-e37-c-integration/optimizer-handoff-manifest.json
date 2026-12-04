@@ -1,0 +1,1016 @@
+{
+  "backends": [
+    "L0-E31",
+    "L0-E36-Experimental"
+  ],
+  "base": "0b04f0d2e565dde982a57d5bfba652fe8a9f099b",
+  "budgets": [
+    60,
+    120,
+    300
+  ],
+  "diagnostics": 30,
+  "natural": [
+    {
+      "budget_300_s": 300,
+      "camera_matrices": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.7071068286895752,
+            -0.08012574166059494,
+            0.7025523781776428,
+            0.0,
+            0.0,
+            0.9935591220855713,
+            0.1133149117231369,
+            0.0,
+            0.7071067690849304,
+            -0.08012574911117554,
+            0.7025525569915771,
+            0.0,
+            -0.10606575012207031,
+            -1.0552558898925781,
+            -4.426080703735352,
+            1.0
+          ]
+        }
+      ],
+      "camera_sha256": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "candidate_acquisition_s": 3.7000835,
+      "candidate_gram_s": null,
+      "candidate_position_ids": [
+        190,
+        23,
+        229,
+        113,
+        0,
+        198,
+        107
+      ],
+      "candidate_selection_s": null,
+      "case_id": "e33-room-seven",
+      "color_linear_rgb": [
+        1,
+        1,
+        1
+      ],
+      "default_backend": "L0-E31",
+      "e36_pre_spent": 3.9610038999999997,
+      "exact_handoff_verified": true,
+      "first_native_lm_evaluation": {
+        "F": 0.013139146787004,
+        "max_intensity_delta": 0.0,
+        "max_position_component_delta_m": 2.384185791015625e-07,
+        "rig_hash": "8cf8da760071e6ccec4b962533d01e1cc444b1f131b241b148b0a6c852aea78a",
+        "xyzI_f32le_hex": "8116983fe8dea23f15c5eabf406bbd4091645740b8690f40c8230e40000010415730bebf0d7903406083f73eda53d43f2c265b3fff05843f806accbeb0c34a3f145ee4bf8068a63f22b42bc02e0ffe3fff18593f2cb93d3fb52588bfbef95e3f52f20c3fe8eea13fcd2b4ac02db0db3e"
+      },
+      "id": "room-3301",
+      "initial_hash": "fa1671bc3a96c7ccb70bdc7ab02fcf3426f7ab4f3b5dd9e66aa523ca89e0972b",
+      "initial_xyzI_f32le_hex": "8016983fe8dea23f15c5eabf406bbd4090645740b8690f40c8230e40000010415630bebf0d7903406083f73eda53d43f30265b3fff05843f806accbeb0c34a3f145ee4bf8068a63f22b42bc02e0ffe3f0019593f2cb93d3fb62588bfbef95e3f50f20c3fe8eea13fcd2b4ac02db0db3e",
+      "k": 7,
+      "lamp_count": 7,
+      "lamp_type": "Point",
+      "logical_olat_images": 256,
+      "point_range_m": 9,
+      "pool": "pools/room-3301.csv",
+      "pool_sha256": "467d89aefa58a4035afc92bc8ebad410d1b64260d46b325b105722ec3cc8a5f0",
+      "pool_size": 256,
+      "pre_L0_train_Hard_F": 0.013139143012021588,
+      "renderer": "D3D11 Forward+",
+      "rig_native_parameters": [
+        {
+          "intensity": 5.919342041015625,
+          "p": {
+            "x": 1.1881866455078125,
+            "y": 1.2724275588989258,
+            "z": -1.8341394662857056
+          }
+        },
+        {
+          "intensity": 9.0,
+          "p": {
+            "x": 3.3655128479003906,
+            "y": 2.2408275604248047,
+            "z": 2.2209339141845703
+          }
+        },
+        {
+          "intensity": 1.658808946609497,
+          "p": {
+            "x": -1.4858500957489014,
+            "y": 2.0542633533477783,
+            "z": 0.48342418670654297
+          }
+        },
+        {
+          "intensity": 0.792048454284668,
+          "p": {
+            "x": 0.8560514450073242,
+            "y": 1.0314329862594604,
+            "z": -0.3992500305175781
+          }
+        },
+        {
+          "intensity": 1.9848382472991943,
+          "p": {
+            "x": -1.784121036529541,
+            "y": 1.3000640869140625,
+            "z": -2.6828694343566895
+          }
+        },
+        {
+          "intensity": 0.8709982633590698,
+          "p": {
+            "x": 0.8480377197265625,
+            "y": 0.7411067485809326,
+            "z": -1.0636508464813232
+          }
+        },
+        {
+          "intensity": 0.42907848954200745,
+          "p": {
+            "x": 0.550572395324707,
+            "y": 1.2651033401489258,
+            "z": -3.158923387527466
+          }
+        }
+      ],
+      "scales": [
+        0.6881257891654968
+      ],
+      "scene": "room",
+      "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "seed": 3301,
+      "source": "E33-C",
+      "source_id": "e33-room-seven-3301-G0",
+      "target": "targets/e33-room-seven.rgb",
+      "target_hash": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e",
+      "views": [
+        0
+      ]
+    },
+    {
+      "budget_300_s": 300,
+      "camera_matrices": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.7071068286895752,
+            -0.08012574166059494,
+            0.7025523781776428,
+            0.0,
+            0.0,
+            0.9935591220855713,
+            0.1133149117231369,
+            0.0,
+            0.7071067690849304,
+            -0.08012574911117554,
+            0.7025525569915771,
+            0.0,
+            -0.10606575012207031,
+            -1.0552558898925781,
+            -4.426080703735352,
+            1.0
+          ]
+        }
+      ],
+      "camera_sha256": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "candidate_acquisition_s": 3.5896942999999997,
+      "candidate_gram_s": 0.9433732000179589,
+      "candidate_position_ids": [
+        172,
+        87,
+        186,
+        139,
+        33,
+        52,
+        48
+      ],
+      "candidate_selection_s": 0.16361809999216348,
+      "case_id": "e33-room-seven",
+      "color_linear_rgb": [
+        1,
+        1,
+        1
+      ],
+      "default_backend": "L0-E31",
+      "e36_pre_spent": 4.696685600010122,
+      "exact_handoff_verified": true,
+      "first_native_lm_evaluation": {
+        "F": 0.0175881042029733,
+        "max_intensity_delta": 0.0,
+        "max_position_component_delta_m": 2.384185791015625e-07,
+        "rig_hash": "a16ae79a180acc229289b93d95e546545342a88cbbe7e129de4c00d779a8ea73",
+        "xyzI_f32le_hex": "9d66053fe676833ff541fbbfb26a9840296a943fd6fa4a3f3d1025bfeb0e0440a815dc3f21780d405d373440daf7d040ef6fb8bfd70d0b40358c8b3e0900ae3fea6d14408aa01640820c3cbf76d8dc3fb9477b3f9091a43f2b5599bff546b73f764d183f508b0d4091753ec06583073f"
+      },
+      "id": "room-3319",
+      "initial_hash": "4a67610394e98fc6863abaceb13c45f6c0a3974f85f7867a067ecd6a85cc940a",
+      "initial_xyzI_f32le_hex": "a066053fe676833ff541fbbfb26a9840286a943fd6fa4a3f3c1025bfeb0e0440a815dc3f21780d405c373440daf7d040ee6fb8bfd70d0b40388c8b3e0900ae3fea6d14408aa01640800c3cbf76d8dc3fb8477b3f9091a43f2c5599bff546b73f784d183f508b0d4091753ec06583073f",
+      "k": 7,
+      "lamp_count": 7,
+      "lamp_type": "Point",
+      "logical_olat_images": 256,
+      "point_range_m": 9,
+      "pool": "pools/room-3319.csv",
+      "pool_sha256": "c9d14258fddb18b8e71552d662800671df4cb1b50e0fbe2cd2eca84d884c300b",
+      "pool_size": 256,
+      "pre_L0_train_Hard_F": 0.017588104825322557,
+      "renderer": "D3D11 Forward+",
+      "rig_native_parameters": [
+        {
+          "intensity": 4.76302433013916,
+          "p": {
+            "x": 0.5210971832275391,
+            "y": 1.0270659923553467,
+            "z": -1.962950348854065
+          }
+        },
+        {
+          "intensity": 2.063410520553589,
+          "p": {
+            "x": 1.159489631652832,
+            "y": 0.7928899526596069,
+            "z": -0.6447789669036865
+          }
+        },
+        {
+          "intensity": 6.530255317687988,
+          "p": {
+            "x": 1.7194108963012695,
+            "y": 2.2104570865631104,
+            "z": 2.8158788681030273
+          }
+        },
+        {
+          "intensity": 1.359376072883606,
+          "p": {
+            "x": -1.440915822982788,
+            "y": 2.172719717025757,
+            "z": 0.2725541591644287
+          }
+        },
+        {
+          "intensity": 1.725355863571167,
+          "p": {
+            "x": 2.3192086219787598,
+            "y": 2.353548526763916,
+            "z": -0.7345657348632812
+          }
+        },
+        {
+          "intensity": 1.43185293674469,
+          "p": {
+            "x": 0.9815630912780762,
+            "y": 1.2856922149658203,
+            "z": -1.1979117393493652
+          }
+        },
+        {
+          "intensity": 0.5293486714363098,
+          "p": {
+            "x": 0.5949320793151855,
+            "y": 2.211627960205078,
+            "z": -2.9759256839752197
+          }
+        }
+      ],
+      "scales": [
+        0.6881257891654968
+      ],
+      "scene": "room",
+      "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "seed": 3319,
+      "source": "E36-C",
+      "source_id": "room256-3319-A0",
+      "target": "targets/e33-room-seven.rgb",
+      "target_hash": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e",
+      "views": [
+        0
+      ]
+    },
+    {
+      "budget_300_s": 300,
+      "camera_matrices": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.7071068286895752,
+            -0.08012574166059494,
+            0.7025523781776428,
+            0.0,
+            0.0,
+            0.9935591220855713,
+            0.1133149117231369,
+            0.0,
+            0.7071067690849304,
+            -0.08012574911117554,
+            0.7025525569915771,
+            0.0,
+            -0.10606575012207031,
+            -1.0552558898925781,
+            -4.426080703735352,
+            1.0
+          ]
+        }
+      ],
+      "camera_sha256": "130fc3fa915c18a12dd9f211872f3b451ef270ff40b6bea358b76dec250d154c",
+      "candidate_acquisition_s": 3.9173313,
+      "candidate_gram_s": null,
+      "candidate_position_ids": [
+        215,
+        231,
+        196,
+        71,
+        40,
+        226,
+        134
+      ],
+      "candidate_selection_s": 1.9656166,
+      "case_id": "e33-room-seven",
+      "color_linear_rgb": [
+        1,
+        1,
+        1
+      ],
+      "default_backend": "L0-E31",
+      "e36_pre_spent": 5.8829479,
+      "exact_handoff_verified": true,
+      "first_native_lm_evaluation": {
+        "F": 0.0138931841442467,
+        "max_intensity_delta": 0.0,
+        "max_position_component_delta_m": 2.384185791015625e-07,
+        "rig_hash": "948e0f32d0df1bc85991cd609a59c472d08324103e880d3d2ef615bad5349469",
+        "xyzI_f32le_hex": "937c7f3f25759c3f946fe2bf7472ad4005405340584703401dc0224090850741bfded5bf3146de3f66566a3c41191a4078f4fb3fb4e0bc3fd8a9b93e4c6d07408d9c213fdf83873f98a179bf309d133f9990523c62ebb23f28ef31c01612a53fb5691b3fbd48ae3ee0a4ffbeb8037d3e"
+      },
+      "id": "room-3337",
+      "initial_hash": "5741411c45f5a7ca83a1d3ae5a8766f0554fe789f5d696b27b7f506fe9738a9c",
+      "initial_xyzI_f32le_hex": "907c7f3f25759c3f946fe2bf7472ad4006405340584703401ec0224090850741bfded5bf3246de3f00566a3c41191a4078f4fb3fb4e0bc3fd8a9b93e4c6d0740909c213fdf83873f98a179bf309d133f0091523c62ebb23f28ef31c01612a53fb8691b3fbd48ae3ee0a4ffbeb8037d3e",
+      "k": 7,
+      "lamp_count": 7,
+      "lamp_type": "Point",
+      "logical_olat_images": 256,
+      "point_range_m": 9,
+      "pool": "pools/room-3337.csv",
+      "pool_sha256": "d0b05d755f0f065493659f1e90bd26500a2e2c45c26e267dee9b355773de39bb",
+      "pool_size": 256,
+      "pre_L0_train_Hard_F": 0.013893184195558714,
+      "renderer": "D3D11 Forward+",
+      "rig_native_parameters": [
+        {
+          "intensity": 5.420221328735352,
+          "p": {
+            "x": 0.9979944229125977,
+            "y": 1.2223249673843384,
+            "z": -1.7690300941467285
+          }
+        },
+        {
+          "intensity": 8.470108032226562,
+          "p": {
+            "x": 3.3007826805114746,
+            "y": 2.051229476928711,
+            "z": 2.542975902557373
+          }
+        },
+        {
+          "intensity": 2.4077913761138916,
+          "p": {
+            "x": -1.6708601713180542,
+            "y": 1.7365171909332275,
+            "z": 0.014302730560302734
+          }
+        },
+        {
+          "intensity": 2.1160459518432617,
+          "p": {
+            "x": 1.968398094177246,
+            "y": 1.4756073951721191,
+            "z": 0.362623929977417
+          }
+        },
+        {
+          "intensity": 0.5766172409057617,
+          "p": {
+            "x": 0.6312952041625977,
+            "y": 1.0587118864059448,
+            "z": -0.9751219749450684
+          }
+        },
+        {
+          "intensity": 1.2896144390106201,
+          "p": {
+            "x": 0.012851953506469727,
+            "y": 1.397808313369751,
+            "z": -2.780221939086914
+          }
+        },
+        {
+          "intensity": 0.24708449840545654,
+          "p": {
+            "x": 0.6070818901062012,
+            "y": 0.3403986990451813,
+            "z": -0.49930477142333984
+          }
+        }
+      ],
+      "scales": [
+        0.6881257891654968
+      ],
+      "scene": "room",
+      "scene_hash": "5d5e11a6f37bba47cefe7e907c488856db74fc63ea5c6a54668a52d93f46b084",
+      "seed": 3337,
+      "source": "E37-C",
+      "source_id": "e37-room-seven-3337",
+      "target": "targets/e33-room-seven.rgb",
+      "target_hash": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e",
+      "views": [
+        0
+      ]
+    },
+    {
+      "budget_300_s": 300,
+      "camera_matrices": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.683941125869751,
+            -0.06625315546989441,
+            0.7265225648880005,
+            0.0,
+            3.725290298461914e-09,
+            0.9958677291870117,
+            0.09081532806158066,
+            0.0,
+            0.7295372486114502,
+            -0.062112338840961456,
+            0.681114912033081,
+            0.0,
+            0.1732649803161621,
+            -1.1351028680801392,
+            -4.620229721069336,
+            1.0
+          ]
+        }
+      ],
+      "camera_sha256": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "candidate_acquisition_s": 7.3094567,
+      "candidate_gram_s": 2.0902579000103287,
+      "candidate_position_ids": [
+        214,
+        289,
+        55,
+        143,
+        202,
+        374,
+        477
+      ],
+      "candidate_selection_s": 0.2642938999924809,
+      "case_id": "e33-complex-seven",
+      "color_linear_rgb": [
+        1,
+        1,
+        1
+      ],
+      "default_backend": "L0-E31",
+      "e36_pre_spent": 9.66400850000281,
+      "exact_handoff_verified": true,
+      "first_native_lm_evaluation": {
+        "F": 0.102993474907668,
+        "max_intensity_delta": 0.0,
+        "max_position_component_delta_m": 2.384185791015625e-07,
+        "rig_hash": "60e9474a5e490db0f803b6511b823954f535642adf202406680ffab7cb58c7c8",
+        "xyzI_f32le_hex": "13aca8bfb7861c40e780673f90a08640c7a4fbbf0e7225407b7730c09ea4b640c63124c09c451f40a975ac3f3dbd63405daf83bfb26d1340b9fb3b409eaa9740283971bf00830740d996f93facbb7440497330c076d13040c994843e2b879d3e962244c013351f40fdd8fe3ef0954a3e"
+      },
+      "id": "complex-3301",
+      "initial_hash": "d9bf444ec163983ea3acce756bcdd6df142223626958f7c68b8e51591d9e8354",
+      "initial_xyzI_f32le_hex": "14aca8bfb7861c40e880673f90a08640c8a4fbbf0f7225407b7730c09ea4b640c63124c09c451f40a875ac3f3dbd63405eaf83bfb36d1340bafb3b409eaa9740283971bf00830740d896f93facbb7440497330c076d13040c894843e2b879d3e962244c013351f4000d9fe3ef0954a3e",
+      "k": 7,
+      "lamp_count": 7,
+      "lamp_type": "Point",
+      "logical_olat_images": 512,
+      "point_range_m": 9,
+      "pool": "pools/complex-3301.csv",
+      "pool_sha256": "90d360d82af743c352a33fdfcd37ae4f12550c2cc33f2d403f861af45b3740ad",
+      "pool_size": 512,
+      "pre_L0_train_Hard_F": 0.10299355077551467,
+      "renderer": "D3D11 Forward+",
+      "rig_native_parameters": [
+        {
+          "intensity": 4.207099914550781,
+          "p": {
+            "x": -1.317751407623291,
+            "y": 2.4457223415374756,
+            "z": 0.9043107032775879
+          }
+        },
+        {
+          "intensity": 5.707594871520996,
+          "p": {
+            "x": -1.9659662246704102,
+            "y": 2.5850865840911865,
+            "z": -2.7572925090789795
+          }
+        },
+        {
+          "intensity": 3.558425188064575,
+          "p": {
+            "x": -2.565537929534912,
+            "y": 2.48862361907959,
+            "z": 1.3473405838012695
+          }
+        },
+        {
+          "intensity": 4.739577293395996,
+          "p": {
+            "x": -1.0287892818450928,
+            "y": 2.303570508956909,
+            "z": 2.937239170074463
+          }
+        },
+        {
+          "intensity": 3.8239545822143555,
+          "p": {
+            "x": -0.9422783851623535,
+            "y": 2.11737060546875,
+            "z": 1.949915885925293
+          }
+        },
+        {
+          "intensity": 0.3076718747615814,
+          "p": {
+            "x": -2.7570364475250244,
+            "y": 2.762784481048584,
+            "z": 0.25894761085510254
+          }
+        },
+        {
+          "intensity": 0.19783759117126465,
+          "p": {
+            "x": -3.0646109580993652,
+            "y": 2.487614393234253,
+            "z": 0.49774932861328125
+          }
+        }
+      ],
+      "scales": [
+        0.42591431736946106
+      ],
+      "scene": "complex",
+      "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "seed": 3301,
+      "source": "E36-C",
+      "source_id": "complex512-3301-A0",
+      "target": "targets/e33-complex-seven.rgb",
+      "target_hash": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039",
+      "views": [
+        0
+      ]
+    },
+    {
+      "budget_300_s": 300,
+      "camera_matrices": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.683941125869751,
+            -0.06625315546989441,
+            0.7265225648880005,
+            0.0,
+            3.725290298461914e-09,
+            0.9958677291870117,
+            0.09081532806158066,
+            0.0,
+            0.7295372486114502,
+            -0.062112338840961456,
+            0.681114912033081,
+            0.0,
+            0.1732649803161621,
+            -1.1351028680801392,
+            -4.620229721069336,
+            1.0
+          ]
+        }
+      ],
+      "camera_sha256": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "candidate_acquisition_s": 14.0547669,
+      "candidate_gram_s": 7.507896999974037,
+      "candidate_position_ids": [
+        522,
+        159,
+        910,
+        193,
+        915,
+        1021,
+        940
+      ],
+      "candidate_selection_s": 0.470293499995023,
+      "case_id": "e33-complex-seven",
+      "color_linear_rgb": [
+        1,
+        1,
+        1
+      ],
+      "default_backend": "L0-E31",
+      "e36_pre_spent": 22.03295739996906,
+      "exact_handoff_verified": true,
+      "first_native_lm_evaluation": {
+        "F": 0.0864774440141418,
+        "max_intensity_delta": 0.0,
+        "max_position_component_delta_m": 2.384185791015625e-07,
+        "rig_hash": "e01b205593d308b56e3da8af4b0aec5ba886e800dd98b5232375ed6eee230bb9",
+        "xyzI_f32le_hex": "fea0e7bfb1cdf53fb34aa13f4fbb7e40664b0bc0be1e244019dc3dc0e46d6840ad042dc001ea27404ca6933faf9450408c4a92bf16e1284066da6e3f4af009403177aebf78b72a40e5a527404b1f893fc6150abf11e111401aafd23f40820440755aaebf2df4164056bf1ac0eb67f93f"
+      },
+      "id": "complex-3319",
+      "initial_hash": "a157576c81da6eb8f4d8a6863d8b1025ca669ae5d7f6700120d1f725303e3559",
+      "initial_xyzI_f32le_hex": "fea0e7bfb1cdf53fb44aa13f4fbb7e40664b0bc0be1e244019dc3dc0e46d6840ad042dc002ea27404ca6933faf9450408c4a92bf16e1284068da6e3f4af009403277aebf79b72a40e6a527404b1f893fc8150abf11e111401cafd23f40820440745aaebf2df4164056bf1ac0eb67f93f",
+      "k": 7,
+      "lamp_count": 7,
+      "lamp_type": "Point",
+      "logical_olat_images": 1024,
+      "point_range_m": 9,
+      "pool": "pools/complex-3319.csv",
+      "pool_sha256": "87a55b0a8401205d4d0166b5a92d98e729c5b63f991b3296d758fc60d39bf266",
+      "pool_size": 1024,
+      "pre_L0_train_Hard_F": 0.086477292841992,
+      "renderer": "D3D11 Forward+",
+      "rig_native_parameters": [
+        {
+          "intensity": 3.980182409286499,
+          "p": {
+            "x": -1.809600591659546,
+            "y": 1.9203397035598755,
+            "z": 1.2600922584533691
+          }
+        },
+        {
+          "intensity": 3.631707191467285,
+          "p": {
+            "x": -2.1764769554138184,
+            "y": 2.5643763542175293,
+            "z": -2.9665586948394775
+          }
+        },
+        {
+          "intensity": 3.2590749263763428,
+          "p": {
+            "x": -2.7034103870391846,
+            "y": 2.623657703399658,
+            "z": 1.1535124778747559
+          }
+        },
+        {
+          "intensity": 2.1552910804748535,
+          "p": {
+            "x": -1.142899990081787,
+            "y": 2.6387381553649902,
+            "z": 0.9330201148986816
+          }
+        },
+        {
+          "intensity": 1.0712674856185913,
+          "p": {
+            "x": -1.3630125522613525,
+            "y": 2.6674482822418213,
+            "z": 2.6195006370544434
+          }
+        },
+        {
+          "intensity": 2.0704498291015625,
+          "p": {
+            "x": -0.5393948554992676,
+            "y": 2.2793619632720947,
+            "z": 1.6459689140319824
+          }
+        },
+        {
+          "intensity": 1.9484838247299194,
+          "p": {
+            "x": -1.362135410308838,
+            "y": 2.3586533069610596,
+            "z": -2.4179282188415527
+          }
+        }
+      ],
+      "scales": [
+        0.42591431736946106
+      ],
+      "scene": "complex",
+      "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "seed": 3319,
+      "source": "E36-C",
+      "source_id": "complex1024-3319-A0",
+      "target": "targets/e33-complex-seven.rgb",
+      "target_hash": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039",
+      "views": [
+        0
+      ]
+    },
+    {
+      "budget_300_s": 300,
+      "camera_matrices": [
+        {
+          "far": 40.0,
+          "fov": 55.0,
+          "id": 0,
+          "near": 0.05000000074505806,
+          "projection": [
+            1.0977040529251099,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.9209821224212646,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0025030374526978,
+            -1.0,
+            0.0,
+            0.0,
+            -0.10012515634298325,
+            0.0
+          ],
+          "view": [
+            -0.683941125869751,
+            -0.06625315546989441,
+            0.7265225648880005,
+            0.0,
+            3.725290298461914e-09,
+            0.9958677291870117,
+            0.09081532806158066,
+            0.0,
+            0.7295372486114502,
+            -0.062112338840961456,
+            0.681114912033081,
+            0.0,
+            0.1732649803161621,
+            -1.1351028680801392,
+            -4.620229721069336,
+            1.0
+          ]
+        }
+      ],
+      "camera_sha256": "5b1c13a497ad07b30aa51e005fb6554397a3f5ac9352b9c8826dd3434e1263d9",
+      "candidate_acquisition_s": 7.2034332,
+      "candidate_gram_s": 2.2096864999912214,
+      "candidate_position_ids": [
+        291,
+        236,
+        146,
+        414,
+        203,
+        343,
+        111
+      ],
+      "candidate_selection_s": 0.2688090000010561,
+      "case_id": "e33-complex-seven",
+      "color_linear_rgb": [
+        1,
+        1,
+        1
+      ],
+      "default_backend": "L0-E31",
+      "e36_pre_spent": 9.681928699992277,
+      "exact_handoff_verified": true,
+      "first_native_lm_evaluation": {
+        "F": 0.0899926221481162,
+        "max_intensity_delta": 0.0,
+        "max_position_component_delta_m": 2.384185791015625e-07,
+        "rig_hash": "65f5f6926e9f24f9a25c69d91ce87a11f4d0bd56a5e5c4db5d0d2bdc1fe00147",
+        "xyzI_f32le_hex": "b7558cbfa9b61140e523883f0c30b740344810c01e82314095076c3f8feee13fc9f0e5bfa0221e40b29c4ac0d63b2340ec7080bf48f21940668f4140fd2e9b401ef535c01393144086b88d3fe61e3b40aeaa00bfaced1e409562f33f02108a3f9338aabf8b9a1240607a39c0a1cf723f"
+      },
+      "id": "complex-3337",
+      "initial_hash": "6da248a339ddeb11fb2ea393af381b19417fbd583a8a1e74e4e96e789a7dddd9",
+      "initial_xyzI_f32le_hex": "b8558cbfa9b61140e423883f0c30b740344810c01f82314098076c3f8feee13fcaf0e5bfa0221e40b29c4ac0d63b2340ec7080bf48f21940668f4140fd2e9b401ef535c01393144088b88d3fe61e3b40acaa00bfaced1e409462f33f02108a3f9238aabf8c9a1240607a39c0a1cf723f",
+      "k": 7,
+      "lamp_count": 7,
+      "lamp_type": "Point",
+      "logical_olat_images": 512,
+      "point_range_m": 9,
+      "pool": "pools/complex-3337.csv",
+      "pool_sha256": "8d484e1701cb4ec71e93e4463852b5ebe28276c6871056b8882a14a871a29e2a",
+      "pool_size": 512,
+      "pre_L0_train_Hard_F": 0.08999263656243689,
+      "renderer": "D3D11 Forward+",
+      "rig_native_parameters": [
+        {
+          "intensity": 5.724615097045898,
+          "p": {
+            "x": -1.0963659286499023,
+            "y": 2.276773691177368,
+            "z": 1.0635952949523926
+          }
+        },
+        {
+          "intensity": 1.7650927305221558,
+          "p": {
+            "x": -2.2544069290161133,
+            "y": 2.773566961288452,
+            "z": 0.9219908714294434
+          }
+        },
+        {
+          "intensity": 2.5505270957946777,
+          "p": {
+            "x": -1.7964107990264893,
+            "y": 2.4708633422851562,
+            "z": -3.16581392288208
+          }
+        },
+        {
+          "intensity": 4.849485874176025,
+          "p": {
+            "x": -1.003446102142334,
+            "y": 2.4054126739501953,
+            "z": 3.0243773460388184
+          }
+        },
+        {
+          "intensity": 2.9237608909606934,
+          "p": {
+            "x": -2.843085765838623,
+            "y": 2.321476697921753,
+            "z": 1.107193946838379
+          }
+        },
+        {
+          "intensity": 1.078613519668579,
+          "p": {
+            "x": -0.5026042461395264,
+            "y": 2.4832563400268555,
+            "z": 1.9014458656311035
+          }
+        },
+        {
+          "intensity": 0.9484806656837463,
+          "p": {
+            "x": -1.3298513889312744,
+            "y": 2.290682792663574,
+            "z": -2.8980941772460938
+          }
+        }
+      ],
+      "scales": [
+        0.42591431736946106
+      ],
+      "scene": "complex",
+      "scene_hash": "f0857934e241d49d5597cd5bdb1b38b96de2fbfdb13928af764a480f7a7e8501",
+      "seed": 3337,
+      "source": "E36-C",
+      "source_id": "complex512-3337-A0",
+      "target": "targets/e33-complex-seven.rgb",
+      "target_hash": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039",
+      "views": [
+        0
+      ]
+    }
+  ],
+  "packs": {
+    "independent-evaluator.zip": {
+      "bytes": 14283844,
+      "members": {
+        "diagnostic-l0-replay.json": "f0ffc54288f9cf40e22b2de72975b863ade7547d96285c3a3312a27e7298c2f8",
+        "gt.json": "d6900970d5858ef27203b71be1c8da0c47c3574916ca01728e47ff290ecdddc1",
+        "held/e33-complex-seven/pixels.rgb": "78cd96c42ae712af20e4e3f132aca4916973de2def9312eec3305bcc52ec8884",
+        "held/e33-complex-seven/render.json": "53cef9f70e4e5384eee57545693ca240ad7a5d9189ee01ad62ea31ff1d0c5e30",
+        "held/e33-complex-seven/scene.json": "9dd3eee2ce9b99daae2dfebb428125cb3fc1434cea5b5778eac3bfe80b4b24f9",
+        "held/e33-room-seven/pixels.rgb": "39422d4d771d10c8895ef5d260b58af3ab94a062eaa08725364ce409b9cd62c4",
+        "held/e33-room-seven/render.json": "9e4ef600738954546455aa3968ca78aa5179b2a209d7b1cd0b92bd389c133b74",
+        "held/e33-room-seven/scene.json": "e64ee59286508c22cc9d5fdc3fdba518e2028dcd4943a5ce46556841e8d48fd5",
+        "measurements.json": "38eb7ad10f1058a0e1d6f18ce5a25a89ca00a800c50cd15396dbe743521e096b",
+        "mixed/held.rgb": "43fddff0c151deac3ade7ef7ce305dad2062860ae125254670d79314382059ed",
+        "mixed/spec.json": "46940841715eb36d0247d722987e8dd9c1a9b77183a735167003a188a52acba5",
+        "target-map.json": "dd031c161808b4324be12904ae1b66639cca62d3fa5161dabfe35f4a4a59c84d"
+      },
+      "sha256": "ccc31d141131b18aab6fc1280bf53deda56241fb585035adbf2f1a2e645db398"
+    },
+    "optimizer-blind-handoff.zip": {
+      "bytes": 5660760,
+      "members": {
+        "l0-replay.json": "6144ff6f88457fbd15dae1648bb70d8c9e45bd40be69cbee0f37c0d97696e665",
+        "mixed/experimental.json": "c319934742b45ed4144bf24ea959c2db4b9dfb686b52064b038d083646422a43",
+        "mixed/frozen.json": "a26f6270f7d03b2feb478d4f22578fedb94c90d0de3d85ca5e275a6bf93b8704",
+        "mixed/training.rgb": "743ecad0866bf05d48c4d6079ddecb279005fb2eeaff1958d9e1b315eca630a6",
+        "optimizer-starts.jsonl": "a68e91c33d4ec85efea9e0c676e6fed77406652c3699e304e0abad2871c4e8b8",
+        "pools/complex-3301.csv": "90d360d82af743c352a33fdfcd37ae4f12550c2cc33f2d403f861af45b3740ad",
+        "pools/complex-3319.csv": "87a55b0a8401205d4d0166b5a92d98e729c5b63f991b3296d758fc60d39bf266",
+        "pools/complex-3337.csv": "8d484e1701cb4ec71e93e4463852b5ebe28276c6871056b8882a14a871a29e2a",
+        "pools/room-3301.csv": "467d89aefa58a4035afc92bc8ebad410d1b64260d46b325b105722ec3cc8a5f0",
+        "pools/room-3319.csv": "c9d14258fddb18b8e71552d662800671df4cb1b50e0fbe2cd2eca84d884c300b",
+        "pools/room-3337.csv": "d0b05d755f0f065493659f1e90bd26500a2e2c45c26e267dee9b355773de39bb",
+        "targets/e33-complex-seven.rgb": "e7fdc199061c9b09755f792687bdc922008341ce84cf986df8b181e7d9e18039",
+        "targets/e33-room-seven.rgb": "71ea8f5ea82ae24b83286d202f9454ff157270779c28c65588b37867d6614f5e"
+      },
+      "sha256": "85631a76e9cf99b16e84ec3bd29296196526f3673b407a188681f4c7e42c09b0"
+    }
+  },
+  "schema": 1,
+  "source": "157f026cc7e1e31a0022bc033cefb64ff16417a7"
+}
