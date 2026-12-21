@@ -1,0 +1,13 @@
+case,backend,checkpoint_s,status,incumbent_F,terminal_carry_forward_F
+OR-double-spot-color-live,O0,60,not_reached_early_stop,,1.4361207338945142e-08
+OR-double-spot-color-live,O0,120,not_reached_early_stop,,1.4361207338945142e-08
+OR-double-spot-color-live,O0,300,not_reached_early_stop,,1.4361207338945142e-08
+OR-room-color-48D-live,O0,60,reached,0.025403917873520802,
+OR-room-color-48D-live,O0,120,reached,1.7370832645462898E-10,
+OR-room-color-48D-live,O0,300,not_reached_early_stop,,3.28690840278858e-11
+OR-double-spot-color-live,O1,60,not_reached_early_stop,,2.6775344046484642e-08
+OR-double-spot-color-live,O1,120,not_reached_early_stop,,2.6775344046484642e-08
+OR-double-spot-color-live,O1,300,not_reached_early_stop,,2.6775344046484642e-08
+OR-room-color-48D-live,O1,60,reached,0.025403931528297001,
+OR-room-color-48D-live,O1,120,reached,1.7173549005777654E-10,
+OR-room-color-48D-live,O1,300,not_reached_early_stop,,3.0030805079388515e-11

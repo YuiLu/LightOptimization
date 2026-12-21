@@ -5,6 +5,9 @@ import unittest
 import numpy as np
 
 from blackbox_e37_o_preflight import CHANNELS, compare
+from blackbox_e37_o_first_model import model_delta
+from blackbox_e37_o_point_parity import POINT_FAIL
+from blackbox_e37_o_slot_parity import verified_prefix
 from blackbox_e37_o_support import joint_count, match_bottleneck, pose_hash
 
 
@@ -70,6 +73,35 @@ class NativeGateTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             compare(b'', b'', b'')
 
+
+class RepairGateTests(unittest.TestCase):
+    @staticmethod
+    def valid_ledger():
+        comparisons = ('cross-raw', 'cross-atlas', 'same-raw-p1', 'same-raw-p2',
+                       'same-atlas-p1', 'same-atlas-p2', 'observer-p1')
+        return [dict(case=case, comparison=comparison, workers='4', count='62',
+                     exact_frames='62', repeat_gate_pass='62', cols='28', exact_columns='28',
+                     changed_order='0', changed_layout='0', gram_max_abs='0', gradient_max_abs='0')
+                for case in POINT_FAIL for comparison in comparisons]
+
+    def test_repair_requires_both_fixed_native_paths(self):
+        rs = self.valid_ledger()
+        self.assertTrue(verified_prefix(rs))
+        self.assertFalse(verified_prefix(rs[:-1]))
+        self.assertFalse(verified_prefix(rs[:-1]+rs[:1]))
+
+    def test_numeric_image_pass_cannot_override_model_or_slot_drift(self):
+        for field, value in (('exact_frames','61'),('exact_columns','27'),('changed_order','1'),
+                             ('changed_layout','1'),('gram_max_abs','1e-11'),('gradient_max_abs','1e-11')):
+            rows = self.valid_ledger()
+            rows[5][field] = value
+            self.assertFalse(verified_prefix(rows), field)
+
+    def test_elementwise_model_tolerance_and_nan(self):
+        self.assertEqual(model_delta('0;1', '1.01e-10;1.0000001')[1], 1)
+        self.assertEqual(model_delta('0;1', '1e-10;1.0000001')[1], 0)
+        with self.assertRaises(ValueError):
+            model_delta('nan;0', '0;0')
 
 if __name__ == '__main__':
     unittest.main()

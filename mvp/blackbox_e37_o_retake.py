@@ -25,13 +25,13 @@ def main(args):
     import blackbox_e32c as c
     from blackbox_e36c_trials import relative_metrics, display
     from blackbox_e36c_native import scale
-    parity = work/'point-parity-blind'
+    parity = work/('p0r-aligned-point' if args.aligned_point else 'point-parity-blind')
     target_archive, _ = published_arc('independent-evaluator.zip')
     base = 'docs/blackbox-e32-c'
     e32_file = git('show', f'{CANDIDATE}:{base}/frozen-inputs.zip')
     if sha(e32_file) != json.loads(git('show', f'{CANDIDATE}:{base}/manifest.json'))['archives']['frozen-inputs.zip']['sha256']:
         raise ValueError('E32 frozen evaluator archive mismatch')
-    source = work/'endpoint-evaluator'
+    source = work/('p0r-aligned-endpoints' if args.aligned_point else 'endpoint-evaluator')
     hdr, tasks, design, index = {}, [], [], {}
     with target_archive, zipfile.ZipFile(io.BytesIO(e32_file)) as e32:
         for a in load(parity/'protocol.json')['tasks']:
@@ -52,8 +52,10 @@ def main(args):
             pack = [target, *(held[j:j+CHANNELS*4] for j in range(0,len(held),CHANNELS*4))]
             hdr[case] = np.array([frames(x) for x in pack])
             index[case] = [sha(x) for x in pack]
-            for b in RUNS:
-                raw = load(parity/f'point-parity-{b}'/a['id']/'result.json')
+            backends = ('O0','O1','O0-repeat') if args.aligned_point else RUNS
+            for b in backends:
+                run = b if args.aligned_point else f'point-parity-{b}'
+                raw = load(parity/run/a['id']/'result.json')
                 for label in ('initial','final'):
                     task = dict(id=f"{a['id']}-{b}-{label}", case_id=case, scene=a['scene'], scene_hash=a['scene_hash'],
                                 k=a['k'], views=list(VIEWS), rig=raw[label])
@@ -99,4 +101,5 @@ if __name__ == '__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--work',type=Path,default=WORK)
     p.add_argument('--unity',type=Path,default=UNITY)
+    p.add_argument('--aligned-point',action='store_true',help='retake aligned Point parity endpoints without fitting held-out views')
     main(p.parse_args())
