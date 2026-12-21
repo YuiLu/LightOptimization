@@ -1,0 +1,114 @@
+{
+  "archives": {
+    "independent-evaluator.zip": "63d8d06829bf044b6fac8309819654b6a3145f0d1ec025b094a02cec205283ea",
+    "native-receipts.zip": "3a06d4b9d2e5e61802d4c4e47be4a0b92cb66f2efcdc23b7624bcdfe09a85d37",
+    "optimizer-blind-handoff.zip": "8c72766828bf199866f009e1aa52fefea6068288dad38e54c4cdb7fd19cb84d4"
+  },
+  "cases": {
+    "complex512-3301": {
+      "count": 512,
+      "gt": "e33-complex-seven",
+      "gt_rig_sha256": "8844951f8fc9039778c5cb8b273e35890073a36af358827d2018d7e1096025bc",
+      "held_out": [
+        3,
+        4
+      ],
+      "natural": true,
+      "scene": "complex",
+      "seed": 3301,
+      "source": "E36-C retained native dictionary and A0",
+      "train": [
+        0
+      ]
+    },
+    "complex512-3337": {
+      "count": 512,
+      "gt": "e33-complex-seven",
+      "gt_rig_sha256": "8844951f8fc9039778c5cb8b273e35890073a36af358827d2018d7e1096025bc",
+      "held_out": [
+        3,
+        4
+      ],
+      "natural": true,
+      "scene": "complex",
+      "seed": 3337,
+      "source": "E36-C retained native dictionary and A0",
+      "train": [
+        0
+      ]
+    },
+    "complex512-3359": {
+      "count": 512,
+      "gt": "e33-complex-seven",
+      "gt_rig_sha256": "8844951f8fc9039778c5cb8b273e35890073a36af358827d2018d7e1096025bc",
+      "held_out": [
+        3,
+        4
+      ],
+      "natural": true,
+      "scene": "complex",
+      "seed": 3359,
+      "source": "E36-C retained native dictionary and A0",
+      "train": [
+        0
+      ]
+    },
+    "room256-3301": {
+      "count": 256,
+      "gt": "e33-room-seven",
+      "gt_rig_sha256": "c7a530cd0a8a1b403839471f7cd6223376ea51939e54d239f1739eb2222e85e9",
+      "held_out": [
+        3,
+        4
+      ],
+      "natural": true,
+      "scene": "room",
+      "seed": 3301,
+      "source": "new U256 via frozen E36-C FreeSequence, native S0; no oracle positions",
+      "train": [
+        0
+      ]
+    },
+    "room256-3319": {
+      "count": 256,
+      "gt": "e33-room-seven",
+      "gt_rig_sha256": "c7a530cd0a8a1b403839471f7cd6223376ea51939e54d239f1739eb2222e85e9",
+      "held_out": [
+        3,
+        4
+      ],
+      "natural": true,
+      "scene": "room",
+      "seed": 3319,
+      "source": "E36-C retained native dictionary and A0",
+      "train": [
+        0
+      ]
+    },
+    "room256-3337": {
+      "count": 256,
+      "gt": "e33-room-seven",
+      "gt_rig_sha256": "c7a530cd0a8a1b403839471f7cd6223376ea51939e54d239f1739eb2222e85e9",
+      "held_out": [
+        3,
+        4
+      ],
+      "natural": true,
+      "scene": "room",
+      "seed": 3337,
+      "source": "new U256 via frozen E36-C FreeSequence, native S0; no oracle positions",
+      "train": [
+        0
+      ]
+    }
+  },
+  "consumed": {
+    "dictionaries/A-dictionaries/complex512-3301/pool.csv": "90d360d82af743c352a33fdfcd37ae4f12550c2cc33f2d403f861af45b3740ad",
+    "dictionaries/A-dictionaries/complex512-3337/pool.csv": "8d484e1701cb4ec71e93e4463852b5ebe28276c6871056b8882a14a871a29e2a",
+    "dictionaries/A-dictionaries/complex512-3359/pool.csv": "10f43018d28a373118b5d964a7bff301f07353666f992e8a4c4819452a127155",
+    "dictionaries/A-dictionaries/room256-3319/pool.csv": "c9d14258fddb18b8e71552d662800671df4cb1b50e0fbe2cd2eca84d884c300b",
+    "gt.json": "3d2f2587b0fbf7b2976a5d3bfdfe23ed37ba082d36ae64245a604e86c39a1f33",
+    "l0-replay.json": "7392c2e37156aa459b397a3b14af4782dd7047cfcb318210ec97b54feabf0870"
+  },
+  "reference": "0b04f0d2e565dde982a57d5bfba652fe8a9f099b"
+}

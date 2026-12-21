@@ -1,0 +1,22 @@
+{
+  "backend_alias": false,
+  "change_default": false,
+  "execution": {
+    "comparisons": 48,
+    "entire_protocol": "blocked",
+    "native_gt": "completed_pass",
+    "point_native_arms_completed": 12,
+    "runtime_parity": "completed_fail",
+    "runtime_parity_pairs": 4,
+    "runtime_parity_pairs_passed": 0,
+    "same_binary_repeat_pairs": 4,
+    "same_binary_repeat_pairs_passed": 2
+  },
+  "independent_confirmation": "not_triggered",
+  "mechanism": {
+    "identifiability": "not_evaluated",
+    "local_recovery": "not_evaluated",
+    "support": "offline archive only"
+  },
+  "physical_promotion": "not_evaluated"
+}

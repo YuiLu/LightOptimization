@@ -11,6 +11,7 @@ Unity 插件用**场景自身渲染的最终 RGB**优化可编辑的 3D 灯具�
 - E23–E24 的原生有限差分、有效可见性与扰动尺度对照见 [E23](docs/blackbox-e23/README.md) 和 [E24](docs/blackbox-e24/README.md)。
 - E28 的方向消融、自适应探索、Spot、独立 GT 及分阶段台账见 [E28 实验报告](docs/blackbox-e28/README.md)。
 - E36-O 的解锁顺序、Hard 阴影方向列、停滞正交探测和低秩尺度试验见 [E36-O 实验报告](docs/blackbox-e36-o/README.md)。
+- E37-O 的基线兼容性阻断、复拍与历史候选覆盖见 [E37-O 部分报告](docs/blackbox-e37-o/README.md)。
 
 | 路径 | 内容 |
 |---|---|

@@ -1,0 +1,98 @@
+stage,arm,status,reason
+P0-R-GT,room-v0,completed_pass,repeat_compatibility_only
+P0-R-GT,room-v3,completed_pass,repeat_compatibility_only
+P0-R-GT,room-v4,completed_pass,repeat_compatibility_only
+P0-R-GT,complex-v0,completed_pass,repeat_compatibility_only
+P0-R-GT,complex-v3,completed_pass,repeat_compatibility_only
+P0-R-GT,complex-v4,completed_pass,repeat_compatibility_only
+P0-R-Point-parity,room-near2-1109-C1,completed_fail,first_frame_match;exact_j_columns;numeric_gram;proposals_match;final_hash_match
+P0-R-Point-parity,complex-free2-1109-C1,completed_fail,first_frame_match;exact_j_columns;numeric_gram;proposals_match
+P0-R-Point-parity,room256-3319-A0,completed_fail,first_frame_match;exact_j_columns;numeric_gram;numeric_gradient;proposals_match;final_hash_match;final_F_match;stop_count_match
+P0-R-Point-parity,complex512-3337-A0,completed_fail,first_frame_match;exact_j_columns;numeric_gram;proposals_match;final_hash_match;final_F_match;stop_count_match
+P0-R-Point-repeat,room-near2-1109-C1,completed_pass,strict_parity_passed
+P0-R-Point-repeat,complex-free2-1109-C1,completed_pass,strict_parity_passed
+P0-R-Point-repeat,room256-3319-A0,completed_fail,first_frame_match;exact_j_columns;numeric_gram;numeric_gradient;proposals_match;final_hash_match;final_F_match;stop_count_match
+P0-R-Point-repeat,complex512-3337-A0,completed_fail,first_frame_match;exact_j_columns;numeric_gram;proposals_match;final_hash_match;final_F_match;stop_count_match
+P0-R-Point-physical,room-near2-1109-C1-O0,completed_pass,physical_recovery
+P0-R-Point-physical,complex-free2-1109-C1-O0,completed_pass,physical_recovery
+P0-R-Point-physical,room256-3319-A0-O0,completed_fail,loss_down_no_physical_recovery
+P0-R-Point-physical,complex512-3337-A0-O0,completed_fail,loss_down_no_physical_recovery
+P0-R-Point-physical,room-near2-1109-C1-O1,completed_pass,physical_recovery
+P0-R-Point-physical,complex-free2-1109-C1-O1,completed_pass,physical_recovery
+P0-R-Point-physical,room256-3319-A0-O1,completed_fail,loss_down_no_physical_recovery
+P0-R-Point-physical,complex512-3337-A0-O1,completed_fail,loss_down_no_physical_recovery
+P0-R-Point-physical,room-near2-1109-C1-O0-control,completed_pass,physical_recovery
+P0-R-Point-physical,complex-free2-1109-C1-O0-control,completed_pass,physical_recovery
+P0-R-Point-physical,room256-3319-A0-O0-control,completed_fail,loss_down_no_physical_recovery
+P0-R-Point-physical,complex512-3337-A0-O0-control,completed_fail,loss_down_no_physical_recovery
+P0-R,Spot-C3A-compatibility,blocked,Point compatibility failed first; Spot controls not run
+P0-R,Inside-Stage-3433,blocked,historical repeatability issue unresolved; no replacement seed
+P0-A-GT,room-gt,completed_pass,exact GT render control from P0-R; no online recovery
+P0-A-GT,complex-gt,completed_pass,exact GT render control from P0-R; no online recovery
+P0-A,room256-3319-N1-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3319-N1-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3319-N2-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3319-N2-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3319-N3-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3319-N3-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3319-N4-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3319-N4-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3319-N5-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3319-N5-O1,blocked,strict P0-R not established; no main optimization run
+P0-A-inputs,room256-3301,blocked,room seeds preselected; complete original native U256 + S0 not frozen
+P0-A,room256-3301-N1-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3301-N1-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3301-N2-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3301-N2-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3301-N3-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3301-N3-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3301-N4-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3301-N4-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3301-N5-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3301-N5-O1,blocked,strict P0-R not established; no main optimization run
+P0-A-inputs,room256-3337,blocked,room seeds preselected; complete original native U256 + S0 not frozen
+P0-A,room256-3337-N1-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3337-N1-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3337-N2-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3337-N2-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3337-N3-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3337-N3-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3337-N4-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3337-N4-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3337-N5-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,room256-3337-N5-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N1-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N1-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N2-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N2-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N3-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N3-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N4-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N4-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N5-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3301-N5-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N1-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N1-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N2-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N2-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N3-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N3-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N4-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N4-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N5-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3337-N5-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N1-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N1-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N2-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N2-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N3-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N3-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N4-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N4-O1,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N5-O0,blocked,strict P0-R not established; no main optimization run
+P0-A,complex512-3359-N5-O1,blocked,strict P0-R not established; no main optimization run
+P0-A-conditional,10cm-conditional-extension,not_triggered,cannot evaluate trigger because main N1 not run
+P0-B,point-and-spot-fixed-states,blocked,no spectrum/probe or matched continuation after compatibility blocker
+P0-C,V1-V3-crossover,blocked,compatibility and legal matched starts not established
+P1,Spot-and-mixed-controls,blocked,native Spot parity/recovery not run
+promotion,independent-confirmation,not_triggered,no demonstrated eligible new solver
