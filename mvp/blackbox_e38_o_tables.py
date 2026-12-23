@@ -61,8 +61,21 @@ def compile_native():
     for row in table('parity'):
         writes.append(dict(group='parity-'+row['host'],id=row['case'],status=row['status'],source='parity.csv',
                            criterion=row.get('pair') or row['reference']))
-    for ident in ['OR-double-spot-color-live','OR-room-color-48D-live','U-A-35001-B-U0','U-35017-B-U0']:
-        writes.append(dict(group='P1-S',id=ident,status='blocked',criterion='Original full E32-O target hashes unavailable. Local repeat audited separately'))
+    spot=table('spot-pairs') if (DOC/'spot-pairs.csv').exists() else []
+    if spot:
+        for item in spot:
+            writes.append(dict(group='P1-S',id=item['case'],status='completed_pass' if item['passed']=='True' else 'completed_fail',
+                           criterion='common-host first model and trajectory parity',source='spot-pairs.csv'))
+        for item in table('spot-runs'):
+            writes.append(dict(group='P1-S-'+item['run'],id=item['case'],target=item['full_target_sha'],
+                           status='completed_pass' if item['recovery']=='True' else 'completed_fail',
+                           criterion='same-type physical recovery',source='spot-runs.csv'))
+        for item in table('spot-transfer'):
+            writes.append(dict(group='spot-original',id=item['id'],status='completed_pass' if item['exact']=='True' else 'completed_fail',
+                           criterion='original full historical target SHA-256',target=item['actual_sha256'],source='spot-transfer.csv'))
+    else:
+        for ident in ['OR-double-spot-color-live','OR-room-color-48D-live','U-A-35001-B-U0','U-35017-B-U0']:
+            writes.append(dict(group='P1-S',id=ident,status='pending',criterion='verify full Spot targets and run paired controls'))
     for t in table('spot-recapture'):
         writes.append(dict(group='spot-input-audit',id=t['id'],status='completed_pass' if t['exact']=='True' else 'completed_fail',
                       criterion='full historical target byte identity',source='spot-recapture.csv',target=t.get('actual_sha256')))
@@ -82,13 +95,16 @@ def compile_native():
     for path in ['replication','ablations','paired-90']:
         p=DOC/'autolight'/(path+'.csv')
         if p.exists():
-            writes.extend(dict(group=path,id=t['id'],status=t['status'],source='autolight/'+path+'.csv')
+            writes.extend(dict(group=path,id=t['id'],status='out_of_scope' if t.get('target')=='generated' else t['status'],source='autolight/'+path+'.csv')
                           for t in table('autolight/'+path))
     csv_out('manifest-status.csv',writes)
     deployed=[r for r in table('autolight/paired-90') if r.get('opened')=='True']
     valid=[r for r in deployed if r['status']=='measured' and r['legal']=='True']
     gates=dict(default='E31',development_only=True,replication='partial',source='protocol.json',
-        point_compatible=True,spot='blocked',physical={'promote':False,'N3_passes':sum(r['final'] for r in counts
+        point_compatible=True,spot='evaluated' if spot else 'pending',
+        spot_pairs=len(spot),spot_exact=sum(t['passed']=='True' for t in spot),
+        project_scope='paired Unity comparisons; author scenes and generated targets excluded',
+        physical={'promote':False,'N3_passes':sum(r['final'] for r in counts
             if r['condition']=='N3' and r['group']=='A-O0'),'new_N3_mechanism':None},
         design='deferred_by_user',confirmation='not_triggered',X=('evaluated' if len(deployed)==90 else 'blocked'),
         X_arms=len(deployed),X_valid=len(valid),route_winner=None,

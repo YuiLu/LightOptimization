@@ -2,6 +2,8 @@
 
 ## 证据范围
 
+以下记录初版方案的实现检查与原始缺项。当前结论以[相同 Unity 条件下的路线比较](project-comparison.md)为准。生成图与复现原论文数据已移出项目目标，历史表中 32 个缺项原样保存。
+
 [来源记录](source-lock.json) 给出检索时间、作者页面固定提交与检索式。依据 [Zeng 等，AutoLight v1](https://arxiv.org/html/2612.12511v1) 独立实现。复查时[作者公开快照](https://github.com/zengyf131/autolight_webpage/tree/23fe8d839aa135a2eea5521cb4cd1a1d89d659e3) 提供演示与论文，未找到可核验的上游求解器、原工程和对应 GT，故无上游运行命令或官方复跑结果。[公式索引](implementation-map.csv) 标明每项代码和证据。
 
 Unity 2022.3.62f3c1、PyTorch 2.1.2+cu118、RTX 4070 Ti SUPER。用 Complex、Room、Classroom、Cornell 的独立副本，主视角按 4/2/1/1 分配，局部灯数按 9、9、12、14、11、19、9、12 生成。每个 GT 另设两台未参与拟合的相机。未将原七白灯或候选 S0 送入这组搜索。原始目标、原场景和按附录 B 处理多种输入的获授权生成模型缺失，8 个生成主任务和 24 个生成消融均阻断。生成目标的 μ 对比亦缺。通用模型组另行暂缓。

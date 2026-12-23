@@ -62,7 +62,10 @@ def setup():
             for member in overlays.namelist():
                 restore(member,overlays.read(member))
         if not (SEED/'Library/PackageCache').exists():
-            shutil.copytree(W/'native-assets/Library/PackageCache',SEED/'Library/PackageCache')
+            from blackbox_e38_o_workspace import P, MASTER
+            cache=next((d/'Library/PackageCache' for d in (P,MASTER) if (d/'Library/PackageCache').is_dir()),None)
+            if cache:
+                shutil.copytree(cache,SEED/'Library/PackageCache')
     for rel,expected in (source['source']|source['supplemented_assets']).items():
         if sha((SEED/rel).read_bytes())!=expected:
             raise ValueError('E32-O frozen project mismatch: '+rel)

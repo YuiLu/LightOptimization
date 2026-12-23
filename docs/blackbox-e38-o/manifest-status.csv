@@ -131,10 +131,24 @@ parity-C,complex512-3301-N1,completed_pass,C,,,,,,,parity.csv
 parity-C,complex512-3337-N3,completed_pass,C,,,,,,,parity.csv
 parity-C,room256-3301-N1,completed_pass,C,,,,,,,parity.csv
 parity-C,room256-3337-N3,completed_pass,C,,,,,,,parity.csv
-P1-S,OR-double-spot-color-live,blocked,Original full E32-O target hashes unavailable. Local repeat audited separately,,,,,,,
-P1-S,OR-room-color-48D-live,blocked,Original full E32-O target hashes unavailable. Local repeat audited separately,,,,,,,
-P1-S,U-A-35001-B-U0,blocked,Original full E32-O target hashes unavailable. Local repeat audited separately,,,,,,,
-P1-S,U-35017-B-U0,blocked,Original full E32-O target hashes unavailable. Local repeat audited separately,,,,,,,
+P1-S,OR-double-spot-color-live,completed_pass,common-host first model and trajectory parity,,,,,,,spot-pairs.csv
+P1-S,OR-room-color-48D-live,completed_pass,common-host first model and trajectory parity,,,,,,,spot-pairs.csv
+P1-S,U-A-35001-B-U0,completed_pass,common-host first model and trajectory parity,,,,,,,spot-pairs.csv
+P1-S,U-35017-B-U0,completed_pass,common-host first model and trajectory parity,,,,,,,spot-pairs.csv
+P1-S-O0,OR-double-spot-color-live,completed_pass,same-type physical recovery,,,,1d161ee63e35e9389ecd199b401dc3fba153c9164d61aaf55c5d79aa998230ca,,,spot-runs.csv
+P1-S-O1,OR-double-spot-color-live,completed_pass,same-type physical recovery,,,,1d161ee63e35e9389ecd199b401dc3fba153c9164d61aaf55c5d79aa998230ca,,,spot-runs.csv
+P1-S-E36-U0,OR-double-spot-color-live,completed_pass,same-type physical recovery,,,,1d161ee63e35e9389ecd199b401dc3fba153c9164d61aaf55c5d79aa998230ca,,,spot-runs.csv
+P1-S-O0,OR-room-color-48D-live,completed_pass,same-type physical recovery,,,,7f48b78f6a6d1ebbdc9e52b77ea5293790b90284faa89475aada831cbca93017,,,spot-runs.csv
+P1-S-O1,OR-room-color-48D-live,completed_pass,same-type physical recovery,,,,7f48b78f6a6d1ebbdc9e52b77ea5293790b90284faa89475aada831cbca93017,,,spot-runs.csv
+P1-S-E36-U0,OR-room-color-48D-live,completed_pass,same-type physical recovery,,,,7f48b78f6a6d1ebbdc9e52b77ea5293790b90284faa89475aada831cbca93017,,,spot-runs.csv
+P1-S-O0,U-A-35001-B-U0,completed_fail,same-type physical recovery,,,,6b9d3942a65e0d8f1b7e75b0a124aaca76060bf5cf80ccd3eded328d656c0a2e,,,spot-runs.csv
+P1-S-O1,U-A-35001-B-U0,completed_fail,same-type physical recovery,,,,6b9d3942a65e0d8f1b7e75b0a124aaca76060bf5cf80ccd3eded328d656c0a2e,,,spot-runs.csv
+P1-S-E36-U0,U-A-35001-B-U0,completed_fail,same-type physical recovery,,,,6b9d3942a65e0d8f1b7e75b0a124aaca76060bf5cf80ccd3eded328d656c0a2e,,,spot-runs.csv
+P1-S-O0,U-35017-B-U0,completed_fail,same-type physical recovery,,,,9b5f8a948a731a97516c6bf1b12d2d5fa2c8c0dc5b0cb85f8d553b094f2be709,,,spot-runs.csv
+P1-S-O1,U-35017-B-U0,completed_fail,same-type physical recovery,,,,9b5f8a948a731a97516c6bf1b12d2d5fa2c8c0dc5b0cb85f8d553b094f2be709,,,spot-runs.csv
+P1-S-E36-U0,U-35017-B-U0,completed_fail,same-type physical recovery,,,,9b5f8a948a731a97516c6bf1b12d2d5fa2c8c0dc5b0cb85f8d553b094f2be709,,,spot-runs.csv
+spot-original,OR-double-spot-color-live,completed_pass,original full historical target SHA-256,,,,1d161ee63e35e9389ecd199b401dc3fba153c9164d61aaf55c5d79aa998230ca,,,spot-transfer.csv
+spot-original,OR-room-color-48D-live,completed_pass,original full historical target SHA-256,,,,7f48b78f6a6d1ebbdc9e52b77ea5293790b90284faa89475aada831cbca93017,,,spot-transfer.csv
 spot-input-audit,OR-double-spot-color-live,completed_fail,full historical target byte identity,,,,781242acbbde7e73cf86c77eb77b6d09c95f0f5ca8457f3cbe94927833242148,,,spot-recapture.csv
 spot-input-audit,OR-room-color-48D-live,completed_fail,full historical target byte identity,,,,d5cd73a4b4370934143f4a10c30c5e7d6b95ffea05054c1130b0625e84cc9bb1,,,spot-recapture.csv
 isolation,3433,blocked,isolated,,,,,,,
@@ -183,93 +197,93 @@ P1-M,complex-x3-M1,deferred_by_user,User deferred the general model group includ
 P1-M,complex-x3-M2,deferred_by_user,User deferred the general model group including its shared controls,,,,,,,
 P1-M,complex-x3-M3,deferred_by_user,User deferred the general model group including its shared controls,,,,,,,
 replication,complex-0-gt-xi3-phi4,measured,,,,,,,,autolight/replication.csv
-replication,complex-0-generated-xi3-phi4,blocked,,,,,,,,autolight/replication.csv
+replication,complex-0-generated-xi3-phi4,out_of_scope,,,,,,,,autolight/replication.csv
 replication,complex-1-gt-xi3-phi4,measured_eta_undefined,,,,,,,,autolight/replication.csv
-replication,complex-1-generated-xi3-phi4,blocked,,,,,,,,autolight/replication.csv
+replication,complex-1-generated-xi3-phi4,out_of_scope,,,,,,,,autolight/replication.csv
 replication,complex-2-gt-xi3-phi4,measured,,,,,,,,autolight/replication.csv
-replication,complex-2-generated-xi3-phi4,blocked,,,,,,,,autolight/replication.csv
+replication,complex-2-generated-xi3-phi4,out_of_scope,,,,,,,,autolight/replication.csv
 replication,complex-5-gt-xi3-phi4,measured,,,,,,,,autolight/replication.csv
-replication,complex-5-generated-xi3-phi4,blocked,,,,,,,,autolight/replication.csv
+replication,complex-5-generated-xi3-phi4,out_of_scope,,,,,,,,autolight/replication.csv
 replication,room-0-gt-xi3-phi4,measured_eta_undefined,,,,,,,,autolight/replication.csv
-replication,room-0-generated-xi3-phi4,blocked,,,,,,,,autolight/replication.csv
+replication,room-0-generated-xi3-phi4,out_of_scope,,,,,,,,autolight/replication.csv
 replication,room-1-gt-xi3-phi4,measured_eta_undefined,,,,,,,,autolight/replication.csv
-replication,room-1-generated-xi3-phi4,blocked,,,,,,,,autolight/replication.csv
+replication,room-1-generated-xi3-phi4,out_of_scope,,,,,,,,autolight/replication.csv
 replication,classroom-0-gt-xi3-phi4,measured_eta_undefined,,,,,,,,autolight/replication.csv
-replication,classroom-0-generated-xi3-phi4,blocked,,,,,,,,autolight/replication.csv
+replication,classroom-0-generated-xi3-phi4,out_of_scope,,,,,,,,autolight/replication.csv
 replication,cornell-0-gt-xi3-phi4,measured,,,,,,,,autolight/replication.csv
-replication,cornell-0-generated-xi3-phi4,blocked,,,,,,,,autolight/replication.csv
+replication,cornell-0-generated-xi3-phi4,out_of_scope,,,,,,,,autolight/replication.csv
 ablations,complex-0-gt-xi1-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-0-gt-xi2-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-0-gt-xi4-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-0-gt-xi3-phi2,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-0-gt-xi3-phi8,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-0-gt-xi3-phioff,measured,,,,,,,,autolight/ablations.csv
-ablations,complex-0-generated-xi3-phi2,blocked,,,,,,,,autolight/ablations.csv
-ablations,complex-0-generated-xi3-phi8,blocked,,,,,,,,autolight/ablations.csv
-ablations,complex-0-generated-xi3-phioff,blocked,,,,,,,,autolight/ablations.csv
+ablations,complex-0-generated-xi3-phi2,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,complex-0-generated-xi3-phi8,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,complex-0-generated-xi3-phioff,out_of_scope,,,,,,,,autolight/ablations.csv
 ablations,complex-1-gt-xi1-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,complex-1-gt-xi2-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,complex-1-gt-xi4-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,complex-1-gt-xi3-phi2,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,complex-1-gt-xi3-phi8,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,complex-1-gt-xi3-phioff,measured_eta_undefined,,,,,,,,autolight/ablations.csv
-ablations,complex-1-generated-xi3-phi2,blocked,,,,,,,,autolight/ablations.csv
-ablations,complex-1-generated-xi3-phi8,blocked,,,,,,,,autolight/ablations.csv
-ablations,complex-1-generated-xi3-phioff,blocked,,,,,,,,autolight/ablations.csv
+ablations,complex-1-generated-xi3-phi2,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,complex-1-generated-xi3-phi8,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,complex-1-generated-xi3-phioff,out_of_scope,,,,,,,,autolight/ablations.csv
 ablations,complex-2-gt-xi1-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-2-gt-xi2-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-2-gt-xi4-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-2-gt-xi3-phi2,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-2-gt-xi3-phi8,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-2-gt-xi3-phioff,measured,,,,,,,,autolight/ablations.csv
-ablations,complex-2-generated-xi3-phi2,blocked,,,,,,,,autolight/ablations.csv
-ablations,complex-2-generated-xi3-phi8,blocked,,,,,,,,autolight/ablations.csv
-ablations,complex-2-generated-xi3-phioff,blocked,,,,,,,,autolight/ablations.csv
+ablations,complex-2-generated-xi3-phi2,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,complex-2-generated-xi3-phi8,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,complex-2-generated-xi3-phioff,out_of_scope,,,,,,,,autolight/ablations.csv
 ablations,complex-5-gt-xi1-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-5-gt-xi2-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-5-gt-xi4-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-5-gt-xi3-phi2,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-5-gt-xi3-phi8,measured,,,,,,,,autolight/ablations.csv
 ablations,complex-5-gt-xi3-phioff,measured,,,,,,,,autolight/ablations.csv
-ablations,complex-5-generated-xi3-phi2,blocked,,,,,,,,autolight/ablations.csv
-ablations,complex-5-generated-xi3-phi8,blocked,,,,,,,,autolight/ablations.csv
-ablations,complex-5-generated-xi3-phioff,blocked,,,,,,,,autolight/ablations.csv
+ablations,complex-5-generated-xi3-phi2,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,complex-5-generated-xi3-phi8,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,complex-5-generated-xi3-phioff,out_of_scope,,,,,,,,autolight/ablations.csv
 ablations,room-0-gt-xi1-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-0-gt-xi2-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-0-gt-xi4-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-0-gt-xi3-phi2,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-0-gt-xi3-phi8,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-0-gt-xi3-phioff,measured_eta_undefined,,,,,,,,autolight/ablations.csv
-ablations,room-0-generated-xi3-phi2,blocked,,,,,,,,autolight/ablations.csv
-ablations,room-0-generated-xi3-phi8,blocked,,,,,,,,autolight/ablations.csv
-ablations,room-0-generated-xi3-phioff,blocked,,,,,,,,autolight/ablations.csv
+ablations,room-0-generated-xi3-phi2,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,room-0-generated-xi3-phi8,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,room-0-generated-xi3-phioff,out_of_scope,,,,,,,,autolight/ablations.csv
 ablations,room-1-gt-xi1-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-1-gt-xi2-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-1-gt-xi4-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-1-gt-xi3-phi2,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-1-gt-xi3-phi8,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,room-1-gt-xi3-phioff,measured_eta_undefined,,,,,,,,autolight/ablations.csv
-ablations,room-1-generated-xi3-phi2,blocked,,,,,,,,autolight/ablations.csv
-ablations,room-1-generated-xi3-phi8,blocked,,,,,,,,autolight/ablations.csv
-ablations,room-1-generated-xi3-phioff,blocked,,,,,,,,autolight/ablations.csv
+ablations,room-1-generated-xi3-phi2,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,room-1-generated-xi3-phi8,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,room-1-generated-xi3-phioff,out_of_scope,,,,,,,,autolight/ablations.csv
 ablations,classroom-0-gt-xi1-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,classroom-0-gt-xi2-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,classroom-0-gt-xi4-phi4,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,classroom-0-gt-xi3-phi2,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,classroom-0-gt-xi3-phi8,measured_eta_undefined,,,,,,,,autolight/ablations.csv
 ablations,classroom-0-gt-xi3-phioff,measured_eta_undefined,,,,,,,,autolight/ablations.csv
-ablations,classroom-0-generated-xi3-phi2,blocked,,,,,,,,autolight/ablations.csv
-ablations,classroom-0-generated-xi3-phi8,blocked,,,,,,,,autolight/ablations.csv
-ablations,classroom-0-generated-xi3-phioff,blocked,,,,,,,,autolight/ablations.csv
+ablations,classroom-0-generated-xi3-phi2,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,classroom-0-generated-xi3-phi8,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,classroom-0-generated-xi3-phioff,out_of_scope,,,,,,,,autolight/ablations.csv
 ablations,cornell-0-gt-xi1-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,cornell-0-gt-xi2-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,cornell-0-gt-xi4-phi4,measured,,,,,,,,autolight/ablations.csv
 ablations,cornell-0-gt-xi3-phi2,measured,,,,,,,,autolight/ablations.csv
 ablations,cornell-0-gt-xi3-phi8,measured,,,,,,,,autolight/ablations.csv
 ablations,cornell-0-gt-xi3-phioff,measured,,,,,,,,autolight/ablations.csv
-ablations,cornell-0-generated-xi3-phi2,blocked,,,,,,,,autolight/ablations.csv
-ablations,cornell-0-generated-xi3-phi8,blocked,,,,,,,,autolight/ablations.csv
-ablations,cornell-0-generated-xi3-phioff,blocked,,,,,,,,autolight/ablations.csv
+ablations,cornell-0-generated-xi3-phi2,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,cornell-0-generated-xi3-phi8,out_of_scope,,,,,,,,autolight/ablations.csv
+ablations,cornell-0-generated-xi3-phioff,out_of_scope,,,,,,,,autolight/ablations.csv
 paired-90,room-x1-AL-U1-AA,measured,,,,,,,,autolight/paired-90.csv
 paired-90,room-x1-AL-H1-AA,measured,,,,,,,,autolight/paired-90.csv
 paired-90,room-x1-AL-H3-AA,measured,,,,,,,,autolight/paired-90.csv

@@ -1,0 +1,5 @@
+case,exact_columns,columns,gt_ok,camera_equal,config_equal,center_equal,model_equal,columns_equal,trajectory_equal,counts_equal,final_equal,passed
+OR-double-spot-color-live,16,16,True,True,True,True,True,True,True,True,True,True
+OR-room-color-48D-live,48,48,True,True,True,True,True,True,True,True,True,True
+U-A-35001-B-U0,16,16,True,True,True,True,True,True,True,True,True,True
+U-35017-B-U0,48,48,True,True,True,True,True,True,True,True,True,True

@@ -5,19 +5,18 @@ import math
 import json
 import shutil
 import subprocess
-import sys
 import time
 from pathlib import Path
 
 import numpy as np
 import torch
 
-from blackbox_e38_o_lock import ROOT, DOC, W, UNITY, AL, K, pre, sha, write_frozen
+from blackbox_e38_o_lock import ROOT, DOC, W, UNITY, AL, K, sha, write_frozen
+from blackbox_e38_o_workspace import P as AP, assets, auto_editor
 from e38_autolight_proxy import (Rig, Proxy, Visibility, basis, unproject, eliminate, cube_directions,
                                  fit_basis, trilight, fog, fibonacci, display)
 
 A=W/'autolight'
-AP=A/'project'
 OUT=DOC/'autolight'
 HEIGHT,WIDTH=256,448
 LAYERS=((1.35,.52,0.,4.,0.,18.,.6),(.85,.85,1.,3.,.8,24.,.5))
@@ -50,21 +49,7 @@ def task(name,mode,**kw):
 
 
 def stage():
-    source=pre.WORK/'candidate-inputs/Light'
-    assets=W/'native-assets/Assets'
-    original=ROOT.parent/'LightOptimize/Assets'
-    for src,dest in [(assets,AP/'Assets'),(source/'Assets/LightingMvp',AP/'Assets/LightingMvp'),
-                     (original/'ClassroomScale',AP/'Assets/ClassroomScale'),
-                     (source/'Packages',AP/'Packages'),(source/'ProjectSettings',AP/'ProjectSettings'),
-                     (W/'native-assets/Library/PackageCache',AP/'Library/PackageCache')]:
-        if not dest.exists():
-            shutil.copytree(src,dest)
-    editor=ROOT/'mvp/E38AutoLight.cs'
-    if (AP/'Temp/UnityLockfile').exists():
-        raise RuntimeError('Isolated AL editor busy')
-    shutil.copyfile(editor,AP/'Assets/LightingMvp/Editor'/editor.name)
-    write_frozen(A/'assets.json',{str(p.relative_to(AP)):sha(p.read_bytes()) for p in (AP/'Assets').rglob('*')
-                 if p.is_file() and p.suffix in ('.bytes','.unity','.mat','.jpg','.png')})
+    write_frozen(A/'assets.json',assets())
     write_frozen(A/'views.json',dict(poses=POSES,k=dict(zip(AL,K)),bounds=BOUNDS,layers=LAYERS))
 
 
@@ -73,23 +58,25 @@ def launch(tag,tasks):
     write_frozen(job,dict(tasks=tasks))
     root=A/tag
     if not all((root/t['id']/'complete').exists() for t in tasks):
+        stage()
         num=len(list(A.glob('unity-'+tag+'-*.log')))
         log=A/f'unity-{tag}-{num}.log'
         print(tag,len(tasks),'native tasks',log,flush=True)
         start=time.perf_counter()
-        subprocess.run([str(UNITY),'-batchmode','-force-d3d11','-job-worker-count','4','-projectPath',str(AP),
-                        '-executeMethod','LightingMvp.Editor.NativeRecoveryExperiment.BatchE38AutoLight',
-                        '-e38Al',str(job),'-logFile',str(log)],check=True,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+        with auto_editor():
+            subprocess.run([str(UNITY),'-batchmode','-force-d3d11','-job-worker-count','4','-projectPath',str(AP),
+                            '-executeMethod','LightingMvp.Editor.NativeRecoveryExperiment.BatchE38AutoLight',
+                            '-e38Al',str(job),'-logFile',str(log)],check=True,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
         assert all((root/t['id']/'complete').is_file() for t in tasks)
         write_frozen(A/f'{tag}-time.json',dict(wall_s=time.perf_counter()-start,source=sha((ROOT/'mvp/E38AutoLight.cs').read_bytes()),
             binary={p.name:sha(p.read_bytes()) for p in (AP/'Library/ScriptAssemblies').glob('Assembly-CSharp*.dll')}))
     return root
 
 
-def geometry(name,n=10000,side=32):
+def geometry(name,n=10000,side=32,*,verify_mesh=None):
     from embreex.rtcore_scene import EmbreeScene
     from embreex.mesh_construction import TriangleMesh
-    path=A/'geometry'/name
+    path=(A/'geometry' if verify_mesh is None else verify_mesh)/name
     meta=read(path/'meta.json')
     scene=EmbreeScene()
     triangles=np.fromfile(path/'triangles.f32','<f4').reshape(-1,3,3)
@@ -107,6 +94,8 @@ def geometry(name,n=10000,side=32):
     valid=(result['primID']>=0)&(depth<meta['far'])
     depth[~valid]=0
     pts=unproject(depth.reshape(HEIGHT,WIDTH),k,world).reshape(-1,3)
+    if verify_mesh is not None:
+        return dict(x=pts,eye=eye,depth=depth)
     normal=result['Ng'].astype(float)
     normal/=np.maximum(np.linalg.norm(normal,axis=1,keepdims=True),1e-9)
     normal[(normal*rays).sum(1)>0]*=-1

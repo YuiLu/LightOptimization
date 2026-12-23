@@ -4,7 +4,10 @@
   "replication": "partial",
   "source": "protocol.json",
   "point_compatible": true,
-  "spot": "blocked",
+  "spot": "evaluated",
+  "spot_pairs": 4,
+  "spot_exact": 4,
+  "project_scope": "paired Unity comparisons; author scenes and generated targets excluded",
   "physical": {
     "promote": false,
     "N3_passes": 0,
