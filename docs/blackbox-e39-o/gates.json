@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "all_pairs": true,
+    "nine": false,
+    "each_scene": false,
+    "over_best": false,
+    "median_gain": false,
+    "no_severe": false
+  },
+  "warning_pass": false,
+  "best_naive": 7,
+  "mapping_main": false,
+  "train_gain_positive": false,
+  "default": "E31"
+}

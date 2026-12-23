@@ -1,0 +1,17 @@
+n,scene,scope,hits,eligible_arms
+1,all,sealed,3,24
+1,all,repeat_diagnostic,3,24
+1,inside,sealed,1,8
+1,inside,repeat_diagnostic,1,8
+1,museum,sealed,0,8
+1,museum,repeat_diagnostic,0,8
+1,alchemist,sealed,2,8
+1,alchemist,repeat_diagnostic,2,8
+3,all,sealed,4,24
+3,all,repeat_diagnostic,4,24
+3,inside,sealed,0,8
+3,inside,repeat_diagnostic,0,8
+3,museum,sealed,2,8
+3,museum,repeat_diagnostic,2,8
+3,alchemist,sealed,2,8
+3,alchemist,repeat_diagnostic,2,8
