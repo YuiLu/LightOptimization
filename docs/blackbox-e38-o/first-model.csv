@@ -1,0 +1,15 @@
+case,comparison,workers,count,exact_frames,repeat_gate_pass,changed_hard,changed_off,changed_order,changed_layout,raw_max,log_F_max,exact_columns,cols,gram_max_abs,gram_outside,gradient_max_abs,gradient_outside
+room256-3319-A0,cross-raw,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+room256-3319-A0,cross-atlas,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+room256-3319-A0,same-raw-p1,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+room256-3319-A0,same-raw-p2,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+room256-3319-A0,same-atlas-p1,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+room256-3319-A0,same-atlas-p2,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+room256-3319-A0,observer-p1,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+complex512-3337-A0,cross-raw,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+complex512-3337-A0,cross-atlas,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+complex512-3337-A0,same-raw-p1,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+complex512-3337-A0,same-raw-p2,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+complex512-3337-A0,same-atlas-p1,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+complex512-3337-A0,same-atlas-p2,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0
+complex512-3337-A0,observer-p1,4,62,62,62,0,0,0,0,0.0,0.0,28,28,0.0,0,0.0,0

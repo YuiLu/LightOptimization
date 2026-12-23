@@ -1,0 +1,39 @@
+{
+  "checked": "2026-12-22T16:26:00+08:00",
+  "paper": "https://arxiv.org/html/2612.12511v1",
+  "author_page": "https://github.com/zengyf131/autolight_webpage/tree/23fe8d839aa135a2eea5521cb4cd1a1d89d659e3",
+  "head": "23fe8d839aa135a2eea5521cb4cd1a1d89d659e3",
+  "releases": "https://github.com/zengyf131/autolight_webpage/releases",
+  "releases_found": 0,
+  "tree_entries": 143,
+  "truncated": false,
+  "pdf_blob": "be5c6dfbf251101ce5ceef6e02e8c06179a4c00e",
+  "tree_response_sha256": "ad0e19c46c7a6005031b3a92ba61ddfc7b6342786ec499fa33c57887c096935e",
+  "commands": [
+    "gh api repos/zengyf131/autolight_webpage/commits/HEAD --jq .sha",
+    "gh api repos/zengyf131/autolight_webpage/releases --jq length",
+    "gh api 'repos/zengyf131/autolight_webpage/git/trees/23fe8d839aa135a2eea5521cb4cd1a1d89d659e3?recursive=1'",
+    "gh search repos '\"Automating Scene Lighting from a Single Target Image\"'",
+    "gh search code '\"2612.12511\" AutoLight'",
+    "gh search code '\"Automating Scene Lighting from a Single Target Image\"'"
+  ],
+  "web_queries": [
+    "AutoLight 2612.12511 Zeng inverse lighting code GitHub Unity automatic lighting design autolight_webpage",
+    "\"AutoLight\" \"Zeng\" arxiv 2612.12511 lighting implementation repository site:github.com"
+  ],
+  "match": "Title and arXiv ID plus matching implementation of capture, insertion and reduction. The author's snapshot contains 132 WebP files, PDF, video, fonts and static page files. No verified solver, original assets or release was located. Local YuiLu/AutoLight@f8a066f is a different project.",
+  "upstream_run": null,
+  "upstream_license_for_solver": null,
+  "original_table_reproduction": "blocked, no original engineering assets or corresponding lighting data",
+  "implementation": "independent paper implementation with project assets",
+  "original_values_only": {
+    "gt_eta": 0.915,
+    "held_eta": 0.9,
+    "gt_display_MSE": 0.000643,
+    "generated_display_MSE": 0.00433,
+    "gt_lights": 11.5,
+    "generated_lights": 12.8,
+    "gt_opt_s": 64,
+    "generated_opt_s": 92
+  }
+}

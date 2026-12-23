@@ -1,0 +1,33 @@
+{
+  "default": "E31",
+  "development_only": true,
+  "replication": "partial",
+  "source": "protocol.json",
+  "point_compatible": true,
+  "spot": "blocked",
+  "physical": {
+    "promote": false,
+    "N3_passes": 0,
+    "new_N3_mechanism": null
+  },
+  "design": "deferred_by_user",
+  "confirmation": "not_triggered",
+  "X": "evaluated",
+  "X_arms": 90,
+  "X_valid": 89,
+  "route_winner": null,
+  "matched_H1_positive_gains": 10,
+  "matched_C3_positive_gains": 0,
+  "proposal_swap": "not_triggered",
+  "reason": "Both Complex C3 first models accept smaller steps. No A-O0 arm exhausted 300 seconds.",
+  "current_pairs": 4,
+  "severe_C": 0,
+  "preregistered": {
+    "both_scenes": true,
+    "median": 0.15,
+    "no_losses": true,
+    "paired_min": 4,
+    "physical_net": 2,
+    "required_gt": 6
+  }
+}

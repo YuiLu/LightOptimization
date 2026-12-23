@@ -1,0 +1,7 @@
+scene,material,view,probe,stale_rel,fresh_rel,stale_display_mse,fresh_display_mse
+room,A,0,historical_exact,0.013718168,0.013718168,2.9540472e-05,2.9540472e-05
+room,B,0,historical_exact,0.31856683,0.014624323,0.0030244794,2.6113645e-05
+room,C,0,historical_exact,0.9169218,3.1851847,0.0025531685,0.0036467088
+complex,A,0,historical_exact,0.032445688,0.032445688,0.0013100435,0.0013100435
+complex,B,0,historical_exact,0.6910776,0.037274595,0.006180204,0.0011921622
+complex,C,0,historical_exact,0.99490064,1.324846,0.004428569,0.007118011

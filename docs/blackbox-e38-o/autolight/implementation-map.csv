@@ -1,0 +1,32 @@
+reference,implementation,verification,qualification
+§4.1 & App A,blackbox_e38_o_capture.geometry + E38AutoLight.BatchE38AutoLight,capture-audit.csv;test_camera_sample,Embree triangles + area weighted presample and elimination
+Eq 1,e38_autolight_proxy.fit_basis;blackbox_e38_o_capture.bases,basis-sweep.csv;test_basis,divide by measured power and URP attenuation before applying paper attenuation
+Eq 2,e38_autolight_proxy.Spline;e38_autolight_cuda.Evaluate,capture-audit.csv;test_probe_grad;blackbox_e38_o_gpu_test,float64 solve; fp32 fitted coefficients; affine plus cubic kernel; clamp
+§4.3,e38_autolight_proxy.Visibility;cube_directions,test_visibility_transition;hard-development.csv,32x32 x6 per point; weighted 96 nearest directions; 3 degrees; local off for AL-Full
+Eq 3,e38_autolight_proxy.Proxy.global_part;Proxy.contributions;Proxy.linear,forward-global.csv;forward-native.csv,per-light Unity basis plus analytic fog and emission
+Eq 4,e38_autolight_proxy.display;blackbox_e38_o_capture.compose,display-repeat.csv;ambient-calibration.csv,project exponential tone and sRGB; identity private LUT
+Eq 5,e38_autolight_search.Search.point_loss;loss,cycle-trace.jsonl;test_probe_grad,GT nu=1; mean of 10000 samples not masked full-frame MSE
+Eq 6,e38_autolight_search.illumination;cluster_colors,cycle-trace.jsonl detect;test_clusters,channel MAD; inferred surface-independent illumination for insertion only
+Eq 7,e38_autolight_search.Search.create;brightness,cycle-trace.jsonl candidate;test_leak,128 directions; bounded nonnegative scalar search including leakage
+Eq 8,e38_autolight_search.Search.criterion;race,cycle-trace.jsonl single joint cycle,ln L + 0.05 K at structure decisions; not Adam
+Eq 9,e38_autolight_search.Search.reduce;e38_autolight_proxy.agreement,agreement-terms.csv;test_eta_split_zero,weight from isolated linear contribution before display
+Eq 10,e38_autolight_search.phi_values;Search.phis;allowed,cycle-trace.jsonl;test_dark_protection_and_joint,per-removed-light test; phi off only in ablations
+Eq 11,e38_autolight_search.Search.merge_candidates,cycle-trace.jsonl merge_fit,illumination from global-only state; greedy pairwise compatible groups
+Eq 12,e38_autolight_proxy.agreement;blackbox_e38_o_verify.al,agreement-terms.csv;redeployment-terms.csv;test_eta_split_zero,undefined denominator retained; nonzero subset only a sensitivity
+Eq 13,e38_autolight_proxy.attenuation;blackbox_e38_o_capture.compose,forward-native.csv;test_basis,URP falloff divided out and analytic kappa applied
+Eq 14,e38_autolight_proxy.cone;blackbox_e38_o_capture.lighting,forward-native.csv,half-angle cosine interpolation squared
+Eq 15,e38_autolight_proxy.Proxy.global_part;blackbox_e38_o_capture.lighting,main-light-control.csv,main hard shadow in Unity; cube approximation may fail
+Eq 16,e38_autolight_proxy.trilight;blackbox_e38_o_redeploy.encode,ambient-calibration.csv;redeployment.csv,raw and sRGB-corrected Unity deployments both retained
+Eq 17,e38_autolight_proxy.fog,test_probe_grad;forward-global.csv,minimum two analytic transmittances
+Eq 18,e38_autolight_proxy.fog;Proxy.global_part;blackbox_e38_o_capture.compose,test_probe_grad;forward-global.csv,three fog colors and main direction coupling
+§3 registration,e38_autolight_registration.roma_matches;align,registration-oracle.csv;registration-roma.csv,RoMa indoor on ambient vs shifted GT controls only
+§5 initialization,e38_autolight_search.Search.quantile;refine;AdamState,cycle-trace.jsonl lower_envelope initialize,zero local lights and 2 percent lower envelope
+Alg 1 cycle,e38_autolight_search.Search.run,cycle-trace.jsonl cycle rollback;test_forced_rollback,up to four rounds; protect previous lights on fallback
+Alg 1 export,e38_autolight_search.Search.refine;cleanup,cycle-trace.jsonl final_refine export;test_no_underlit_and_cleanup,500 epoch window then 90 percent on three samples cleanup
+Alg 2 segmentation,e38_autolight_search.Search.insert;cluster_colors,cycle-trace.jsonl detect skip;test_clusters,3D DBSCAN and 15 degree neighboring merge
+Alg 2 emission,e38_autolight_search.Search.create;brightness,cycle-trace.jsonl candidate insert;test_leak,each accepted cluster proposes point and spot
+Alg 3 proposals,e38_autolight_search.Search.merge_candidates;reduce,cycle-trace.jsonl merge_fit zero_drop,30 epoch replacement fitting; remove failed members
+Alg 3 synchronized search,e38_autolight_search.Search.race;reduce;disjoint;apply_ops,cycle-trace.jsonl single joint;test_dark_protection_and_joint,synchronized baseline and candidate at same epoch; retry after failed light protection
+Alg 3 repeats,e38_autolight_search.Search.simplify,cycle-trace.jsonl reduce,refine after reduction until no accepted operation
+App B,blackbox_e38_o_quality.matching_inputs,replication.csv generated,blocked; no matching authorized generator or original targets
+App C,model-comparison.csv,manifest-status.csv,deferred model group; agent cost not estimated

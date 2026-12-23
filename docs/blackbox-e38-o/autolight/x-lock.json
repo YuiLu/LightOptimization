@@ -1,0 +1,148 @@
+{
+  "acquisition": "one measured acquisition per scene/condition charged in full per arm incl uniform dictionary",
+  "basis": 256,
+  "conditions": [
+    "AA",
+    "BB",
+    "CC",
+    "BA",
+    "CA"
+  ],
+  "development": {
+    "complex-AL-H1": "7125043176e4d8838487f40bf869edc17b00aee7a75ae7ec79fc585d35d2937e",
+    "complex-AL-H3": "472ec9516c67aa9e3de590536064768ae7afdf282b521d71feace1058fa76de6",
+    "complex-AL-U1": "5535261dce99d3d299c94c9480dbaa17dbb015dd5d47e400070461acb2cfe8c8",
+    "complex-AL7-1": "80949d3a39bbe35eadb659d2aa491c52b3a22d6ffbb549cd5aeca8bd2f261ac4",
+    "complex-AL7-3": "781d03855301c5c77de95e0bdc2219faf70a9fea4b47e72e67ed4549193ba551",
+    "room-AL-H1": "59e352be3362cb51de49957c16b889b0867a5fb93ee17681e1a694a0ace1040a",
+    "room-AL-H3": "6f61cbe17b27905dcd0b8c55aa0ce1677888f0eaec8f70a739532a3c386078f4",
+    "room-AL-U1": "0961cf0970b7c7ebeb1a365f0be4b298a43ef8c87e12f19b1de2d8909b5c1776",
+    "room-AL7-1": "854ad8a143487c7e3626c69606c1166538f03f5354b6935889738fa572cdc0c5",
+    "room-AL7-3": "a7a0f9e64d1a0ae22ea27c156339e0dcbaa843d350463de39d2680232d18cab3"
+  },
+  "held": [
+    3,
+    4
+  ],
+  "inserted": {
+    "complex": [
+      {
+        "center": [
+          1.6,
+          0.2,
+          -2.0
+        ],
+        "counts": [
+          96,
+          162,
+          84,
+          131
+        ]
+      },
+      {
+        "center": [
+          3.0,
+          0.2,
+          -2.2
+        ],
+        "counts": [
+          82,
+          162,
+          75,
+          119
+        ]
+      }
+    ],
+    "room": [
+      {
+        "center": [
+          -2.6,
+          0.2,
+          0.4
+        ],
+        "counts": [
+          419,
+          477,
+          435,
+          527
+        ]
+      },
+      {
+        "center": [
+          -1.8,
+          0.2,
+          0.0
+        ],
+        "counts": [
+          335,
+          356,
+          322,
+          357
+        ]
+      }
+    ]
+  },
+  "limits": [
+    60,
+    120,
+    300
+  ],
+  "mapping": "native fixed global, native URP range falloff, analytical display, local-only free K",
+  "materials": {
+    "B": "base color multiplied by [0.58,0.8,1.0]",
+    "C": "smoothness 0.88, metallic 0.35, original albedo",
+    "regions": "all opaque URP Lit surfaces with even sorted renderer index, path order"
+  },
+  "mu": 0.05,
+  "order": [
+    "room-x1",
+    "room-x2",
+    "room-x3",
+    "complex-x1",
+    "complex-x2",
+    "complex-x3"
+  ],
+  "overlays": {
+    "Light/Assets/LightingMvp/Editor/E32CandidateExperiment.cs": "6a78652e35d21869e02de34a31645738f2cb311ea0d77c6631e60bd74a9d4df7",
+    "Light/Assets/LightingMvp/Editor/E32CandidateLm.cs": "c88681b5c945d94dd91e220eae7cbfb70f7a7e0a51635de549b62b8e9388c370",
+    "Light/Assets/LightingMvp/Editor/E36CandidateCapture.cs": "52f65e729f53e8835d759e39c153430465d2e81240dfed74ad90ffed82b208f4",
+    "Light/Assets/LightingMvp/Editor/NativeExperimentRendering.cs": "43bfa6dec6f482dac439fb451f3a2951cd3e1cf11655e07a760027d3772ba1c9",
+    "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs": "0bfaa07d212db2702b5be08b1629d477ad7a0af7b18fa4c63e7d8e23be62b940"
+  },
+  "phi": 0.04,
+  "pools": {
+    "complex": "be1f9cec0be36dc8463e16911770f9f173f7de5f61889389af6648e01cbf4521",
+    "room": "107e14ec37896a306afbd5cafc059428da0362950f1a21bb8f26b5a7d49c7b29"
+  },
+  "prefix": "No reuse discount. Unity process boot separate. 300 s including assembly of S0 and native slot binding.",
+  "protocol": "ea213c9124af4ea74267eba4c303498f5eccb6ca1f5205f97fea1c04f8adb6cb",
+  "returned": "last completed cycle or export for free, epoch for AL7, recorded legal incumbent for O7",
+  "samples_per_view": 10000,
+  "sealed_input_draws": {
+    "complex-x1": "27afff66fabce8d3607396e8afdb332c34bfe0a35f75d7d7cf9a3fc05c7cb5ed",
+    "complex-x2": "645e21ca0b7b9773d2dffaa56f549e31f5368974b74d16737f256e91cf8b281d",
+    "complex-x3": "0e1cfc957937066e2a528032526ab049baf3c42da831cebc002e0c16daf21cf5",
+    "room-x1": "f76c7a7d105fd67e1b6e38de72929bf1747368a260c101b2c53169a179953278",
+    "room-x2": "1c0720089955b830f27de58d6e082db6abec41846472d325ba84902927270a9d",
+    "room-x3": "337311e8c4b4661de0cbb999bdd2c47f4e0d4a6daf02a87d4b1d7a6211970c97"
+  },
+  "shared_start": "display correlation and bounded refit at V0",
+  "sources": {
+    "E38X.cs": "24293397f0ec671f69ec4867ed4f88b4ce7fc0f9dee39248d5a3846ee8d50341",
+    "blackbox_e38_o_x.py": "144b73ca9ee0449728c562c66932cd784c24269c9296f7febbc506f7cf352f5b",
+    "blackbox_e38_o_x_host.py": "9a3dd13e2b251304cd7862e84f7550e5a73df939a0ee39fd3e24c2926df5ba53",
+    "blackbox_e38_o_x_masks.py": "206898ace9c1c14800cda3c45df93cbd7ec858f52a5079ba02b65b169bb20d71",
+    "blackbox_e38_o_x_series.py": "235f3ef2a8fc589a9d0d65a5bd7f61becc8ab34dc44a86bacd985d10efbac502",
+    "e38_autolight_cuda.py": "32cfbf97bc4b20faf4ade8a7353e27795b0ca05630d6b3f4935533b7583f27fe",
+    "e38_autolight_proxy.py": "fbc08f9b11a7ec5f7feaeb4777e1f2390c28d5acb496b99a7d6b9f9e751ba23c",
+    "e38_autolight_search.py": "b35b58296a8894ca5bc1997ced9a66eb03e150c2eb5897d7644cac71ff964f4d",
+    "e38_x_search.py": "4fdefc0de754516d6b8b60de51d3022ed5764928e27b30396a51d97aff4f1c99",
+    "e38_x_visibility.py": "ac78bee96d999d5db2551042291c3371ebe75e27340f1ecf9f7334710d74a7f0"
+  },
+  "views": [
+    0,
+    5,
+    6
+  ],
+  "xi": 0.03
+}

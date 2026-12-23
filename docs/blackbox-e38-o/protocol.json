@@ -1,0 +1,223 @@
+{
+  "AL": {
+    "B": "base color multiplied by [0.58,0.8,1.0]",
+    "C": "smoothness 0.88, metallic 0.35, original albedo",
+    "assumptions": "Unity built-in URP assets, project forward display, no private LUT; no fabricated generated targets",
+    "cycles": 4,
+    "directions": 256,
+    "materials": [
+      "B/B",
+      "C/C",
+      "B/A",
+      "C/A"
+    ],
+    "models": [
+      "AL-U1",
+      "AL-H1",
+      "AL-H3",
+      "AL7-1",
+      "AL7-3",
+      "O7-1",
+      "O7-3"
+    ],
+    "phi": [
+      0.02,
+      0.04,
+      0.08,
+      null
+    ],
+    "regions": "all opaque URP Lit surfaces with even sorted renderer index, path order",
+    "rng": "PCG64([38, 12511, zero based view index])",
+    "samples": 10000,
+    "substitute_if_missing": {
+      "classroom-0": "room-2",
+      "cornell-0": "complex-6"
+    },
+    "targets": [
+      "gt",
+      "generated"
+    ],
+    "views": {
+      "classroom-0": 9,
+      "complex-0": 9,
+      "complex-1": 9,
+      "complex-2": 12,
+      "complex-5": 14,
+      "cornell-0": 12,
+      "room-0": 11,
+      "room-1": 19
+    },
+    "xi": [
+      0.01,
+      0.02,
+      0.03,
+      0.04
+    ]
+  },
+  "B": "PCG64([38,scene,700]) common first +/-10cm legal vector, 64 draws then keep first, skip illegal",
+  "added": [
+    5,
+    6
+  ],
+  "atol": 1e-10,
+  "base": "cc28df90b885a4787b6ec3cc1fba26fc44e1c1fa",
+  "blind_draws": {
+    "complex-x1": "27afff66fabce8d3607396e8afdb332c34bfe0a35f75d7d7cf9a3fc05c7cb5ed",
+    "complex-x2": "645e21ca0b7b9773d2dffaa56f549e31f5368974b74d16737f256e91cf8b281d",
+    "complex-x3": "0e1cfc957937066e2a528032526ab049baf3c42da831cebc002e0c16daf21cf5",
+    "room-x1": "f76c7a7d105fd67e1b6e38de72929bf1747368a260c101b2c53169a179953278",
+    "room-x2": "1c0720089955b830f27de58d6e082db6abec41846472d325ba84902927270a9d",
+    "room-x3": "337311e8c4b4661de0cbb999bdd2c47f4e0d4a6daf02a87d4b1d7a6211970c97"
+  },
+  "blind_ids": [
+    "room-x1",
+    "room-x2",
+    "room-x3",
+    "complex-x1",
+    "complex-x2",
+    "complex-x3"
+  ],
+  "blind_selection": "first seven free positions in stream with >=0.65m separation, no image selection",
+  "candidate": "0b04f0d2e565dde982a57d5bfba652fe8a9f099b",
+  "checkpoints_s": [
+    60,
+    120,
+    300
+  ],
+  "controls": [
+    "room-near2-1109-C1",
+    "complex-free2-1109-C1",
+    "room256-3319-A0",
+    "complex512-3337-A0"
+  ],
+  "default": "E31",
+  "development": true,
+  "directions": "unit-normal PCG64([38, scene, seed]) 64 in order; first legal N1 and N5 after mapping",
+  "gate": {
+    "both_scenes": true,
+    "median": 0.15,
+    "no_losses": true,
+    "paired_min": 4,
+    "physical_net": 2,
+    "required_gt": 6
+  },
+  "geometry": "Room published V5/V6. Complex V1/V2 copied into T1/T2 slots after collision check",
+  "handoff": "dbdfaac84b09d28e7c80ea97eebce02e3fbdf0f5",
+  "hard_lamps": {
+    "complex": 6,
+    "room": 3
+  },
+  "held": [
+    3,
+    4
+  ],
+  "isolated": [
+    3433
+  ],
+  "ladder": "any scene N1 != N2 count or mixed N1 or all N1 fail and N5 retained",
+  "lock_script": "f2732173a337f6c43a57d44a8c58c7860c91e7cc49adc679298711d88091f2fa",
+  "model_cap_cameras": 20000,
+  "physical_cm_rel": [
+    5,
+    0.05
+  ],
+  "radii_cm": [
+    1,
+    5,
+    10,
+    20,
+    40,
+    60
+  ],
+  "repeat": {
+    "log_F_delta_max": 1e-10,
+    "raw_relative_l2_max": 1e-05
+  },
+  "roster": {
+    "complex512-3301": [
+      "complex",
+      3301,
+      512,
+      true
+    ],
+    "complex512-3337": [
+      "complex",
+      3337,
+      512,
+      true
+    ],
+    "complex512-3359": [
+      "complex",
+      3359,
+      512,
+      true
+    ],
+    "room256-3301": [
+      "room",
+      3301,
+      256,
+      false
+    ],
+    "room256-3319": [
+      "room",
+      3319,
+      256,
+      true
+    ],
+    "room256-3337": [
+      "room",
+      3337,
+      256,
+      false
+    ]
+  },
+  "rtol": 1e-06,
+  "runtime": [
+    "96457d7a56842b6a8d0c1bdfe38dc11fab444c65",
+    "157f026cc7e1e31a0022bc033cefb64ff16417a7"
+  ],
+  "scenes": {
+    "complex": 2,
+    "room": 1
+  },
+  "scripts": {
+    "blackbox_e37_o_first_model.py": "207cff55fe0618a6f4ca06ad3af4808ab7f653b3f20489227fc4b2398b32d8da",
+    "blackbox_e37_o_p0r_report.py": "3236bca4b028c924d560b68c6f595549df7bc912fe81e71cc26b425ea4b1b00c",
+    "blackbox_e37_o_point_parity.py": "dc87e4f94bef5ebfb68b9bb4e2b64f77c382448ac5015e8707ce22e71d433498",
+    "blackbox_e37_o_preflight.py": "4625e1ab66a5a15b8a4f8262733c3f3a3cce1601f7dcd8201ab54690277bd281",
+    "blackbox_e37_o_report.py": "350283a701c3698f6a08034666e93770076518780f29bd325eb781946b52c6fc",
+    "blackbox_e37_o_retake.py": "128d3254e59b27c521e282c118a06ef8f25e3cb01c7f2473686b976c610ff37b",
+    "blackbox_e37_o_room.py": "5a44b960c23eca755a7db0b0b53efeb2fedf5f1b57404c5d02557b56618d4da0",
+    "blackbox_e37_o_slot_parity.py": "f61c11784012f2364e71ee5e8bc673dd7f4daab0b21277e9775d46f1bba98524",
+    "blackbox_e37_o_spot_parity.py": "a20cdd7ebf9d514cd648d9749ae723bf351775d68adad7f834304a2eccedae70",
+    "blackbox_e37_o_support.py": "d9c9096f348c19d9d01cd3f98847b08c284df1b0c9d82736fc187c60c670e02d"
+  },
+  "severe_raw": [
+    0.25,
+    0.005
+  ],
+  "spec_sha256": "8f02316cff7d38befb8c8b11b2fb394d973e057aefbfe2f3329949865b3ba9a6",
+  "stages": [
+    "P0-AL",
+    "R",
+    "A",
+    "B",
+    "C",
+    "X",
+    "P1-S",
+    "P1-M",
+    "P2"
+  ],
+  "stall_limit": [
+    60,
+    1000
+  ],
+  "strict_cm_rel": [
+    0.5,
+    0.01
+  ],
+  "train": [
+    0
+  ],
+  "version": "E38-O v2"
+}
