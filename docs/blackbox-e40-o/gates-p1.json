@@ -1,0 +1,33 @@
+{
+  "default": "E31",
+  "expand": {
+    "BC": true,
+    "complete": true,
+    "gain": true,
+    "high": false,
+    "insert": true,
+    "safe": false,
+    "wins": true
+  },
+  "expand_pass": false,
+  "high": {
+    "complete": true,
+    "each_scene": true,
+    "gain": false,
+    "rest": true,
+    "safe": false,
+    "wins": false
+  },
+  "high_pass": false,
+  "over_twice": 12,
+  "p1": {
+    "complete": true,
+    "gain": true,
+    "position": false,
+    "safe": false,
+    "wins": true
+  },
+  "p1_pass": false,
+  "trigger": true,
+  "valid": true
+}

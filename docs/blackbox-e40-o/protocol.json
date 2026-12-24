@@ -1,0 +1,2602 @@
+{
+  "acquisition": {
+    "online/acquire-A/alchemist-0": {
+      "authored-lights.csv": "8472595687441b7489ff83512013f8b7c2fe9a958e0b8dda85c3072866629ea2",
+      "basis.f32": "2cb42f56a045c8a164fd79e436841f96fe5de46e32a3ed55e94fdaf9e17326ac",
+      "charge.csv": "4acce61cc101a2fbe47f49e6fd76b5e97b07ec19bb0702619a839500f5e536fb",
+      "columns.f32": "838a8bd1a230132332b8fa7f25e915e6d50d6eacc73063fbd7854b5ec63eaf1d",
+      "receivers.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "online/acquire-A/alchemist-5": {
+      "authored-lights.csv": "0dd2ec679a6bc061c7624679f75cc6544f260ece1d3b4959b796d82869eeae27",
+      "basis.f32": "17eb14069a2cd7aae307bf8b1e05c8931a67d7ea04b9faccdccc61ffe8c38d27",
+      "charge.csv": "71c0eeee183b4314fb92decc3b72bbdd81ae4657510b17bdf4f048964b4ba7e3",
+      "receivers.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "online/acquire-A/alchemist-6": {
+      "authored-lights.csv": "d0053ba205d8f63d48d5befea86390e00500c428a9407caa9db7040495654269",
+      "basis.f32": "37031a3be3a732dffa68751cf9f211619540bf193c28e1a8be2fe735c210b66a",
+      "charge.csv": "2adc70c932fc306ee94cbc2eccacae28c2139a1ec8c1f889246eca0defe41f4d",
+      "receivers.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "online/acquire-A/inside-0": {
+      "basis.f32": "ed4e4d317b451e6275d163501885848d53de0c9bc635753b2f760819824f1561",
+      "charge.csv": "ad50ec173910616aa59cb79784e35ef73cf5f0c93b0cd6a086d485133ea2dc64",
+      "columns.f32": "615be1c84854c10d0269945e8c1ee0b562624622c41508cb90688ac705ac787d",
+      "receivers.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "online/acquire-A/inside-5": {
+      "basis.f32": "2e0e939892603a8cc9f506231296937c661db03ab4fd8263aba5e7df34d2a9b9",
+      "charge.csv": "7618c7402dc067397cd9eb84935c5f888aab862a236e1cafa623f98fa36690bf",
+      "receivers.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "online/acquire-A/inside-6": {
+      "basis.f32": "bf2c70bc73f770b81d224cefb2134fb4ccd72da2fc1c1eeb08884e4662f451b6",
+      "charge.csv": "7d973f469e47953d77b6d30212e333e87b25e02c13390758829eee8e1108c08a",
+      "receivers.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "online/acquire-A/museum-0": {
+      "authored-lights.csv": "f56dac2583262dbb09de09c5268d996f374d1a91c9b423055abcac401007f779",
+      "basis.f32": "58b7e35ede5261bb41cf93d8166438ab3339ca9a0089ab014e20be27bc0752a5",
+      "charge.csv": "b2125b945d8db0606e635bc822f76da1bf27464de4c0e26cc92e67b06e1b4975",
+      "columns.f32": "6837e5b804bcfe5c8cce9f2333324a6072033654e5ef1d7d942d725763dc5101",
+      "receivers.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "online/acquire-A/museum-5": {
+      "authored-lights.csv": "f56dac2583262dbb09de09c5268d996f374d1a91c9b423055abcac401007f779",
+      "basis.f32": "be97ee186a46b55fd718e6c35dd24e6b45987c959c3ebf6aaa63e469e8175ca7",
+      "charge.csv": "9f44018d27f21d969f0a730e4daf84d26a89b1078fd29a65db9bcf92f8d7d9d0",
+      "receivers.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "online/acquire-A/museum-6": {
+      "authored-lights.csv": "f56dac2583262dbb09de09c5268d996f374d1a91c9b423055abcac401007f779",
+      "basis.f32": "6471ecdebe71a6cbbf30a143193f180356bc1183bbaee475fca6b8effcd44f92",
+      "charge.csv": "143bfa16167b4ccb0c11265625b245bb4db190c16bd166e5741b68f92f3916b4",
+      "receivers.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "online/acquire-C/alchemist-0": {
+      "authored-lights.csv": "e6c1939228a75bc415308b82ef4be83d8d98741373fc2254be928009f4bda6b5",
+      "basis.f32": "7716c64a6b6916579e96a5c100cd42fc6c9787ec7746cc32f0cf5a27e75ecd24",
+      "charge.csv": "139fcebf176f3690ad41fbbb70b2b10c20a3970ebde91128a84adaa360b5d8d8",
+      "columns.f32": "f520e9d495a85cc6b877fb3e7a58121ac866286f488d5f960f05271631d1e475",
+      "receivers.txt": "069380dd31d9964edf57f081fa5c4cda4d38983c94a60f2f5f67a41c6638d80d"
+    },
+    "online/acquire-C/alchemist-5": {
+      "authored-lights.csv": "c0fc4ef7b39f5c33c9b22dea122c1cc7247de48b69dc7e747056a5884cc2f0d7",
+      "basis.f32": "2725df8a12c650e1b958fb78a5103b833d5ed785ffa6779877e23ad2377571eb",
+      "charge.csv": "2583a641511752983561d246618f2043477f5bb4df1d03c352d57cf016154613",
+      "receivers.txt": "069380dd31d9964edf57f081fa5c4cda4d38983c94a60f2f5f67a41c6638d80d"
+    },
+    "online/acquire-C/alchemist-6": {
+      "authored-lights.csv": "39e4ceb1a2cfc76fc38aa93fa15a7aff6f18d57e8992af3fe065d6971ff3245a",
+      "basis.f32": "9ef560e16cb0edee2332b76bdd117f22b38b97d70a073e2eabce308e52ba7187",
+      "charge.csv": "fbad704c724ebc84aaef1867496afbe1c0c33c6f1f8f789afaac28e84e14052e",
+      "receivers.txt": "069380dd31d9964edf57f081fa5c4cda4d38983c94a60f2f5f67a41c6638d80d"
+    },
+    "online/acquire-C/inside-0": {
+      "basis.f32": "9d1de577740ae50bb672041638b8dc34d5ad2aca292d4d6ae982dc7774519e24",
+      "charge.csv": "c9765c458a7f750ed81e80422039e6a830df3fe3855be0173c8bb2233555588e",
+      "columns.f32": "5debeb6d5f79608d1c357131384788d119a7da8f667e9f9ed627ad84fed094fd",
+      "receivers.txt": "ffbe35223d97141edd7b50c13353862e4c776889692f31789cc57d04a52995da"
+    },
+    "online/acquire-C/inside-5": {
+      "basis.f32": "e03d2857dd21643af3efe0468546ddb67fac2af4897cceed75edae570f920505",
+      "charge.csv": "bd67091ab28d05bc8f80e9352367acbf5b199092950c943cb2d26399d452f394",
+      "receivers.txt": "ffbe35223d97141edd7b50c13353862e4c776889692f31789cc57d04a52995da"
+    },
+    "online/acquire-C/inside-6": {
+      "basis.f32": "94807b7cd825ab493a111d520f6d15891f2352d25d1ab3f1b711834f13f860b5",
+      "charge.csv": "1028be68b9f655d1dba0714644fa83e90bffd29969d0462a7b54da86610c1506",
+      "receivers.txt": "ffbe35223d97141edd7b50c13353862e4c776889692f31789cc57d04a52995da"
+    },
+    "online/acquire-C/museum-0": {
+      "authored-lights.csv": "f56dac2583262dbb09de09c5268d996f374d1a91c9b423055abcac401007f779",
+      "basis.f32": "42681960a6ab38ccd7a3d6ea4fd19abd3c2e2c6eb9554deb120a22d99d49e081",
+      "charge.csv": "370cd3917e9feee729af4f8dfa60dba41f0d0dbf0fd47503dd6fda770f96eccf",
+      "columns.f32": "759825bd4d82ff8819c672eaaca87b254ab75d5801ed086a25061b1b43ea7cfe",
+      "receivers.txt": "9e7e0871cae12ae6e4180223c3a3940dec2f895a406c9fcedc83ff2bc774727a"
+    },
+    "online/acquire-C/museum-5": {
+      "authored-lights.csv": "f56dac2583262dbb09de09c5268d996f374d1a91c9b423055abcac401007f779",
+      "basis.f32": "3857d6dbe2399f3c06e4773d45caf9015bd3a4db17cc2a68562817e827bce49f",
+      "charge.csv": "f6df27c36828ccbd5df59f93a52351b69c5ef19e57f010309c996ed73cbf1c55",
+      "receivers.txt": "9e7e0871cae12ae6e4180223c3a3940dec2f895a406c9fcedc83ff2bc774727a"
+    },
+    "online/acquire-C/museum-6": {
+      "authored-lights.csv": "f56dac2583262dbb09de09c5268d996f374d1a91c9b423055abcac401007f779",
+      "basis.f32": "44d6a8a0e1f71e9627c7f8fe6ee0e6fe45a65fd4e1b99a0a2332cdcc4c0b2588",
+      "charge.csv": "40dea03dec6bc60a5c23720f06123c05ade69a23e296de820a273d2cde01f937",
+      "receivers.txt": "9e7e0871cae12ae6e4180223c3a3940dec2f895a406c9fcedc83ff2bc774727a"
+    }
+  },
+  "baseline": "66dc66cd4a82c3dcea1ae2cef317b31a171568d6",
+  "budget_s": 300,
+  "checkpoints": "Native minimum training error at each limit, including legal difference probes. AL7 minimum measured proxy error. No extra restarts.",
+  "checks": [
+    60,
+    120,
+    300
+  ],
+  "classes": [
+    "spread",
+    "overlap",
+    "weak",
+    "occluded"
+  ],
+  "counterexamples": "H1 vs C3 and AL7 vs either native method in common editable environments. Largest absolute adverse delta, then ID. Use worst raw camera and largest squared-error lamp of relevant subset.",
+  "default": "E31",
+  "e39": "140bec187f20c5e5a58757f7669ee3a8f4dc0f4c9695edb161a953e6e1bb85a3",
+  "expand": {
+    "BC": 0,
+    "insert": 0,
+    "median": 0.1,
+    "severe": 0,
+    "wins": 8
+  },
+  "frame_tolerance": 1e-05,
+  "gt_hash": "3c6d01f81a0388e9a4f5551afcbaaaa735b1cc84458b4f873bc7ad2cbc031988",
+  "high": {
+    "complete": 12,
+    "median": 0.15,
+    "per_scene": 2,
+    "rest": 0,
+    "severe": 0,
+    "wins": 9
+  },
+  "inherited": {
+    "assets": "906a9179134c00f9aa34877b59aa7bfd799f3bda3821ffe8c7730b081ccd66f7",
+    "exposure": 1,
+    "held": [
+      3,
+      4
+    ],
+    "objects": {
+      "alchemist": [
+        {
+          "x": 5.960000000000001,
+          "y": 0.0020001316070556996,
+          "z": 3.5
+        },
+        {
+          "x": 6.91,
+          "y": 0.0032999897003174183,
+          "z": 3.69
+        }
+      ],
+      "inside": [
+        {
+          "x": -1.19,
+          "y": 0.0023499727249145508,
+          "z": 6.86
+        },
+        {
+          "x": -0.23999999999999932,
+          "y": 0.0023500919342041016,
+          "z": 6.86
+        }
+      ],
+      "museum": [
+        {
+          "x": 7.24,
+          "y": 0.10199999809265137,
+          "z": 5.88
+        },
+        {
+          "x": 7.8100000000000005,
+          "y": 0.10199999809265137,
+          "z": 5.12
+        }
+      ]
+    },
+    "profiles": {
+      "alchemist": [
+        "E35Scenes/e35-alchemist/BK_AlchemistHouse/Scenes/Scene.unity",
+        [
+          1.4,
+          1.04,
+          1.6
+        ],
+        [
+          8.3,
+          2.96,
+          5.95
+        ],
+        [
+          [
+            7.9,
+            1.7,
+            2.1
+          ],
+          [
+            2.1,
+            1.85,
+            5.6
+          ],
+          [
+            5.35,
+            2.54,
+            5.9
+          ],
+          [
+            2.5,
+            2.3,
+            2.25
+          ],
+          [
+            7.05,
+            2.48,
+            5.15
+          ]
+        ],
+        [
+          [
+            4.7,
+            1.4,
+            4.8
+          ],
+          [
+            5.45,
+            1.45,
+            3.75
+          ],
+          [
+            6.35,
+            1.49,
+            2.3
+          ],
+          [
+            5.0,
+            1.35,
+            4.2
+          ],
+          [
+            4.4,
+            1.44,
+            2.8
+          ]
+        ]
+      ],
+      "inside": [
+        "E34InsideStage/Scn_InsideMood.unity",
+        [
+          -4.8,
+          0.2,
+          4.2
+        ],
+        [
+          4.8,
+          3.0,
+          11.8
+        ],
+        [
+          [
+            -0.6,
+            4.68,
+            -13
+          ],
+          [
+            4.2,
+            2.6,
+            4.35
+          ],
+          [
+            -4.5,
+            2.3,
+            11.5
+          ],
+          [
+            -3.8,
+            2.5,
+            4.4
+          ],
+          [
+            3.8,
+            2.75,
+            11.25
+          ]
+        ],
+        [
+          [
+            0,
+            1.0,
+            8
+          ],
+          [
+            0,
+            1.0,
+            8.7
+          ],
+          [
+            0,
+            1.0,
+            7.15
+          ],
+          [
+            1.0,
+            0.95,
+            8.5
+          ],
+          [
+            -1.0,
+            1.0,
+            7.25
+          ]
+        ]
+      ],
+      "museum": [
+        "E35Scenes/e35-museum/Scenes/MuseumScene.unity",
+        [
+          3.82,
+          1.0,
+          -0.2
+        ],
+        [
+          10.4,
+          5.4,
+          8.45
+        ],
+        [
+          [
+            8.65,
+            2.2,
+            -1.4
+          ],
+          [
+            10.7,
+            2.7,
+            6.85
+          ],
+          [
+            4.15,
+            2.65,
+            7.8
+          ],
+          [
+            4.8,
+            2.3,
+            0.7
+          ],
+          [
+            9.55,
+            2.9,
+            4.65
+          ]
+        ],
+        [
+          [
+            6.2,
+            1.65,
+            5.35
+          ],
+          [
+            6.15,
+            1.55,
+            3
+          ],
+          [
+            7.2,
+            1.5,
+            2.9
+          ],
+          [
+            7.35,
+            1.7,
+            5
+          ],
+          [
+            5.65,
+            1.95,
+            3
+          ]
+        ]
+      ]
+    },
+    "views": {
+      "alchemist": {
+        "colliders": [
+          {
+            "count": "455",
+            "kind": "MeshCollider"
+          },
+          {
+            "count": "1035",
+            "kind": "BoxCollider"
+          },
+          {
+            "count": "36",
+            "kind": "CapsuleCollider"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          }
+        ],
+        "mask": "7675e6c0a2507f1eb03a821c0a003dea4bcaee700e2a65ef759239c3029f3983",
+        "pool": "2f2cad6304c8f7af63792225f73b5a1ba4fe4b6fbc847788d4a0fdae2454032e"
+      },
+      "alchemist-0": {
+        "acq": {
+          "images": 771.0,
+          "readback_s": 1.7015836,
+          "render_s": 0.919771600000001,
+          "total_s": 8.3622986
+        },
+        "geometry": "72926c93a267a5172f575f121d9a250150b1bae5ae4fd837ead83accd438c876",
+        "receipt": {
+          "adapted_materials": 123,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 0,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                0.644870936870575,
+                -0.05462323874235153,
+                0.7623370885848999,
+                0.0,
+                -1.862645149230957e-09,
+                0.9974428415298462,
+                0.07146912068128586,
+                0.0,
+                0.764291524887085,
+                0.046088360249996185,
+                -0.6432218551635742,
+                0.0,
+                -6.699492454528809,
+                -1.3609148263931274,
+                -4.793194770812988,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 8.300000190734863,
+            "y": 2.9600000381469727,
+            "z": 5.949999809265137
+          },
+          "min": {
+            "x": 1.399999976158142,
+            "y": 1.0399999618530273,
+            "z": 1.600000023841858
+          },
+          "originally_enabled_lights": 23,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 25,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 22,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        },
+        "samples_sha": "927c72eee5ca357232f025c8b5bec83de7cb11695d1123963a4f7df5337a7203"
+      },
+      "alchemist-3": {
+        "geometry": "72926c93a267a5172f575f121d9a250150b1bae5ae4fd837ead83accd438c876",
+        "insert_pixels": [
+          163,
+          120,
+          226,
+          168
+        ],
+        "receipt": {
+          "adapted_materials": 123,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 3,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                -0.4834226369857788,
+                0.09100304543972015,
+                -0.8706439733505249,
+                0.0,
+                3.725290298461914e-09,
+                0.9945817589759827,
+                0.10395748913288116,
+                0.0,
+                -0.8753870725631714,
+                -0.05025540292263031,
+                0.48080337047576904,
+                0.0,
+                5.917354583740234,
+                -1.7496525049209595,
+                -1.0564680099487305,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 8.300000190734863,
+            "y": 2.9600000381469727,
+            "z": 5.949999809265137
+          },
+          "min": {
+            "x": 1.399999976158142,
+            "y": 1.0399999618530273,
+            "z": 1.600000023841858
+          },
+          "originally_enabled_lights": 23,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 25,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 22,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        }
+      },
+      "alchemist-4": {
+        "geometry": "72926c93a267a5172f575f121d9a250150b1bae5ae4fd837ead83accd438c876",
+        "insert_pixels": [
+          309,
+          377,
+          159,
+          227
+        ],
+        "receipt": {
+          "adapted_materials": 123,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 4,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                -0.9635181427001953,
+                0.07240992039442062,
+                -0.25766268372535706,
+                0.0,
+                0.0,
+                0.9627071022987366,
+                0.2705457806587219,
+                0.0,
+                -0.26764389872550964,
+                -0.26067572832107544,
+                0.9275857210159302,
+                0.0,
+                6.733921051025391,
+                -1.294682264328003,
+                -4.781446933746338,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 8.300000190734863,
+            "y": 2.9600000381469727,
+            "z": 5.949999809265137
+          },
+          "min": {
+            "x": 1.399999976158142,
+            "y": 1.0399999618530273,
+            "z": 1.600000023841858
+          },
+          "originally_enabled_lights": 23,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 25,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 22,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        }
+      },
+      "alchemist-5": {
+        "acq": {
+          "images": 515.0,
+          "readback_s": 1.1374258,
+          "render_s": 0.6220694,
+          "total_s": 5.6088775
+        },
+        "geometry": "72926c93a267a5172f575f121d9a250150b1bae5ae4fd837ead83accd438c876",
+        "receipt": {
+          "adapted_materials": 123,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 5,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                0.6150317192077637,
+                0.22631865739822388,
+                -0.7553249597549438,
+                0.0,
+                2.2351741790771484e-08,
+                0.9579235315322876,
+                0.2870234549045563,
+                0.0,
+                -0.7885023355484009,
+                0.17652854323387146,
+                -0.5891534090042114,
+                0.0,
+                0.2365509271621704,
+                -3.1662099361419678,
+                2.553753614425659,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 8.300000190734863,
+            "y": 2.9600000381469727,
+            "z": 5.949999809265137
+          },
+          "min": {
+            "x": 1.399999976158142,
+            "y": 1.0399999618530273,
+            "z": 1.600000023841858
+          },
+          "originally_enabled_lights": 23,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 25,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 22,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        },
+        "samples_sha": "b896e5ab1e176324fd56af46649a3b70095fee5e0982becd4994123b268f57b7"
+      },
+      "alchemist-6": {
+        "acq": {
+          "images": 515.0,
+          "readback_s": 1.1971885,
+          "render_s": 0.688207,
+          "total_s": 5.6394961
+        },
+        "geometry": "72926c93a267a5172f575f121d9a250150b1bae5ae4fd837ead83accd438c876",
+        "receipt": {
+          "adapted_materials": 123,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 6,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                -0.6634871959686279,
+                -0.21079005300998688,
+                0.7178804874420166,
+                0.0,
+                0.0,
+                0.9594925045967102,
+                0.2817341983318329,
+                0.0,
+                0.7481876611709595,
+                -0.18692702054977417,
+                0.6366109848022461,
+                0.0,
+                0.8244180679321289,
+                0.06920266151428223,
+                -9.038305282592773,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 8.300000190734863,
+            "y": 2.9600000381469727,
+            "z": 5.949999809265137
+          },
+          "min": {
+            "x": 1.399999976158142,
+            "y": 1.0399999618530273,
+            "z": 1.600000023841858
+          },
+          "originally_enabled_lights": 23,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 25,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "6c38b38e3ac49673c4dde9caf9ad12fa3ab1d5aec08fb26b1846c141402100c6",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 22,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        },
+        "samples_sha": "96b5e63f98ccb36eeab2b8a7217a2f38b60f38565e597e8f9f57dcb2e671ab9a"
+      },
+      "inside": {
+        "colliders": [
+          {
+            "count": "4",
+            "kind": "BoxCollider"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          }
+        ],
+        "mask": "7c708022faeb4db42bd2ababdf561dc8f4d739c7fc02a94b17b83ccabe189b43",
+        "pool": "2efce11633e9799a99b3f6460910f08a86d1849768bae574c1cb114105520b11"
+      },
+      "inside-0": {
+        "acq": {
+          "images": 771.0,
+          "readback_s": 1.5046002,
+          "render_s": 0.694013,
+          "total_s": 7.501004
+        },
+        "geometry": "f2b5c2f031a13bb18bf55389f9239f84efe0e768b73072bb1cdf38e10ec13e69",
+        "receipt": {
+          "adapted_materials": 1,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 220.0,
+              "fov": 30.0,
+              "id": 0,
+              "near": 0.30000001192092896,
+              "projection": [
+                2.1326003074645996,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.732050657272339,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.0027309656143188,
+                -1.0,
+                0.0,
+                0.0,
+                -0.6008192896842957,
+                0.0
+              ],
+              "view": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.9969173073768616,
+                0.07845910638570786,
+                0.0,
+                0.0,
+                0.07845910638570786,
+                -0.9969173073768616,
+                0.0,
+                0.6000000238418579,
+                -3.645604133605957,
+                -13.327113151550293,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 4.800000190734863,
+            "y": 3.0,
+            "z": 11.800000190734863
+          },
+          "min": {
+            "x": -4.800000190734863,
+            "y": 0.20000000298023224,
+            "z": 4.199999809265137
+          },
+          "originally_enabled_lights": 9,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 9,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 29,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        },
+        "samples_sha": "676e73ebda77228c1997caa031fbca0d14626e711dd5ac686c4b097b994748a7"
+      },
+      "inside-3": {
+        "geometry": "f2b5c2f031a13bb18bf55389f9239f84efe0e768b73072bb1cdf38e10ec13e69",
+        "insert_pixels": [
+          416,
+          513,
+          648,
+          793
+        ],
+        "receipt": {
+          "adapted_materials": 1,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 220.0,
+              "fov": 30.0,
+              "id": 3,
+              "near": 0.30000001192092896,
+              "projection": [
+                2.1326003074645996,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.732050657272339,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.0027309656143188,
+                -1.0,
+                0.0,
+                0.0,
+                -0.6008192896842957,
+                0.0
+              ],
+              "view": [
+                0.719401478767395,
+                -0.17767977714538574,
+                0.6714844703674316,
+                0.0,
+                7.450580596923828e-09,
+                0.9667287468910217,
+                0.2558036148548126,
+                0.0,
+                0.6945945024490356,
+                0.18402549624443054,
+                -0.695466160774231,
+                0.0,
+                -6.042972087860107,
+                -2.5677504539489746,
+                -0.46004629135131836,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 4.800000190734863,
+            "y": 3.0,
+            "z": 11.800000190734863
+          },
+          "min": {
+            "x": -4.800000190734863,
+            "y": 0.20000000298023224,
+            "z": 4.199999809265137
+          },
+          "originally_enabled_lights": 9,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 9,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 29,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        }
+      },
+      "inside-4": {
+        "geometry": "f2b5c2f031a13bb18bf55389f9239f84efe0e768b73072bb1cdf38e10ec13e69",
+        "insert_pixels": [
+          408,
+          323,
+          612,
+          453
+        ],
+        "receipt": {
+          "adapted_materials": 1,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 220.0,
+              "fov": 30.0,
+              "id": 4,
+              "near": 0.30000001192092896,
+              "projection": [
+                2.1326003074645996,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.732050657272339,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.0027309656143188,
+                -1.0,
+                0.0,
+                0.0,
+                -0.6008192896842957,
+                0.0
+              ],
+              "view": [
+                -0.6950221061706543,
+                0.14621862769126892,
+                -0.7039633989334106,
+                0.0,
+                -7.450580596923828e-09,
+                0.9791025519371033,
+                0.2033671736717224,
+                0.0,
+                -0.7189884185791016,
+                -0.14134469628334045,
+                0.6804978847503662,
+                0.0,
+                5.1407670974731445,
+                0.03151208162307739,
+                -11.461305618286133,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 4.800000190734863,
+            "y": 3.0,
+            "z": 11.800000190734863
+          },
+          "min": {
+            "x": -4.800000190734863,
+            "y": 0.20000000298023224,
+            "z": 4.199999809265137
+          },
+          "originally_enabled_lights": 9,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 9,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 29,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        }
+      },
+      "inside-5": {
+        "acq": {
+          "images": 515.0,
+          "readback_s": 1.0156431,
+          "render_s": 0.3799659,
+          "total_s": 4.7945532
+        },
+        "geometry": "f2b5c2f031a13bb18bf55389f9239f84efe0e768b73072bb1cdf38e10ec13e69",
+        "receipt": {
+          "adapted_materials": 1,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 220.0,
+              "fov": 30.0,
+              "id": 5,
+              "near": 0.30000001192092896,
+              "projection": [
+                2.1326003074645996,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.732050657272339,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.0027309656143188,
+                -1.0,
+                0.0,
+                0.0,
+                -0.6008192896842957,
+                0.0
+              ],
+              "view": [
+                0.6494858264923096,
+                0.18131446838378906,
+                -0.738439679145813,
+                0.0,
+                -7.450580596923828e-09,
+                0.9711536765098572,
+                0.2384544312953949,
+                0.0,
+                -0.7603737115859985,
+                0.15487277507781982,
+                -0.6307505965232849,
+                0.0,
+                5.813690662384033,
+                -2.4203295707702637,
+                -0.6269042491912842,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 4.800000190734863,
+            "y": 3.0,
+            "z": 11.800000190734863
+          },
+          "min": {
+            "x": -4.800000190734863,
+            "y": 0.20000000298023224,
+            "z": 4.199999809265137
+          },
+          "originally_enabled_lights": 9,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 9,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 29,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        },
+        "samples_sha": "22ec01ca356c9257f60b76b5a61813fe0e07239bcfaafdd779099cf1e0f6a4ea"
+      },
+      "inside-6": {
+        "acq": {
+          "images": 515.0,
+          "readback_s": 1.0175343,
+          "render_s": 0.3548042,
+          "total_s": 4.8900687
+        },
+        "geometry": "f2b5c2f031a13bb18bf55389f9239f84efe0e768b73072bb1cdf38e10ec13e69",
+        "receipt": {
+          "adapted_materials": 1,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 220.0,
+              "fov": 30.0,
+              "id": 6,
+              "near": 0.30000001192092896,
+              "projection": [
+                2.1326003074645996,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.732050657272339,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.0027309656143188,
+                -1.0,
+                0.0,
+                0.0,
+                -0.6008192896842957,
+                0.0
+              ],
+              "view": [
+                -0.6401845216751099,
+                -0.20719081163406372,
+                0.7397540807723999,
+                0.0,
+                7.450580596923828e-09,
+                0.9629438519477844,
+                0.2697019875049591,
+                0.0,
+                0.768221378326416,
+                -0.1726590096950531,
+                0.6164617538452148,
+                0.0,
+                -6.209789276123047,
+                0.08164328336715698,
+                -10.487940788269043,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 4.800000190734863,
+            "y": 3.0,
+            "z": 11.800000190734863
+          },
+          "min": {
+            "x": -4.800000190734863,
+            "y": 0.20000000298023224,
+            "z": 4.199999809265137
+          },
+          "originally_enabled_lights": 9,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 9,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "faa6adec7eb14128cf0e204fbaf626d467f96ceef6c79c6fb4b0a753711f55e2",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 29,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        },
+        "samples_sha": "b16cf5722d6279078045a165eb0d779d146a52912e528392d5e10cd416208169"
+      },
+      "museum": {
+        "colliders": [
+          {
+            "count": "31",
+            "kind": "BoxCollider"
+          },
+          {
+            "count": "5",
+            "kind": "MeshCollider"
+          },
+          {
+            "count": "1",
+            "kind": "CharacterController"
+          },
+          {
+            "count": "10",
+            "kind": "CapsuleCollider"
+          },
+          {
+            "count": "1",
+            "kind": "SphereCollider"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          },
+          {
+            "count": "0",
+            "kind": "camera_blocked"
+          }
+        ],
+        "mask": "dc9ad74094ca5192d37c643f7022a6539c86ca696a6d1536853c26f326337c1e",
+        "pool": "946b38a259fdd4912ac6daf61439cbdc697d4b37b774a6c0c0f042d7449701b0"
+      },
+      "museum-0": {
+        "acq": {
+          "images": 771.0,
+          "readback_s": 1.6038017,
+          "render_s": 9.58598909999998,
+          "total_s": 16.5753791
+        },
+        "geometry": "8e70db53e295a5fcfa206d3d6e5dbfe4ff8aa6b9e410c5630465b7d39fb0d90a",
+        "receipt": {
+          "adapted_materials": 13,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 0,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                0.9399965405464172,
+                -0.026055753231048584,
+                0.34018757939338684,
+                0.0,
+                -9.313225746154785e-10,
+                0.9970796704292297,
+                0.07636864483356476,
+                0.0,
+                0.34118393063545227,
+                0.07178626954555511,
+                -0.9372514486312866,
+                0.0,
+                -7.653312683105469,
+                -1.8676923513412476,
+                -4.422785758972168,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 10.399999618530273,
+            "y": 5.400000095367432,
+            "z": 8.449999809265137
+          },
+          "min": {
+            "x": 3.819999933242798,
+            "y": 1.0,
+            "z": -0.20000000298023224
+          },
+          "originally_enabled_lights": 10,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 10,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 241,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        },
+        "samples_sha": "fb1f9ce9bfefc99577327124f188590c11395651303413f9dc7c187e1091443a"
+      },
+      "museum-3": {
+        "geometry": "8e70db53e295a5fcfa206d3d6e5dbfe4ff8aa6b9e410c5630465b7d39fb0d90a",
+        "insert_pixels": [
+          286,
+          265,
+          464,
+          484
+        ],
+        "receipt": {
+          "adapted_materials": 13,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 3,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                -0.6459423303604126,
+                -0.1446232795715332,
+                0.7495616674423218,
+                0.0,
+                0.0,
+                0.9818904399871826,
+                0.18944968283176422,
+                0.0,
+                0.7633862495422363,
+                -0.122373566031456,
+                0.6342445611953735,
+                0.0,
+                1.682387351989746,
+                -0.2653762102127075,
+                -12.876399040222168,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 10.399999618530273,
+            "y": 5.400000095367432,
+            "z": 8.449999809265137
+          },
+          "min": {
+            "x": 3.819999933242798,
+            "y": 1.0,
+            "z": -0.20000000298023224
+          },
+          "originally_enabled_lights": 10,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 10,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 241,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        }
+      },
+      "museum-4": {
+        "geometry": "8e70db53e295a5fcfa206d3d6e5dbfe4ff8aa6b9e410c5630465b7d39fb0d90a",
+        "insert_pixels": [
+          287,
+          172,
+          545,
+          312
+        ],
+        "receipt": {
+          "adapted_materials": 13,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 4,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                -0.8489702939987183,
+                0.10326103866100311,
+                -0.5182533860206604,
+                0.0,
+                3.725290298461914e-09,
+                0.980722188949585,
+                0.19540707767009735,
+                0.0,
+                -0.528440535068512,
+                -0.1658947914838791,
+                0.8326040506362915,
+                0.0,
+                7.6450629234313965,
+                -1.7334678173065186,
+                -4.86138916015625,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 10.399999618530273,
+            "y": 5.400000095367432,
+            "z": 8.449999809265137
+          },
+          "min": {
+            "x": 3.819999933242798,
+            "y": 1.0,
+            "z": -0.20000000298023224
+          },
+          "originally_enabled_lights": 10,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 10,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 241,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        }
+      },
+      "museum-5": {
+        "acq": {
+          "images": 515.0,
+          "readback_s": 1.0488455,
+          "render_s": 0.4101526,
+          "total_s": 5.0830968
+        },
+        "geometry": "8e70db53e295a5fcfa206d3d6e5dbfe4ff8aa6b9e410c5630465b7d39fb0d90a",
+        "receipt": {
+          "adapted_materials": 13,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 5,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                0.8601290583610535,
+                0.06078215315937996,
+                -0.5064420700073242,
+                0.0,
+                3.725290298461914e-09,
+                0.9928747415542603,
+                0.11916282773017883,
+                0.0,
+                -0.5100765228271484,
+                0.10249541699886322,
+                -0.8540003895759583,
+                0.0,
+                -3.771566152572632,
+                -2.6471128463745117,
+                2.754647731781006,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 10.399999618530273,
+            "y": 5.400000095367432,
+            "z": 8.449999809265137
+          },
+          "min": {
+            "x": 3.819999933242798,
+            "y": 1.0,
+            "z": -0.20000000298023224
+          },
+          "originally_enabled_lights": 10,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 10,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 241,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        },
+        "samples_sha": "c1b5d2e3c65f0e6205904b3412848064c530dc883a244eaa29f51a54a4aa0cc1"
+      },
+      "museum-6": {
+        "acq": {
+          "images": 515.0,
+          "readback_s": 1.0028362,
+          "render_s": 5.19019639999999,
+          "total_s": 9.761069
+        },
+        "geometry": "8e70db53e295a5fcfa206d3d6e5dbfe4ff8aa6b9e410c5630465b7d39fb0d90a",
+        "receipt": {
+          "adapted_materials": 13,
+          "ambient": {
+            "a": 1.0,
+            "b": 0.03500000014901161,
+            "g": 0.03500000014901161,
+            "r": 0.03500000014901161
+          },
+          "ambient_mode": "Flat",
+          "auto_exposure": false,
+          "baked_gi": false,
+          "camera_ids": [
+            {
+              "far": 100.0,
+              "fov": 58.0,
+              "id": 6,
+              "near": 0.04500000178813934,
+              "projection": [
+                1.0308842658996582,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.8040474653244019,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                -1.000900387763977,
+                -1.0,
+                0.0,
+                0.0,
+                -0.09004051983356476,
+                0.0
+              ],
+              "view": [
+                -0.38964009284973145,
+                -0.2015974372625351,
+                0.8986318707466125,
+                0.0,
+                0.0,
+                0.9757478833198547,
+                0.2188975065946579,
+                0.0,
+                0.9209672808647156,
+                -0.08529122173786163,
+                0.38019049167633057,
+                0.0,
+                -0.5614349842071533,
+                -0.5078094005584717,
+                -10.984622955322266,
+                1.0
+              ]
+            }
+          ],
+          "color_space": "Linear",
+          "device": "Direct3D11",
+          "driver": "Direct3D 11.0 [level 11.1]",
+          "fixed_color": {
+            "a": 1.0,
+            "b": 1.0,
+            "g": 1.0,
+            "r": 1.0
+          },
+          "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+          "hdr": true,
+          "height": 256,
+          "max": {
+            "x": 10.399999618530273,
+            "y": 5.400000095367432,
+            "z": 8.449999809265137
+          },
+          "min": {
+            "x": 3.819999933242798,
+            "y": 1.0,
+            "z": -0.20000000298023224
+          },
+          "originally_enabled_lights": 10,
+          "pipeline_hash": "e09fc06594e0945d5b23355e49e2762a0e7f898fee4fad9401f1d97f97aaef5c",
+          "point_capacity": 8,
+          "post_processing": false,
+          "range": 9.0,
+          "realtime_gi": false,
+          "removed_lights": 10,
+          "render_scale": 1.0,
+          "renderer_hash": "42c7ef71402025187b03fbfe8cd7cf5a6c215f1e11c99db50033695c35dff662",
+          "scene_hash": "2b8ae58f069d56f29fbae88a3079ebae5fc5314034792fe5c1578ad71bee2b11",
+          "shadow_atlas": 2048,
+          "shadow_bias": 0.05000000074505806,
+          "shadow_distance": 22.0,
+          "shadow_near": 0.20000000298023224,
+          "shadow_normal_bias": 0.4000000059604645,
+          "shadow_tier": 2,
+          "stripped_missing_components": 241,
+          "taa": false,
+          "target_format": "R32G32B32A32_SFloat",
+          "unity": "2022.3.62f3c1",
+          "urp": "14.0.12",
+          "width": 448
+        },
+        "samples_sha": "9c0c89af6b898e527634368bd3c0c19e34f084d43e9e71872a763687e9e88e1b"
+      }
+    }
+  },
+  "keys": [
+    "inside-spread",
+    "inside-overlap",
+    "inside-weak",
+    "inside-occluded",
+    "museum-spread",
+    "museum-overlap",
+    "museum-weak",
+    "museum-occluded",
+    "alchemist-spread",
+    "alchemist-overlap",
+    "alchemist-weak",
+    "alchemist-occluded"
+  ],
+  "low_signal_multiplier": 3,
+  "materials": "E39 sorted even opaque Lit receivers. C .88 smoothness .35 metallic. B base times (.58,.8,1). D neutral.",
+  "noise": {
+    "calibrated_stable": true,
+    "levels": {
+      "dim": 1e-12,
+      "full": 1e-12,
+      "response": 1e-12
+    },
+    "tie": 1e-12
+  },
+  "order": [
+    [
+      "inside-spread",
+      "C",
+      "C3"
+    ],
+    [
+      "inside-spread",
+      "C",
+      "H1"
+    ],
+    [
+      "inside-spread",
+      "A",
+      "H1"
+    ],
+    [
+      "inside-spread",
+      "A",
+      "C3"
+    ],
+    [
+      "inside-overlap",
+      "A",
+      "C3"
+    ],
+    [
+      "inside-overlap",
+      "A",
+      "H1"
+    ],
+    [
+      "inside-overlap",
+      "C",
+      "H1"
+    ],
+    [
+      "inside-overlap",
+      "C",
+      "C3"
+    ],
+    [
+      "inside-weak",
+      "C",
+      "C3"
+    ],
+    [
+      "inside-weak",
+      "C",
+      "H1"
+    ],
+    [
+      "inside-weak",
+      "A",
+      "H1"
+    ],
+    [
+      "inside-weak",
+      "A",
+      "C3"
+    ],
+    [
+      "inside-occluded",
+      "A",
+      "C3"
+    ],
+    [
+      "inside-occluded",
+      "A",
+      "H1"
+    ],
+    [
+      "inside-occluded",
+      "C",
+      "H1"
+    ],
+    [
+      "inside-occluded",
+      "C",
+      "C3"
+    ],
+    [
+      "museum-spread",
+      "C",
+      "H1"
+    ],
+    [
+      "museum-spread",
+      "C",
+      "C3"
+    ],
+    [
+      "museum-spread",
+      "A",
+      "C3"
+    ],
+    [
+      "museum-spread",
+      "A",
+      "H1"
+    ],
+    [
+      "museum-overlap",
+      "A",
+      "H1"
+    ],
+    [
+      "museum-overlap",
+      "A",
+      "C3"
+    ],
+    [
+      "museum-overlap",
+      "C",
+      "C3"
+    ],
+    [
+      "museum-overlap",
+      "C",
+      "H1"
+    ],
+    [
+      "museum-weak",
+      "C",
+      "H1"
+    ],
+    [
+      "museum-weak",
+      "C",
+      "C3"
+    ],
+    [
+      "museum-weak",
+      "A",
+      "C3"
+    ],
+    [
+      "museum-weak",
+      "A",
+      "H1"
+    ],
+    [
+      "museum-occluded",
+      "A",
+      "H1"
+    ],
+    [
+      "museum-occluded",
+      "A",
+      "C3"
+    ],
+    [
+      "museum-occluded",
+      "C",
+      "C3"
+    ],
+    [
+      "museum-occluded",
+      "C",
+      "H1"
+    ],
+    [
+      "alchemist-spread",
+      "C",
+      "C3"
+    ],
+    [
+      "alchemist-spread",
+      "C",
+      "H1"
+    ],
+    [
+      "alchemist-spread",
+      "A",
+      "H1"
+    ],
+    [
+      "alchemist-spread",
+      "A",
+      "C3"
+    ],
+    [
+      "alchemist-overlap",
+      "A",
+      "C3"
+    ],
+    [
+      "alchemist-overlap",
+      "A",
+      "H1"
+    ],
+    [
+      "alchemist-overlap",
+      "C",
+      "H1"
+    ],
+    [
+      "alchemist-overlap",
+      "C",
+      "C3"
+    ],
+    [
+      "alchemist-weak",
+      "C",
+      "C3"
+    ],
+    [
+      "alchemist-weak",
+      "C",
+      "H1"
+    ],
+    [
+      "alchemist-weak",
+      "A",
+      "H1"
+    ],
+    [
+      "alchemist-weak",
+      "A",
+      "C3"
+    ],
+    [
+      "alchemist-occluded",
+      "A",
+      "C3"
+    ],
+    [
+      "alchemist-occluded",
+      "A",
+      "H1"
+    ],
+    [
+      "alchemist-occluded",
+      "C",
+      "H1"
+    ],
+    [
+      "alchemist-occluded",
+      "C",
+      "C3"
+    ]
+  ],
+  "overlay": {
+    "Light/Assets/LightingMvp/Editor/E32CandidateExperiment.cs": "ded98d2c138caec58489831513f26b5356e2e76a2c4cf5045d6c82ebc18932c2",
+    "Light/Assets/LightingMvp/Editor/E32CandidateLm.cs": "af5fc19286cdef22d0fff7bd9b2e8e64478ef2c90e885af62cfacee70f367539",
+    "Light/Assets/LightingMvp/Editor/E36CandidateCapture.cs": "52f65e729f53e8835d759e39c153430465d2e81240dfed74ad90ffed82b208f4",
+    "Light/Assets/LightingMvp/Editor/NativeExperimentRendering.cs": "43bfa6dec6f482dac439fb451f3a2951cd3e1cf11655e07a760027d3772ba1c9",
+    "Light/Assets/LightingMvp/Runtime/ImageJacobianLmTrustRegion.cs": "0bfaa07d212db2702b5be08b1629d477ad7a0af7b18fa4c63e7d8e23be62b940"
+  },
+  "p0_limit_s": 18000,
+  "p1": {
+    "dmax": 0.2,
+    "median": 0.15,
+    "primary": "C3",
+    "severe": 0,
+    "wins": 8
+  },
+  "p1_limit_s": 7200,
+  "p1_order": [
+    [
+      "inside-spread",
+      "A",
+      "H1"
+    ],
+    [
+      "inside-spread",
+      "A",
+      "C3"
+    ],
+    [
+      "inside-overlap",
+      "A",
+      "C3"
+    ],
+    [
+      "inside-overlap",
+      "A",
+      "H1"
+    ],
+    [
+      "inside-weak",
+      "A",
+      "H1"
+    ],
+    [
+      "inside-weak",
+      "A",
+      "C3"
+    ],
+    [
+      "inside-occluded",
+      "A",
+      "C3"
+    ],
+    [
+      "inside-occluded",
+      "A",
+      "H1"
+    ],
+    [
+      "museum-spread",
+      "A",
+      "C3"
+    ],
+    [
+      "museum-spread",
+      "A",
+      "H1"
+    ],
+    [
+      "museum-overlap",
+      "A",
+      "H1"
+    ],
+    [
+      "museum-overlap",
+      "A",
+      "C3"
+    ],
+    [
+      "museum-weak",
+      "A",
+      "C3"
+    ],
+    [
+      "museum-weak",
+      "A",
+      "H1"
+    ],
+    [
+      "museum-occluded",
+      "A",
+      "H1"
+    ],
+    [
+      "museum-occluded",
+      "A",
+      "C3"
+    ],
+    [
+      "alchemist-spread",
+      "A",
+      "H1"
+    ],
+    [
+      "alchemist-spread",
+      "A",
+      "C3"
+    ],
+    [
+      "alchemist-overlap",
+      "A",
+      "C3"
+    ],
+    [
+      "alchemist-overlap",
+      "A",
+      "H1"
+    ],
+    [
+      "alchemist-weak",
+      "A",
+      "H1"
+    ],
+    [
+      "alchemist-weak",
+      "A",
+      "C3"
+    ],
+    [
+      "alchemist-occluded",
+      "A",
+      "C3"
+    ],
+    [
+      "alchemist-occluded",
+      "A",
+      "H1"
+    ]
+  ],
+  "pool": {
+    "alchemist": "88cbd6b1e31f6fd3d9bcb597f3a1edaad0648d111306b61aa234b0bb560e2d16",
+    "inside": "acd279c7769adde7d632fd9787da07569186b10fbc8bccbd2574c4146e6f2c37",
+    "museum": "dc08054016492171d736dce8505fabd61aeb76549b97ebd518f2ad1384bafdf8"
+  },
+  "primary": "C/C H1 vs C3",
+  "runtime": "Unity 2022.3.62f3c1 URP 14.0.12 Forward+ D3D11 448x256 Hard 7 white Point 9m",
+  "scenes": [
+    "inside",
+    "museum",
+    "alchemist"
+  ],
+  "seeds": [
+    "PCG64(40,scene,11)",
+    "PCG64(40,scene,class,71)",
+    "FreeSequence 4001"
+  ],
+  "selector": "A or C separately V0. P1 uses A V0,T1,T2.",
+  "severe": [
+    0.25,
+    0.005
+  ],
+  "sources": {
+    "e40_base.py": "2757b6149356e77e84e7903d69c679e64172420dcd57539d149e6a36ec9b5e6d",
+    "e40_checks.py": "2f945998cf6f888fd58da0f61edeae8f0f393560bff05ac88f62f3a294f78dd2",
+    "e40_cold.py": "ab6f86a30052f495a65716e47caf522e76782ceeb8739f662da42248dfbb489b",
+    "e40_eval.py": "98393fa5a3472ecb46592491462300ee68083779b633859700c78a6268d489b0",
+    "e40_follow.py": "f59fb1d513ef7e2043857c7d753cafe563bdf3c4f7f946a17d33b64f2a283867",
+    "e40_metrics.py": "d7353a2d7a02a2cd48ef2b8b1d37daf2288b6f173c3c8937353e6a6811841bac",
+    "e40_seal.py": "405c360fdb8a958106bb7c43453e857e25e5431819f707943449c798826e533e",
+    "e40_solve.py": "c81393a60bd23eaf3e17ef7b19719279b5d9d4012b085fabda8d08c13d60d259"
+  },
+  "spec_sha256": "80edb39e09c17de03ab4bcce09eb35fd4d735950d7b51dba905f4dbce9269270",
+  "trigger": {
+    "count": 8,
+    "ratio": 2
+  },
+  "views": [
+    0,
+    5,
+    6
+  ]
+}

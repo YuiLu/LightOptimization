@@ -1,0 +1,4 @@
+category,reference,test,key,material,improved,delta_good,worse,delta_bad,count,view,lamp,example
+appearance,p0-museum-occluded-A-C3,p0-museum-occluded-A-H1,museum-occluded,B,worst,-0.1254245559961556,E_geo,0.18152168958625425,8,3,5,examples/appearance.png
+edit,p0-inside-overlap-A-C3,p0-inside-overlap-A-AL7,inside-overlap,C,E_geo,-0.03853545429943184,worst,0.9418549320322089,6,3,7,examples/edit.png
+strong,p0-inside-overlap-A-H1,p0-inside-overlap-A-AL7,inside-overlap,C,E_strong,-2.358369046241273,E_rest,10.041738825357402,33,3,7,examples/strong.png
