@@ -1,0 +1,9 @@
+*.csv text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.sha256 text eol=lf
+*.zip binary
+*.png binary
+.gitattributes text eol=lf
