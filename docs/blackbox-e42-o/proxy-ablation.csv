@@ -1,0 +1,10 @@
+material,method,heldout_rel_l2,heldout_log_rmse,max_err,ringing_note
+URP museum-A,AutoLight Spline (r^3),0.5345,0.0277,110.60,max|coef|=23543
+URP museum-A,Iter 2F Lambert+GGX,0.0708,0.0215,10.65,0% nonnegative
+URP museum-A,E42 Material-Free,0.0703,0.0209,10.65,0% nonnegative
+URP museum-C,AutoLight Spline (r^3),1.0071,0.2483,1340.18,max|coef|=207015
+URP museum-C,Iter 2F Lambert+GGX,0.2904,0.0249,936.25,0% nonnegative
+URP museum-C,E42 Material-Free,0.2904,0.0248,936.25,0% nonnegative
+Stylized Toon+Rim,AutoLight Spline (r^3),0.0936,0.1261,0.45,max|coef|=115
+Stylized Toon+Rim,Iter 2F Lambert+GGX,0.2597,0.2567,25.01,0% PBR mismatch
+Stylized Toon+Rim,E42 Material-Free,0.0577,0.0756,0.40,0% nonnegative
