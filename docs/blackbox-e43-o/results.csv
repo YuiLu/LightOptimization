@@ -1,0 +1,4 @@
+case,material,k_gt,k_est,n_5cm,n_10cm,d_med_m,d_mean_m,d_max_m,rgb_cosine,rgb_rel_err,range_mae_m,V0_raw,V3_raw,V4_raw,PSNR_V3,PSNR_V4,init_nat_loss,final_nat_loss,nat_cams,projected,proxy_s,defect_s
+alchemist-real-rgb-k6,A,6,6,6,6,0.0037,0.0048,0.0103,1.000000,0.0045,0.0278,0.0486,0.1616,0.1971,44.06,40.90,0.000592,0.000233,66,0,20.5,23.8
+alchemist-mar7th-k10,C,10,10,9,9,0.0076,0.0221,0.1414,0.999704,0.0460,0.0617,0.2468,1.1094,0.1730,32.90,41.40,0.003528,0.001032,45,0,28.5,26.8
+alchemist-stylized-k8,S,8,8,8,8,0.0086,0.0079,0.0183,1.000000,0.0023,0.0329,0.0464,0.0554,0.0617,39.12,39.81,0.000867,0.000461,60,0,23.1,23.1

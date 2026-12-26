@@ -1,0 +1,3 @@
+case,use_authored,k_gt,k_est,n_pt_est,n_sp_est,type_acc,n_5cm,d_med_m,rgb_cosine,spot_dir_err_deg,spot_outer_err_deg,V0_raw,V3_raw,V4_raw,PSNR_V0,PSNR_V3,PSNR_V4,init_nat_loss,final_nat_loss,nat_cams,proxy_s,defect_s
+mar7th-mixed-gt-k8,False,8,9,6,3,8/8,7,0.0012,1.000000,1.24,3.58,0.0013,0.0008,0.0023,68.10,65.17,74.48,0.000262,0.000000,54,37.7,24.7
+mar7th-authored-real,True,,16,14,2,,,,,,,0.1149,0.1466,0.1934,30.28,28.29,27.42,0.005940,0.005228,93,75.0,23.3

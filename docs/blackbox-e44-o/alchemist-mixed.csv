@@ -1,0 +1,4 @@
+run,bench,material,fit_global,k_gt,k_est,n_pt_est,n_sp_est,type_acc,n_5cm,d_med_m,d_mean_m,rgb_cosine,amb_mae,V0_raw,V3_raw,V4_raw,PSNR_V3,PSNR_V4,init_nat_loss,final_nat_loss,nat_cams,projected,proxy_s,defect_s
+k8-A-known-global,alchemist-mixed-spot-k8-A,A,False,8,6,4,2,6/6,5,0.0190,0.1901,0.989988,0.000000,0.1819,0.3071,0.0909,42.83,39.77,0.000474,0.000440,45,0,34.8,21.0
+k8-A-unknown-global,alchemist-mixed-spot-k8-A,A,True,8,6,4,2,6/6,4,0.0208,0.2067,0.989294,0.001315,0.1866,0.3204,0.1156,42.55,40.03,0.000488,0.000446,54,0,45.9,22.5
+k10-S-unknown-global,alchemist-mixed-stylized-k10-S,S,True,10,8,6,2,8/8,6,0.0101,0.2810,0.993382,0.000094,0.0795,0.0492,0.0501,40.04,39.44,0.001326,0.000952,39,0,40.7,23.2
